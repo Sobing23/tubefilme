@@ -337818,9 +337818,9 @@
     "slug": "der-tod-kennt-keine-freundschaft"
   },
   {
-    "videoId": "KsvxGMkELKQ",
-    "youtubeTitle": "🔊Wir empfehlen diesen FILM zum Anschauen🎥Studenten fliehen vor gnadenloser Verfolgung ‼️Ganzer Filme",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/KsvxGMkELKQ/hqdefault.jpg",
+    "videoId": "eSnH1YodehU",
+    "youtubeTitle": "🎥 Wir Empfehlen Diesen Film! Im Labyrinth der Lüge 🎬 KRIMI, THRILLER 🔥 Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/eSnH1YodehU/hqdefault.jpg",
     "duration": "PT1H31M18S",
     "publishedAt": "2026-08-17T16:29:22Z",
     "channelName": "NEORA",
@@ -337859,10 +337859,7 @@
       "Randy Duniz"
     ],
     "fsk": null,
-    "slug": "web-of-lies",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-22"
+    "slug": "web-of-lies"
   },
   {
     "videoId": "QWi8LNZIj34",
@@ -353159,5 +353156,549 @@
     "writer": [],
     "fsk": null,
     "titelUnsicher": true
+  },
+  {
+    "videoId": "YYGpo-ZpTTA",
+    "youtubeTitle": "Es weihnachtet wieder - Sei vorsichtig mit deinen Wünschen | ganzer Weihnachtsfilm auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/YYGpo-ZpTTA/hqdefault.jpg",
+    "duration": "PT1H18M49S",
+    "publishedAt": "2026-11-28T15:30:07Z",
+    "channelName": "Kixi - Familienfilme",
+    "channelId": "UC4lbM0AqXtucqPY1ses71Sg",
+    "tmdbId": 427279,
+    "title": "Es weihnachtet wieder",
+    "originalTitle": "Christmas All Over Again",
+    "overview": "Eddie ist ein selbstsüchtiger Junge, der - bei allem was er tut - nur an seinen Vorteil denkt. Kurz vor Weihnachten gerät er in eine Zeitschleife und muss fortan denselben Tag immer wieder neu erleben, an dessen Ende nie Geschenke auf ihn warten. Nur wenn er stückweise erkennt, was Weihnachten wirklich bedeutet, wird sich der Tag für ihn verändern...",
+    "releaseDate": "2016-12-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/coiKKyor5cgjFF85GLNMyctquSr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7PnCaj74GVBrE5Q6UG5XhZbZ64k.jpg",
+    "voteAverage": 4.5,
+    "genreIds": [
+      10751,
+      35,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 78,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Sean Ryan Fox",
+      "Armani Jackson",
+      "Christy Carlson Romano",
+      "Amber Frank",
+      "Joey Lawrence"
+    ],
+    "director": [
+      "Christy Carlson Romano"
+    ],
+    "writer": [
+      "Brendan Rooney",
+      "Richard Switzer",
+      "George Saunders"
+    ],
+    "fsk": null,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_einbettbar",
+    "nichtVerfuegbarSeit": "2026-11-29",
+    "slug": "es-weihnachtet-wieder"
+  },
+  {
+    "videoId": "M5C6NKOepwE",
+    "youtubeTitle": "Der Weihnachtswalzer (Ganzer Film Deutsch, DER HALLMARK WEIHNACHTFSFILM, Weihnachtsfilme Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/M5C6NKOepwE/hqdefault.jpg",
+    "duration": "PT1H23M22S",
+    "publishedAt": "2026-11-28T16:00:16Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 733032,
+    "title": "Der Weihnachtswalzer",
+    "originalTitle": "Christmas Waltz",
+    "overview": "Avery träumt seit ihrer Kindheit von einer märchenhaften Weihnachtshochzeit. Kurz vor der Trauung wird sie jedoch von ihrem Verlobten stehen gelassen und die Hochzeit wird abgesagt. Avery beschließt die gebuchten Tanzstunden für den Hochzeitstanz trotzdem wahrzunehmen und kommt dem attraktiven Tanzlehrer näher.",
+    "releaseDate": "2020-11-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cccxrKglbAUBCma2KFYf6RjlFy2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5xlPkbp46bmtnS26bAwzuNjmob6.jpg",
+    "voteAverage": 6.9,
+    "genreIds": [
+      10770,
+      10749,
+      18
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Lacey Chabert",
+      "Will Kemp",
+      "Marco Soriano",
+      "Julia Harnett",
+      "Lane Edwards"
+    ],
+    "director": [
+      "Michael Damian"
+    ],
+    "writer": [
+      "Michael Damian",
+      "Janeen Damian"
+    ],
+    "fsk": "0",
+    "slug": "der-weihnachtswalzer"
+  },
+  {
+    "videoId": "A0LqVy2dlsw",
+    "youtubeTitle": "CRYSTAL GIRL - VETRO | Mit Carolina Sala | 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/A0LqVy2dlsw/hqdefault.jpg",
+    "duration": "PT1H28M9S",
+    "publishedAt": "2026-11-28T18:00:12Z",
+    "channelName": "Deutsch Film Hub",
+    "channelId": "UCMdvU2xCSxMUJKbwq5zEC4Q",
+    "tmdbId": 838879,
+    "title": "Vetro",
+    "originalTitle": "Vetro",
+    "overview": "",
+    "releaseDate": "2022-04-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gp86X0rBnPMoCNnsmru3IF1Gs7b.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uK1isx21uvjKk1CE6wb0B5DBYKA.jpg",
+    "voteAverage": 5.8,
+    "genreIds": [
+      18,
+      53
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Carolina Sala",
+      "Tommaso Ragno",
+      "Marouane Zotti",
+      "Giustiniano Alpi",
+      "Massimiliano Caprara"
+    ],
+    "director": [
+      "Domenico Croce"
+    ],
+    "writer": [
+      "Luca Mastrogiovanni",
+      "Ciro Zecca"
+    ],
+    "fsk": null,
+    "slug": "vetro"
+  },
+  {
+    "videoId": "whekGRK2-hc",
+    "youtubeTitle": "Bürgermeister Anna - Komödie / Gleichberechtigung (1950) DEFA",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/whekGRK2-hc/hqdefault.jpg",
+    "duration": "PT1H28M7S",
+    "publishedAt": "2026-11-28T14:00:09Z",
+    "channelName": "DEFA Filmwelt",
+    "channelId": "UCSKbHQcEk-42lL--03lbbIw",
+    "tmdbId": 288723,
+    "title": "Bürgermeister Anna",
+    "originalTitle": "Bürgermeister Anna",
+    "overview": "",
+    "releaseDate": "1950-03-24",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eupyCGlUXh49URGD8eFDxslIlnJ.jpg",
+    "backdropUrl": null,
+    "voteAverage": 9,
+    "genreIds": [
+      35,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Eva Rimski",
+      "Reinhard Kolldehoff",
+      "Arno Paulsen",
+      "Steffie Spira",
+      "Edith Hancke"
+    ],
+    "director": [
+      "Hans Müller"
+    ],
+    "writer": [
+      "Richard Nicolas"
+    ],
+    "fsk": null,
+    "slug": "buergermeister-anna"
+  },
+  {
+    "videoId": "6ZT7lNMroto",
+    "youtubeTitle": "ELTERN | HORROR | Ganzer Film | Film Komplett auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/6ZT7lNMroto/hqdefault.jpg",
+    "duration": "PT1H19M35S",
+    "publishedAt": "2026-11-28T16:00:19Z",
+    "channelName": "Boxoffice",
+    "channelId": "UCTV_D_lkt6ZfPZgAuFO8ZcQ",
+    "tmdbId": 72654,
+    "title": "Eltern",
+    "originalTitle": "Foreldrar",
+    "overview": "Oscar ist Zahnarzt und lebt scheinbar glücklich mit seiner Frau und ihren zwei Kindern, die sie mit in die Ehe gebracht hat, zusammen. Als er erfährt, dass seine Frau ihn seit Jahren betrügt, beschließt er sein Leben zu ändern. Einar, ein sehr erfolgreicher Börsenmakler, verliert im Privatleben den Bezug zur Realität. Katrin möchte die Liebe ihres elfjährigen Sohnes zurückerobern, der in den acht Jahren, die sie in Schweden gelebt hat, bei ihrer Mutter aufgewachsen ist.",
+    "releaseDate": "2007-01-19",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lRsB3AeYdbT3LhEGnIr8GF2rhx0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8KZ6nszrz74YGljoeTZe7HjGq2q.jpg",
+    "voteAverage": 5.8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Mehrdeutiger Titel (2 Filme) -- Laufzeit entschied: TMDB 87 min, Video 80 min · Zuordnungswert 121 (Suchbegriff: \"ELTERN\")",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ingvar E. Sigurðsson",
+      "Nanna Kristín Magnúsdóttir",
+      "Víkingur Kristjánsson",
+      "Lilja Guðrún Þorvaldsdóttir",
+      "Jóna Guðrún Jónsdóttir"
+    ],
+    "director": [
+      "Ragnar Bragason"
+    ],
+    "writer": [
+      "Ragnar Bragason",
+      "Víkingur Kristjánsson",
+      "Nanna Kristín Magnúsdóttir"
+    ],
+    "fsk": null,
+    "slug": "eltern"
+  },
+  {
+    "videoId": "0_M7ij8fLGs",
+    "youtubeTitle": "Königliche Hoheit | 1953 | Remastered in bester Qualität | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/0_M7ij8fLGs/hqdefault.jpg",
+    "duration": "PT1H42M44S",
+    "publishedAt": "2026-11-28T18:00:23Z",
+    "channelName": "Artflix",
+    "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
+    "tmdbId": 265957,
+    "title": "Königliche Hoheit",
+    "originalTitle": "Königliche Hoheit",
+    "overview": "Königliche Hoheit ist ein deutscher Spielfilm aus dem Jahre 1953.",
+    "releaseDate": "1953-12-22",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bjkruASb5oH3IU4eT7XwHPvCeWc.jpg",
+    "backdropUrl": null,
+    "voteAverage": 8,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 103,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Dieter Borsche",
+      "Ruth Leuwerik",
+      "Lil Dagover",
+      "Mathias Wieman",
+      "Rudolf Fernau"
+    ],
+    "director": [
+      "Harald Braun"
+    ],
+    "writer": [
+      "George Hurdalek",
+      "Erika Mann",
+      "Hans Hömberg"
+    ],
+    "fsk": null,
+    "slug": "koenigliche-hoheit"
+  },
+  {
+    "videoId": "FLWPbPd05gQ",
+    "youtubeTitle": "Hinter dem Rampenlicht - All That Jazz (1979) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/FLWPbPd05gQ/hqdefault.jpg",
+    "duration": "PT2H10M28S",
+    "publishedAt": "2026-11-28T17:00:27Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": 16858,
+    "title": "Hinter dem Rampenlicht",
+    "originalTitle": "All That Jazz",
+    "overview": "Der Workaholic Joe Gideon lebt seinen Traum: Als Choreograph feiert er am Broadway große Erfolge. Dafür opfert er all seine Zeit den Proben der Shows und seinen Tänzern. Zerrissen zwischen seiner Tochter Michelle, seiner Geliebten Kate und vielen Affären, steigert sich Joe in die Vorbereitungen eines neuen Stücks hinein. Zunehmende Schwächeanfälle ignorierend, rotiert er mithilfe von Medikamenten und eisernem Willen pausenlos weiter - bis ihn kurz vor der Premiere ein Herzinfarkt ans Krankenbett fesselt. Doch selbst im Kampf gegen den Tod ist Joe von seinen Inszenierungen wie besessen.",
+    "releaseDate": "1979-12-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gbVlCIDPjgpGhp9CDMGndhLLuv7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wQVkhFgKiej4XdEnTsrXU3isoK0.jpg",
+    "voteAverage": 7.524,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 123,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Roy Scheider",
+      "Jessica Lange",
+      "Ann Reinking",
+      "Leland Palmer",
+      "Cliff Gorman"
+    ],
+    "director": [
+      "Bob Fosse"
+    ],
+    "writer": [
+      "Robert Alan Aurthur",
+      "Bob Fosse"
+    ],
+    "fsk": "12",
+    "slug": "hinter-dem-rampenlicht"
+  },
+  {
+    "videoId": "ApqByQu5qfk",
+    "youtubeTitle": "Ein Cowboy zu Weihnachten - Romantischer Weihnachtsfilm - Ganzer Film bei Moviedome",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ApqByQu5qfk/hqdefault.jpg",
+    "duration": "PT1H21M29S",
+    "publishedAt": "2026-11-29T08:00:35Z",
+    "channelName": "Moviedome",
+    "channelId": "UCh4JH8axA_jUjB8YoRnm0cg",
+    "tmdbId": 1215717,
+    "title": "Ein Cowboy zu Weihnachten",
+    "originalTitle": "A Cowboy Christmas",
+    "overview": "Ella Wade, ambitionierte Managerin bei einer führenden New Yorker Marketingagentur, wird nach Kanada auf eine abgelegene Farm geschickt. In der Hoffnung, dort einen großen geschäftlichen Deal zum Abschluss zu bringen, reist sie hochmotiviert und im perfekten Business-Outfit an, aber leider schlecht ausgerüstet für die raue ländliche Umgebung. Als Ella auf den attraktiven Besitzer der Ranch, Cole Reesor, trifft, steht bei ihr jedoch plötzlich nicht mehr das berufliche Interesse im Vordergrund.",
+    "releaseDate": "2023-11-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4EPAt9w7gMHYAKmNsVuuWf16BuH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hNN9V4toPcottOfmpxOngRVSd2d.jpg",
+    "voteAverage": 4.4,
+    "genreIds": [
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 81,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Teagan Vincze",
+      "Brennan Martin",
+      "Brenna Coates",
+      "Leo Fafard",
+      "Kent Allen"
+    ],
+    "director": [
+      "Jeremy Drummond"
+    ],
+    "writer": [
+      "Heather E. Wright"
+    ],
+    "fsk": null,
+    "slug": "ein-cowboy-zu-weihnachten"
+  },
+  {
+    "videoId": "lcY5CsM11dk",
+    "youtubeTitle": "Der Würger kommt auf leisen Socken (1971)  [Thriller] | Victor Buono | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/lcY5CsM11dk/hqdefault.jpg",
+    "duration": "PT1H22M16S",
+    "publishedAt": "2026-11-28T17:00:08Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": 90029,
+    "title": "Der Würger kommt auf leisen Socken",
+    "originalTitle": "Lo strangolatore di Vienna",
+    "overview": "",
+    "releaseDate": "1971-02-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kxuNS9mqBGt3Q5iI7XHeXQJeZnD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4h2m72GLOqV3sxifk4Dmi3Wasxg.jpg",
+    "voteAverage": 5.8,
+    "genreIds": [
+      27,
+      9648
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 83,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Victor Buono",
+      "Franca Polesello",
+      "Brad Harris",
+      "Dario Michaelis",
+      "Karin Field"
+    ],
+    "director": [
+      "Guido Zurli"
+    ],
+    "writer": [
+      "Dag Molin",
+      "Dick Randall",
+      "Karl Ross"
+    ],
+    "fsk": "18",
+    "slug": "der-wuerger-kommt-auf-leisen-socken"
+  },
+  {
+    "videoId": "tuIJiZo1DrA",
+    "youtubeTitle": "The Bannen Way (2010) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/tuIJiZo1DrA/hqdefault.jpg",
+    "duration": "PT1H33M34S",
+    "publishedAt": "2026-11-28T17:00:28Z",
+    "channelName": "Absolute Action",
+    "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
+    "tmdbId": 958532,
+    "title": "The Bannen Way",
+    "originalTitle": "The Bannen Way",
+    "overview": "Der charmante Kleinkriminelle Neal Bannen hat neben seiner Schwäche für Frauen einige große Probleme: Zwei konkurrierende Mafias, denen er jede Menge Geld schuldet, und ein Trio weiblicher Profikiller haben es auf ihn abgesehen. Nun soll er für seinen Onkel, den berühmten Mr. B., den Gangster `The Mensch' bestehlen. Dabei soll Neal die Komplizin Madison helfen. Doch diese treibt ein Spiel mit eigenen Interessen.",
+    "releaseDate": "2010-01-06",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iHITyBbaLZi18ASOsrC0p4gWiFx.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5.2,
+    "genreIds": [
+      35,
+      80,
+      53,
+      28
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mark Gantt",
+      "Vanessa Marcil",
+      "Gabriel Tigerman",
+      "Michael Ironside",
+      "Eli Jane"
+    ],
+    "director": [
+      "Jesse Warren"
+    ],
+    "writer": [
+      "Jesse Warren",
+      "Mark Gantt"
+    ],
+    "fsk": null,
+    "slug": "the-bannen-way"
+  },
+  {
+    "videoId": "HUcId0yJ248",
+    "youtubeTitle": "Das Weihnachtsschloss 🎄(ROMANTISCHER WEIHNACHTSFILM auf Deutsch, Weihnachtskomödie ganzer Film)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HUcId0yJ248/hqdefault.jpg",
+    "duration": "PT1H37M32S",
+    "publishedAt": "2026-11-28T15:00:06Z",
+    "channelName": "FABELLA",
+    "channelId": "UCww-ReMpc2FgiGb6vIQddWg",
+    "tmdbId": 657363,
+    "title": "Das Weihnachtsschloss",
+    "originalTitle": "Christmas at the Chateau",
+    "overview": "Es ist nicht gut bestellt um das traditionsreiche Schlösschen von Brooke Phipps, in dem sie ein charmantes kleines Hotel betreibt. Ausgerechnet zu Weihnachten will die Bank Brooke um ihr historisches Zuhause bringen, ein vergessener Kredit und einige halblegale Geschäfte machen es möglich. Zu schade für die Bank, dass der verantwortliche Banker Grant nicht so herzlos ist, wie ihn seine Vorgesetzten gerne hätten. Denn statt Brooke auf schnellstem Weg auf die Straße zu setzen, verfällt Grant zunehmend ihrem Charme und verliebt sich in sie.",
+    "releaseDate": "2019-11-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5oey9OL4SUOs493UoQzCKBxZUjl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4qq9mGVJUoXzLBauEiu2uak2qh7.jpg",
+    "voteAverage": 4.4,
+    "genreIds": [
+      10749,
+      10751
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kinsey Leigh Redmond",
+      "Justen Jones",
+      "Jeffrey Staab",
+      "Steve Marks",
+      "Chad Crenshaw"
+    ],
+    "director": [
+      "Jason Hudson"
+    ],
+    "writer": [
+      "Jason Hudson",
+      "Joe Brinnon",
+      "Becca Stallard"
+    ],
+    "fsk": null,
+    "slug": "das-weihnachtsschloss"
+  },
+  {
+    "videoId": "3d8L-ys7xak",
+    "youtubeTitle": "Der Fluch des Tut-ench-Amun - The Curse of King Tut's Tomb (1980) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/3d8L-ys7xak/hqdefault.jpg",
+    "duration": "PT1H31M20S",
+    "publishedAt": "2026-11-28T17:00:25Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 314762,
+    "title": "Der Fluch des Tut-Ench-Amun",
+    "originalTitle": "The Curse of King Tut's Tomb",
+    "overview": "1922 fand der Archäologe Howard Carter das Grab des ägyptischen Pharaos Tutenchamun. In den Jahren danach starben 21 Expeditionsmitglieder auf mysteriöse Weise - die Legende vom Fluch war geboren. Die spektakuläre Ausgrabungsstory allein reicht dem Film nicht. Carter (Robin Ellis) muss sich auch noch auf eine Liebesgeschichte mit der Reporterin Sarah (Eva Marie Saint) einlassen. Dazu bringt ein ägyptischer Schurke (Raymond Burr mit Schuhcrememaske) das Team zum Fluchen. Intrigen, Sabotage, Eifersucht, Skorpione und Giftschlangen spielen ebenfalls ihre traurige Rolle…",
+    "releaseDate": "1980-05-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fII7Ti7nrL3pwy7tCAAGnXnpeLC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lx4vIpT6qK2PuYBgdQewXxujvt7.jpg",
+    "voteAverage": 4.8,
+    "genreIds": [
+      27,
+      9648,
+      53,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Eva Marie Saint",
+      "Robin Ellis",
+      "Raymond Burr",
+      "Harry Andrews",
+      "Wendy Hiller"
+    ],
+    "director": [
+      "Philip Leacock"
+    ],
+    "writer": [
+      "Herb Meadow"
+    ],
+    "fsk": "12",
+    "slug": "der-fluch-des-tut-ench-amun"
+  },
+  {
+    "videoId": "qNShyddGiIA",
+    "youtubeTitle": "Als SS-Offizier getarnt rettet er Menschen vor den Nazis | DIE AUSERWÄHLTEN | Ganzer Film Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/qNShyddGiIA/hqdefault.jpg",
+    "duration": "PT1H45M16S",
+    "publishedAt": "2026-11-27T17:00:01Z",
+    "channelName": "Pandastorm Pictures",
+    "channelId": "UCg4OrITaT-hkDpv4mwko20w",
+    "tmdbId": null,
+    "title": "Als SS-Offizier getarnt rettet er Menschen vor den Nazis",
+    "originalTitle": null,
+    "overview": "Der junge Anwalt Sonson muss im Steinbruch arbeiten. Als seine schwerkranke Frau stirbt, weil ihr als Jüdin keine Medikamente mehr verschrieben werden, stürzt er in tiefe Verzweiflung. Als dann auch noch seine Schwägerin Judith deportiert wird, entschließt sich Sonson zum Kampf. Zusammen mit anderen Kämpfern verkleidet er sich als SS-Offizier und beginnt, Menschenleben zu retten. Seine Suche nach Judith führt ihn schließlich nach Polen, wo er zum Anführer eines Aufstands gegen die übermächtigen deutschen Truppen wird. Eine Schlacht um Leben und Tod beginnt…",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [
+      "Jasmin Dizdar (Beautiful People)"
+    ],
+    "writer": [],
+    "fsk": null,
+    "slug": "als-ss-offizier-getarnt-rettet-er-menschen-vor-den-nazis"
   }
 ]

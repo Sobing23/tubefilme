@@ -11302,5 +11302,15 @@
     "title": "Ein CIA-Agent verliert seine Familie - jetzt jagt er ein ganzes Drogenkartell",
     "tmdbId": null,
     "channelName": "Deutsch Knallhart"
+  },
+  {
+    "datum": "2026-11-29",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 3 min, Video 90 min) -- wird neu gesucht",
+    "videoId": "BF24Ekr7K_4",
+    "youtubeTitle": "Multiverse (2019) | Ganzer Film [Deutsch]",
+    "title": "multiverse",
+    "tmdbId": 641556,
+    "channelName": "daredo TV"
   }
 ]
