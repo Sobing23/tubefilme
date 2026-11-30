@@ -121494,9 +121494,9 @@
     "plausibelVersion": 4
   },
   {
-    "videoId": "6WJ6LFq8c1o",
-    "youtubeTitle": "Der Flug der Rentiere (2000) [Familie] [Fantasy] | Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/6WJ6LFq8c1o/hqdefault.jpg",
+    "videoId": "ZROxVt-OrJY",
+    "youtubeTitle": "Der Flug der Rentiere (2000) [Fantasy] | Das Geheimnis des Weihnachtsmanns | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ZROxVt-OrJY/hqdefault.jpg",
     "duration": "PT1H24M46S",
     "publishedAt": "2025-11-30T09:00:06Z",
     "channelName": "CiNENET Deutschland",
@@ -121535,10 +121535,7 @@
     "slug": "der-flug-der-rentiere",
     "plausibel": "titel",
     "runtime": 100,
-    "plausibelVersion": 4,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
-    "nichtVerfuegbarSeit": "2026-11-28"
+    "plausibelVersion": 4
   },
   {
     "videoId": "Vsg_2kP87SA",
@@ -214463,9 +214460,9 @@
     "plausibelVersion": 4
   },
   {
-    "videoId": "HiySBaDRX2s",
-    "youtubeTitle": "💰 Die Jagd nach dem Piratenschatz wird zum tödlichen Überlebenskampf! | Action Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/HiySBaDRX2s/hqdefault.jpg",
+    "videoId": "hVZ8KvbEZEE",
+    "youtubeTitle": "💥 Die Suche nach einem legendären Schatz wird zum TÖDLICHEN ABENTEUER! | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/hVZ8KvbEZEE/hqdefault.jpg",
     "duration": "PT1H28M6S",
     "publishedAt": "2026-05-05T14:00:22Z",
     "channelName": "KinoWelt Deutsch",
@@ -214501,10 +214498,7 @@
     "slug": "gold-raiders",
     "plausibel": "titel",
     "runtime": 89,
-    "plausibelVersion": 4,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-24"
+    "plausibelVersion": 4
   },
   {
     "videoId": "0yXcliyU1vs",
@@ -222180,13 +222174,13 @@
     "slug": "das-cottage"
   },
   {
-    "videoId": "yleykHW_jqs",
-    "youtubeTitle": "😮 Millionen waren schockiert! Eine brutale Geschichte, die man niemals vergisst | Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/yleykHW_jqs/hqdefault.jpg",
+    "videoId": "lXwrWAz5ECE",
+    "youtubeTitle": "Ein HORRORFILM, der dir Angst macht | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/lXwrWAz5ECE/hqdefault.jpg",
     "duration": "PT1H39M27S",
     "publishedAt": "2026-08-14T15:15:51Z",
-    "channelName": "Unfassbare Filme",
-    "channelId": "UCxjFB79ChibMp-hr1vlK7sg",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
     "tmdbId": null,
     "title": "Wraith",
     "originalTitle": null,
@@ -222203,10 +222197,7 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "wraith",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-07"
+    "slug": "wraith"
   },
   {
     "videoId": "V3xlqbUKc2I",
@@ -345772,7 +345763,10 @@
       "Franz Seitz Junior"
     ],
     "fsk": "6",
-    "slug": "der-kapitaen"
+    "slug": "der-kapitaen",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-11-30"
   },
   {
     "videoId": "Wovh_BFFvm8",
@@ -353700,5 +353694,529 @@
     "writer": [],
     "fsk": null,
     "slug": "als-ss-offizier-getarnt-rettet-er-menschen-vor-den-nazis"
+  },
+  {
+    "videoId": "aWh_23ZuH6I",
+    "youtubeTitle": "Diesen Road-Horror muss man gesehen haben: Monster Man - Die Hölle auf Rädern (2003) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/aWh_23ZuH6I/hqdefault.jpg",
+    "duration": "PT1H33M36S",
+    "publishedAt": "2026-11-29T19:15:36Z",
+    "channelName": "Screamtime",
+    "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA",
+    "tmdbId": 1693,
+    "title": "Monster Man - Die Hölle auf Rädern",
+    "originalTitle": "Monster Man",
+    "overview": "Zwei College-Typen und eine sexy Anhalterin fahren in den Süden der USA zu einer Hochzeit. Viele Einheimische mussten in dieser Gegend bereits das eine oder andere Körperteil zurück lassen. Denn hier regiert der Monster Man. Ausgerüstet mit einem Mad-Max-mäßigen Monstertruck setzt er seinen Opfern nach, um einen perversen Plan zu verfolgen.",
+    "releaseDate": "2003-07-30",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iFCta7mFC7aVTPMA3opH8Vq62Pn.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/s5PmaZuvj7vajfavnNhQazHnovc.jpg",
+    "voteAverage": 6.1,
+    "genreIds": [
+      27,
+      35
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Eric Jungmann",
+      "Justin Urich",
+      "Aimee Brooks",
+      "Michael Bailey Smith",
+      "Joe Goodrich"
+    ],
+    "director": [
+      "Michael Davis"
+    ],
+    "writer": [
+      "Michael Davis"
+    ],
+    "fsk": null,
+    "slug": "monster-man-die-hoelle-auf-raedern"
+  },
+  {
+    "videoId": "zuYpQNCJnV8",
+    "youtubeTitle": "Ein Engel auf Abwegen | Weihnachtsfilm Klassiker | Familienfilm mit Mickey Rooney",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/zuYpQNCJnV8/hqdefault.jpg",
+    "duration": "PT1H32M12S",
+    "publishedAt": "2026-11-29T17:30:36Z",
+    "channelName": "Retroflix",
+    "channelId": "UCAqOXDI_Yo1-iwVgi25MsRQ",
+    "tmdbId": 81419,
+    "title": "It Came Upon the Midnight Clear",
+    "originalTitle": "It Came Upon the Midnight Clear",
+    "overview": "",
+    "releaseDate": "1984-12-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sW4g9ZN2RWLp5rNHq61d9BfrmJ3.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/50W8yh3KtqCMzgVA7oe2tbO3p99.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      10770,
+      18,
+      14
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 96,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mickey Rooney",
+      "Scott Grimes",
+      "Barrie Youngfellow",
+      "George Gaynes",
+      "Gary Bayer"
+    ],
+    "director": [
+      "Peter H. Hunt"
+    ],
+    "writer": [
+      "Frank Cardea",
+      "George Schenck"
+    ],
+    "fsk": null,
+    "slug": "it-came-upon-the-midnight-clear"
+  },
+  {
+    "videoId": "V_hPSqcJAVk",
+    "youtubeTitle": "Maschile Plurale | Mascarpone 2 | Zwischen Liebe und Freundschaft | Ganzer Film 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/V_hPSqcJAVk/hqdefault.jpg",
+    "duration": "PT1H45M31S",
+    "publishedAt": "2026-11-29T18:00:31Z",
+    "channelName": "Alle Filme Auf Deutsch",
+    "channelId": "UCBRuxT7iCv9fcEo9s2jR_RA",
+    "tmdbId": 1224447,
+    "title": "Maschile plurale",
+    "originalTitle": "Maschile plurale",
+    "overview": "",
+    "releaseDate": "2024-09-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9X39VDcF12lb3vp0dTdfyoCbH8k.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7J1HPf64OTqxLMUhFxrKmv3SOyR.jpg",
+    "voteAverage": 6.2,
+    "genreIds": [
+      35,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 105 (Suchbegriff: \"Maschile Plurale\")",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Giancarlo Commare",
+      "Gianmarco Saurino",
+      "Michela Giraud",
+      "Andrea Fuorto",
+      "Francesco Gheghi"
+    ],
+    "director": [
+      "Alessandro Guida"
+    ],
+    "writer": [
+      "Gaia Marianna Musacchio",
+      "Giuseppe Paternò Raddusa",
+      "Alessandro Guida"
+    ],
+    "fsk": null,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-11-30",
+    "slug": "maschile-plurale"
+  },
+  {
+    "videoId": "HwQnod2_vpY",
+    "youtubeTitle": "Eine einzigartige Weihnachtsblume (Romantischer WEIHNACHTSFILM, Weihnachtsfilme Deutsch komplett)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HwQnod2_vpY/hqdefault.jpg",
+    "duration": "PT1H20M55S",
+    "publishedAt": "2026-11-29T12:00:02Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 737763,
+    "title": "Eine einzigartige Weihnachtsblume",
+    "originalTitle": "Jingle Bell Bride",
+    "overview": "Hochzeitsplanerin Jessica reist für einen besonderen Kunden nach Alaska, um dort nach einer seltenen Weihnachtsblume zu suchen. Dabei wird sie nicht nur von der weihnachtlichen Feststimmung des kleinen Städtchens, sondern auch von einem Einheimischen verzaubert.",
+    "releaseDate": "2020-10-24",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bYyOK1Kx0UFzxAqZ9NUYwd8yRxY.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1kcXrF7ozXM9N5TssTpAbCZfBQ.jpg",
+    "voteAverage": 6.4,
+    "genreIds": [
+      10749,
+      10770
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Julie Gonzalo",
+      "Ronnie Rowe",
+      "BJ Harrison",
+      "Lucia Walters",
+      "Alison Araya"
+    ],
+    "director": [
+      "Allan Harmon"
+    ],
+    "writer": [
+      "Marcy Holland"
+    ],
+    "fsk": "12",
+    "slug": "eine-einzigartige-weihnachtsblume"
+  },
+  {
+    "videoId": "NdSh1qe7cOI",
+    "youtubeTitle": "Der Priester und das Mädchen | 1958 | HeimatfilmeTV",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/NdSh1qe7cOI/hqdefault.jpg",
+    "duration": "PT1H23M58S",
+    "publishedAt": "2026-11-29T14:45:09Z",
+    "channelName": "Heimatfilme",
+    "channelId": "UCV8yejshmlsns86C-ZeO16Q",
+    "tmdbId": 245806,
+    "title": "Der Priester und das Mädchen",
+    "originalTitle": "Der Priester und das Mädchen",
+    "overview": "Eva, die Tochter des Schlossherrn, hat nach einem Unfall ihren Lebensmut verloren. Zu allem Überfluss geht ihr Verlobter ins Ausland. Priester Hartwig spendet Eva Trost. Aus der Zuneigung wird Liebe. Hartwig muss sich entscheiden: Eva oder Zölibat.",
+    "releaseDate": "1958-12-19",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ifNZWkNDvFjwNnyiOSdgHi20X9p.jpg",
+    "backdropUrl": null,
+    "voteAverage": 7,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Rudolf Prack",
+      "Marianne Hold",
+      "Winnie Markus",
+      "Rudolf Lenz",
+      "Ewald Balser"
+    ],
+    "director": [
+      "Gustav Ucicky"
+    ],
+    "writer": [
+      "Hellmut Andics",
+      "Werner P. Zibaso"
+    ],
+    "fsk": "12",
+    "slug": "der-priester-und-das-maedchen"
+  },
+  {
+    "videoId": "xNzXYiyZ2UI",
+    "youtubeTitle": "Ninjas, Söldner und tödliche Waffen: Das Todeslied des Shaolin (1977) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/xNzXYiyZ2UI/hqdefault.jpg",
+    "duration": "PT1H39M8S",
+    "publishedAt": "2026-11-29T11:00:06Z",
+    "channelName": "Hakunan",
+    "channelId": "UCXrDDm2V6MA-Ia2ICUD9qjw",
+    "tmdbId": 49906,
+    "title": "Das Todeslied des Shaolin",
+    "originalTitle": "神拳大战快枪手",
+    "overview": "Während der ChIng Dynastie trat ein Mann besonders hervor. Es war der Japaner Hirezugo Jllo. Er wollte China erobern.  Der mächtigste der Mächtigen war Toerto, der große Mandarin. Jilo verstand es unauffällig und geschickt, eine Anzahl Samureis nach China in die Provinz Toertos einzuschleusen. Auf ihrem Eroberungszug durch China werden sie von chinesischen Patrioten gestoppt. Es kommt zu erbitterten Kämpfen und viele werden getötet. Nur wenige erreichen die Residenz von Toerto. Der Festungskommandant ahnt die Absichten der Samurels und schickt seine Nichte, zu Yoshiohka, um ihn um Hilfe zu bitten. Auf dem Weg zur Grenze werden sie von den Japanern in einen Hinterhalt gelockt. In letzter Sekunde kommt ihnen Shiao Pailung, ein berühmter Karate-Kämpfer zur Hilfe und Lady Feng und einige ihrer Getreuen können dem Gemetzel entkommen.",
+    "releaseDate": "1977-11-12",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/t6JbTOJztAxKN30ivQqZno4UmK6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uVlmBSLqnZXl7tETWmhHMq3Ktu5.jpg",
+    "voteAverage": 5.357,
+    "genreIds": [
+      12,
+      28
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Wang Yu",
+      "Lung Fei",
+      "Chin Kang",
+      "薛漢",
+      "Emily Chang Ying-Chen"
+    ],
+    "director": [
+      "Wang Yu"
+    ],
+    "writer": [
+      "古龍"
+    ],
+    "fsk": "18",
+    "slug": "das-todeslied-des-shaolin"
+  },
+  {
+    "videoId": "HWVG28qIx_4",
+    "youtubeTitle": "Schick deine Frau nicht nach Italien (1960) – Marianne Hold & Claus Biederstaedt | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HWVG28qIx_4/hqdefault.jpg",
+    "duration": "PT1H32M24S",
+    "publishedAt": "2026-11-29T16:12:32Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 267584,
+    "title": "Schick deine Frau nicht nach Italien",
+    "originalTitle": "Schick deine Frau nicht nach Italien",
+    "overview": "Nach einem handfesten Ehekrach beschließen Manuela und Lizzie mit ihrer Freundin Sabine, einer Kinderärztin, spontan nach Italien zu fahren. Ohne ihre Männer! Während sich die unfreiwilligen Strohwitwer verzweifelt im Haushalt versuchen, genießt das Damentrio die Sonne - und den Charme südländischer Verehrer.",
+    "releaseDate": "1960-09-21",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gU3n1mYC6ENJgAY09CuoeRnAUny.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5,
+    "genreIds": [
+      35,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 101,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Marianne Hold",
+      "Claus Biederstaedt",
+      "Elma Karlowa",
+      "Harald Juhnke",
+      "Gerlinde Locker"
+    ],
+    "director": [
+      "Hans Grimm"
+    ],
+    "writer": [
+      "Ilse Lotz-Dupont"
+    ],
+    "fsk": "6",
+    "slug": "schick-deine-frau-nicht-nach-italien"
+  },
+  {
+    "videoId": "jdyhf5hft2w",
+    "youtubeTitle": "DER MÖRDER STEHT IM TELEFONBUCH – Ein mysteriöser Krimi-Klassiker mit Fernandel!",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jdyhf5hft2w/hqdefault.jpg",
+    "duration": "PT1H33M3S",
+    "publishedAt": "2026-11-29T15:09:52Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 95183,
+    "title": "Der Mörder steht im Telefonbuch",
+    "originalTitle": "L'assassin est dans l'annuaire",
+    "overview": "Der Hilfskassierer Albert (Fernandel) ist das Ziel des Spotts bei seinen Bankkollegen. Eines Tages erhält er einen Liebesbrief von einer “Jenny”, doch auch der ist nur eine Schabernack, auch wenn Fernandel weiterhin der Meinung ist, dass Jenny existiert. Als er zum Beifahrer für Geldtransporte degradiert wird, folgt schon der nächste Ärger: Er gerät in einen Raubüberfall und wird später von der Polizei verdächtigt, mit den Gaunern gemeinsame Sache zu machen...",
+    "releaseDate": "1962-03-02",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4uEuVW1Qhrt4DIHPyGnzLDqMikb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kZGtlHmuJHsJ6Azi8TD9dQr3DUH.jpg",
+    "voteAverage": 6.3,
+    "genreIds": [
+      18,
+      35,
+      80
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 128 (Suchbegriff: \"DER MÖRDER STEHT IM TELEFONBUCH\")",
+    "runtime": 93,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Fernandel",
+      "Georges Chamarat",
+      "Henri Crémieux",
+      "Robert Dalban",
+      "Marie Déa"
+    ],
+    "director": [
+      "Léo Joannon"
+    ],
+    "writer": [
+      "Charles Exbrayat"
+    ],
+    "fsk": null,
+    "slug": "der-moerder-steht-im-telefonbuch"
+  },
+  {
+    "videoId": "6NuZSL24T6M",
+    "youtubeTitle": "Wenn Killer auf der Lauer liegen - The Ambushers (1967) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/6NuZSL24T6M/hqdefault.jpg",
+    "duration": "PT1H42M11S",
+    "publishedAt": "2026-11-29T17:00:31Z",
+    "channelName": "Absolute Action",
+    "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
+    "tmdbId": 36775,
+    "title": "Wenn Killer auf der Lauer liegen",
+    "originalTitle": "The Ambushers",
+    "overview": "Und wieder ist Matt Helm im Einsatz. Diesmal muß er eine Fliegende Untertasse wiederfinden, die die amerikanische Regierung bei einem streng geheimen Testflug verloren hat – der Terrorist Jose Ortega hat sie mit Hilfe einer Fernbedienung entführt. Gesteuert wurde das Bekannte Flugobjekt von Sheila...",
+    "releaseDate": "1967-12-22",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7E804Z0tZw1SwoANmXbhOohxs8Z.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sajSC8wGGNecmmSSfTPoKlGosSq.jpg",
+    "voteAverage": 5.1,
+    "genreIds": [
+      28,
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 102,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Dean Martin",
+      "Senta Berger",
+      "Janice Rule",
+      "James Gregory",
+      "Albert Salmi"
+    ],
+    "director": [
+      "Henry Levin"
+    ],
+    "writer": [
+      "Herbert Baker"
+    ],
+    "fsk": null,
+    "slug": "wenn-killer-auf-der-lauer-liegen"
+  },
+  {
+    "videoId": "FO6kI9XGS1Y",
+    "youtubeTitle": "Die schmutzige Wahrheit - Unnatural Causes (2008) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/FO6kI9XGS1Y/hqdefault.jpg",
+    "duration": "PT1H32M56S",
+    "publishedAt": "2026-11-29T17:00:26Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 14708,
+    "title": "Clean Break - Die schmutzige Wahrheit",
+    "originalTitle": "Unnatural Causes",
+    "overview": "Das Ehepaar Matt und Julia McKay führt eine überaus erfolgreiche Werbeagentur in Barcelona. Er managt das Geschäft und seine attraktive Frau kümmert sich um PR und Neukunden. Doch Matts Möchtegern-Gesellschafter Trevor lässt Julias 130.000 Spesenabrechnung auffliegen und liefert Fotos mit einem anderen Mann. Kein Wunder, dass der krankhaft eifersüchtige und zum Alkoholismus neigende Matt rot sieht. Nach einem Gewaltausbruch gegenüber Julia wird Matt wenig später tot aufgefunden. Zuerst deuten alle Indizien auf Selbstmord hin, doch die Polizei und die Versicherung schalten sich ein. Plötzlich steht Julia auf der Abschussliste – und die Mordintrige nimmt ihren Lauf.",
+    "releaseDate": "2008-04-23",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zJZAeN0abqYyv0hiypN7RQWb7V6.jpg",
+    "backdropUrl": null,
+    "voteAverage": 4.5,
+    "genreIds": [
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 128 (Suchbegriff: \"Die schmutzige Wahrheit - Unnatural Causes\")",
+    "runtime": 93,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tara Reid",
+      "Angus Macfadyen",
+      "Colm Meaney",
+      "Lorena Bernal",
+      "Mingo Ràfols"
+    ],
+    "director": [
+      "Robert Malenfant"
+    ],
+    "writer": [
+      "Robert Malenfant",
+      "Jacques Haitkin"
+    ],
+    "fsk": null,
+    "slug": "clean-break-die-schmutzige-wahrheit"
+  },
+  {
+    "videoId": "Lliklk1hWd4",
+    "youtubeTitle": "Deleted video",
+    "youtubeThumbnail": null,
+    "duration": "PT1H31M21S",
+    "channelName": "KinoWucht",
+    "channelId": "UCCYMsl9VC3BR6M-iv5feZkg",
+    "tmdbId": null,
+    "title": "Deleted video",
+    "originalTitle": null,
+    "overview": "",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "deleted-video"
+  },
+  {
+    "videoId": "KDwvI9DgLII",
+    "youtubeTitle": "Niemand Wusste, Was Diese Kinder in Ihrem Haus Versteckten! Psychothriller auf Deutsch | Ganze Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/KDwvI9DgLII/hqdefault.jpg",
+    "duration": "PT1H29M8S",
+    "publishedAt": "2026-11-28T12:48:49Z",
+    "channelName": "Kinohof",
+    "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ",
+    "tmdbId": null,
+    "title": "Der Zementgarten The Cement Garden",
+    "originalTitle": null,
+    "overview": "Auf Kinohof kannst du ganze Filme auf Deutsch kostenlos bei YouTube ansehen. Du suchst einen Spielfilm für heute Abend oder möchtest am Wochenende einen Film in voller Länge genießen? Stöbere durch unseren Kanal, entdecke verschiedene Geschichten und finde einen Film, der dich interessiert. Ob für einen gemütlichen Filmabend oder zwischendurch – hier kannst du Filme kostenlos online schauen",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "der-zementgarten-the-cement-garden"
+  },
+  {
+    "videoId": "89KiCaUgWgA",
+    "youtubeTitle": "Spannender Sci-Fi-Thriller 🎬 Stämme treffen auf gefährliche Kreaturen! Filme Deutsch Komplett",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/89KiCaUgWgA/hqdefault.jpg",
+    "duration": "PT1H35M33S",
+    "publishedAt": "2026-11-28T14:35:01Z",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": null,
+    "title": "Spannender Sci-Fi-Thriller 🎬 Stämme treffen auf gefährliche Kreaturen! Filme Deutsch Komplett",
+    "originalTitle": null,
+    "overview": "Nach einer Reihe von Angriffen indigener Gruppen auf eine Erdölanlage im brasilianischen Amazonasgebiet starten die Behörden ein geheimes Programm. Dabei werden genetisch veränderte Killerinsekten als gefährliche Waffe eingesetzt. Eine Journalistin wird während eines Zwischenfalls gestochen, überlebt jedoch und entdeckt, dass das Gift ungewöhnliche medizinische Eigenschaften besitzt. Ein Wissenschaftler schmuggelt daraufhin ein Exemplar an Bord eines Flugzeugs nach New York. Während des Fluges kommt es zu Turbulenzen, und die gefährlichen Insekten gelangen aus ihrer sicheren Verwahrung. Unter den Passagieren befinden sich auch die Journalistin, ihr entfremdeter Ehemann und ein Regierungsvertreter. Schon bald verwandelt sich der Flug in einen Wettlauf gegen die Zeit, denn die Gefahr breitet sich unkontrolliert aus und droht, eine Katastrophe weit über das Flugzeug hinaus auszulösen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
+  },
+  {
+    "videoId": "x0KAQW67IDc",
+    "youtubeTitle": "Wenn Lügen die Liebe gefährden: Gibt es Rettung? | Lilly Schönauer im Doppelpack",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/x0KAQW67IDc/hqdefault.jpg",
+    "duration": "PT3H1M12S",
+    "publishedAt": "2026-11-28T18:00:03Z",
+    "channelName": "Free Movies Deutschland",
+    "channelId": "UCzEM7lABab3RcmVAZXbYhig",
+    "tmdbId": null,
+    "title": "Wenn Lügen die Liebe gefährden: Gibt es Rettung?",
+    "originalTitle": null,
+    "overview": "Dieser Film vereint zwei emotionale Geschichten voller Geheimnisse, Vertrauensfragen und neuer Hoffnung. Zunächst gerät das Leben der Richterin Laura Altoff ins Wanken, als sie die Untreue ihres Mannes Peter aufdeckt und in der idyllischen Steiermark auf ihre Jugendliebe Fabian sowie dessen verwaisten Neffen Jakob trifft. Während die Vergangenheit wieder auflebt, bahnt sich ein aufreibender Sorgerechtsstreit an, der mutige Entscheidungen und familiären Zusammenhalt verlangt. Im zweiten Teil des Films schleust sich die Journalistin Jana Berger als Kindermädchen bei dem medienscheuen Schmuckdynastie-Erben Philip Mertens am Millstätter See ein, um eine exklusive Story über dessen bevorstehende Verlobung zu ergattern. Die aufkeimenden Gefühle für ihren Auftraggeber und dessen Kinder stürzen Jana jedoch in einen schweren Gewissenskonflikt zwischen beruflicher Pflicht und aufrichtiger Liebe. B",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
   }
 ]
