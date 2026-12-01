@@ -712,8 +712,34 @@ function updateClearButton() {
   document.getElementById("searchClear").style.display = hasText ? "block" : "none";
 }
 
+// Originaltitel, Besetzung und Regie (data/index-suche.json, gleiche
+// Reihenfolge wie der Index) erst laden, wenn jemand sucht: beim Antippen
+// des Suchfelds, bei der ersten Eingabe oder wenn die Adresse ?q= enthält.
+// Bis sie da sind, sucht die Seite nur in Titel und Genre.
+let suchdatenVersprechen = null;
+function ladeSuchdaten() {
+  if (suchdatenVersprechen) return suchdatenVersprechen;
+  suchdatenVersprechen = fetch("/data/index-suche.json")
+    .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+    .then(liste => {
+      if (liste.length !== allMovies.length) throw new Error("Suchdaten passen nicht zum Index");
+      liste.forEach(([o, ca, d], i) => {
+        const m = allMovies[i];
+        m.originalTitle = o || null;
+        m.cast = ca || [];
+        m.director = d || [];
+      });
+      if (fuse) fuse.setCollection(allMovies);
+      if (document.getElementById("search").value.trim()) applyFilters();
+    })
+    .catch(e => { console.warn("Suchdaten nicht geladen:", e); suchdatenVersprechen = null; });
+  return suchdatenVersprechen;
+}
+
+document.getElementById("search").addEventListener("focus", () => { if (allMovies.length) ladeSuchdaten(); });
 document.getElementById("search").addEventListener("input", () => {
   updateClearButton();
+  if (allMovies.length) ladeSuchdaten();
   applyFilters();
 });
 document.getElementById("searchClear").addEventListener("click", () => {
@@ -793,12 +819,16 @@ fetch(FILME_URL)
   .then(data => {
     // Der Index nutzt Kurzschlüssel, um Ladezeit zu sparen. Hier einmalig
     // auf die ausgeschriebenen Feldnamen abbilden.
+    // Seit 01.12.2026 ohne Vorschaubild-Adresse (ergibt sich aus der
+    // Video-ID), Poster nur als Dateiname, und ohne Originaltitel/Besetzung/
+    // Regie -- die lädt ladeSuchdaten() erst bei der ersten Suche.
     allMovies = data.map(d => ({
-      videoId: d.v, slug: d.s, title: d.t, originalTitle: d.o,
+      videoId: d.v, slug: d.s, title: d.t, originalTitle: null,
       releaseDate: d.y ? d.y + "-01-01" : null,
-      posterUrl: d.p, youtubeThumbnail: d.th, genreIds: d.g,
+      posterUrl: d.p ? (d.p.startsWith("http") ? d.p : "https://image.tmdb.org/t/p/w500/" + d.p + ".jpg") : null,
+      youtubeThumbnail: null, genreIds: d.g,
       fsk: d.f, voteAverage: d.r, voteCount: d.n || 0, matchConfidence: d.c, aufgenommen: d.a || 0,
-      cast: d.ca, director: d.d,
+      cast: [], director: [],
       titelUnsicher: !!d.u,
       thema: !!d.x,
     }));
@@ -873,6 +903,7 @@ function ausAdresseUebernehmen() {
   if (suche) {
     document.getElementById("search").value = suche;
     updateClearButton();
+    ladeSuchdaten();
   }
   applyFilters();
   // Verweis "Zufall" im Kopf der anderen Seiten

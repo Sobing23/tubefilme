@@ -587,6 +587,16 @@ Seit 01.12.2026 trägt jede abspielbare Filmseite im `Movie`-Eintrag ein `video`
 
 Die Bewertung meldete bis dahin immer `ratingCount: 1`; jetzt die echte Stimmenzahl von TMDB, ohne Stimmen keine Bewertung.
 
+## Ladezeit von /alle
+
+`/alle` lud beim Öffnen `data/index.json` mit 3,2 MB. Seit 01.12.2026 (`build-site.js`, Abschnitt „Schlanker Index“):
+
+- kein YouTube-Vorschaubild im Index (ergibt sich aus der Video-ID),
+- Poster nur als Dateiname statt der vollen TMDB-Adresse,
+- Originaltitel, Besetzung und Regie in `data/index-suche.json` (gleiche Reihenfolge). `alle.html` lädt sie erst, wenn jemand das Suchfeld antippt, tippt oder mit `?q=` kommt (`ladeSuchdaten()`); bis dahin sucht die Seite in Titel und Genre.
+
+Ergebnis: 3,2 → 1,5 MB (übertragen 1,03 → 0,55 MB). Lighthouse am Handy mit Kompression: Leistung 76 → 85, größtes Element 6,9 → 4,5 s. Suchtreffer unverändert (geprüft mit und ohne Suchbibliothek: „Leslie Nielsen“ 5, „Robert De Niro“ 18, „Die zwölf“ 4, `?q=frank+oz` 123).
+
 ## Kategorieseiten: Genres, Jahrzehnte, Themen
 
 Seit 01.12.2026 gibt es fertige Seiten statt nur `/alle?genre=…` (eine Liste, die erst im Browser entsteht und unter einer Adresse mit Parameter steht – Suchmaschinen werten das kaum). `baueKategorieseiten()` in `build-site.js`:

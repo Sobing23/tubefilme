@@ -1,6 +1,7 @@
 // Erzeugt aus data/filme.json alles, was die öffentliche Seite braucht:
 //
-//   data/index.json     schlanker Index für das Kachelraster (~1.7 statt 7 MB)
+//   data/index.json     schlanker Index für das Kachelraster
+//   data/index-suche.json  Originaltitel, Besetzung, Regie für die Suche auf /alle
 //   film/<slug>.html    eine echte Seite pro Film
 //   sitemap.xml         Verzeichnis aller Seiten für Suchmaschinen
 //   robots.txt
@@ -25,6 +26,10 @@ const FILME_PATH = "data/filme.json";
 const WEITERLEITUNGEN_PATH = "data/weiterleitungen.json";
 const VERCEL_PATH = "vercel.json";
 const INDEX_PATH = "data/index.json";
+// Suchfelder (Originaltitel, Besetzung, Regie) getrennt vom Index, in
+// derselben Reihenfolge -- /alle lädt sie erst, wenn jemand sucht.
+const SUCH_PATH = "data/index-suche.json";
+const TMDB_W500 = "https://image.tmdb.org/t/p/w500/";
 const FILM_DIR = "film";
 const BASE_URL = "https://www.tubefilme.de";
 
@@ -1373,14 +1378,22 @@ async function main() {
   // soll auf einen Film klicken, der ohnehin nicht abspielbar ist. Ihre
   // Seite bleibt aber bestehen, damit Verweise von außen nicht ins Leere
   // laufen.
-  const index = filme.filter((m) => m.verfuegbar !== false).map((m) => ({
+  // SCHLANKER INDEX (seit 01.12.2026): /alle lud beim Öffnen 3,2 MB.
+  // Jetzt fehlen im Index
+  //   - das YouTube-Vorschaubild (ergibt sich aus der Video-ID),
+  //   - die feste Adresse vor dem Posternamen (nur "abc123" statt
+  //     "https://image.tmdb.org/t/p/w500/abc123.jpg"),
+  //   - Originaltitel, Besetzung und Regie -- die stehen in
+  //     data/index-suche.json, gleiche Reihenfolge, und werden erst bei der
+  //     ersten Suche geladen.
+  const imIndex = filme.filter((m) => m.verfuegbar !== false);
+  const posterKurz = (u) => (u && u.startsWith(TMDB_W500) && u.endsWith(".jpg") ? u.slice(TMDB_W500.length, -4) : u || null);
+  const index = imIndex.map((m) => ({
     v: m.videoId,
     s: m.slug,
     t: m.title,
-    o: m.originalTitle || null,
     y: jahrVon(m) || null,
-    p: m.posterUrl || null,
-    th: m.youtubeThumbnail || null,
+    p: posterKurz(m.posterUrl),
     ...(m.titelUnsicher ? { u: 1 } : {}),
     ...(thema && thema.ids.has(m.videoId) ? { x: 1 } : {}),
     g: m.genreIds || [],
@@ -1393,10 +1406,10 @@ async function main() {
     // "Neu dazugekommen". Minuten statt Tage, weil viele Filme am selben Tag
     // hochgeladen werden; als Zahl statt Datum, damit der Index klein bleibt.
     ...(m.publishedAt ? { a: Math.floor(Date.parse(m.publishedAt) / 60000) } : {}),
-    ca: m.cast || [],
-    d: m.director || [],
   }));
   await fs.writeFile(INDEX_PATH, JSON.stringify(index), "utf-8");
+  const suche = imIndex.map((m) => [m.originalTitle && m.originalTitle !== m.title ? m.originalTitle : 0, m.cast || [], m.director || []]);
+  await fs.writeFile(SUCH_PATH, JSON.stringify(suche), "utf-8");
 
   // 2. Eine Seite je Film
   let neu = 0;
