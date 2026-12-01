@@ -74,6 +74,7 @@ header.top .umbruch,header.top .filter-knopf{display:none}
 main{max-width:960px;margin:0 auto;padding:24px 20px 60px}
 h1{font-size:26px;margin:0 0 6px}
 .sub{color:var(--text-dim);font-size:14px;margin-bottom:18px}
+.frei{margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);font-weight:600}
 .player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;cursor:pointer}
 .player img{width:100%;height:100%;object-fit:cover;display:block}
 .player .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35)}
@@ -164,14 +165,32 @@ function posterFuer(m) {
 }
 
 // Kurzbeschreibung für Suchergebnisse und Vorschaukarten in sozialen Netzen.
+// Favicon, Handy-Startbildschirm und Web-App-Manifest (seit 01.12.2026).
+// Motiv: Filmstreifen mit Play-Zeichen in der Akzentfarbe -- bewusst kein
+// weißes "t" auf Farbe (zu nah am Tumblr-Logo) und kein weißes Dreieck auf
+// Rot (zu nah an YouTube). Quelle: favicon.svg im Wurzelverzeichnis.
+const ICON_KOPF = `<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#121212">`;
+
+// Beschreibung für Suchergebnisse (seit 01.12.2026): Zuerst, was die Seite
+// bietet -- "ganzer Film, kostenlos, auf YouTube, deutsch" --, dann der
+// Anfang der Inhaltsangabe, zusammen höchstens rund 160 Zeichen. Vorher
+// stand nur die Inhaltsangabe da, und nichts verriet, dass der Film
+// kostenlos auf YouTube läuft.
 function metaBeschreibung(m) {
   const jahr = jahrVon(m);
-  const genres = genreNamen(m.genreIds).join(", ");
-  if (m.overview && m.overview.length > 60) {
-    return m.overview.replace(/\s+/g, " ").slice(0, 155).trim() + "…";
+  const kopf = `${m.title}${jahr ? ` (${jahr})` : ""} als ganzen Film kostenlos auf Deutsch ansehen – legal auf YouTube.`;
+  const rest = (m.overview || "").replace(/\s+/g, " ").trim();
+  if (!rest) {
+    const genres = genreNamen(m.genreIds).slice(0, 2).join(", ");
+    return genres ? `${kopf} ${genres}.` : kopf;
   }
-  const teile = [m.title, jahr && `(${jahr})`, genres].filter(Boolean).join(" ");
-  return `${teile} — kostenlos und in voller Länge auf Deutsch ansehen.`;
+  const platz = 160 - kopf.length - 1;
+  if (platz < 30) return kopf;
+  return `${kopf} ${rest.length > platz ? rest.slice(0, platz - 1).replace(/\s+\S*$/, "") + "…" : rest}`;
 }
 
 // Namen unter "Mit" und "Regie" als Links auf die Suche (seit 25.11.2026):
@@ -245,23 +264,25 @@ function filmSeite(m, aehnliche) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${escapeHtml(titelMitJahr)} – ganzer Film auf Deutsch | tubefilme</title>
+<title>${escapeHtml(titelMitJahr)} – ganzer Film kostenlos auf YouTube | tubefilme</title>
 <meta name="description" content="${escapeHtml(beschreibung)}">
 ${nichtVerfuegbar ? '<meta name="robots" content="noindex, follow">' : ""}
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="video.movie">
-<meta property="og:title" content="${escapeHtml(titelMitJahr)}">
+<meta property="og:title" content="${escapeHtml(titelMitJahr)} – ganzer Film kostenlos auf YouTube">
 <meta property="og:description" content="${escapeHtml(beschreibung)}">
 ${poster ? `<meta property="og:image" content="${escapeHtml(poster)}">` : ""}
 <meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify(strukturiert)}</script>
+${ICON_KOPF}
 <link rel="stylesheet" href="/film/style.css">
 </head>
 <body>
 ${kopfbereich()}
 <main>
   <h1>${escapeHtml(m.title)}</h1>
+  ${nichtVerfuegbar ? "" : `<p class="frei">Ganzer Film · kostenlos auf YouTube · Deutsch</p>`}
   <div class="sub">${escapeHtml(infoZeile)}</div>
 
   ${nichtVerfuegbar ? `<div class="hinweis">
@@ -404,7 +425,7 @@ function kopfbereich() {
   <span class="umbruch" aria-hidden="true"></span>
   <form class="kopf-form" action="/alle" method="get" role="search" onsubmit="for(const e of this.elements){if(e.name&&!e.value)e.disabled=true}">
     <div class="search-wrap">
-      <input type="search" name="q" placeholder="Film, Genre oder Person suchen" aria-label="Filme durchsuchen">
+      <input type="search" name="q" placeholder="Film oder Person suchen" aria-label="Filme durchsuchen">
     </div>
     <button type="button" class="filter-knopf" aria-expanded="false" onclick="var h=this.closest('header'),o=h.classList.toggle('filter-offen');this.setAttribute('aria-expanded',o)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Filter</span></button>
     <span class="umbruch umbruch-filter" aria-hidden="true"></span>
@@ -722,8 +743,8 @@ function baueStartseite(filme, thema = null) {
 
   const anzahl = zahl(verfuegbar.length);
   const beschreibung =
-    `${anzahl} ganze Spielfilme kostenlos auf Deutsch: legal auf YouTube eingebunden, ` +
-    `durchsuchbar nach Titel, Genre, FSK und Jahrzehnt -- ohne Konto, ohne Abo.`;
+    `Kostenlose YouTube-Filme auf Deutsch: ${anzahl} ganze Spielfilme, legal auf YouTube, ` +
+    `nach Genre, FSK und Jahrzehnt sortiert – ohne Konto, ohne Abo, täglich neue Filme.`;
 
   const fragen = [
     [
@@ -768,14 +789,16 @@ function baueStartseite(filme, thema = null) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ganze Filme kostenlos auf Deutsch -- ${anzahl} Spielfilme | tubefilme</title>
+<title>YouTube-Filme kostenlos: ${anzahl} ganze Filme auf Deutsch | tubefilme</title>
 <meta name="description" content="${escapeHtml(beschreibung)}">
 <link rel="canonical" href="${BASE_URL}/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="tubefilme -- ganze Filme kostenlos auf Deutsch">
+<meta property="og:title" content="Kostenlose YouTube-Filme: ${anzahl} ganze Filme auf Deutsch">
+<meta property="og:image" content="${BASE_URL}/icon-512.png">
 <meta property="og:description" content="${escapeHtml(beschreibung)}">
 <meta property="og:url" content="${BASE_URL}/">
 <link rel="preconnect" href="https://image.tmdb.org">
+${ICON_KOPF}
 <link rel="stylesheet" href="/film/style.css">
 <script type="application/ld+json">${JSON.stringify(strukturDaten).replace(/</g, "\\u003c")}</script>
 <style>
@@ -897,8 +920,8 @@ ${kopfbereich()}
 ${specialBlock(thema)}
 
 <section class="text">
-  <h1>Ganze Filme kostenlos auf Deutsch – gesammelt an einem Ort</h1>
-  <p>tubefilme sammelt <strong>${anzahl} Spielfilme in voller Länge</strong>, die auf YouTube kostenlos und auf Deutsch zu sehen sind: Komödien, Krimis, Western, Familienfilme und Klassiker von den ${erstesJahrzehnt}er-Jahren bis heute. Die Filme stammen von YouTube-Kanälen, die sie selbst frei anbieten, häufig von Filmverleihern und Rechteinhabern. Wir zeigen sie übersichtlich, mit Inhaltsangabe, Besetzung und Altersfreigabe.</p>
+  <h1>Kostenlose YouTube-Filme: ganze Filme auf Deutsch an einem Ort</h1>
+  <p>tubefilme ist das Verzeichnis für <strong>kostenlose YouTube-Filme auf Deutsch</strong>: ${anzahl} Spielfilme in voller Länge, die auf YouTube frei und mit deutschem Ton zu sehen sind – Komödien, Krimis, Western, Familienfilme und Klassiker von den ${erstesJahrzehnt}er-Jahren bis heute. Die Filme stammen von YouTube-Kanälen, die sie selbst frei anbieten, häufig von Filmverleihern und Rechteinhabern. Wir zeigen sie übersichtlich, mit Inhaltsangabe, Besetzung und Altersfreigabe.</p>
   <p>Du brauchst <strong>kein Konto und kein Abo</strong>. Such nach Titel, Schauspieler oder Regie, filtere nach Genre, FSK und Jahrzehnt, setz Filme auf deine Merkliste oder lass dir per Würfel etwas vorschlagen. Jeden Tag kommen neue Filme dazu; Filme, die bei YouTube verschwinden, ersetzen wir nach Möglichkeit automatisch durch einen anderen Upload.</p>
 </section>
 

@@ -4,7 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>tubefilme (Test)</title>
+<title>Alle kostenlosen YouTube-Filme auf Deutsch | tubefilme</title>
+<meta name="description" content="Alle ganzen Spielfilme, die auf YouTube kostenlos und auf Deutsch laufen: über 8.000 Filme, durchsuchbar nach Titel, Schauspieler und Regie, filterbar nach Genre, FSK und Jahrzehnt.">
+<link rel="canonical" href="https://www.tubefilme.de/alle">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alle kostenlosen YouTube-Filme auf Deutsch">
+<meta property="og:url" content="https://www.tubefilme.de/alle">
+<meta property="og:image" content="https://www.tubefilme.de/icon-512.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#121212">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
 <style>
   :root {
@@ -254,6 +265,12 @@
     line-height: 1.3;
   }
 
+  .seiten-titel {
+    margin: 14px 20px 2px;
+    font-size: 20px;
+    line-height: 1.25;
+  }
+
   #count {
     padding: 0 20px;
     color: var(--text-dim);
@@ -279,6 +296,7 @@
     header.filter-offen select { display: block; }
     #grid { padding: 14px; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); }
     #count { padding: 0 14px; }
+    .seiten-titel { margin: 10px 14px 2px; font-size: 17px; }
     .player-wrap { padding: 0 12px; margin: 70px auto 30px; }
     #closeBtn { top: 10px; right: 12px; }
   }
@@ -367,7 +385,7 @@
   <a class="marke" href="/">tube<span>filme</span></a>
   <span class="umbruch" aria-hidden="true"></span>
   <div class="search-wrap" id="searchWrap">
-    <input type="search" id="search" placeholder="Film, Genre oder Person suchen">
+    <input type="search" id="search" placeholder="Film oder Person suchen">
     <button type="button" class="search-clear" id="searchClear" aria-label="Suche löschen">×</button>
   </div>
   <button type="button" class="filter-knopf" id="filterKnopf" aria-expanded="false" onclick="var h=this.closest('header'),o=h.classList.toggle('filter-offen');this.setAttribute('aria-expanded',o)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Filter</span><span class="filter-zahl" id="filterZahl"></span></button>
@@ -403,6 +421,7 @@
 </header>
 
 <div id="status">Lade Filme...</div>
+<h1 class="seiten-titel">Alle kostenlosen YouTube-Filme auf Deutsch</h1>
 <div id="count"></div>
 <div id="grid"></div>
 <div id="nachlademarke" style="padding:24px 20px 60px;text-align:center;color:var(--text-dim);font-size:13px;"></div>
@@ -541,7 +560,7 @@ function renderGrid(movies) {
   const grid = document.getElementById("grid");
   const wl = getWatchlist();
   const zaehler = document.getElementById("count");
-  zaehler.textContent = `${movies.length} Film${movies.length === 1 ? "" : "e"}`;
+  zaehler.textContent = `${movies.length.toLocaleString("de-DE")} Film${movies.length === 1 ? "" : "e"}`;
   if (themaName) {
     zaehler.textContent += ` · Thema: ${themaName} `;
     const weg = document.createElement("a");

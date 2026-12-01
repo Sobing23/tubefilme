@@ -567,6 +567,20 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 - **Bombay Nights** (PLAION, UCtHTtZzMkLYGeOTq1nWYCGA) — Hindi mit deutschen Untertiteln; die Seite listet nur deutsch synchronisierte Filme
 - **Kinderfilme** (PLAION, UCmZUsl5MLqXIhuSTVP6x-EA) — hat keine eigenen Uploads, nur Playlists mit Videos anderer Kanäle; wieder entfernt
 
+## Suchmaschinen: Titel, Beschreibungen, Favicon
+
+Recherche am 01.12.2026: Bei „YouTube Filme kostenlos“, „kostenlose YouTube Filme“ und „ganze Filme YouTube deutsch“ stehen fast nur Listenartikel mit 7 bis 50 Filmen vorn (GIGA, Filmstarts 2018, kino.de, Moviepilot), als Katalog nur JustWatch („YouTube Free“). Ein vollständiges, täglich aktuelles Verzeichnis gibt es sonst nicht. Seitdem führen Titel, Beschreibungen und Überschriften diese Begriffe; Suchvolumen-Zahlen lagen nicht vor (später über Google Search Console prüfen).
+
+| Seite | Titel | Hauptüberschrift |
+|---|---|---|
+| Startseite | „YouTube-Filme kostenlos: 8.324 ganze Filme auf Deutsch“ | „Kostenlose YouTube-Filme: ganze Filme auf Deutsch an einem Ort“ |
+| `/alle` | „Alle kostenlosen YouTube-Filme auf Deutsch“ (vorher „tubefilme (Test)“, ohne Beschreibung und Überschrift) | dieselbe |
+| Filmseite | „Titel (Jahr) – ganzer Film kostenlos auf YouTube“ | Filmtitel, darunter „Ganzer Film · kostenlos auf YouTube · Deutsch“ |
+
+Beschreibung der Filmseiten (`metaBeschreibung()`): erst „Titel (Jahr) als ganzen Film kostenlos auf Deutsch ansehen – legal auf YouTube.“, dann der Anfang der Inhaltsangabe, höchstens rund 160 Zeichen.
+
+**Favicon:** Filmstreifen mit Play-Zeichen in der Akzentfarbe (`favicon.svg`, dazu `favicon.ico`, `apple-touch-icon.png`, `icon-192/512.png`, `icon-maskable-512.png`, `site.webmanifest`). Bewusst kein weißes „t“ auf Farbe (zu nah am Tumblr-Logo) und kein weißes Dreieck auf Rot (zu nah an YouTube). Eingebunden über `ICON_KOPF` in `build-site.js` und direkt in `alle.html`.
+
 ## Aufbau der Startseite
 
 Seit 01.12.2026 wechseln sich Text und Inhalte ab, statt 13 gleichförmiger Posterreihen mit je 18 Filmen (`baueStartseite()` in `build-site.js`):
