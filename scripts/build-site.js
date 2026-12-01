@@ -422,15 +422,26 @@ function kopfbereich() {
 <script>addEventListener("pageshow",function(){document.querySelectorAll(".kopf-form [disabled]").forEach(function(e){e.disabled=false})})</script>`;
 }
 
+// TMDB liefert Poster in festen Breiten (w92, w154, w185, w342, w500, w780).
+// Gespeichert ist w500 (~60 KB). Eine Kachel ist aber nur 108-132 px breit:
+// w185 (~15 KB) reicht am Desktop, w342 (~35 KB) für scharfe Handy-
+// Bildschirme. Am 01.12.2026 lud die Startseite am Handy 139 Poster in w500,
+// zusammen rund 10 MB.
+function tmdbGroesse(url, breite) {
+  return (url || "").replace(/\/t\/p\/(?:w\d+|original)\//, `/t/p/w${breite}/`);
+}
+
 function kachel(m) {
   const jahr = jahrVon(m);
   // Ohne TMDB-Poster: Vorschaubild im Querformat vollständig einpassen und den
   // Rand mit einer unscharfen Fassung füllen -- wie in der Trefferliste /alle.
   const bild = m.posterUrl
-    ? `<img src="${escapeHtml(m.posterUrl)}" loading="lazy" alt="${escapeHtml(m.title)}">`
-    : `<span class="kachel-yt">
-      <img class="bg" src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/maxresdefault.jpg" ${ytRueckfall(m.videoId)} loading="lazy" alt="" aria-hidden="true">
-      <img class="fg" src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/maxresdefault.jpg" ${ytRueckfall(m.videoId)} loading="lazy" alt="${escapeHtml(m.title)}">
+    ? `<img src="${escapeHtml(tmdbGroesse(m.posterUrl, 185))}" srcset="${escapeHtml(tmdbGroesse(m.posterUrl, 185))} 185w, ${escapeHtml(tmdbGroesse(m.posterUrl, 342))} 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="${escapeHtml(m.title)}">`
+    : // "mqdefault" (320x180) ist 16:9 ohne schwarze Balken und rund ein
+      // Zehntel so groß wie "maxresdefault" -- für eine 132-px-Kachel genug.
+      `<span class="kachel-yt">
+      <img class="bg" src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/mqdefault.jpg" loading="lazy" decoding="async" alt="" aria-hidden="true">
+      <img class="fg" src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/mqdefault.jpg" loading="lazy" decoding="async" alt="${escapeHtml(m.title)}">
     </span>`;
   return `<a class="kachel" href="/${FILM_DIR}/${m.slug}">
     ${bild}
@@ -575,9 +586,11 @@ function specialBlock(thema) {
       const meta = [jahrVon(m), genreNamen(m.genreIds).slice(0, 2).join(", "), m.fsk ? `FSK ${String(m.fsk).replace(/\D/g, "")}` : ""]
         .filter(Boolean)
         .join(" · ");
-      const laden = i === 0 ? `fetchpriority="high"` : `loading="lazy"`;
+      // Erstes Bild: sofort laden und synchron dekodieren -- mit
+      // decoding="async" wartete das Zeichnen im Test bis zu 2 s länger.
+      const laden = i === 0 ? `fetchpriority="high" decoding="sync"` : `loading="lazy" decoding="async"`;
       return `<a class="slide" href="/${FILM_DIR}/${m.slug}" aria-label="${escapeHtml(m.title)} ansehen" role="group" aria-roledescription="Folie">
-      <img src="${escapeHtml(bild(m.backdropUrl, 780))}" srcset="${escapeHtml(bild(m.backdropUrl, 780))} 780w, ${escapeHtml(bild(m.backdropUrl, 1280))} 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" ${laden} decoding="async" alt="">
+      <img src="${escapeHtml(bild(m.backdropUrl, 780))}" srcset="${escapeHtml(bild(m.backdropUrl, 780))} 780w, ${escapeHtml(bild(m.backdropUrl, 1280))} 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" ${laden} alt="">
       <span class="slide-text">
         <span class="slide-titel">${escapeHtml(m.title)}</span>
         <span class="slide-meta">${escapeHtml(meta)}</span>
@@ -688,7 +701,7 @@ function baueStartseite(filme, thema = null) {
 .intro{max-width:1400px;margin:0 auto;padding:22px 20px 4px}
 .intro h1{font-size:22px;margin:0 0 6px}
 .intro p{margin:0;color:var(--text-dim);font-size:14px}
-.reihe{max-width:1400px;margin:0 auto;padding:22px 0 4px}
+.reihe{max-width:1400px;margin:0 auto;padding:22px 0 4px;content-visibility:auto;contain-intrinsic-size:auto 290px}
 .reihe h2{font-size:16px;margin:0 0 10px;padding:0 20px;font-weight:600}
 .reihe h2 .mehr{font-size:12px;color:var(--text-dim);text-decoration:none;font-weight:normal;margin-left:8px}
 .reihe h2 .mehr:hover{color:var(--accent)}

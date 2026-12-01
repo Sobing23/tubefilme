@@ -567,6 +567,16 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 - **Bombay Nights** (PLAION, UCtHTtZzMkLYGeOTq1nWYCGA) — Hindi mit deutschen Untertiteln; die Seite listet nur deutsch synchronisierte Filme
 - **Kinderfilme** (PLAION, UCmZUsl5MLqXIhuSTVP6x-EA) — hat keine eigenen Uploads, nur Playlists mit Videos anderer Kanäle; wieder entfernt
 
+## Ladegewicht der Startseite
+
+Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 139 Stück in TMDB-Größe w500 (~70 KB), obwohl eine Kachel nur 108–132 px breit ist. Und weil die Reihen waagerecht scrollen, holte der Browser trotz `loading="lazy"` die Poster aller Reihen bis weit unter den sichtbaren Bereich.
+
+- **Postergröße:** Kacheln auf Startseite und `/alle` laden `w185` (~11 KB) oder auf scharfen Handy-Bildschirmen `w342` (~35 KB) über `srcset` (`tmdbGroesse()` in `build-site.js`, `posterHtml()` in `alle.html`). Filme ohne Poster nutzen das YouTube-Bild `mqdefault` (320×180, 16:9 ohne Balken) statt `maxresdefault`.
+- **Reihen außerhalb des Bildschirms:** `.reihe` hat `content-visibility:auto`. Der Browser zeichnet eine Reihe erst, wenn sie in die Nähe des Bildschirms kommt, und holt erst dann ihre Bilder. `contain-intrinsic-size` hält den Platz frei, damit die Bildlaufleiste nicht springt.
+- **Hauptbild des Specials:** `fetchpriority="high"`, ohne `decoding="async"`.
+
+Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
+
 ## Monats-Special auf der Startseite
 
 Seit 01.12.2026 steht oben auf der Startseite ein Karussell mit 4 Filmen zum Thema des Monats, darüber „Alle … Filme →“. Die Regeln je Monat stehen in `config/specials.json`, die Auswahl trifft `themaDesMonats()` in `build-site.js`.

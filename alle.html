@@ -444,7 +444,11 @@ function genreNames(ids) {
 
 function posterHtml(m, extraClass) {
   if (m.posterUrl) {
-    return `<img class="${extraClass||''}" src="${m.posterUrl}" loading="lazy" alt="${escapeHtml(m.title)}">`;
+    // Gespeichert ist w500 (~60 KB); eine Karte ist 105-220 px breit.
+    // w185/w342 reichen und sparen gut die Hälfte (siehe build-site.js).
+    const klein = m.posterUrl.replace(/\/t\/p\/(?:w\d+|original)\//, "/t/p/w185/");
+    const mittel = m.posterUrl.replace(/\/t\/p\/(?:w\d+|original)\//, "/t/p/w342/");
+    return `<img class="${extraClass||''}" src="${mittel}" srcset="${klein} 185w, ${mittel} 342w" sizes="(max-width:640px) 33vw, 200px" loading="lazy" decoding="async" alt="${escapeHtml(m.title)}">`;
   }
 
   // Filme ohne TMDB-Poster (aus YouTube-Daten übernommen): das Vorschaubild
