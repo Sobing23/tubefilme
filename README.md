@@ -581,6 +581,12 @@ Beschreibung der Filmseiten (`metaBeschreibung()`): erst „Titel (Jahr) als gan
 
 **Favicon:** Filmstreifen mit Play-Zeichen in der Akzentfarbe (`favicon.svg`, dazu `favicon.ico`, `apple-touch-icon.png`, `icon-192/512.png`, `icon-maskable-512.png`, `site.webmanifest`). Bewusst kein weißes „t“ auf Farbe (zu nah am Tumblr-Logo) und kein weißes Dreieck auf Rot (zu nah an YouTube). Eingebunden über `ICON_KOPF` in `build-site.js` und direkt in `alle.html`.
 
+## Video-Daten für Google
+
+Seit 01.12.2026 trägt jede abspielbare Filmseite im `Movie`-Eintrag ein `video` (`VideoObject`, `videoDaten()` in `build-site.js`): Name, Beschreibung, Vorschaubild (YouTube `hqdefault`, dazu das Poster), Upload-Datum, Dauer, `embedUrl`, Sprache, kostenlos, anbietender Kanal. Laut Google kann eine Seite, deren Hauptinhalt ein eingebettetes YouTube-Video ist, selbst in den Video-Ergebnissen erscheinen (https://developers.google.com/search/docs/appearance/video). Dieselben Angaben stehen in `sitemap-videos.xml` (in `robots.txt` eingetragen). Filme ohne Upload-Datum bekommen keine Video-Daten, weil Google es verlangt.
+
+Die Bewertung meldete bis dahin immer `ratingCount: 1`; jetzt die echte Stimmenzahl von TMDB, ohne Stimmen keine Bewertung.
+
 ## Aufbau der Startseite
 
 Seit 01.12.2026 wechseln sich Text und Inhalte ab, statt 13 gleichförmiger Posterreihen mit je 18 Filmen (`baueStartseite()` in `build-site.js`):

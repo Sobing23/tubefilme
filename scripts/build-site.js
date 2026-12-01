@@ -193,6 +193,78 @@ function metaBeschreibung(m) {
   return `${kopf} ${rest.length > platz ? rest.slice(0, platz - 1).replace(/\s+\S*$/, "") + "…" : rest}`;
 }
 
+// VIDEO-DATEN (seit 01.12.2026): Die Filmseite ist eine "Wiedergabeseite"
+// im Sinne von Google -- ihr Hauptinhalt ist genau ein Video. Solche Seiten
+// können mit eigenem Vorschaubild in den Video-Ergebnissen erscheinen, auch
+// wenn das Video von YouTube eingebettet ist. Pflicht: name, thumbnailUrl,
+// uploadDate; dazu embedUrl, duration, description. Dieselben Angaben
+// stehen in sitemap-videos.xml. Gesperrte Filme bekommen keine Video-Daten.
+// https://developers.google.com/search/docs/appearance/video
+function videoDaten(m) {
+  const jahr = jahrVon(m);
+  const vorschau = [`https://i.ytimg.com/vi/${m.videoId}/hqdefault.jpg`];
+  if (m.posterUrl) vorschau.push(m.posterUrl);
+  return {
+    "@type": "VideoObject",
+    name: `${m.title}${jahr ? ` (${jahr})` : ""} – ganzer Film auf Deutsch`,
+    description: m.overview || metaBeschreibung(m),
+    thumbnailUrl: vorschau,
+    ...(m.publishedAt ? { uploadDate: m.publishedAt } : {}),
+    ...(m.duration ? { duration: m.duration } : {}),
+    embedUrl: `https://www.youtube.com/embed/${m.videoId}`,
+    inLanguage: "de",
+    isAccessibleForFree: true,
+    ...(m.channelName
+      ? { author: { "@type": "Organization", name: m.channelName, ...(m.channelId ? { url: `https://www.youtube.com/channel/${m.channelId}` } : {}) } }
+      : {}),
+  };
+}
+
+function xmlText(s) {
+  return String(s || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "");
+}
+
+function sekunden(iso) {
+  const t = (iso || "").match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
+  return t ? (+t[1] || 0) * 3600 + (+t[2] || 0) * 60 + (+t[3] || 0) : 0;
+}
+
+// Video-Sitemap (Google-Format): eine eigene Datei, damit sitemap.xml nicht
+// mit 8.000 langen Einträgen wächst. Ohne lastmod -- sie ändert sich nur,
+// wenn Filme dazukommen oder wegfallen.
+function videoSitemap(filme) {
+  const eintraege = filme
+    .filter((m) => m.verfuegbar !== false && m.slug && m.videoId && m.publishedAt)
+    .map((m) => {
+      const v = videoDaten(m);
+      const s = sekunden(m.duration);
+      return `  <url>
+    <loc>${BASE_URL}/${FILM_DIR}/${m.slug}</loc>
+    <video:video>
+      <video:thumbnail_loc>${xmlText(v.thumbnailUrl[0])}</video:thumbnail_loc>
+      <video:title>${xmlText(v.name)}</video:title>
+      <video:description>${xmlText(String(v.description).slice(0, 2000))}</video:description>
+      <video:player_loc>${xmlText(v.embedUrl)}</video:player_loc>${s > 0 && s <= 28800 ? `
+      <video:duration>${s}</video:duration>` : ""}${m.publishedAt ? `
+      <video:publication_date>${xmlText(m.publishedAt)}</video:publication_date>` : ""}
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>`;
+    })
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+${eintraege}
+</urlset>
+`;
+}
+
 // Namen unter "Mit" und "Regie" als Links auf die Suche (seit 25.11.2026):
 // "Leslie Nielsen" -> /alle?q=leslie+nielsen, im selben Fenster. Die Suche
 // in alle.html vergleicht ohne Groß-/Kleinschreibung mit Besetzung und
@@ -230,16 +302,20 @@ function filmSeite(m, aehnliche) {
     ...(m.cast && m.cast.length
       ? { actor: m.cast.map((n) => ({ "@type": "Person", name: n })) }
       : {}),
-    ...(m.voteAverage
+    // Bis 01.12.2026 stand hier immer "ratingCount: 1" -- jetzt die echte
+    // Stimmenzahl von TMDB (fetch-votes.js), sonst keine Bewertung.
+    ...(m.voteAverage && m.voteCount > 0
       ? {
           aggregateRating: {
             "@type": "AggregateRating",
             ratingValue: m.voteAverage,
             bestRating: 10,
-            ratingCount: 1,
+            worstRating: 0,
+            ratingCount: m.voteCount,
           },
         }
       : {}),
+    ...(m.verfuegbar !== false && m.publishedAt ? { video: videoDaten(m) } : {}),
     url,
   };
 
@@ -1158,7 +1234,8 @@ async function main() {
       .join("\n") +
     `\n</urlset>\n`;
   await schreibeWennGeaendert("sitemap.xml", sitemap);
-  await schreibeWennGeaendert("robots.txt", `User-agent: *\nAllow: /\nDisallow: /review\n\nSitemap: ${BASE_URL}/sitemap.xml\n`);
+  await schreibeWennGeaendert("sitemap-videos.xml", videoSitemap(filme));
+  await schreibeWennGeaendert("robots.txt", `User-agent: *\nAllow: /\nDisallow: /review\n\nSitemap: ${BASE_URL}/sitemap.xml\nSitemap: ${BASE_URL}/sitemap-videos.xml\n`);
 
   const groesse = (JSON.stringify(index).length / 1048576).toFixed(2);
   console.log(`Adressen neu vergeben:   ${neueSlugs}`);
