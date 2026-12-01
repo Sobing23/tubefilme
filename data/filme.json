@@ -43162,9 +43162,9 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "h3jRK1c3eNE",
-    "youtubeTitle": "Prey for Death (Spannendes WESTERN Katz- und Mausspiel, Filme Deutsch komplett, ganze Westernfilme)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/h3jRK1c3eNE/hqdefault.jpg",
+    "videoId": "at0MiAZP1No",
+    "youtubeTitle": "Prey for Death (Western, Action, ganze Filme auf Deutsch schauen, kompletter Film auf Deutsch) *HD*",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/at0MiAZP1No/hqdefault.jpg",
     "duration": "PT1H20M12S",
     "publishedAt": "2023-06-01T15:00:24Z",
     "channelName": "Netzkino",
@@ -66379,7 +66379,10 @@
     "slug": "texas-kampf-um-die-freiheit",
     "runtime": 180,
     "voteCount": 8,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "WGEMHF3iEBA",
@@ -96866,12 +96869,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "hzWbcKJcscY",
-    "youtubeTitle": "Siringo - Die Rache des Halbbluts (klassischer WESTERN der 90er, ganzer Film auf deutsch)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/hzWbcKJcscY/hqdefault.jpg",
+    "videoId": "FObuClx4WRI",
+    "youtubeTitle": "Siringo - Die Rache des Halbbluts | Westernfilm | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/FObuClx4WRI/hqdefault.jpg",
     "duration": "PT1H25M58S",
     "publishedAt": "2024-11-08T18:30:29Z",
-    "channelName": "Dzango",
+    "channelName": "Grjngo Westernfilme",
     "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
     "tmdbId": 271033,
     "title": "Siringo - Die Rache des Halbbluts",
@@ -180641,7 +180644,10 @@
     "runtime": 95,
     "plausibelVersion": 4,
     "voteCount": 30,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "DfaKkhO8nJc",
@@ -369128,5 +369134,307 @@
     "writer": [],
     "fsk": null,
     "titelUnsicher": true
+  },
+  {
+    "videoId": "6sl_PFzNY_c",
+    "youtubeTitle": "Weihnachten im Wilden Westen | Western Klassiker | Weihnachtsfilm mit Jack Palance",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/6sl_PFzNY_c/hqdefault.jpg",
+    "duration": "PT1H29M52S",
+    "publishedAt": "2026-12-01T17:30:26Z",
+    "channelName": "Retroflix",
+    "channelId": "UCAqOXDI_Yo1-iwVgi25MsRQ",
+    "tmdbId": 35385,
+    "title": "Weihnachten im wilden Westen",
+    "originalTitle": "Ebenezer",
+    "overview": "Der Cowboy Sam Benson steht kurz vor seiner Hochzeit mit der hübschen Erica Marlowe. Da gerät er beim Pokern an einen Betrüger. Ebenezer Scrooge ist nicht nur Saloonbesitzer und Revolverheld, er erleichtert Sam beim Kartenspielen auch noch um sein Land und sein ganzes Geld. Als Sam ein Geheimfach unter dem Pokertisch entdeckt, beschließt er, Ebenezer auffliegen zu lassen und fordert ihn zum Duell im Morgengrauen. Doch in der Nacht geschieht ein Wunder: Drei Weihnachtsgeister erscheinen dem Betrüger und wandeln seine Gesinnung.",
+    "releaseDate": "1998-10-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xlm0SlkateLi0396bmD0WfS3g2X.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/z84g8NmUwd5yiYdLvBYaXjecUal.jpg",
+    "voteAverage": 3.8,
+    "genreIds": [
+      18,
+      14,
+      37,
+      10770
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jack Palance",
+      "Rick Schroder",
+      "Amy Locane",
+      "Richard Comar",
+      "Michelle Thrush"
+    ],
+    "director": [
+      "Ken Jubenvill"
+    ],
+    "writer": [
+      "Donald Martin"
+    ],
+    "fsk": null,
+    "voteCount": 8,
+    "stimmenStand": "2026-12-01",
+    "slug": "weihnachten-im-wilden-westen"
+  },
+  {
+    "videoId": "UeDrMq51Aw0",
+    "youtubeTitle": "DER WESTERN KLASSIKER mit JOHN WAYNE & JAMES STEWART: Der Mann, der Liberty Valance erschoß (1962)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/UeDrMq51Aw0/hqdefault.jpg",
+    "duration": "PT2H3M19S",
+    "publishedAt": "2026-12-01T18:00:36Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 11697,
+    "title": "Der Mann, der Liberty Valance erschoß",
+    "originalTitle": "The Man Who Shot Liberty Valance",
+    "overview": "Anwalt Ransom Stoddard wird auf seiner Reise in das Städtchen Shinbone vom berüchtigten Liberty Valance überfallen. Der hart gesottene Cowboy Tom Doniphon findet Stoddard und bringt ihn beim Ehepaar Ericson unter. Dort hilft der ausgeraubte Anwalt im Restaurant aus, um finanziell wieder auf die Beine zu kommen. Die hübsche Hallie, die im Restaurant bedient, verliebt sich in ihn. Stoddard will Valance mit friedlichen Mitteln das Handwerk legen, damit in der Gegend Recht und Ordnung herrschen. Das erweist sich aber als unmögliches Unterfangen, weil Valance nicht zurückweichen will. Als der Revolverheld in der Stadt auftaucht, scheint eine Konfrontation mit dem friedfertigen Ransom Stoddard unausweichlich.",
+    "releaseDate": "1962-04-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/f7z4CwPJhi4XOjgIuBMi36ACdVm.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f6gTJLQ950dPHfFRnxQdaA6OlXJ.jpg",
+    "voteAverage": 7.823,
+    "genreIds": [
+      37
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 123,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "John Wayne",
+      "James Stewart",
+      "Vera Miles",
+      "Lee Marvin",
+      "Edmond O'Brien"
+    ],
+    "director": [
+      "John Ford"
+    ],
+    "writer": [
+      "James Warner Bellah",
+      "Dorothy M. Johnson",
+      "Willis Goldbeck"
+    ],
+    "fsk": "12",
+    "voteCount": 1370,
+    "stimmenStand": "2026-12-01",
+    "slug": "der-mann-der-liberty-valance-erschoss"
+  },
+  {
+    "videoId": "X94HT_ABlLM",
+    "youtubeTitle": "2 Väter unterm Weihnachtsbaum (WEIHNACHTSKOMÖDIE in voller Länge, Komödie auf Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/X94HT_ABlLM/hqdefault.jpg",
+    "duration": "PT1H25M22S",
+    "publishedAt": "2026-12-01T18:30:29Z",
+    "channelName": "COMEDYPIE",
+    "channelId": "UCSxzhmROaWxdX5h_1WRppuA",
+    "tmdbId": 144307,
+    "title": "2 Väter unterm Weihnachtsbaum",
+    "originalTitle": "Holiday Affair",
+    "overview": "Die verwitwete Jodie will ihren Freund Paul heiraten. Da lernt sie inmitten des Weihnachtsrummels Steve kennen. Schon bald ist Jodie hin- und hergerissen. Nicht so ihr Sohn Tim. Der Kleine ist sich sicher: Steve wäre der bessere Vater für ihn. Die verwitwete Jodie will ihren Freund Paul heiraten. Da lernt sie inmitten des Weihnachtsrummels Spielzeugverkäufer Steve kennen. Schon bald ist Jodie hin- und hergerissen. Nicht so ihr Sohn Tim. Der Kleine ist sich sicher: Steve wäre der bessere Vater für ihn...",
+    "releaseDate": "1996-12-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/Xy0fGcM0jUpPhsNbtgw94PAPNb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/etbpcxzmdw2hx58ULCjDYxqYwqr.jpg",
+    "voteAverage": 5.8,
+    "genreIds": [
+      35,
+      10749
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 93,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "David James Elliott",
+      "Cynthia Gibb",
+      "Curtis Blanck",
+      "Al Waxman",
+      "Tom Irwin"
+    ],
+    "director": [
+      "Alan Myerson"
+    ],
+    "writer": [
+      "John D. Weaver"
+    ],
+    "fsk": null,
+    "voteCount": 5,
+    "stimmenStand": "2026-12-01",
+    "slug": "2-vaeter-unterm-weihnachtsbaum"
+  },
+  {
+    "videoId": "OlWMWfVMyFU",
+    "youtubeTitle": "Bestie Krieg | kompletter Film | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/OlWMWfVMyFU/hqdefault.jpg",
+    "duration": "PT1H45M24S",
+    "publishedAt": "2026-12-01T17:00:29Z",
+    "channelName": "Sony Pics at Home DE",
+    "channelId": "UCXsB2iMamYqS_t-Kpo61tOw",
+    "tmdbId": 15267,
+    "title": "Bestie Krieg",
+    "originalTitle": "The Beast of War",
+    "overview": "Afghanistan 1987. Über acht Jahre schon tobt der Krieg zwischen der afghanisch-sowjetischen Armee und den Mudschahedins. Feindliche Stellungen werden erobert und wieder verloren. Die Krieger auf beiden Seiten werden müde. Durch einen absurden Befehl seines brutalen Generals Daskal gerät Panzerkommande ur Kowertschenko mit seinen Leuten in einen Hinterhalt der Rebellen und wird von den eigenen Truppen abgeschnitten. In Gefangenschaft lernt er Tadscha kennen, den gläubigen Anführer der Rebellen. Kowertschenko beginnt sich zu fragen, weshalb er von Moskau in dieses wildfremde Land geschickt wurde, was er hier soll und auf welcher Seite er überhaupt steht.",
+    "releaseDate": "1988-09-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3vb25BmvkTdinAw3YoNwCCOtT25.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7MAe0gvmwp6hN9DoapXIXH2RSyY.jpg",
+    "voteAverage": 7.1,
+    "genreIds": [
+      10752,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 135 (Suchbegriff: \"Bestie Krieg\")",
+    "runtime": 111,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "George Dzundza",
+      "Jason Patric",
+      "Steven Bauer",
+      "Stephen Baldwin",
+      "Don Harvey"
+    ],
+    "director": [
+      "Kevin Reynolds"
+    ],
+    "writer": [
+      "William Mastrosimone"
+    ],
+    "fsk": "16",
+    "voteCount": 232,
+    "stimmenStand": "2026-12-01",
+    "slug": "bestie-krieg"
+  },
+  {
+    "videoId": "tNYm2tJha_E",
+    "youtubeTitle": "Eine Insel voller Haie: Shark Week - 7 Tage, 7 Haie (2012) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/tNYm2tJha_E/hqdefault.jpg",
+    "duration": "PT1H29M33S",
+    "publishedAt": "2026-12-01T16:15:08Z",
+    "channelName": "Mockbuster",
+    "channelId": "UCXxH-t5DOtijabDffEEdMOQ",
+    "tmdbId": 124054,
+    "title": "Shark Week - 7 Tage, 7 Haie",
+    "originalTitle": "Shark Week",
+    "overview": "Tiburion (Patrick Bergin) ist Drogenhändler, Millionär und absolut verrückt. Auf seinem abgelegenen Anwesen auf einer einsamen Insel schmiedet er einen diabolischen Plan: Eine Gruppe willkürlich ausgewählter Personen werden auf der Insel gefangen gehalten und müssen in einem Spiel ums Überleben kämpfen. Unter den Personen befinden sich ein Staatsanwalt, eine Richterin, eine Journalistin und diverse harte Typen. Die Gefangenen fragen sich, was genau sie zusammengeführt hat, doch die Auswahl ist nur scheinbar zufällig. Schon bald befinden sie sich in einem tödlichen Spießrutenlauf mit einem gefährlichen Hai wieder. Ziel des grausamen Spiels ist es schlichtweg, zu überleben. Doch die Gefangenen ahnen noch nicht, welcher Albtraum ihnen noch bevorsteht…",
+    "releaseDate": "2012-08-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fCd7nBEYm0dTEVMYNCVZf6FQpXe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zky4CnBfj3OoQEnPN63ptsMMoco.jpg",
+    "voteAverage": 3.2,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Patrick Bergin",
+      "Yancy Butler",
+      "Josh Allen",
+      "Erin Coker",
+      "Bart Baggett"
+    ],
+    "director": [
+      "Christopher Ray"
+    ],
+    "writer": [
+      "H. Perry Horton"
+    ],
+    "fsk": "16",
+    "voteCount": 42,
+    "stimmenStand": "2026-12-01",
+    "slug": "shark-week-7-tage-7-haie"
+  },
+  {
+    "videoId": "cJd-wxHKcQk",
+    "youtubeTitle": "Die Zürcher Verlobung (1957) – Liselotte Pulver | Deutscher Spielfilm | Romantische Komödie",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/cJd-wxHKcQk/hqdefault.jpg",
+    "duration": "PT1H45M51S",
+    "publishedAt": "2026-12-01T16:18:05Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 115392,
+    "title": "Die Zürcher Verlobung",
+    "originalTitle": "Die Zürcher Verlobung",
+    "overview": "Nachdem sie sich von ihrem Langzeitverlobten getrennt hat, verliebt sich die Schriftstellerin Juliane in den charmanten Schweizer Arzt Jean. Doch der Mediziner interessiert sich kaum für Juliane. Ganz im Gegensatz zu dem ziemlich ungehobelten Regisseur in seiner Begleitung, mit dem Juliane zusammenarbeiten muss, als ein von ihr verfasstes Drehbuch für einen Heimatfilm verfilmt werden soll.",
+    "releaseDate": "1957-04-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qwkLc8g5ciPb84lLE8x6TOscEqi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w27CFYX6q1slR1VmZGCe598tAen.jpg",
+    "voteAverage": 6.4,
+    "genreIds": [
+      35,
+      10749
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "runtime": 106,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Liselotte Pulver",
+      "Paul Hubschmid",
+      "Bernhard Wicki",
+      "Wolfgang Lukschy",
+      "Roland Kaiser"
+    ],
+    "director": [
+      "Helmut Käutner"
+    ],
+    "writer": [
+      "Helmut Käutner",
+      "Heinz Pauck"
+    ],
+    "fsk": "12",
+    "voteCount": 18,
+    "stimmenStand": "2026-12-01",
+    "slug": "die-zuercher-verlobung"
+  },
+  {
+    "videoId": "IfGmfYvJq9o",
+    "youtubeTitle": "Lichter der Stadt (2020) [Drama] [Arthouse] | Gedreht ohne Schnitt! | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/IfGmfYvJq9o/hqdefault.jpg",
+    "duration": "PT1H42M8S",
+    "publishedAt": "2026-12-01T17:00:11Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": 822917,
+    "title": "Lichter der Stadt",
+    "originalTitle": "Lichter der Stadt",
+    "overview": "Nachts. Joscha ist auf Hochspannung. Von einem Dealer lässt er sich eine ganz besondere Pille geben. Doch von der Einnahme wird Joscha immer wieder durch zufällige Begegnungen mit Freunden und Bekannten abgehalten. Immer tiefere Einblicke geben diese Gespräche in Joschas Vergangenheit und chaotisches Leben, das ihn bis zu diesem Punkt geführt hat.",
+    "releaseDate": "2020-11-05",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5cMuQzInxwikK3y9PCP3kdsfxlY.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/giFkOczI9RIzb3fLFPHSpNPWXyQ.jpg",
+    "voteAverage": 10,
+    "genreIds": [
+      18,
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tim-Fabian Hoffmann",
+      "Oona von Maydell",
+      "Simon Rußig",
+      "Eric Carter"
+    ],
+    "director": [
+      "Malte Wirtz"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 1,
+    "stimmenStand": "2026-12-01",
+    "slug": "lichter-der-stadt"
   }
 ]
