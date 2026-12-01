@@ -351531,7 +351531,10 @@
     "fsk": null,
     "slug": "the-appleton-ladies-potato-race",
     "voteCount": 5,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "GafuNsEWVa0",
@@ -358195,7 +358198,10 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "due-maschi-per-alexa"
+    "slug": "due-maschi-per-alexa",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "jJYMD92X0dM",
@@ -358221,7 +358227,10 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-avenger"
+    "slug": "the-avenger",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "oKPJ2meFFY0",
@@ -358269,7 +358278,10 @@
     "fsk": null,
     "slug": "left-behind-rise-of-the-antichrist",
     "voteCount": 35,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "KaLTupUK3hI",
@@ -359100,7 +359112,10 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "a-clean-kill"
+    "slug": "a-clean-kill",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "QC5lYv7hCaw",
