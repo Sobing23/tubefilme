@@ -1,0 +1,310 @@
+{
+  "_hinweis": "Monats-Special oben auf der Startseite (build-site.js, themaDesMonats). Je Monat: titel, untertitel. Treffer über Stichwörter (reguläre Ausdrücke ab Wortanfang): 'woerter' im deutschen Titel, 'originalWoerter' im Originaltitel, 'inhaltWoerter' in der Beschreibung (nur eindeutige Begriffe); und/oder 'genres' (TMDB-Genre-IDs). 'ausschluss' verwirft Treffer anhand von Titel und Originaltitel. Filme mit Stichwort-Treffer stehen im Slider vor reinen Genre-Treffern. Slider: nur Filme mit Szenenbild, ab 'minBewertung' (Standard 5.8), höchstens 'maxFsk' (Standard 12; ohne FSK-Angabe zählt als erlaubt), ohne 'ohneGenresImSlider' (Standard: Horror). Täglich andere 4 Filme aus den 20 besten Treffern. 'aus': true schaltet einen Monat ab. Test eines Monats: THEMA_DATUM=2026-10-15 node scripts/build-site.js",
+  "1": {
+    "titel": "Winterzeit",
+    "untertitel": "Schnee, Eis und lange Abende",
+    "woerter": [
+      "schnee(?!wittchen)",
+      "winter",
+      "lawine",
+      "gletscher",
+      "arktis",
+      "antarktis",
+      "eiszeit",
+      "eisig",
+      "eiskalt",
+      "frost",
+      "schneesturm",
+      "blizzard"
+    ],
+    "originalWoerter": [
+      "snow",
+      "winter",
+      "frozen",
+      "blizzard",
+      "avalanche",
+      "arctic"
+    ],
+    "inhaltWoerter": [
+      "lawine",
+      "schneesturm",
+      "eingeschneit",
+      "gletscher"
+    ],
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "2": {
+    "titel": "Valentinstag",
+    "untertitel": "Liebesfilme für zwei",
+    "woerter": [
+      "valentin",
+      "verliebt",
+      "liebesbrief"
+    ],
+    "originalWoerter": [
+      "valentine"
+    ],
+    "genres": [
+      10749
+    ],
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "3": {
+    "titel": "Western-Monat",
+    "untertitel": "Staub, Colts und weites Land",
+    "genres": [
+      37
+    ],
+    "maxFsk": 16
+  },
+  "4": {
+    "titel": "Ostern & Familie",
+    "untertitel": "Filme für die ganze Familie",
+    "woerter": [
+      "ostern",
+      "osterhase",
+      "osterfest",
+      "ostereier"
+    ],
+    "originalWoerter": [
+      "easter"
+    ],
+    "genres": [
+      10751
+    ],
+    "maxFsk": 6,
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "5": {
+    "titel": "Abenteuer & Science-Fiction",
+    "untertitel": "Fremde Welten und große Reisen",
+    "genres": [
+      878,
+      12
+    ],
+    "maxFsk": 16
+  },
+  "6": {
+    "titel": "Sommer, Sonne, Strand",
+    "untertitel": "Urlaubsgefühle auf dem Sofa",
+    "woerter": [
+      "sommer",
+      "urlaub",
+      "ferien",
+      "strand",
+      "insel",
+      "camping",
+      "karibik",
+      "mallorca"
+    ],
+    "originalWoerter": [
+      "summer",
+      "beach",
+      "vacation"
+    ],
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "7": {
+    "titel": "Sommerferien",
+    "untertitel": "Familienfilme für freie Tage",
+    "genres": [
+      10751
+    ],
+    "maxFsk": 6,
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "8": {
+    "titel": "Haie & Tiefsee",
+    "untertitel": "Gefahr unter der Oberfläche",
+    "woerter": [
+      "hai(e|s|fisch|fische|angriff|alarm)?\\b",
+      "tiefsee",
+      "unterwasser",
+      "megalodon",
+      "piranha",
+      "riesenkrake"
+    ],
+    "originalWoerter": [
+      "sharks?\\b",
+      "megalodon",
+      "piranha",
+      "deep sea",
+      "underwater",
+      "jaws"
+    ],
+    "inhaltWoerter": [
+      "weiße[rn]? hai",
+      "haie\\b",
+      "haifisch",
+      "tiefsee",
+      "megalodon"
+    ],
+    "maxFsk": 16,
+    "minBewertung": 5,
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "9": {
+    "titel": "Zurück in die Schule",
+    "untertitel": "Klassenzimmer, Pausenhof, Abschlussball",
+    "woerter": [
+      "schule",
+      "schüler",
+      "lehrer",
+      "klassenfahrt",
+      "internat",
+      "abitur",
+      "abschlussball"
+    ],
+    "originalWoerter": [
+      "school",
+      "high ?school",
+      "college",
+      "teacher",
+      "classroom"
+    ],
+    "inhaltWoerter": [
+      "klassenfahrt",
+      "internat",
+      "abschlussball",
+      "high ?school",
+      "schulklasse"
+    ],
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "10": {
+    "titel": "Halloween & Grusel",
+    "untertitel": "Für Nächte mit Licht an",
+    "woerter": [
+      "halloween",
+      "geist(?!lich)",
+      "spuk",
+      "hexe",
+      "vampir",
+      "zombie",
+      "dämon",
+      "exorzis",
+      "besessen"
+    ],
+    "originalWoerter": [
+      "halloween",
+      "hallow",
+      "haunt",
+      "ghost",
+      "witch",
+      "vampire",
+      "zombie",
+      "demon",
+      "exorcis"
+    ],
+    "inhaltWoerter": [
+      "halloween"
+    ],
+    "genres": [
+      27
+    ],
+    "ohneGenresImSlider": [],
+    "maxFsk": 16,
+    "ausschluss": [
+      "weihnacht",
+      "christkind",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "nikolaus"
+    ]
+  },
+  "11": {
+    "titel": "Krimi-Monat",
+    "untertitel": "Nebel, Mord und Ermittlungen",
+    "genres": [
+      80
+    ],
+    "maxFsk": 16
+  },
+  "12": {
+    "titel": "Weihnachten",
+    "untertitel": "Die schönsten Filme für die Feiertage",
+    "woerter": [
+      "weihnacht",
+      "christkind",
+      "nikolaus",
+      "heiligabend",
+      "christmas",
+      "x-?mas",
+      "rentier",
+      "wichtel",
+      "bescherung",
+      "krampus",
+      "adventskalender",
+      "mistelzweig",
+      "santas?\\b(?!\\s+(f[eé]|cruz|trinit|barbara|monica|maria|lucia))"
+    ],
+    "originalWoerter": [
+      "christmas",
+      "x-?mas",
+      "santa claus",
+      "santas?\\b(?!\\s+(f[eé]|cruz|trinit|barbara|monica|maria|lucia))",
+      "noel\\b",
+      "mistletoe",
+      "krampus"
+    ],
+    "inhaltWoerter": [
+      "weihnachtsfest",
+      "heiligabend",
+      "weihnachtsmann",
+      "weihnachtszeit"
+    ],
+    "ausschluss": [
+      "santana"
+    ]
+  }
+}

@@ -447,7 +447,170 @@ function reihe(titel, filme, mehrLink) {
   </section>`;
 }
 
-function baueStartseite(filme) {
+// MONATS-SPECIAL (seit 01.12.2026): oben auf der Startseite ein Wisch-
+// Karussell mit 4 Filmen zum Thema des Monats (Dezember: Weihnachten,
+// Oktober: Halloween ...). Regeln je Monat in config/specials.json.
+//
+// Bewusst kein automatisch drehender Slider mit Bibliothek: Die 4 Filme
+// stehen fertig im HTML, geblättert wird mit CSS-Scroll-Snap (am Handy per
+// Wischen), ein paar Zeilen Skript nur für Punkte und Pfeile. Nur das
+// erste Bild lädt sofort, die anderen erst beim Blättern.
+//
+// Stichwörter gelten ab Wortanfang: "santa" allein träfe "Höllenfahrt nach
+// Santa Fé", "advent" träfe "Adventureland" -- deshalb gezielte Wörter und
+// Ausschlüsse statt eines nackten Suchbegriffs.
+//
+// Die Auswahl wechselt täglich (der Scan baut die Seite jeden Morgen neu):
+// 4 aus den 20 besten Treffern, gemischt mit dem Datum als Startwert.
+// Zum Testen eines anderen Monats: THEMA_DATUM=2026-10-15 node scripts/build-site.js
+let SPECIALS = {};
+
+function berlinDatum() {
+  const roh = process.env.THEMA_DATUM;
+  if (roh && /^\d{4}-\d{2}-\d{2}$/.test(roh)) return roh;
+  // en-CA liefert JJJJ-MM-TT
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" }).format(new Date());
+}
+
+function stichwortRegex(woerter) {
+  if (!woerter || woerter.length === 0) return null;
+  return new RegExp(`(?:^|[^\\p{L}\\p{N}])(?:${woerter.join("|")})`, "iu");
+}
+
+function zufallMitStartwert(startwert) {
+  let a = startwert >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function normTitelSpecial(t) {
+  return (t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+export function themaDesMonats(filme, datum = berlinDatum()) {
+  const monat = String(parseInt(datum.slice(5, 7), 10));
+  const def = SPECIALS[monat];
+  if (!def || def.aus) return null;
+  // Drei getrennte Listen, weil dieselbe Buchstabenfolge je Feld etwas
+  // anderes heißt: "hai" ist im deutschen Titel ein Hai, im italienischen
+  // Originaltitel "du hast" ("Sei iellato amico, hai incontrato
+  // Sacramento"); "Shark" ist in einer Beschreibung auch ein Rollenname.
+  //   woerter          deutscher Titel
+  //   originalWoerter  Originaltitel (meist englisch)
+  //   inhaltWoerter    Beschreibung -- nur eindeutige Begriffe
+  const wort = stichwortRegex(def.woerter);
+  const wortOriginal = stichwortRegex(def.originalWoerter);
+  const wortInhalt = stichwortRegex(def.inhaltWoerter);
+  const raus = stichwortRegex(def.ausschluss);
+  const genres = new Set(def.genres || []);
+
+  const treffer = [];
+  for (const m of filme) {
+    if (m.verfuegbar === false || m.titelUnsicher) continue;
+    if (raus && raus.test(`${m.title || ""} \u2016 ${m.originalTitle || ""}`)) continue;
+    const perWort =
+      Boolean(wort && wort.test(m.title || "")) ||
+      Boolean(wortOriginal && wortOriginal.test(m.originalTitle || "")) ||
+      Boolean(wortInhalt && wortInhalt.test(m.overview || ""));
+    const perGenre = (m.genreIds || []).some((g) => genres.has(g));
+    if (perWort || perGenre) treffer.push({ m, perWort });
+  }
+  if (treffer.length === 0) return null;
+
+  const ohneGenres = new Set(def.ohneGenresImSlider ?? [27]);
+  const maxFsk = def.maxFsk ?? 12;
+  const fskZahl = (m) => {
+    const z = parseInt(String(m.fsk || "").replace(/\D/g, ""), 10);
+    return Number.isFinite(z) ? z : null;
+  };
+  const geeignet = (minBewertung) =>
+    treffer.filter(({ m }) => {
+      if (!m.backdropUrl || !m.slug) return false;
+      if ((m.voteAverage || 0) < minBewertung) return false;
+      if ((m.genreIds || []).some((g) => ohneGenres.has(g))) return false;
+      const f = fskZahl(m);
+      if (f !== null && f > maxFsk) return false;
+      if (/\bteil\W{0,3}\d/i.test(m.title)) return false;
+      return true;
+    });
+  let kandidaten = geeignet(def.minBewertung ?? 5.8);
+  if (kandidaten.length < 4) kandidaten = geeignet(0);
+
+  kandidaten.sort((a, b) => Number(b.perWort) - Number(a.perWort) || (b.m.voteAverage || 0) - (a.m.voteAverage || 0));
+  const gesehen = new Set();
+  const pool = [];
+  for (const { m } of kandidaten) {
+    const k = normTitelSpecial(m.title);
+    if (gesehen.has(k)) continue;
+    gesehen.add(k);
+    pool.push(m);
+    if (pool.length === 20) break;
+  }
+  const zufall = zufallMitStartwert(parseInt(datum.replace(/\D/g, ""), 10));
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(zufall() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return {
+    monat,
+    titel: def.titel,
+    untertitel: def.untertitel || "",
+    ids: new Set(treffer.map((t) => t.m.videoId)),
+    anzahl: treffer.length,
+    slider: pool.slice(0, 4),
+  };
+}
+
+function specialBlock(thema) {
+  if (!thema || thema.slider.length === 0) return "";
+  const MONATE = ["", "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+  const bild = (url, w) => url.replace(/\/t\/p\/(w\d+|original)\//, `/t/p/w${w}/`);
+  const slides = thema.slider
+    .map((m, i) => {
+      const meta = [jahrVon(m), genreNamen(m.genreIds).slice(0, 2).join(", "), m.fsk ? `FSK ${String(m.fsk).replace(/\D/g, "")}` : ""]
+        .filter(Boolean)
+        .join(" · ");
+      const laden = i === 0 ? `fetchpriority="high"` : `loading="lazy"`;
+      return `<a class="slide" href="/${FILM_DIR}/${m.slug}" aria-label="${escapeHtml(m.title)} ansehen" role="group" aria-roledescription="Folie">
+      <img src="${escapeHtml(bild(m.backdropUrl, 780))}" srcset="${escapeHtml(bild(m.backdropUrl, 780))} 780w, ${escapeHtml(bild(m.backdropUrl, 1280))} 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" ${laden} decoding="async" alt="">
+      <span class="slide-text">
+        <span class="slide-titel">${escapeHtml(m.title)}</span>
+        <span class="slide-meta">${escapeHtml(meta)}</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>`;
+    })
+    .join("\n    ");
+  const punkte = thema.slider
+    .map((m, i) => `<button type="button" aria-label="Film ${i + 1} von ${thema.slider.length}"${i === 0 ? ' aria-current="true"' : ""}></button>`)
+    .join("");
+  return `<section class="special" aria-roledescription="Karussell" aria-label="${escapeHtml(thema.titel)}">
+  <div class="special-kopf">
+    <div>
+      <span class="special-monat">${MONATE[+thema.monat]}-Special</span>
+      <h2>${escapeHtml(thema.titel)}</h2>
+      ${thema.untertitel ? `<p>${escapeHtml(thema.untertitel)}</p>` : ""}
+    </div>
+    <a class="special-alle" href="/alle?thema=${encodeURIComponent(thema.titel)}">Alle ${thema.anzahl} Filme &rarr;</a>
+  </div>
+  <div class="special-buehne">
+    <div class="slides" id="specialSlides">
+    ${slides}
+    </div>
+    <button type="button" class="special-pfeil links" data-r="-1" aria-label="Vorheriger Film">&#8249;</button>
+    <button type="button" class="special-pfeil rechts" data-r="1" aria-label="Nächster Film">&#8250;</button>
+  </div>
+  <div class="special-punkte">${punkte}</div>
+</section>
+<script>(function(){var s=document.getElementById("specialSlides");if(!s)return;var p=[].slice.call(document.querySelectorAll(".special-punkte button")),t;function geh(i){s.scrollTo({left:i*s.clientWidth,behavior:"smooth"})}function akt(){var i=Math.round(s.scrollLeft/s.clientWidth);p.forEach(function(b,j){b.setAttribute("aria-current",j===i?"true":"false")})}s.addEventListener("scroll",function(){clearTimeout(t);t=setTimeout(akt,80)},{passive:true});p.forEach(function(b,j){b.addEventListener("click",function(){geh(j)})});[].forEach.call(document.querySelectorAll(".special-pfeil"),function(b){b.addEventListener("click",function(){var i=Math.round(s.scrollLeft/s.clientWidth)+(+b.getAttribute("data-r"));geh((i+p.length)%p.length)})})})();</script>`;
+}
+
+function baueStartseite(filme, thema = null) {
   // Nur abspielbare Filme mit echtem Titel -- Einträge, deren Titel noch ein
   // Werbesatz ist (titelUnsicher), bleiben über /alle erreichbar, gehören
   // aber nicht in die Empfehlungsreihen.
@@ -494,8 +657,34 @@ function baueStartseite(filme) {
 <meta property="og:title" content="tubefilme -- ganze Filme kostenlos auf Deutsch">
 <meta property="og:description" content="${escapeHtml(beschreibung)}">
 <meta property="og:url" content="${BASE_URL}/">
+<link rel="preconnect" href="https://image.tmdb.org">
 <link rel="stylesheet" href="/film/style.css">
 <style>
+.special{max-width:1400px;margin:0 auto;padding:18px 20px 4px}
+.special-kopf{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
+.special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.special h2{font-size:22px;margin:2px 0 0;line-height:1.2}
+.special-kopf p{margin:2px 0 0;color:var(--text-dim);font-size:14px}
+.special-alle{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap}
+.special-alle:hover{color:var(--accent)}
+.special-buehne{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;border-radius:10px;scrollbar-width:none;background:#1a1a1a}
+.slides::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;scroll-snap-align:start;aspect-ratio:21/9;max-height:460px;color:#fff;text-decoration:none;overflow:hidden}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 70%),linear-gradient(0deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 40%)}
+.slide-text{position:absolute;left:0;bottom:0;z-index:1;padding:28px 32px;max-width:60%;display:flex;flex-direction:column;gap:6px}
+.slide-titel{font-size:30px;font-weight:700;line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.slide-meta{font-size:14px;color:#ddd}
+.slide-knopf{align-self:flex-start;margin-top:8px;background:var(--accent);color:#fff;font-weight:600;font-size:15px;padding:10px 18px;border-radius:8px}
+.slide:hover .slide-knopf{filter:brightness(1.1)}
+.special-pfeil{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.45);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.special-pfeil.links{left:12px}.special-pfeil.rechts{right:12px}
+.special-pfeil:hover{border-color:var(--accent)}
+.special-punkte{display:flex;justify-content:center;gap:4px;margin-top:4px}
+.special-punkte button{width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.special-punkte button::after{content:"";position:absolute;top:50%;left:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#555}
+.special-punkte button[aria-current="true"]::after{background:var(--accent);width:22px;margin-left:-11px;border-radius:4px}
 .intro{max-width:1400px;margin:0 auto;padding:22px 20px 4px}
 .intro h1{font-size:22px;margin:0 0 6px}
 .intro p{margin:0;color:var(--text-dim);font-size:14px}
@@ -521,11 +710,24 @@ function baueStartseite(filme) {
   .reihe h2{padding:0 14px}
   .reihe-strip{padding:0 14px 10px}
   .intro{padding:16px 14px 4px}
+  .special{padding:14px 14px 4px}
+  .special h2{font-size:19px}
+  .special-kopf p{display:none}
+  .special-alle{font-size:13px}
+  .slide{aspect-ratio:16/10}
+  .slide::after{background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.4) 50%,rgba(0,0,0,0) 75%)}
+  .slide-text{max-width:none;padding:16px;gap:4px}
+  .slide-titel{font-size:20px}
+  .slide-meta{font-size:12px}
+  .slide-knopf{font-size:14px;padding:8px 14px;margin-top:6px}
+  .special-pfeil{display:none}
 }
 </style>
 </head>
 <body>
 ${kopfbereich()}
+
+${specialBlock(thema)}
 
 <div class="intro">
   <h1>Ganze Filme, kostenlos und auf Deutsch</h1>
@@ -655,6 +857,14 @@ async function main() {
 
   kopfAuswahlErmitteln(filme);
 
+  try {
+    SPECIALS = JSON.parse(await fs.readFile("config/specials.json", "utf-8"));
+  } catch {
+    SPECIALS = {};
+  }
+  const thema = themaDesMonats(filme);
+  console.log(thema ? `Monats-Special:         ${thema.titel} (${thema.anzahl} Filme), Slider: ${thema.slider.map((m) => m.title).join(" | ")}` : "Monats-Special:         keins");
+
   // 1. Schlanker Index fürs Raster
   // Nicht verfügbare Filme erscheinen nicht mehr im Kachelraster -- niemand
   // soll auf einen Film klicken, der ohnehin nicht abspielbar ist. Ihre
@@ -669,6 +879,7 @@ async function main() {
     p: m.posterUrl || null,
     th: m.youtubeThumbnail || null,
     ...(m.titelUnsicher ? { u: 1 } : {}),
+    ...(thema && thema.ids.has(m.videoId) ? { x: 1 } : {}),
     g: m.genreIds || [],
     f: m.fsk || null,
     r: m.voteAverage || null,
@@ -706,7 +917,7 @@ async function main() {
   }
 
   // 3b. Startseite als fertiges HTML
-  await schreibeWennGeaendert("index.html", baueStartseite(filme));
+  await schreibeWennGeaendert("index.html", baueStartseite(filme, thema));
 
   // 4. Sitemap und robots.txt
   const heute = new Date().toISOString().slice(0, 10);

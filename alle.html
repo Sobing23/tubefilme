@@ -518,7 +518,16 @@ function aktualisiereNachladen() {
 function renderGrid(movies) {
   const grid = document.getElementById("grid");
   const wl = getWatchlist();
-  document.getElementById("count").textContent = `${movies.length} Film${movies.length === 1 ? "" : "e"}`;
+  const zaehler = document.getElementById("count");
+  zaehler.textContent = `${movies.length} Film${movies.length === 1 ? "" : "e"}`;
+  if (themaName) {
+    zaehler.textContent += ` · Thema: ${themaName} `;
+    const weg = document.createElement("a");
+    weg.href = "/alle";
+    weg.textContent = "(Thema aufheben)";
+    weg.style.color = "var(--text-dim)";
+    zaehler.appendChild(weg);
+  }
 
   // Nicht alle Treffer auf einmal in die Seite schreiben: Bei über 5000
   // Filmen entstünden ebenso viele Bildelemente, was gerade auf dem Handy
@@ -628,6 +637,11 @@ function applyFilters() {
     const wl = getWatchlist();
     result = result.filter(m => wl.has(m.videoId));
   }
+  // Monats-Special der Startseite ("Alle 180 Filme"): Die Zugehörigkeit
+  // steht als Kennzeichen x im Index (build-site.js, themaDesMonats).
+  if (themaName) {
+    result = result.filter(m => m.thema);
+  }
   result = sortiere(result, document.getElementById("sortierung").value);
   lastFiltered = result;
   renderGrid(result);
@@ -726,6 +740,7 @@ fetch(FILME_URL)
       fsk: d.f, voteAverage: d.r, matchConfidence: d.c,
       cast: d.ca, director: d.d,
       titelUnsicher: !!d.u,
+      thema: !!d.x,
     }));
     // Genre-Namen und Cast pro Film vorberechnen -- einmal hier statt bei
     // jeder Suche neu, und als eigene Suchfelder nutzbar
@@ -773,8 +788,12 @@ function starteNachladen() {
 
 // Erlaubt Verweise von der Startseite wie /alle?genre=Western oder
 // /alle?sort=bewertung -- die Auswahl wird direkt übernommen.
+let themaName = null;
+
 function ausAdresseUebernehmen() {
   const p = new URLSearchParams(location.search);
+  // Verweis "Alle ... Filme" aus dem Monats-Special der Startseite
+  if (p.get("thema")) themaName = p.get("thema");
   const setze = (id, wert) => {
     if (!wert) return;
     const el = document.getElementById(id);

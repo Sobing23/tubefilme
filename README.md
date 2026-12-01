@@ -567,6 +567,17 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 - **Bombay Nights** (PLAION, UCtHTtZzMkLYGeOTq1nWYCGA) — Hindi mit deutschen Untertiteln; die Seite listet nur deutsch synchronisierte Filme
 - **Kinderfilme** (PLAION, UCmZUsl5MLqXIhuSTVP6x-EA) — hat keine eigenen Uploads, nur Playlists mit Videos anderer Kanäle; wieder entfernt
 
+## Monats-Special auf der Startseite
+
+Seit 01.12.2026 steht oben auf der Startseite ein Karussell mit 4 Filmen zum Thema des Monats, darüber „Alle … Filme →“. Die Regeln je Monat stehen in `config/specials.json`, die Auswahl trifft `themaDesMonats()` in `build-site.js`.
+
+- **Treffer:** Stichwörter gelten ab Wortanfang und getrennt je Feld: `woerter` im deutschen Titel, `originalWoerter` im Originaltitel, `inhaltWoerter` in der Beschreibung (nur eindeutige Begriffe). Dazu wahlweise `genres`. `ausschluss` verwirft Treffer, in allen Monaten außer Dezember z. B. Weihnachtsfilme. Getrennt wird, weil dieselbe Buchstabenfolge je Feld etwas anderes heißt: „Santa“ träfe „Höllenfahrt nach Santa Fé“, „Advent“ träfe „Adventureland“, das italienische „hai“ (du hast) einen Hai-Film.
+- **Slider:** nur Filme mit Szenenbild, ab Bewertung 5,8, höchstens FSK 12 (je Monat änderbar), ohne Horror (außer Oktober). Stichwort-Treffer vor reinen Genre-Treffern. Täglich andere 4 aus den 20 besten, gemischt mit dem Datum als Startwert; der Scan baut die Seite jeden Morgen neu.
+- **„Alle … Filme“:** führt auf `/alle?thema=Weihnachten`. Die Zugehörigkeit steht als Kennzeichen `x` im Index; `alle.html` zeigt dann nur diese Filme mit „Thema aufheben“.
+- **Technik:** kein Slider-Baustein, kein Nachladen. Die 4 Filme stehen fertig im HTML, geblättert wird mit CSS-Scroll-Snap (am Handy per Wischen), ein kurzes Skript nur für Punkte und Pfeile, kein automatisches Weiterdrehen. Nur das erste Bild lädt sofort (`fetchpriority="high"`, w780), die anderen beim Blättern; der Platz ist über `width`/`height` und `aspect-ratio` reserviert.
+- **Gemessen am 01.12.2026** (Lighthouse, Handy, mit Platzhalterbildern in TMDB-Größe, je drei Läufe): Leistungswert 87–94 statt 81–93, größtes Element nach 1,7–2,0 s (Grenze für „gut“: 2,5 s), kein Verspringen (CLS 0).
+- **Anderen Monat testen:** `THEMA_DATUM=2026-10-15 node scripts/build-site.js`. Dezember ist geprüft; die übrigen Monate sind ein Vorschlag und sollten vor Monatsbeginn kurz angesehen werden (Probelauf Dezember 2026: Juni zeigte „USS Charleston“, September „Mordrezepte der Barbouzes“).
+
 ## Gemeinsamer Seitenkopf
 
 Seit 25.11.2026 haben Startseite, Filmseiten und `/alle` denselben Kopf: Suche, Genre, FSK, Jahrzehnt, Sortierung, Zufall, dahinter „Alle Filme“ und „♥ Merkliste“. Der Verweis „Startseite“ ist entfallen, das Logo führt dorthin.
