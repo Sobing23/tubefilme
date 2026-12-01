@@ -573,7 +573,7 @@ Seit 01.12.2026 wechseln sich Text und Inhalte ab, statt 13 gleichförmiger Post
 
 1. Monats-Special (Karussell)
 2. Einleitung mit der Hauptüberschrift: was tubefilme ist und was man machen kann (Suchmaschinentext; Filmzahl und ältestes Jahrzehnt werden eingesetzt)
-3. Reihe „Neu dazugekommen“ (12 Filme)
+3. Reihe „Neu dazugekommen“ (12 Filme, neueste YouTube-Uploads); „alle ansehen“ führt auf `/alle?sort=neu-aufgenommen` mit derselben Reihenfolge (Index-Feld `a`: Upload-Zeitpunkt in Minuten seit 1970; Sortieroption „Neu aufgenommen“ auch im Kopf aller Seiten)
 4. „Nach Genre stöbern“: Kacheln mit Filmzahl als Links auf `/alle?genre=…`; am Handy zuerst 10, dann „Alle … Genres anzeigen“
 5. „Top 10 nach Bewertung“ mit großen Platzziffern, nur Filme mit mindestens 100 Stimmen, nach gewichteter Note
 6. „Filme aus jedem Jahrzehnt“: Knöpfe mit Filmzahl auf `/alle?jahrzehnt=…`

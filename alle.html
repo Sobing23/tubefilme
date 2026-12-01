@@ -393,6 +393,7 @@
     <option value="za">Titel Z–A</option>
     <option value="neu">Neueste zuerst</option>
     <option value="alt">Älteste zuerst</option>
+    <option value="neu-aufgenommen">Neu aufgenommen</option>
   </select>
   <button id="randomBtn" aria-label="Zufällige Filme">🎲<span class="knopf-text"> Zufall</span></button>
   <nav>
@@ -622,6 +623,10 @@ function sortiereIntern(liste, modus) {
     case "alt":
       // Filme ohne Jahresangabe ans Ende statt an den Anfang
       return kopie.sort((a, b) => (jahr(a) || 9999) - (jahr(b) || 9999));
+    case "neu-aufgenommen":
+      // Neueste YouTube-Uploads zuerst, wie die Startseiten-Reihe
+      // "Neu dazugekommen" (Link "alle ansehen" führt hierher)
+      return kopie.sort((a, b) => b.aufgenommen - a.aufgenommen);
     default:
       return kopie;
   }
@@ -773,7 +778,7 @@ fetch(FILME_URL)
       videoId: d.v, slug: d.s, title: d.t, originalTitle: d.o,
       releaseDate: d.y ? d.y + "-01-01" : null,
       posterUrl: d.p, youtubeThumbnail: d.th, genreIds: d.g,
-      fsk: d.f, voteAverage: d.r, voteCount: d.n || 0, matchConfidence: d.c,
+      fsk: d.f, voteAverage: d.r, voteCount: d.n || 0, matchConfidence: d.c, aufgenommen: d.a || 0,
       cast: d.ca, director: d.d,
       titelUnsicher: !!d.u,
       thema: !!d.x,

@@ -427,6 +427,7 @@ function kopfbereich() {
       <option value="za">Titel Z–A</option>
       <option value="neu">Neueste zuerst</option>
       <option value="alt">Älteste zuerst</option>
+      <option value="neu-aufgenommen">Neu aufgenommen</option>
     </select>
     <a class="knopf zufall" href="/alle?zufall=1" aria-label="Zufällige Filme">&#127922;<span class="knopf-text"> Zufall</span></a>
   </form>
@@ -1082,6 +1083,11 @@ async function main() {
     r: m.voteAverage || null,
     ...(m.voteCount ? { n: m.voteCount } : {}),
     c: m.matchConfidence,
+    // Zeitpunkt des YouTube-Uploads (Minuten seit 1970) für die Sortierung
+    // "Neu aufgenommen" -- dieselbe Reihenfolge wie die Startseiten-Reihe
+    // "Neu dazugekommen". Minuten statt Tage, weil viele Filme am selben Tag
+    // hochgeladen werden; als Zahl statt Datum, damit der Index klein bleibt.
+    ...(m.publishedAt ? { a: Math.floor(Date.parse(m.publishedAt) / 60000) } : {}),
     ca: m.cast || [],
     d: m.director || [],
   }));
