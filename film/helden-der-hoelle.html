@@ -84,7 +84,8 @@ Die kampferprobten Soldaten um Colonel Cobra haben den Auftrag, General Nakamura
   
 </main>
 <footer>
-  <a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube
+  <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
+  <span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player
@@ -93,7 +94,8 @@ Die kampferprobten Soldaten um Colonel Cobra haben den Auftrag, General Nakamura
 var playerEl = document.getElementById("player");
 if (playerEl) playerEl.addEventListener("click", function () {
   var id = this.dataset.video;
-  this.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id +
+  // youtube-nocookie.com: YouTube setzt erst beim Abspielen Cookies
+  this.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
     '?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
 }, { once: true });
 </script>
