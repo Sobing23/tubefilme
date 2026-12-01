@@ -10,8 +10,34 @@
 <meta property="og:title" content="tubefilme -- ganze Filme kostenlos auf Deutsch">
 <meta property="og:description" content="8319 deutschsprachige Filme, die legal und kostenlos in voller Länge auf YouTube verfügbar sind -- gesammelt, sortiert und durchsuchbar.">
 <meta property="og:url" content="https://www.tubefilme.de/">
+<link rel="preconnect" href="https://image.tmdb.org">
 <link rel="stylesheet" href="/film/style.css">
 <style>
+.special{max-width:1400px;margin:0 auto;padding:18px 20px 4px}
+.special-kopf{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
+.special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.special h2{font-size:22px;margin:2px 0 0;line-height:1.2}
+.special-kopf p{margin:2px 0 0;color:var(--text-dim);font-size:14px}
+.special-alle{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap}
+.special-alle:hover{color:var(--accent)}
+.special-buehne{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;border-radius:10px;scrollbar-width:none;background:#1a1a1a}
+.slides::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;scroll-snap-align:start;aspect-ratio:21/9;max-height:460px;color:#fff;text-decoration:none;overflow:hidden}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 70%),linear-gradient(0deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 40%)}
+.slide-text{position:absolute;left:0;bottom:0;z-index:1;padding:28px 32px;max-width:60%;display:flex;flex-direction:column;gap:6px}
+.slide-titel{font-size:30px;font-weight:700;line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.slide-meta{font-size:14px;color:#ddd}
+.slide-knopf{align-self:flex-start;margin-top:8px;background:var(--accent);color:#fff;font-weight:600;font-size:15px;padding:10px 18px;border-radius:8px}
+.slide:hover .slide-knopf{filter:brightness(1.1)}
+.special-pfeil{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.45);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.special-pfeil.links{left:12px}.special-pfeil.rechts{right:12px}
+.special-pfeil:hover{border-color:var(--accent)}
+.special-punkte{display:flex;justify-content:center;gap:4px;margin-top:4px}
+.special-punkte button{width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.special-punkte button::after{content:"";position:absolute;top:50%;left:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#555}
+.special-punkte button[aria-current="true"]::after{background:var(--accent);width:22px;margin-left:-11px;border-radius:4px}
 .intro{max-width:1400px;margin:0 auto;padding:22px 20px 4px}
 .intro h1{font-size:22px;margin:0 0 6px}
 .intro p{margin:0;color:var(--text-dim);font-size:14px}
@@ -37,6 +63,17 @@
   .reihe h2{padding:0 14px}
   .reihe-strip{padding:0 14px 10px}
   .intro{padding:16px 14px 4px}
+  .special{padding:14px 14px 4px}
+  .special h2{font-size:19px}
+  .special-kopf p{display:none}
+  .special-alle{font-size:13px}
+  .slide{aspect-ratio:16/10}
+  .slide::after{background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.4) 50%,rgba(0,0,0,0) 75%)}
+  .slide-text{max-width:none;padding:16px;gap:4px}
+  .slide-titel{font-size:20px}
+  .slide-meta{font-size:12px}
+  .slide-knopf{font-size:14px;padding:8px 14px;margin-top:6px}
+  .special-pfeil{display:none}
 }
 </style>
 </head>
@@ -76,6 +113,57 @@
 </header>
 <script>addEventListener("pageshow",function(){document.querySelectorAll(".kopf-form [disabled]").forEach(function(e){e.disabled=false})})</script>
 
+<section class="special" aria-roledescription="Karussell" aria-label="Weihnachten">
+  <div class="special-kopf">
+    <div>
+      <span class="special-monat">Dezember-Special</span>
+      <h2>Weihnachten</h2>
+      <p>Die schönsten Filme für die Feiertage</p>
+    </div>
+    <a class="special-alle" href="/alle?thema=Weihnachten">Alle 214 Filme &rarr;</a>
+  </div>
+  <div class="special-buehne">
+    <div class="slides" id="specialSlides">
+    <a class="slide" href="/film/weihnachten-wie-im-bilderbuch" aria-label="Weihnachten wie im Bilderbuch ansehen" role="group" aria-roledescription="Folie">
+      <img src="https://image.tmdb.org/t/p/w780/tRnMeKhKOU4jdwbmUDF5smu4kHR.jpg" srcset="https://image.tmdb.org/t/p/w780/tRnMeKhKOU4jdwbmUDF5smu4kHR.jpg 780w, https://image.tmdb.org/t/p/w1280/tRnMeKhKOU4jdwbmUDF5smu4kHR.jpg 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" fetchpriority="high" decoding="async" alt="">
+      <span class="slide-text">
+        <span class="slide-titel">Weihnachten wie im Bilderbuch</span>
+        <span class="slide-meta">2019 · Romantik, TV-Film · FSK 6</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>
+    <a class="slide" href="/film/und-endlich-ist-es-weihnachten" aria-label="Und endlich ist es Weihnachten! ansehen" role="group" aria-roledescription="Folie">
+      <img src="https://image.tmdb.org/t/p/w780/l1V2BwmVpnM2kCs6LucbDuoURH9.jpg" srcset="https://image.tmdb.org/t/p/w780/l1V2BwmVpnM2kCs6LucbDuoURH9.jpg 780w, https://image.tmdb.org/t/p/w1280/l1V2BwmVpnM2kCs6LucbDuoURH9.jpg 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="">
+      <span class="slide-text">
+        <span class="slide-titel">Und endlich ist es Weihnachten!</span>
+        <span class="slide-meta">2013 · Drama, Romantik</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>
+    <a class="slide" href="/film/weihnachtsurlaub" aria-label="Weihnachtsurlaub ansehen" role="group" aria-roledescription="Folie">
+      <img src="https://image.tmdb.org/t/p/w780/mARgLmutZwDevkyGk5GuIm7HJlR.jpg" srcset="https://image.tmdb.org/t/p/w780/mARgLmutZwDevkyGk5GuIm7HJlR.jpg 780w, https://image.tmdb.org/t/p/w1280/mARgLmutZwDevkyGk5GuIm7HJlR.jpg 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="">
+      <span class="slide-text">
+        <span class="slide-titel">Weihnachtsurlaub</span>
+        <span class="slide-meta">1944 · Krimi, Drama</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>
+    <a class="slide" href="/film/weihnachten-in-glenbrooke-verliebt-in-die-millionaerin" aria-label="Weihnachten in Glenbrooke - Verliebt in die Millionärin ansehen" role="group" aria-roledescription="Folie">
+      <img src="https://image.tmdb.org/t/p/w780/pBY3XBGT1WplO30yzrhSGBSvbaQ.jpg" srcset="https://image.tmdb.org/t/p/w780/pBY3XBGT1WplO30yzrhSGBSvbaQ.jpg 780w, https://image.tmdb.org/t/p/w1280/pBY3XBGT1WplO30yzrhSGBSvbaQ.jpg 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="">
+      <span class="slide-text">
+        <span class="slide-titel">Weihnachten in Glenbrooke - Verliebt in die Millionärin</span>
+        <span class="slide-meta">2020 · Romantik, TV-Film</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>
+    </div>
+    <button type="button" class="special-pfeil links" data-r="-1" aria-label="Vorheriger Film">&#8249;</button>
+    <button type="button" class="special-pfeil rechts" data-r="1" aria-label="Nächster Film">&#8250;</button>
+  </div>
+  <div class="special-punkte"><button type="button" aria-label="Film 1 von 4" aria-current="true"></button><button type="button" aria-label="Film 2 von 4"></button><button type="button" aria-label="Film 3 von 4"></button><button type="button" aria-label="Film 4 von 4"></button></div>
+</section>
+<script>(function(){var s=document.getElementById("specialSlides");if(!s)return;var p=[].slice.call(document.querySelectorAll(".special-punkte button")),t;function geh(i){s.scrollTo({left:i*s.clientWidth,behavior:"smooth"})}function akt(){var i=Math.round(s.scrollLeft/s.clientWidth);p.forEach(function(b,j){b.setAttribute("aria-current",j===i?"true":"false")})}s.addEventListener("scroll",function(){clearTimeout(t);t=setTimeout(akt,80)},{passive:true});p.forEach(function(b,j){b.addEventListener("click",function(){geh(j)})});[].forEach.call(document.querySelectorAll(".special-pfeil"),function(b){b.addEventListener("click",function(){var i=Math.round(s.scrollLeft/s.clientWidth)+(+b.getAttribute("data-r"));geh((i+p.length)%p.length)})})})();</script>
+
 <div class="intro">
   <h1>Ganze Filme, kostenlos und auf Deutsch</h1>
   <p>8319 Filme, die legal und in voller Länge auf YouTube verfügbar sind.</p>
@@ -83,7 +171,23 @@
 
 <section class="reihe">
     <h2>Neu dazugekommen <a class="mehr" href="/alle?sort=neu-aufgenommen">alle ansehen</a></h2>
-    <div class="reihe-strip"><a class="kachel" href="/film/monster-man-die-hoelle-auf-raedern">
+    <div class="reihe-strip"><a class="kachel" href="/film/froehliche-weihnacht">
+    <img src="https://image.tmdb.org/t/p/w500/z4MZxQbCgkbMi4Fo5RP1VHjEpUY.jpg" loading="lazy" alt="Fröhliche Weihnacht">
+    <span class="kachel-titel">Fröhliche Weihnacht</span>
+    <span class="kachel-jahr">1999</span>
+  </a><a class="kachel" href="/film/kraftprobe-in-den-bergen">
+    <img src="https://image.tmdb.org/t/p/w500/sPNnFaZaNSB5NlzLBr491F65x8r.jpg" loading="lazy" alt="Kraftprobe in den Bergen">
+    <span class="kachel-titel">Kraftprobe in den Bergen</span>
+    <span class="kachel-jahr">1999</span>
+  </a><a class="kachel" href="/film/5th-passenger">
+    <img src="https://image.tmdb.org/t/p/w500/f8hfZCD2fSsz6LE6FA5uk5mMv11.jpg" loading="lazy" alt="5th Passenger">
+    <span class="kachel-titel">5th Passenger</span>
+    <span class="kachel-jahr">2018</span>
+  </a><a class="kachel" href="/film/mord-ist-mein-geschaeft-liebling">
+    <img src="https://image.tmdb.org/t/p/w500/cmB9lxrLPgeHeeJEz3Rf7YVzon3.jpg" loading="lazy" alt="Mord ist mein Geschäft, Liebling">
+    <span class="kachel-titel">Mord ist mein Geschäft, Liebling</span>
+    <span class="kachel-jahr">2009</span>
+  </a><a class="kachel" href="/film/monster-man-die-hoelle-auf-raedern">
     <img src="https://image.tmdb.org/t/p/w500/iFCta7mFC7aVTPMA3opH8Vq62Pn.jpg" loading="lazy" alt="Monster Man - Die Hölle auf Rädern">
     <span class="kachel-titel">Monster Man - Die Hölle auf Rädern</span>
     <span class="kachel-jahr">2003</span>
@@ -103,6 +207,20 @@
     <img src="https://image.tmdb.org/t/p/w500/gU3n1mYC6ENJgAY09CuoeRnAUny.jpg" loading="lazy" alt="Schick deine Frau nicht nach Italien">
     <span class="kachel-titel">Schick deine Frau nicht nach Italien</span>
     <span class="kachel-jahr">1960</span>
+  </a><a class="kachel" href="/film/friends-in-deadly-places">
+    <span class="kachel-yt">
+      <img class="bg" src="https://i.ytimg.com/vi/Ebmsakcu0KQ/maxresdefault.jpg" onload="if(this.naturalWidth<=120){if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/Ebmsakcu0KQ/hqdefault.jpg'}}" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/Ebmsakcu0KQ/hqdefault.jpg'}" loading="lazy" alt="" aria-hidden="true">
+      <img class="fg" src="https://i.ytimg.com/vi/Ebmsakcu0KQ/maxresdefault.jpg" onload="if(this.naturalWidth<=120){if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/Ebmsakcu0KQ/hqdefault.jpg'}}" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/Ebmsakcu0KQ/hqdefault.jpg'}" loading="lazy" alt="Friends in Deadly Places">
+    </span>
+    <span class="kachel-titel">Friends in Deadly Places</span>
+    <span class="kachel-jahr"></span>
+  </a><a class="kachel" href="/film/rache-und-widerstand">
+    <span class="kachel-yt">
+      <img class="bg" src="https://i.ytimg.com/vi/oBVC-CXmmpQ/maxresdefault.jpg" onload="if(this.naturalWidth<=120){if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/oBVC-CXmmpQ/hqdefault.jpg'}}" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/oBVC-CXmmpQ/hqdefault.jpg'}" loading="lazy" alt="" aria-hidden="true">
+      <img class="fg" src="https://i.ytimg.com/vi/oBVC-CXmmpQ/maxresdefault.jpg" onload="if(this.naturalWidth<=120){if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/oBVC-CXmmpQ/hqdefault.jpg'}}" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://i.ytimg.com/vi/oBVC-CXmmpQ/hqdefault.jpg'}" loading="lazy" alt="Rache und Widerstand!">
+    </span>
+    <span class="kachel-titel">Rache und Widerstand!</span>
+    <span class="kachel-jahr"></span>
   </a><a class="kachel" href="/film/der-moerder-steht-im-telefonbuch">
     <img src="https://image.tmdb.org/t/p/w500/4uEuVW1Qhrt4DIHPyGnzLDqMikb.jpg" loading="lazy" alt="Der Mörder steht im Telefonbuch">
     <span class="kachel-titel">Der Mörder steht im Telefonbuch</span>
@@ -131,30 +249,6 @@
     <img src="https://image.tmdb.org/t/p/w500/gp86X0rBnPMoCNnsmru3IF1Gs7b.jpg" loading="lazy" alt="Vetro">
     <span class="kachel-titel">Vetro</span>
     <span class="kachel-jahr">2022</span>
-  </a><a class="kachel" href="/film/the-bannen-way">
-    <img src="https://image.tmdb.org/t/p/w500/iHITyBbaLZi18ASOsrC0p4gWiFx.jpg" loading="lazy" alt="The Bannen Way">
-    <span class="kachel-titel">The Bannen Way</span>
-    <span class="kachel-jahr">2010</span>
-  </a><a class="kachel" href="/film/hinter-dem-rampenlicht">
-    <img src="https://image.tmdb.org/t/p/w500/gbVlCIDPjgpGhp9CDMGndhLLuv7.jpg" loading="lazy" alt="Hinter dem Rampenlicht">
-    <span class="kachel-titel">Hinter dem Rampenlicht</span>
-    <span class="kachel-jahr">1979</span>
-  </a><a class="kachel" href="/film/der-fluch-des-tut-ench-amun">
-    <img src="https://image.tmdb.org/t/p/w500/fII7Ti7nrL3pwy7tCAAGnXnpeLC.jpg" loading="lazy" alt="Der Fluch des Tut-Ench-Amun">
-    <span class="kachel-titel">Der Fluch des Tut-Ench-Amun</span>
-    <span class="kachel-jahr">1980</span>
-  </a><a class="kachel" href="/film/der-wuerger-kommt-auf-leisen-socken">
-    <img src="https://image.tmdb.org/t/p/w500/kxuNS9mqBGt3Q5iI7XHeXQJeZnD.jpg" loading="lazy" alt="Der Würger kommt auf leisen Socken">
-    <span class="kachel-titel">Der Würger kommt auf leisen Socken</span>
-    <span class="kachel-jahr">1971</span>
-  </a><a class="kachel" href="/film/eltern">
-    <img src="https://image.tmdb.org/t/p/w500/lRsB3AeYdbT3LhEGnIr8GF2rhx0.jpg" loading="lazy" alt="Eltern">
-    <span class="kachel-titel">Eltern</span>
-    <span class="kachel-jahr">2007</span>
-  </a><a class="kachel" href="/film/der-weihnachtswalzer">
-    <img src="https://image.tmdb.org/t/p/w500/cccxrKglbAUBCma2KFYf6RjlFy2.jpg" loading="lazy" alt="Der Weihnachtswalzer">
-    <span class="kachel-titel">Der Weihnachtswalzer</span>
-    <span class="kachel-jahr">2020</span>
   </a></div>
   </section>
 <section class="reihe">

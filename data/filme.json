@@ -31885,7 +31885,10 @@
     "slug": "dial-a-prayer-der-weg-zur-vergebung",
     "plausibel": "titel",
     "runtime": 98,
-    "plausibelVersion": 4
+    "plausibelVersion": 4,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "i-Hx90kOxQg",
@@ -88867,12 +88870,12 @@
     "nichtVerfuegbarSeit": "2026-10-13"
   },
   {
-    "videoId": "0iAfcmF8VP0",
-    "youtubeTitle": "🤠 COWBOY (1958) – WILDER WESTEN ACTION, LENN FORD WESTERN, Klassischer Western, Western Abenteuer",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/0iAfcmF8VP0/hqdefault.jpg",
+    "videoId": "VnTl7ERE48Y",
+    "youtubeTitle": "Bleigewitter | ITALOWESTERN | Wilder Westen | Cowboy | Gesamter Film | Deutsch | Western Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/VnTl7ERE48Y/hqdefault.jpg",
     "duration": "PT1H31M59S",
     "publishedAt": "2026-03-16T18:00:00Z",
-    "channelName": "Dzango",
+    "channelName": "Grjngo Westernfilme",
     "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
     "tmdbId": 39435,
     "title": "Cowboy",
@@ -94284,7 +94287,10 @@
     "slug": "speak-die-wahrheit-aendert-alles",
     "plausibel": "titel",
     "runtime": 93,
-    "plausibelVersion": 4
+    "plausibelVersion": 4,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "shIaoYV5Qww",
@@ -129092,12 +129098,12 @@
     "nichtVerfuegbarSeit": "2026-10-31"
   },
   {
-    "videoId": "UDEKpdb_Jno",
-    "youtubeTitle": "The Fisher King (1991) | Ganzer Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/UDEKpdb_Jno/hqdefault.jpg",
+    "videoId": "gWqEF_lsTUY",
+    "youtubeTitle": "König der Fischer | kompletter Film | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gWqEF_lsTUY/hqdefault.jpg",
     "duration": "PT2H17M58S",
     "publishedAt": "2026-06-21T16:00:11Z",
-    "channelName": "CineCult Reloaded",
+    "channelName": "Sony Pics at Home DE",
     "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
     "tmdbId": 177,
     "title": "König der Fischer",
@@ -197878,7 +197884,10 @@
     "slug": "hijacked-entfuehrt",
     "plausibel": "titel",
     "runtime": 91,
-    "plausibelVersion": 4
+    "plausibelVersion": 4,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "aQ9FzV_3NZY",
@@ -279567,7 +279576,10 @@
     "slug": "snowman-s-land",
     "runtime": 95,
     "plausibel": "titel",
-    "plausibelVersion": 4
+    "plausibelVersion": 4,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "v3qSeVNKgP0",
@@ -279991,7 +280003,10 @@
     "slug": "der-letzte-angestellte",
     "runtime": 88,
     "plausibel": "titel",
-    "plausibelVersion": 4
+    "plausibelVersion": 4,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "27uezucq8ag",
@@ -280033,7 +280048,10 @@
     "slug": "agonie",
     "runtime": 93,
     "plausibel": "titel",
-    "plausibelVersion": 4
+    "plausibelVersion": 4,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "oWDPXN4pU7c",
@@ -280072,7 +280090,10 @@
     "slug": "trans-bavaria",
     "runtime": 124,
     "plausibel": "titel",
-    "plausibelVersion": 4
+    "plausibelVersion": 4,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "69IWWnCIQpM",
@@ -309591,10 +309612,7 @@
     "slug": "morceaux-choisis-episoden-aus-dem-leben-des-julius-schoenfel",
     "runtime": 0,
     "plausibel": "titel",
-    "plausibelVersion": 4,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
-    "nichtVerfuegbarSeit": "2026-10-22"
+    "plausibelVersion": 4
   },
   {
     "videoId": "3sE718ghScM",
@@ -354206,6 +354224,347 @@
     "originalTitle": null,
     "overview": "Dieser Film vereint zwei emotionale Geschichten voller Geheimnisse, Vertrauensfragen und neuer Hoffnung. Zunächst gerät das Leben der Richterin Laura Altoff ins Wanken, als sie die Untreue ihres Mannes Peter aufdeckt und in der idyllischen Steiermark auf ihre Jugendliebe Fabian sowie dessen verwaisten Neffen Jakob trifft. Während die Vergangenheit wieder auflebt, bahnt sich ein aufreibender Sorgerechtsstreit an, der mutige Entscheidungen und familiären Zusammenhalt verlangt. Im zweiten Teil des Films schleust sich die Journalistin Jana Berger als Kindermädchen bei dem medienscheuen Schmuckdynastie-Erben Philip Mertens am Millstätter See ein, um eine exklusive Story über dessen bevorstehende Verlobung zu ergattern. Die aufkeimenden Gefühle für ihren Auftraggeber und dessen Kinder stürzen Jana jedoch in einen schweren Gewissenskonflikt zwischen beruflicher Pflicht und aufrichtiger Liebe. B",
     "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
+  },
+  {
+    "videoId": "N2lziCQ-8YI",
+    "youtubeTitle": "Diesen SCI-FI-FILM schaust du in einem Rutsch | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/N2lziCQ-8YI/hqdefault.jpg",
+    "duration": "PT1H29M3S",
+    "publishedAt": "2026-11-30T16:00:23Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": 352548,
+    "title": "5th Passenger",
+    "originalTitle": "5th Passenger",
+    "overview": "",
+    "releaseDate": "2018-05-30",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/f8hfZCD2fSsz6LE6FA5uk5mMv11.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gmCqVEvEE32fqBw8M1TZdpxtxOS.jpg",
+    "voteAverage": 4.3,
+    "genreIds": [
+      878,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 111 (Suchbegriff: \"5th Passenger\")",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Doug Jones",
+      "Tim Russ",
+      "Marina Sirtis",
+      "Armin Shimerman",
+      "Mindy Robinson"
+    ],
+    "director": [
+      "Scotty Baker"
+    ],
+    "writer": [
+      "Scotty Baker",
+      "Morgan Lariah",
+      "David Henri Martin"
+    ],
+    "fsk": null,
+    "slug": "5th-passenger"
+  },
+  {
+    "videoId": "kB9CQCzB1LQ",
+    "youtubeTitle": "😨 Ein Spannender Film Bis Zur Letzten Minute! 🎬 Kraftprobe in den Bergen 🎬 Ganze Filme auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/kB9CQCzB1LQ/hqdefault.jpg",
+    "duration": "PT1H32M11S",
+    "publishedAt": "2026-11-30T17:25:31Z",
+    "channelName": "NEORA",
+    "channelId": "UC2MtVsxZ4v7mnC7W_WHeR4w",
+    "tmdbId": 49221,
+    "title": "Kraftprobe in den Bergen",
+    "originalTitle": "Rites of Passage",
+    "overview": "Zwei junge Männer und ihr strenger, ungeliebter Vater (Dean Stockwell) verbringen das Wochenende in einem Ferienhaus. Als sich zwei Schwerverbrecher dazugesellen, eskalieren die Konflikte… @tvtoday.de",
+    "releaseDate": "1999-10-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sPNnFaZaNSB5NlzLBr491F65x8r.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ti48nxF5gKgmFgxpnPvUlvqqyCy.jpg",
+    "voteAverage": 5.5,
+    "genreIds": [
+      18,
+      9648,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 128 (Suchbegriff: \"Kraftprobe in den Bergen\")",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jason Behr",
+      "Dean Stockwell",
+      "James Remar",
+      "Robert Glen Keith",
+      "Jaimz Woolvett"
+    ],
+    "director": [
+      "Victor Salva"
+    ],
+    "writer": [
+      "Victor Salva"
+    ],
+    "fsk": null,
+    "slug": "kraftprobe-in-den-bergen"
+  },
+  {
+    "videoId": "iDIAdg1kAEg",
+    "youtubeTitle": "Io sono l'abisso | Ich bin der Abgrund | Niemand ist unsichtbar | Ganzer Film 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/iDIAdg1kAEg/hqdefault.jpg",
+    "duration": "PT2H5M48S",
+    "publishedAt": "2026-11-30T19:00:08Z",
+    "channelName": "Kino Deutsch",
+    "channelId": "UCBHYbV2w8dE__bS6fNdCbpw",
+    "tmdbId": 852758,
+    "title": "Ich bin der Abgrund",
+    "originalTitle": "Io sono l'abisso",
+    "overview": "Am Comer See sammelt ein namenloser Mann Abfälle ein. Weiß er doch: Menschen neigen dazu, zu lügen, Müll indes nie. Und so lassen sich diesem viele Geheimnisse entlocken. Abends zieht der Mann durch die Nachtclubs der Gegend. Dabei versteckt er sich hinter einer Perücke und einem falschen Schnurrbart. Dann lockt er Prostituierte an, immer blond und alle über 60, die er tötet. Eine mysteriöse Stimme hinter einer grünen Tür sagt ihm, was er zu tun hat – manchmal auch sich selbst bestrafen, wenn er einen Fehler macht. Bis er das Mädchen mit der lila gefärbten Haarsträhne traf, glaubte er unsichtbar zu sein – ein Einzelkämpfer. Doch sie bricht mit einem Hintergedanken in sein Leben ein, denn nur ein gefallener Engel kann sie jetzt noch retten …",
+    "releaseDate": "2022-10-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/66VfwXvysbLWgM5rueUkMNakB5T.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/s5MVkbChPVrTKlJmZlh6dN3T7Hb.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      53,
+      80
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 134 (Suchbegriff: \"Io sono l'abisso\")",
+    "runtime": 126,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Michela Cescon",
+      "Gabriel Montesi",
+      "Sara Ciocca",
+      "Giordana Faggiano",
+      "Sergio Albelli"
+    ],
+    "director": [
+      "Donato Carrisi"
+    ],
+    "writer": [
+      "Donato Carrisi"
+    ],
+    "fsk": "16",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-01",
+    "slug": "ich-bin-der-abgrund"
+  },
+  {
+    "videoId": "gb4qyss-6jA",
+    "youtubeTitle": "I peggiori giorni | Bittere Wahrheit zum Fest | Ganzer Film 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gb4qyss-6jA/hqdefault.jpg",
+    "duration": "PT1H51M5S",
+    "publishedAt": "2026-11-30T20:00:27Z",
+    "channelName": "Alle Filme Auf Deutsch",
+    "channelId": "UCBRuxT7iCv9fcEo9s2jR_RA",
+    "tmdbId": 1054698,
+    "title": "I peggiori giorni",
+    "originalTitle": "I peggiori giorni",
+    "overview": "",
+    "releaseDate": "2023-08-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hZKCtmvQXDPM3ydFZZzIP3taQR9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1PYLhHS1PmBEDaGjrhOPaHtlqFx.jpg",
+    "voteAverage": 5.878,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 111 (Suchbegriff: \"I peggiori giorni\")",
+    "runtime": 117,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Edoardo Leo",
+      "Massimiliano Bruno",
+      "Anna Foglietta",
+      "Marco Bonini",
+      "Liliana Fiorelli"
+    ],
+    "director": [
+      "Massimiliano Bruno",
+      "Edoardo Leo"
+    ],
+    "writer": [
+      "Renato Sannio",
+      "Massimiliano Bruno",
+      "Edoardo Leo"
+    ],
+    "fsk": null,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-01",
+    "slug": "i-peggiori-giorni"
+  },
+  {
+    "videoId": "uxYzZs5Dvv0",
+    "youtubeTitle": "Ein Weihnachtsgeschenk für die ganze Stadt 🎄: FRÖHLICHE WEIHNACHTEN",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uxYzZs5Dvv0/hqdefault.jpg",
+    "duration": "PT47M54S",
+    "publishedAt": "2026-12-01T11:00:21Z",
+    "channelName": "Nanoki",
+    "channelId": "UCF2IFFQyO5gbhvOCObh1WTQ",
+    "tmdbId": 245163,
+    "title": "Fröhliche Weihnacht",
+    "originalTitle": "We Wish You a Merry Christmas",
+    "overview": "In dem kleinen Städtchen \"Harmonie\" leben die Menschen glücklich und zufrieden miteinander. Doch irgendetwas fehlt dem Ort! Es gibt keine Musik. In der Vorweihnachtszeit finden die drei Waisenkinder Olli, Ted und Cindy auf dem Dachboden ein altes, verstaubtes Glockenspiel und Notenblätter. Sie beschließen den Menschen der Stadt dieses Jahr zum Weihnachtsfest ein ganz besonderes Geschenk zu machen.",
+    "releaseDate": "1999-09-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z4MZxQbCgkbMi4Fo5RP1VHjEpUY.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aa36W9Ne7DeO8XFEsDd4VdsayOQ.jpg",
+    "voteAverage": 6.6,
+    "genreIds": [
+      16,
+      10751
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 48,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Lacey Chabert",
+      "Tahj Mowry",
+      "Travis Tritt",
+      "E. G. Daily",
+      "John Forsythe"
+    ],
+    "director": [
+      "Bert Ring"
+    ],
+    "writer": [
+      "John Loy"
+    ],
+    "fsk": null,
+    "slug": "froehliche-weihnacht"
+  },
+  {
+    "videoId": "5eQwJVlNwaI",
+    "youtubeTitle": "🤪🍿 Eine völlig verrückte Krimikomödie ohne Grenzen | Mord ist mein Geschäft, Liebling | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/5eQwJVlNwaI/hqdefault.jpg",
+    "duration": "PT1H44M12S",
+    "publishedAt": "2026-11-30T15:04:33Z",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": 15640,
+    "title": "Mord ist mein Geschäft, Liebling",
+    "originalTitle": "Mord ist mein Geschäft, Liebling",
+    "overview": "Eigentlich ist Toni Ricardelli mit seinem Beruf als Profikiller ganz zufrieden: \"Gute Bezahlung, flexible Arbeitszeiten und man hat viel mit Menschen zu tun.\" Das Einzige, was ihm zu seinem Glück noch fehlt, ist die richtige Frau, denn sobald die Sprache auf seinen - nun ja - exotischen Beruf kommt, ist auch die romantischste Liaison sofort beendet.Als Toni den ehemaligen Mafioso und Autor Enrico Puzzo erledigt, um die Veröffentlichung von dessen Memoiren zu verhindern, begegnet er der schusseligen Verlagsangestellten Julia und verliebt sich prompt. Einzige Chance, um in ihrer Nähe bleiben zu können, ist, sich als Autor Puzzo auszugeben und damit Julias Karriere im Buchverlag zu retten...",
+    "releaseDate": "2009-02-26",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cmB9lxrLPgeHeeJEz3Rf7YVzon3.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kZLZXBafZs0Jx0jvR98MYVtrPOT.jpg",
+    "voteAverage": 6.7,
+    "genreIds": [
+      35,
+      80
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 134 (Suchbegriff: \"Mord ist mein Geschäft, Liebling\")",
+    "runtime": 109,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Rick Kavanian",
+      "Nora Tschirner",
+      "Christian Tramitz",
+      "Janek Rieke",
+      "Bud Spencer"
+    ],
+    "director": [
+      "Sebastian Niemann"
+    ],
+    "writer": [
+      "Dirk Ahner",
+      "Sebastian Niemann"
+    ],
+    "fsk": "12",
+    "slug": "mord-ist-mein-geschaeft-liebling"
+  },
+  {
+    "videoId": "Ebmsakcu0KQ",
+    "youtubeTitle": "Ein THRILLERFILM voller unerwarteter Wendungen | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Ebmsakcu0KQ/hqdefault.jpg",
+    "duration": "PT1H26M22S",
+    "publishedAt": "2026-11-29T16:00:28Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": null,
+    "title": "Friends in Deadly Places",
+    "originalTitle": null,
+    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "friends-in-deadly-places"
+  },
+  {
+    "videoId": "oBVC-CXmmpQ",
+    "youtubeTitle": "BRUTALER KUNG-FU-KLASSIKER – IN DEN KRALLEN DER TODESKÄMPFER: Rache und Widerstand! (Film Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/oBVC-CXmmpQ/hqdefault.jpg",
+    "duration": "PT1H25M45S",
+    "publishedAt": "2026-11-29T16:00:17Z",
+    "channelName": "Draco Actionfilme",
+    "channelId": "UCHAE4BV0_nvubIyNuCrtg3A",
+    "tmdbId": null,
+    "title": "Rache und Widerstand!",
+    "originalTitle": null,
+    "overview": "Im Jahr 1646 beginnt eine brutale Säuberungsaktion im chinesischen Reich ⚔️🔥. Der mächtige Prinzregent Tao Er Kan schickt seine gut bewaffneten Truppen in den Süden, um die letzten Überreste der Ming-Dynastie endgültig zu vernichten.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "rache-und-widerstand"
+  },
+  {
+    "videoId": "Jk-mQeiT5a8",
+    "youtubeTitle": "Rebellion auf der HMS Defiant - Damn the Defiant! (1962) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Jk-mQeiT5a8/hqdefault.jpg",
+    "duration": "PT1H35M56S",
+    "publishedAt": "2026-11-29T17:00:20Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": null,
+    "title": "Rebellion auf der HMS Defiant - Damn the Defiant!",
+    "originalTitle": null,
+    "overview": "Im Jahr 1797 gerät das britische Kriegsschiff HMS Defiant in den Wirren der Koalitionskriege in eine explosive Zerreißprobe. Während der gerechte Kapitän Crawford das Kommando führt, unterdrückt sein grausamer Erster Offizier Scott-Padget die Mannschaft und schikaniert selbst den jungen Sohn des Kapitäns. Angesichts dieser Brutalität plant die Crew heimlich eine Meuterei. Als die Revolte schließlich eskaliert, zwingt ein plötzlicher Angriff der französischen Flotte Kapitän und Meuterer dazu, Seite an Seite in eine dramatische Seeschlacht zu ziehen.",
+    "releaseDate": "1962-01-01",
     "posterUrl": null,
     "backdropUrl": null,
     "voteAverage": null,
