@@ -108,6 +108,14 @@ jobs:
 
       # Filme mit TMDB-Treffer ohne Poster: alle Poster in allen Sprachen
       # abfragen, sonst als geprüft markieren (erneut nach 30 Tagen).
+      # Stimmenzahl von TMDB für gewichtete Bewertungen (Top 10, Sortierung
+      # "Beste Bewertung"); höchstens 2.500 Filme je Lauf.
+      - name: Stimmenzahl von TMDB holen
+        continue-on-error: true
+        env:
+          TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
+        run: node scripts/fetch-votes.js
+
       - name: Fehlende Poster nachsuchen
         continue-on-error: true
         env:
