@@ -359112,7 +359112,10 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "a-clean-kill"
+    "slug": "a-clean-kill",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-01"
   },
   {
     "videoId": "QC5lYv7hCaw",
@@ -369448,5 +369451,31 @@
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "slug": "lichter-der-stadt"
+  },
+  {
+    "videoId": "wWj_j0rk0ms",
+    "youtubeTitle": "😱 IHR EX-MANN WURDE ERMORDET – UND SIE IST DIE HAUPTVERDÄCHTIGE! | Spannender Thriller",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/wWj_j0rk0ms/hqdefault.jpg",
+    "duration": "PT1H26M56S",
+    "publishedAt": "2026-12-01T20:26:43Z",
+    "channelName": "Unfassbare Filme",
+    "channelId": "UCxjFB79ChibMp-hr1vlK7sg",
+    "tmdbId": null,
+    "title": "Flavor of Death",
+    "originalTitle": null,
+    "overview": "Nachdem Mins Ex-Mann und Geschäftspartner tot in ihrem Restaurant aufgefunden wird, gerät sie selbst unter dringenden Tatverdacht. Verzweifelt versucht sie, ihre Unschuld zu beweisen und ihre Adoptivtochter zu schützen – doch kann Min herausfinden, was wirklich geschehen ist – und wem sie überhaupt noch trauen kann?",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "flavor-of-death"
   }
 ]

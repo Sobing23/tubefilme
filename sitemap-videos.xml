@@ -105557,19 +105557,6 @@ Diese Entscheidung hat schreckliche Konsequenzen: Schon bald beginnen sich im Sc
     </video:video>
   </url>
   <url>
-    <loc>https://www.tubefilme.de/film/a-clean-kill</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/haJp8uRGtiI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>A Clean Kill – ganzer Film auf Deutsch</video:title>
-      <video:description>Kathy Griffin ist eine talentierte Lektorin, die voll und ganz in ihrer Arbeit und ihren eigenen Gefühlen aufgeht. Sie ist unsterblich in den erfolgreichen Schriftsteller Richard Mannhart verliebt und beginnt – trotz dessen Ehe – eine heimliche Affäre mit ihm. Als Mannharts Frau bei einem Autounfall ums Leben kommt, erhält die Tragödie plötzlich eine völlig neue Wendung. Hin- und hergerissen zwischen Gefühlen und Zweifeln, wendet sich Kathy an die Polizei und äußert den Verdacht, Richard habe das Auto seiner Frau gezielt manipuliert.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/haJp8uRGtiI</video:player_loc>
-      <video:duration>5273</video:duration>
-      <video:publication_date>2026-09-08T19:01:46Z</video:publication_date>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
     <loc>https://www.tubefilme.de/film/atlantis</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/QC5lYv7hCaw/hqdefault.jpg</video:thumbnail_loc>
@@ -108244,6 +108231,19 @@ Gemeinsam machen sich Petros, sein Hund Uzo und Opa auf die abenteuerliche Reise
       <video:player_loc>https://www.youtube.com/embed/IfGmfYvJq9o</video:player_loc>
       <video:duration>6128</video:duration>
       <video:publication_date>2026-12-01T17:00:11Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/flavor-of-death</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wWj_j0rk0ms/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Flavor of Death – ganzer Film auf Deutsch</video:title>
+      <video:description>Nachdem Mins Ex-Mann und Geschäftspartner tot in ihrem Restaurant aufgefunden wird, gerät sie selbst unter dringenden Tatverdacht. Verzweifelt versucht sie, ihre Unschuld zu beweisen und ihre Adoptivtochter zu schützen – doch kann Min herausfinden, was wirklich geschehen ist – und wem sie überhaupt noch trauen kann?</video:description>
+      <video:player_loc>https://www.youtube.com/embed/wWj_j0rk0ms</video:player_loc>
+      <video:duration>5216</video:duration>
+      <video:publication_date>2026-12-01T20:26:43Z</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
       <video:live>no</video:live>
     </video:video>

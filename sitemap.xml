@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.tubefilme.de/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
   <url><loc>https://www.tubefilme.de/alle</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.tubefilme.de/genre</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.tubefilme.de/genre/dramen</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/genre/komoedien</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/genre/thriller</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
@@ -8146,7 +8147,6 @@
   <url><loc>https://www.tubefilme.de/film/eine-liebe-in-hollywood</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/rasputin-rasputins-tod-ein-mythos-endet</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/kamouraska-verbotene-liebe-verlangen</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.tubefilme.de/film/a-clean-kill</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/atlantis</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/billy-graham-ein-leben-fur-die-gute-tat</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/let-love-grow</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
@@ -8354,4 +8354,5 @@
   <url><loc>https://www.tubefilme.de/film/shark-week-7-tage-7-haie</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/die-zuercher-verlobung</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/lichter-der-stadt</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.tubefilme.de/film/flavor-of-death</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
 </urlset>

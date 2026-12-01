@@ -44,7 +44,7 @@
       <option value="2020">2020er</option><option value="2010">2010er</option><option value="2000">2000er</option><option value="1990">1990er</option><option value="1980">1980er</option><option value="1970">1970er</option><option value="1960">1960er</option><option value="1950">1950er</option><option value="1940">1940er</option><option value="1930">1930er</option><option value="1920">1920er</option><option value="1910">1910er</option>
     </select>
     <select name="sort" aria-label="Sortierung" onchange="this.form.requestSubmit ? this.form.requestSubmit() : this.form.submit()">
-      <option value="">Sortierung: Standard</option>
+      <option value="">Sortierung: Empfohlen</option>
       <option value="bewertung">Beste Bewertung</option>
       <option value="az">Titel A–Z</option>
       <option value="za">Titel Z–A</option>
@@ -55,7 +55,7 @@
     <a class="knopf zufall" href="/alle?zufall=1" aria-label="Zufällige Filme">&#127922;<span class="knopf-text"> Zufall</span></a>
   </form>
   <nav>
-    <a href="/alle">Alle Filme</a>
+    <a href="/genre">Genres</a>
     <a class="knopf" href="/alle?merkliste=1">&#9829; Merkliste</a>
   </nav>
 </header>

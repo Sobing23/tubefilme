@@ -155,7 +155,7 @@
       <option value="2020">2020er</option><option value="2010">2010er</option><option value="2000">2000er</option><option value="1990">1990er</option><option value="1980">1980er</option><option value="1970">1970er</option><option value="1960">1960er</option><option value="1950">1950er</option><option value="1940">1940er</option><option value="1930">1930er</option><option value="1920">1920er</option><option value="1910">1910er</option>
     </select>
     <select name="sort" aria-label="Sortierung" onchange="this.form.requestSubmit ? this.form.requestSubmit() : this.form.submit()">
-      <option value="">Sortierung: Standard</option>
+      <option value="">Sortierung: Empfohlen</option>
       <option value="bewertung">Beste Bewertung</option>
       <option value="az">Titel A–Z</option>
       <option value="za">Titel Z–A</option>
@@ -166,7 +166,7 @@
     <a class="knopf zufall" href="/alle?zufall=1" aria-label="Zufällige Filme">&#127922;<span class="knopf-text"> Zufall</span></a>
   </form>
   <nav>
-    <a href="/alle">Alle Filme</a>
+    <a href="/genre">Genres</a>
     <a class="knopf" href="/alle?merkliste=1">&#9829; Merkliste</a>
   </nav>
 </header>
@@ -231,7 +231,14 @@
 
 <section class="reihe">
     <h2>Neu dazugekommen <a class="mehr" href="/alle?sort=neu-aufgenommen">alle ansehen</a></h2>
-    <div class="reihe-strip"><a class="kachel" href="/film/2-vaeter-unterm-weihnachtsbaum">
+    <div class="reihe-strip"><a class="kachel" href="/film/flavor-of-death">
+    <span class="kachel-yt">
+      <img class="bg" src="https://i.ytimg.com/vi/wWj_j0rk0ms/mqdefault.jpg" loading="lazy" decoding="async" alt="" aria-hidden="true">
+      <img class="fg" src="https://i.ytimg.com/vi/wWj_j0rk0ms/mqdefault.jpg" loading="lazy" decoding="async" alt="Flavor of Death">
+    </span>
+    <span class="kachel-titel">Flavor of Death</span>
+    <span class="kachel-jahr"></span>
+  </a><a class="kachel" href="/film/2-vaeter-unterm-weihnachtsbaum">
     <img src="https://image.tmdb.org/t/p/w185/Xy0fGcM0jUpPhsNbtgw94PAPNb.jpg" srcset="https://image.tmdb.org/t/p/w185/Xy0fGcM0jUpPhsNbtgw94PAPNb.jpg 185w, https://image.tmdb.org/t/p/w342/Xy0fGcM0jUpPhsNbtgw94PAPNb.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="2 Väter unterm Weihnachtsbaum">
     <span class="kachel-titel">2 Väter unterm Weihnachtsbaum</span>
     <span class="kachel-jahr">1996</span>
@@ -278,10 +285,6 @@
     <img src="https://image.tmdb.org/t/p/w185/f8hfZCD2fSsz6LE6FA5uk5mMv11.jpg" srcset="https://image.tmdb.org/t/p/w185/f8hfZCD2fSsz6LE6FA5uk5mMv11.jpg 185w, https://image.tmdb.org/t/p/w342/f8hfZCD2fSsz6LE6FA5uk5mMv11.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="5th Passenger">
     <span class="kachel-titel">5th Passenger</span>
     <span class="kachel-jahr">2018</span>
-  </a><a class="kachel" href="/film/mord-ist-mein-geschaeft-liebling">
-    <img src="https://image.tmdb.org/t/p/w185/cmB9lxrLPgeHeeJEz3Rf7YVzon3.jpg" srcset="https://image.tmdb.org/t/p/w185/cmB9lxrLPgeHeeJEz3Rf7YVzon3.jpg 185w, https://image.tmdb.org/t/p/w342/cmB9lxrLPgeHeeJEz3Rf7YVzon3.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="Mord ist mein Geschäft, Liebling">
-    <span class="kachel-titel">Mord ist mein Geschäft, Liebling</span>
-    <span class="kachel-jahr">2009</span>
   </a></div>
   </section>
 
