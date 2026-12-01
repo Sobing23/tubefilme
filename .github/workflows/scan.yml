@@ -142,6 +142,7 @@ jobs:
         run: node scripts/build-site.js
 
       - name: Ergebnisse committen
+        id: commit
         run: |
           git config user.name "tubefilme-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -162,3 +163,13 @@ jobs:
             exit 1
           fi
           git push
+          echo "geaendert=1" >> "$GITHUB_OUTPUT"
+      # IndexNow (seit 01.12.2026): geänderte Seiten an Bing & Co. melden.
+      # Erst warten, bis Vercel den Commit ausgeliefert hat, sonst finden die
+      # Suchmaschinen neue Seiten noch nicht. Ein Fehler hier bricht nichts ab.
+      - name: Geänderte Seiten an IndexNow melden
+        if: steps.commit.outputs.geaendert == '1'
+        continue-on-error: true
+        run: |
+          sleep 120
+          node scripts/indexnow.js

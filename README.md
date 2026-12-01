@@ -907,3 +907,11 @@ Dazu passend:
 - YouTube-Player über `youtube-nocookie.com`, weiterhin erst auf Klick.
 - Suchbibliothek Fuse.js 7.0.0 liegt unter `js/fuse.min.js` statt bei cdnjs (keine Verbindung zu Cloudflare).
 - Bleibt extern: Poster von image.tmdb.org und YouTube-Vorschaubilder von i.ytimg.com (in der Datenschutzerklärung genannt). Ändert sich etwas an den Diensten (z. B. Statistik), muss `datenschutzSeite()` mit angepasst werden.
+
+## IndexNow
+
+Seit 01.12.2026 melden Scan, Neu-Zuordnung und Verfügbarkeitsprüfung nach jedem Commit die geänderten Seiten an IndexNow (Bing, Yandex, Seznam, Naver; Google nimmt nicht teil). `scripts/indexnow.js` liest die Seiten aus dem Commit (neu, geändert, gelöscht unter `film/`, `genre/`, `jahrzehnt/`, `thema/`, dazu `/` und `/alle`), wartet im Workflow 120 s auf die Vercel-Auslieferung und meldet höchstens 10.000 Adressen. Fehler brechen den Workflow nicht ab.
+
+- Schlüsseldatei: `347e79cc767bc24145f6e4b283849af7.txt` im Hauptverzeichnis (Inhalt = Schlüssel). Schlüssel und Datei nur gemeinsam ändern.
+- Trockenlauf: `node scripts/indexnow.js --trocken <commit>` zeigt die Liste, ohne zu senden.
+- Kontrolle: Bing Webmaster Tools → IndexNow.
