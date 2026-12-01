@@ -567,6 +567,24 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 - **Bombay Nights** (PLAION, UCtHTtZzMkLYGeOTq1nWYCGA) — Hindi mit deutschen Untertiteln; die Seite listet nur deutsch synchronisierte Filme
 - **Kinderfilme** (PLAION, UCmZUsl5MLqXIhuSTVP6x-EA) — hat keine eigenen Uploads, nur Playlists mit Videos anderer Kanäle; wieder entfernt
 
+## Aufbau der Startseite
+
+Seit 01.12.2026 wechseln sich Text und Inhalte ab, statt 13 gleichförmiger Posterreihen mit je 18 Filmen (`baueStartseite()` in `build-site.js`):
+
+1. Monats-Special (Karussell)
+2. Einleitung mit der Hauptüberschrift: was tubefilme ist und was man machen kann (Suchmaschinentext; Filmzahl und ältestes Jahrzehnt werden eingesetzt)
+3. Reihe „Neu dazugekommen“ (12 Filme)
+4. „Nach Genre stöbern“: Kacheln mit Filmzahl als Links auf `/alle?genre=…`; am Handy zuerst 10, dann „Alle … Genres anzeigen“
+5. „Top 10 nach Bewertung“ mit großen Platzziffern, nur Filme mit mindestens 100 Stimmen, nach gewichteter Note
+6. „Filme aus jedem Jahrzehnt“: Knöpfe mit Filmzahl auf `/alle?jahrzehnt=…`
+7. Reihe „Klassiker vor 1980“ (gewichtete Note)
+8. Häufige Fragen (aufklappbar), zusätzlich als `FAQPage` und `WebSite` mit Suchfeld in den schema.org-Daten
+9. TMDB-Hinweis (die TMDB-Nutzungsbedingungen verlangen ihn)
+
+**Gewichtete Note:** Gespeichert war nur die TMDB-Durchschnittsnote. Die „besten“ Filme waren damit Filme mit einer einzigen 10 („Dr. Berg – Nur das Leben zählt“, „Feiertag“). `fetch-votes.js` holt im Scan die Stimmenzahl (`voteCount`, höchstens 2.500 Filme je Lauf, Auffrischung nach 60 Tagen), `gewichteteNote()` zieht die Note bei wenigen Stimmen zum Mittelwert aller Filme: `v/(v+50)·R + 50/(v+50)·C`. Dieselbe Formel nutzt die Sortierung „Beste Bewertung“ auf `/alle` (Index-Feld `n`).
+
+Gemessen (Lighthouse, Handy, Platzhalterbilder): Leistung 97–100, SEO 100, Barrierefreiheit 99; 0,52 MB statt 0,98 MB, 11 statt 21 Bilder beim Öffnen, HTML 42 statt 80 KB.
+
 ## Ladegewicht der Startseite
 
 Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 139 Stück in TMDB-Größe w500 (~70 KB), obwohl eine Kachel nur 108–132 px breit ist. Und weil die Reihen waagerecht scrollen, holte der Browser trotz `loading="lazy"` die Poster aller Reihen bis weit unter den sichtbaren Bereich.

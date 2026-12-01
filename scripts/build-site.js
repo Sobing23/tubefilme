@@ -17,6 +17,7 @@
 // Filme Änderungen, und das Repository wächst nicht bei jedem Durchlauf.
 
 import fs from "fs/promises";
+import fsSync from "fs";
 import path from "path";
 import crypto from "crypto";
 
@@ -357,7 +358,7 @@ const REIHEN_GENRES = [
   ["Familie", 10751], ["Krimi", 80], ["Romantik", 10749],
 ];
 
-const FILME_JE_REIHE = 18;
+const FILME_JE_REIHE = 12;
 
 
 // Kopfbereich, identisch auf Startseite und Filmseiten.
@@ -638,47 +639,135 @@ function specialBlock(thema) {
 <script>(function(){var s=document.getElementById("specialSlides");if(!s)return;var p=[].slice.call(document.querySelectorAll(".special-punkte button")),t;function geh(i){s.scrollTo({left:i*s.clientWidth,behavior:"smooth"})}function akt(){var i=Math.round(s.scrollLeft/s.clientWidth);p.forEach(function(b,j){b.setAttribute("aria-current",j===i?"true":"false")})}s.addEventListener("scroll",function(){clearTimeout(t);t=setTimeout(akt,80)},{passive:true});p.forEach(function(b,j){b.addEventListener("click",function(){geh(j)})});[].forEach.call(document.querySelectorAll(".special-pfeil"),function(b){b.addEventListener("click",function(){var i=Math.round(s.scrollLeft/s.clientWidth)+(+b.getAttribute("data-r"));geh((i+p.length)%p.length)})})})();</script>`;
 }
 
+// Gewichtete Note (seit 01.12.2026): TMDB-Durchschnitt, gezogen zum
+// Mittelwert aller Filme, je weniger Stimmen ein Film hat -- wie bei IMDb.
+// Ein Film mit einer einzigen 10 landet so nicht mehr auf Platz 1.
+//   gewichtet = (v / (v + m)) * R + (m / (v + m)) * C
+// v = Stimmen, R = Note, m = MINDEST_STIMMEN, C = Durchschnitt aller Filme.
+// Ohne Stimmenzahl (noch nicht geholt) zählt nur der Mittelwert.
+const MINDEST_STIMMEN = 50;
+let NOTEN_MITTEL = 6;
+
+function notenMittelSetzen(filme) {
+  const mit = filme.filter((m) => m.voteCount > 0 && m.voteAverage);
+  const summe = mit.reduce((a, m) => a + m.voteAverage * m.voteCount, 0);
+  const stimmen = mit.reduce((a, m) => a + m.voteCount, 0);
+  if (stimmen > 0) NOTEN_MITTEL = summe / stimmen;
+}
+
+function gewichteteNote(m) {
+  const v = m.voteCount || 0;
+  const r = m.voteAverage || 0;
+  return (v / (v + MINDEST_STIMMEN)) * r + (MINDEST_STIMMEN / (v + MINDEST_STIMMEN)) * NOTEN_MITTEL;
+}
+
+function topKachel(m, platz) {
+  return `<a class="top-kachel" href="/${FILM_DIR}/${m.slug}">
+    <span class="platz" aria-hidden="true">${platz}</span>
+    <img src="${escapeHtml(tmdbGroesse(m.posterUrl, 185))}" srcset="${escapeHtml(tmdbGroesse(m.posterUrl, 185))} 185w, ${escapeHtml(tmdbGroesse(m.posterUrl, 342))} 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="Platz ${platz}: ${escapeHtml(m.title)}">
+    <span class="kachel-titel">${escapeHtml(m.title)}</span>
+    <span class="kachel-jahr">${jahrVon(m)} · &#9733; ${(m.voteAverage || 0).toFixed(1).replace(".", ",")}</span>
+  </a>`;
+}
+
+// Startseite (Aufbau seit 01.12.2026): Text und Inhalte im Wechsel statt
+// 13 gleichförmiger Posterreihen -- Monats-Special, Einleitung, Neu,
+// Genres, Top 10, Jahrzehnte, Klassiker, häufige Fragen. Die Texte sind
+// zugleich der Suchmaschinentext der Seite; die Fragen stehen zusätzlich
+// als FAQPage-Daten (schema.org) im Kopf.
 function baueStartseite(filme, thema = null) {
-  // Nur abspielbare Filme mit echtem Titel -- Einträge, deren Titel noch ein
-  // Werbesatz ist (titelUnsicher), bleiben über /alle erreichbar, gehören
-  // aber nicht in die Empfehlungsreihen.
+  // Nur abspielbare Filme mit echtem Titel
   const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher);
   const jahr = (m) => parseInt(jahrVon(m), 10) || 0;
+  const zahl = (n) => n.toLocaleString("de-DE");
+  notenMittelSetzen(verfuegbar);
 
   const neu = [...verfuegbar]
     .sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")))
     .slice(0, FILME_JE_REIHE);
 
-  // Für die Bestenliste nur Filme mit belastbarer Bewertung
-  const besteBewertung = verfuegbar
-    .filter((m) => m.voteAverage >= 6.5)
-    .sort((a, b) => b.voteAverage - a.voteAverage)
-    .slice(0, FILME_JE_REIHE);
+  // Top 10: nur Filme mit genug Stimmen, nach gewichteter Note. Sind noch
+  // zu wenige Stimmenzahlen geholt, entfällt der Block.
+  const top10 = verfuegbar
+    .filter((m) => m.posterUrl && m.slug && m.voteCount >= MINDEST_STIMMEN * 2)
+    .sort((a, b) => gewichteteNote(b) - gewichteteNote(a))
+    .slice(0, 10);
 
   const klassiker = verfuegbar
-    .filter((m) => jahr(m) > 0 && jahr(m) < 1980)
-    .sort((a, b) => (b.voteAverage || 0) - (a.voteAverage || 0))
+    .filter((m) => jahr(m) > 0 && jahr(m) < 1980 && m.posterUrl)
+    .sort((a, b) => gewichteteNote(b) - gewichteteNote(a))
     .slice(0, FILME_JE_REIHE);
 
-  // Genre-Reihen: nach Bewertung sortiert, damit oben Sehenswertes steht
-  const genreReihen = REIHEN_GENRES.map(([name, id]) => {
-    const auswahl = verfuegbar
-      .filter((m) => (m.genreIds || []).includes(id))
-      .sort((a, b) => (b.voteAverage || 0) - (a.voteAverage || 0))
-      .slice(0, FILME_JE_REIHE);
-    return reihe(name, auswahl, `/alle?genre=${encodeURIComponent(name)}`);
-  }).join("\n");
+  // Genres mit Filmzahl, häufigste zuerst
+  const genreZahl = new Map();
+  for (const m of verfuegbar) for (const id of m.genreIds || []) if (GENRES[id]) genreZahl.set(GENRES[id], (genreZahl.get(GENRES[id]) || 0) + 1);
+  const genres = [...genreZahl].filter(([, n]) => n >= 15).sort((a, b) => b[1] - a[1]);
 
+  // Jahrzehnte mit Filmzahl
+  const dekZahl = new Map();
+  for (const m of verfuegbar) {
+    const j = jahr(m);
+    if (j > 1880 && j < 2100) dekZahl.set(Math.floor(j / 10) * 10, (dekZahl.get(Math.floor(j / 10) * 10) || 0) + 1);
+  }
+  const jahrzehnte = [...dekZahl].filter(([, n]) => n >= 10).sort((a, b) => a[0] - b[0]);
+  const erstesJahrzehnt = jahrzehnte.length ? jahrzehnte[0][0] : 1920;
+
+  let quellen = 0;
+  try {
+    quellen = JSON.parse(fsSync.readFileSync("config/channels.json", "utf-8")).channels.length;
+  } catch {
+    quellen = 0;
+  }
+
+  const anzahl = zahl(verfuegbar.length);
   const beschreibung =
-    `${verfuegbar.length} deutschsprachige Filme, die legal und kostenlos in voller Länge ` +
-    `auf YouTube verfügbar sind -- gesammelt, sortiert und durchsuchbar.`;
+    `${anzahl} ganze Spielfilme kostenlos auf Deutsch: legal auf YouTube eingebunden, ` +
+    `durchsuchbar nach Titel, Genre, FSK und Jahrzehnt -- ohne Konto, ohne Abo.`;
+
+  const fragen = [
+    [
+      "Ist das legal?",
+      "tubefilme stellt selbst keine Filmdateien bereit. Jeder Film wird direkt von YouTube eingebettet und dort von dem jeweiligen Kanal selbst kostenlos angeboten, häufig von Filmverleihern und Rechteinhabern. Kanäle, bei denen wir Zweifel an den Rechten haben, nehmen wir nicht auf.",
+    ],
+    [
+      "Kostet das etwas? Brauche ich ein Konto?",
+      "Nein. Alle Filme sind kostenlos und ohne Anmeldung abspielbar. Die Wiedergabe läuft über YouTube; dort kann Werbung erscheinen. Deine Merkliste wird nur in deinem Browser gespeichert.",
+    ],
+    [
+      "Warum ist ein Film plötzlich weg?",
+      "Kanäle löschen oder sperren Videos gelegentlich, etwa wenn eine Lizenz ausläuft. Wir prüfen täglich, ob alle Filme noch abspielbar sind, und ersetzen einen verschwundenen Film nach Möglichkeit automatisch durch einen anderen Upload desselben Films.",
+    ],
+    [
+      "Woher kommen die Filme?",
+      `Aus ${quellen ? `derzeit ${quellen}` : "zahlreichen"} YouTube-Kanälen und Playlists, die ganze Spielfilme auf Deutsch kostenlos zeigen. Poster, Inhaltsangabe, Besetzung und Bewertung stammen aus der Filmdatenbank TMDB, die Altersfreigabe von der FSK. Jeden Tag kommen neue Filme dazu.`,
+    ],
+  ];
+  const strukturDaten = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: "tubefilme",
+        url: `${BASE_URL}/`,
+        potentialAction: {
+          "@type": "SearchAction",
+          target: `${BASE_URL}/alle?q={search_term_string}`,
+          "query-input": "required name=search_term_string",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: fragen.map(([f, a]) => ({ "@type": "Question", name: f, acceptedAnswer: { "@type": "Answer", text: a } })),
+      },
+    ],
+  };
 
   return `<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>tubefilme -- ${verfuegbar.length} ganze Filme kostenlos auf Deutsch</title>
+<title>Ganze Filme kostenlos auf Deutsch -- ${anzahl} Spielfilme | tubefilme</title>
 <meta name="description" content="${escapeHtml(beschreibung)}">
 <link rel="canonical" href="${BASE_URL}/">
 <meta property="og:type" content="website">
@@ -687,6 +776,7 @@ function baueStartseite(filme, thema = null) {
 <meta property="og:url" content="${BASE_URL}/">
 <link rel="preconnect" href="https://image.tmdb.org">
 <link rel="stylesheet" href="/film/style.css">
+<script type="application/ld+json">${JSON.stringify(strukturDaten).replace(/</g, "\\u003c")}</script>
 <style>
 .special{max-width:1400px;margin:0 auto;padding:18px 20px 4px}
 .special-kopf{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
@@ -750,6 +840,54 @@ function baueStartseite(filme, thema = null) {
   .slide-knopf{font-size:14px;padding:8px 14px;margin-top:6px}
   .special-pfeil{display:none}
 }
+.text{max-width:1400px;margin:0 auto;padding:26px 20px 6px}
+.text h1{font-size:26px;line-height:1.25;margin:0 0 10px;max-width:820px}
+.text h2{font-size:20px;margin:0 0 10px}
+.text p{margin:0 0 10px;color:#cfcfcf;font-size:15px;line-height:1.65;max-width:820px}
+.text p strong{color:var(--text);font-weight:600}
+.block{max-width:1400px;margin:0 auto;padding:26px 20px 6px}
+.block h2{font-size:18px;margin:0 0 12px;font-weight:600}
+.block h2 .mehr{font-size:12px;color:var(--text-dim);text-decoration:none;font-weight:normal;margin-left:8px}
+.genre-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.genre-kachel{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:10px;background:linear-gradient(135deg,#202020,#181818);border:1px solid #2a2a2a;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
+.genre-kachel:hover{border-color:var(--accent);transform:translateY(-2px)}
+.genre-kachel b{font-size:15px;font-weight:600}
+.genre-kachel span{font-size:12px;color:var(--text-dim)}
+.genre-mehr{display:none;margin-top:10px;width:100%;padding:11px;border-radius:10px;border:1px solid #2e2e2e;background:#1a1a1a;color:var(--text);font-size:14px;font-family:inherit;cursor:pointer}
+.jahrzehnte{display:flex;flex-wrap:wrap;gap:8px}
+.jahrzehnte a{display:inline-flex;align-items:baseline;gap:6px;padding:9px 14px;border-radius:999px;background:#1c1c1c;border:1px solid #2e2e2e;color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
+.jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
+.jahrzehnte a:hover{border-color:var(--accent)}
+.top-strip{display:flex;gap:6px;overflow-x:auto;padding:0 20px 10px 34px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.top-strip::-webkit-scrollbar{height:8px}
+.top-strip::-webkit-scrollbar-thumb{background:#333;border-radius:4px}
+.top-kachel{position:relative;flex:0 0 auto;display:grid;grid-template-columns:auto 132px;grid-template-rows:auto auto auto;column-gap:0;text-decoration:none;color:var(--text);scroll-snap-align:start}
+.top-kachel .platz{grid-row:1;grid-column:1;align-self:end;font-size:110px;line-height:.8;font-weight:900;color:#121212;-webkit-text-stroke:2px #5a5a5a;margin-right:-14px;z-index:0;letter-spacing:-6px;padding-left:6px}
+.top-kachel img{grid-row:1;grid-column:2;width:132px;height:198px;object-fit:cover;border-radius:6px;background:#222;position:relative;z-index:1}
+.top-kachel .kachel-titel,.top-kachel .kachel-jahr{grid-column:2}
+.top-kachel:hover .platz{-webkit-text-stroke-color:var(--accent)}
+.faq details{max-width:900px}
+.faq details{border-bottom:1px solid #2a2a2a;padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;padding:12px 28px 12px 0;font-size:15px;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:8px;font-size:22px;color:var(--text-dim);font-weight:400}
+.faq details[open] summary::after{content:"\\2212"}
+.faq details p{margin:0 0 14px;color:#cfcfcf;font-size:14px;line-height:1.65}
+.tmdb-hinweis{max-width:1400px;margin:18px auto 0;padding:0 20px;font-size:12px;color:var(--text-dim)}
+@media(max-width:640px){
+  .text,.block{padding:20px 14px 4px}
+  .text h1{font-size:21px}
+  .text p{font-size:14px}
+  .genre-raster{grid-template-columns:repeat(2,1fr);gap:8px}
+  .genre-kachel{padding:12px 14px}
+  .top-strip{padding:0 14px 10px 26px}
+  .genre-raster:not(.alle) .extra{display:none}
+  .genre-mehr{display:block}
+  .top-kachel{grid-template-columns:auto 108px}
+  .top-kachel img{width:108px;height:162px}
+  .top-kachel .platz{font-size:88px;margin-right:-12px}
+  .tmdb-hinweis{padding:0 14px}
+}
 </style>
 </head>
 <body>
@@ -757,18 +895,49 @@ ${kopfbereich()}
 
 ${specialBlock(thema)}
 
-<div class="intro">
-  <h1>Ganze Filme, kostenlos und auf Deutsch</h1>
-  <p>${verfuegbar.length} Filme, die legal und in voller Länge auf YouTube verfügbar sind.</p>
-</div>
+<section class="text">
+  <h1>Ganze Filme kostenlos auf Deutsch – gesammelt an einem Ort</h1>
+  <p>tubefilme sammelt <strong>${anzahl} Spielfilme in voller Länge</strong>, die auf YouTube kostenlos und auf Deutsch zu sehen sind: Komödien, Krimis, Western, Familienfilme und Klassiker von den ${erstesJahrzehnt}er-Jahren bis heute. Die Filme stammen von YouTube-Kanälen, die sie selbst frei anbieten, häufig von Filmverleihern und Rechteinhabern. Wir zeigen sie übersichtlich, mit Inhaltsangabe, Besetzung und Altersfreigabe.</p>
+  <p>Du brauchst <strong>kein Konto und kein Abo</strong>. Such nach Titel, Schauspieler oder Regie, filtere nach Genre, FSK und Jahrzehnt, setz Filme auf deine Merkliste oder lass dir per Würfel etwas vorschlagen. Jeden Tag kommen neue Filme dazu; Filme, die bei YouTube verschwinden, ersetzen wir nach Möglichkeit automatisch durch einen anderen Upload.</p>
+</section>
 
 ${reihe("Neu dazugekommen", neu, "/alle?sort=neu-aufgenommen")}
-${reihe("Beste Bewertungen", besteBewertung, "/alle?sort=bewertung")}
-${genreReihen}
-${reihe("Klassiker vor 1980", klassiker, "/alle?jahrzehnt=1970")}
+
+<section class="block">
+  <h2>Nach Genre stöbern</h2>
+  <div class="genre-raster">
+    ${genres.map(([name, n], i) => `<a class="genre-kachel${i >= 10 ? " extra" : ""}" href="/alle?genre=${encodeURIComponent(name)}"><b>${escapeHtml(name)}</b><span>${zahl(n)} Filme</span></a>`).join("\n    ")}
+  </div>
+  ${genres.length > 10 ? `<button type="button" class="genre-mehr" onclick="this.previousElementSibling.classList.add('alle');this.remove()">Alle ${genres.length} Genres anzeigen</button>` : ""}
+</section>
+
+${
+  top10.length === 10
+    ? `<section class="reihe">
+  <h2>Top 10 nach Bewertung <a class="mehr" href="/alle?sort=bewertung">alle ansehen</a></h2>
+  <div class="top-strip">${top10.map((m, i) => topKachel(m, i + 1)).join("")}</div>
+</section>`
+    : ""
+}
+
+<section class="block">
+  <h2>Filme aus jedem Jahrzehnt</h2>
+  <div class="jahrzehnte">
+    ${jahrzehnte.map(([d, n]) => `<a href="/alle?jahrzehnt=${d}">${d}er<span>${zahl(n)}</span></a>`).join("\n    ")}
+  </div>
+</section>
+
+${reihe("Klassiker vor 1980", klassiker, "/alle?sort=alt")}
+
+<section class="block faq">
+  <h2>Häufige Fragen</h2>
+  ${fragen.map(([f, a]) => `<details><summary>${escapeHtml(f)}</summary><p>${escapeHtml(a)}</p></details>`).join("\n  ")}
+</section>
+
+<p class="tmdb-hinweis">Filmdaten und Poster: <a href="https://www.themoviedb.org/" rel="noopener" style="color:inherit">TMDB</a>. Dieses Angebot nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder zertifiziert.</p>
 
 <footer>
-  <a href="/alle">Alle ${verfuegbar.length} Filme durchsuchen</a> -- Wiedergabe über YouTube
+  <a href="/alle">Alle ${anzahl} Filme durchsuchen</a> -- Wiedergabe über YouTube
 </footer>
 </body>
 </html>`;
@@ -911,6 +1080,7 @@ async function main() {
     g: m.genreIds || [],
     f: m.fsk || null,
     r: m.voteAverage || null,
+    ...(m.voteCount ? { n: m.voteCount } : {}),
     c: m.matchConfidence,
     ca: m.cast || [],
     d: m.director || [],

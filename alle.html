@@ -602,9 +602,17 @@ function sortiereIntern(liste, modus) {
   const jahr = m => parseInt((m.releaseDate || "").slice(0, 4), 10) || 0;
 
   switch (modus) {
-    case "bewertung":
-      // Filme ohne Bewertung ans Ende, nicht mit 0 dazwischen
-      return kopie.sort((a, b) => (b.voteAverage || -1) - (a.voteAverage || -1));
+    case "bewertung": {
+      // Gewichtete Note wie auf der Startseite (build-site.js,
+      // gewichteteNote): Ein Film mit einer einzigen 10 steht nicht mehr
+      // vorn. Filme ohne Bewertung ans Ende.
+      const M = 50;
+      let summe = 0, stimmen = 0;
+      for (const m of allMovies) if (m.voteCount && m.voteAverage) { summe += m.voteAverage * m.voteCount; stimmen += m.voteCount; }
+      const C = stimmen ? summe / stimmen : 6;
+      const w = m => m.voteAverage ? (m.voteCount / (m.voteCount + M)) * m.voteAverage + (M / (m.voteCount + M)) * C : -1;
+      return kopie.sort((a, b) => w(b) - w(a));
+    }
     case "az":
       return kopie.sort((a, b) => a.title.localeCompare(b.title, "de"));
     case "za":
@@ -765,7 +773,7 @@ fetch(FILME_URL)
       videoId: d.v, slug: d.s, title: d.t, originalTitle: d.o,
       releaseDate: d.y ? d.y + "-01-01" : null,
       posterUrl: d.p, youtubeThumbnail: d.th, genreIds: d.g,
-      fsk: d.f, voteAverage: d.r, matchConfidence: d.c,
+      fsk: d.f, voteAverage: d.r, voteCount: d.n || 0, matchConfidence: d.c,
       cast: d.ca, director: d.d,
       titelUnsicher: !!d.u,
       thema: !!d.x,
