@@ -131,8 +131,15 @@ main.kategorie{max-width:1400px}
 .similar-grid a{text-decoration:none;color:var(--text)}
 .similar-grid img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;background:#222;display:block}
 .similar-grid div{font-size:12px;margin-top:4px;line-height:1.3}
-footer{border-top:1px solid #2a2a2a;padding:18px 20px;color:var(--text-dim);font-size:12px;text-align:center}
+footer{border-top:1px solid #2a2a2a;padding:18px 20px;color:var(--text-dim);font-size:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
 footer a{color:var(--text-dim)}
+footer .recht{margin-left:auto;white-space:nowrap}
+.rechtstext{max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.6}
+.rechtstext h1{font-size:26px;margin:0 0 18px}
+.rechtstext h2{font-size:18px;margin:30px 0 8px}
+.rechtstext p,.rechtstext li{color:#d4d4d4;font-size:15px}
+.rechtstext a{color:var(--text)}
+.rechtstext .stand{color:var(--text-dim);font-size:13px;margin-top:36px}
 `;
 
 function escapeHtml(s) {
@@ -427,7 +434,8 @@ ${kopfbereich()}
   </div>` : ""}
 </main>
 <footer>
-  <a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube
+  <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player
@@ -436,7 +444,8 @@ ${kopfbereich()}
 var playerEl = document.getElementById("player");
 if (playerEl) playerEl.addEventListener("click", function () {
   var id = this.dataset.video;
-  this.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id +
+  // youtube-nocookie.com: YouTube setzt erst beim Abspielen Cookies
+  this.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
     '?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
 }, { once: true });
 </script>
@@ -908,10 +917,112 @@ ${kopfbereich()}
   ${verwandt.length ? `<section class="verwandt"><h2>Weiter stöbern</h2><div class="jahrzehnte">${verwandt.map((v) => `<a href="${v.url}">${escapeHtml(v.name)}${v.zahl ? `<span>${v.zahl.toLocaleString("de-DE")}</span>` : ""}</a>`).join("")}</div></section>` : ""}
 </main>
 <footer>
-  <a href="/alle">Alle kostenlosen YouTube-Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube
+  <span><a href="/alle">Alle kostenlosen YouTube-Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
 </footer>
 </body>
 </html>`;
+}
+
+// Impressum und Datenschutz (seit 01.12.2026). Verlinkt unten rechts in
+// jeder Fußzeile (FUSS_RECHT, auch fest in alle.html). Mit noindex, damit
+// Name und Anschrift nicht als Suchtreffer erscheinen; nicht in der Sitemap.
+const FUSS_RECHT = `<span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>`;
+
+const BETREIBER = {
+  name: "Andreas Sobing",
+  strasse: "Schliemannstr. 9",
+  ort: "27749 Delmenhorst",
+  mail: "admin@andreassobing.de",
+};
+
+function rechtsSeite(titel, pfad, inhalt) {
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${titel} | tubefilme</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="${BASE_URL}${pfad}">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css">
+</head>
+<body>
+${kopfbereich()}
+<main class="rechtstext">
+${inhalt}
+</main>
+<footer>
+  <span><a href="/">Startseite</a></span>
+  ${FUSS_RECHT}
+</footer>
+</body>
+</html>
+`;
+}
+
+function impressumSeite() {
+  const b = BETREIBER;
+  return rechtsSeite(
+    "Impressum",
+    "/impressum",
+    `<h1>Impressum</h1>
+<h2>Angaben gemäß § 5 DDG</h2>
+<p>${b.name}<br>${b.strasse}<br>${b.ort}<br>Deutschland</p>
+<h2>Kontakt</h2>
+<p>E-Mail: <a href="mailto:${b.mail}">${b.mail}</a></p>
+<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+<p>${b.name}, Anschrift wie oben</p>
+<h2>Hinweis zu den Filmen</h2>
+<p>tubefilme.de ist ein Verzeichnis. Die Filme liegen nicht auf dieser Seite, sondern werden von den jeweiligen Kanälen auf YouTube bereitgestellt und über den YouTube-Player abgespielt. Für die Inhalte der Videos und der YouTube-Kanäle sind deren Betreiber verantwortlich. Sollte ein Video unrechtmäßig hochgeladen worden sein, entfernen wir den Eintrag nach einem Hinweis an die oben genannte E-Mail-Adresse umgehend.</p>
+<h2>Filmdaten</h2>
+<p>Beschreibungen, Poster, Besetzung und Bewertungen stammen von <a href="https://www.themoviedb.org" rel="noopener">The Movie Database (TMDB)</a>. Dieses Produkt nutzt die TMDB-API, ist aber weder von TMDB unterstützt noch zertifiziert.</p>
+<h2>Verbraucherstreitbeilegung</h2>
+<p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>`
+  );
+}
+
+function datenschutzSeite() {
+  const b = BETREIBER;
+  return rechtsSeite(
+    "Datenschutz",
+    "/datenschutz",
+    `<h1>Datenschutzerklärung</h1>
+<p>Kurz gesagt: tubefilme.de setzt keine Cookies, nutzt keine Besucherstatistik und kein Tracking und hat keine Anmeldung. Daten fallen nur dort an, wo es technisch nötig ist, und beim Abspielen eines Films bei YouTube.</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>${b.name}, ${b.strasse}, ${b.ort}<br>E-Mail: <a href="mailto:${b.mail}">${b.mail}</a></p>
+
+<h2>2. Hosting und Server-Protokolle</h2>
+<p>Die Seite wird bei Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, USA, gehostet. Beim Aufruf jeder Seite verarbeitet Vercel technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Adresse, übertragene Datenmenge, Browser und Betriebssystem sowie die zuvor besuchte Seite. Das ist nötig, um die Seite auszuliefern und vor Missbrauch zu schützen (Art. 6 Abs. 1 lit. f DSGVO; berechtigtes Interesse an einem sicheren und stabilen Betrieb). Vercel ist nach dem EU-US Data Privacy Framework zertifiziert; die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Wir werten diese Protokolle nicht aus. Mehr dazu: <a href="https://vercel.com/legal/privacy-notice" rel="noopener">Datenschutzhinweise von Vercel</a>.</p>
+
+<h2>3. Filmposter von TMDB</h2>
+<p>Poster und Bilder werden direkt von den Servern von The Movie Database (image.tmdb.org) geladen. Dabei erhält TMDB technisch bedingt deine IP-Adresse und die Information, welches Bild abgerufen wurde. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer bebilderten Übersicht ohne eigene Bilddatenbank). Mehr dazu: <a href="https://www.themoviedb.org/privacy-policy" rel="noopener">Datenschutzerklärung von TMDB</a>.</p>
+
+<h2>4. YouTube</h2>
+<p>Die Filme werden über YouTube abgespielt. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
+<p><strong>Vorschaubilder:</strong> Für Filme ohne TMDB-Poster wird das Vorschaubild des Videos von YouTube-Servern (i.ytimg.com) geladen. Dabei erhält Google deine IP-Adresse; Cookies werden dabei nicht gesetzt.</p>
+<p><strong>Player:</strong> Der YouTube-Player wird erst geladen, wenn du auf „Abspielen“ klickst. Vorher wird keine Verbindung zum Player aufgebaut. Wir nutzen den erweiterten Datenschutzmodus (youtube-nocookie.com). Ab dem Klick verarbeitet Google Daten wie IP-Adresse, Geräteinformationen und Wiedergabedaten und kann Cookies oder ähnliche Speicher nutzen; bist du bei Google angemeldet, kann der Abruf deinem Konto zugeordnet werden. Google kann Daten in die USA übermitteln; Google ist nach dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist deine Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG); sie gilt nur für das jeweilige Video. Mehr dazu: <a href="https://policies.google.com/privacy" rel="noopener">Datenschutzerklärung von Google</a>.</p>
+
+<h2>5. Merkliste</h2>
+<p>Die Merkliste wird nur in deinem Browser gespeichert (localStorage), nicht auf unserem Server. Gespeichert werden die Kennungen der gemerkten Filme. Das ist für die von dir gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst die Merkliste jederzeit löschen, indem du die Herzen wieder abwählst oder die Websitedaten in deinem Browser löschst.</p>
+
+<h2>6. Keine Cookies, keine Analyse</h2>
+<p>tubefilme.de setzt selbst keine Cookies und nutzt keine Analyse-, Werbe- oder Tracking-Dienste. Schriftarten und Programmbibliotheken werden von unserem eigenen Server geladen.</p>
+
+<h2>7. Kontakt per E-Mail</h2>
+<p>Schreibst du uns eine E-Mail, verarbeiten wir deine Angaben, um die Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO), und löschen sie, wenn sie nicht mehr gebraucht werden.</p>
+
+<h2>8. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Wende dich dazu an die oben genannte E-Mail-Adresse.</p>
+<p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der für uns zuständigen: Der Landesbeauftragte für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.</p>
+
+<h2>9. Verschlüsselung</h2>
+<p>Die Seite wird ausschließlich verschlüsselt über HTTPS ausgeliefert.</p>
+
+<p class="stand">Stand: Dezember 2026</p>`
+  );
 }
 
 // Übersicht /genre (seit 01.12.2026): Ziel des Menüpunkts "Genres", der
@@ -990,7 +1101,8 @@ ${kopfbereich()}
   }
 </main>
 <footer>
-  <a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube
+  <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
 </footer>
 </body>
 </html>
@@ -1444,7 +1556,8 @@ ${reihe("Klassiker vor 1980", klassiker, "/alle?sort=alt")}
 <p class="tmdb-hinweis">Filmdaten und Poster: <a href="https://www.themoviedb.org/" rel="noopener" style="color:inherit">TMDB</a>. Dieses Angebot nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder zertifiziert.</p>
 
 <footer>
-  <a href="/alle">Alle ${anzahl} Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: ${berlinDatum().split("-").reverse().join(".")}, täglich aktualisiert
+  <span><a href="/alle">Alle ${anzahl} Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: ${berlinDatum().split("-").reverse().join(".")}, täglich aktualisiert</span>
+  ${FUSS_RECHT}
 </footer>
 </body>
 </html>`;
@@ -1649,6 +1762,8 @@ async function main() {
   }
   // Übersicht /genre (genre/index.html, von Vercel als /genre ausgeliefert)
   await schreibeWennGeaendert("genre/index.html", genreUebersicht(filme, kategorien));
+  await schreibeWennGeaendert("impressum.html", impressumSeite());
+  await schreibeWennGeaendert("datenschutz.html", datenschutzSeite());
   katErwartet.add("genre/index.html");
   for (const ordner of ["genre", "jahrzehnt", "thema"]) {
     let dateien = [];

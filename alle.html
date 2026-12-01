@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
+<script defer src="/js/fuse.min.js"></script>
 <style>
   :root {
     --bg: #121212;
@@ -377,6 +377,9 @@
     display: flex;
     gap: 10px;
   }
+  .fuss{border-top:1px solid #2a2a2a;padding:18px 20px;color:var(--text-dim);font-size:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
+  .fuss a{color:var(--text-dim)}
+  .fuss .recht{margin-left:auto;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -437,6 +440,10 @@
   }
 </script>
 <div id="nachlademarke" style="padding:24px 20px 60px;text-align:center;color:var(--text-dim);font-size:13px;"></div>
+<footer class="fuss">
+  <span><a href="/genre">Filme nach Genre</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  <span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+</footer>
 
 <div id="randomOverlay">
   <div class="random-panel">
@@ -886,9 +893,10 @@ filmlisteStart
     });
 
     lastFiltered = data;
-    // Die Suchbibliothek kommt von einem fremden Anbieter. Ist sie nicht
-    // erreichbar, darf das nicht die ganze Seite lahmlegen -- dann wird auf
-    // eine einfache Textsuche zurückgefallen.
+    // Die Suchbibliothek (Fuse.js 7.0.0) liegt seit 01.12.2026 unter
+    // /js/fuse.min.js auf dem eigenen Server statt bei cdnjs (Datenschutz:
+    // keine Verbindung zu Cloudflare). Fehlt sie, wird auf eine einfache
+    // Textsuche zurückgefallen.
     // Die Bibliothek lädt mit "defer" (blockiert so nicht mehr das erste
     // Zeichnen der Seite). Ist sie beim Eintreffen des Index noch nicht da,
     // wird nach dem Laden der Seite ein zweites Mal geprüft.

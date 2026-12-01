@@ -898,3 +898,12 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 - **„Jugend-Zeit"** (DEFA, 1978) ist derzeit als „Jugend-Zeit zu zweit" (1981) zugeordnet — prüfen
 - **Aufteilung von `filme.json`** — mit über 14 MB wird das Speichern im Review-Werkzeug zunehmend träge
 - **Kanäle mit hoher Fluktuation** über mehrere Prüfläufe beobachten und entscheiden, ob sie sich lohnen
+
+## Impressum und Datenschutz
+
+Seit 01.12.2026 erzeugt `build-site.js` `impressum.html` und `datenschutz.html` (`impressumSeite()`, `datenschutzSeite()`, Angaben in `BETREIBER`). Verlinkt unten rechts in jeder Fußzeile (`FUSS_RECHT`; in `alle.html` fest eingetragen). Beide mit `noindex`, nicht in der Sitemap.
+
+Dazu passend:
+- YouTube-Player über `youtube-nocookie.com`, weiterhin erst auf Klick.
+- Suchbibliothek Fuse.js 7.0.0 liegt unter `js/fuse.min.js` statt bei cdnjs (keine Verbindung zu Cloudflare).
+- Bleibt extern: Poster von image.tmdb.org und YouTube-Vorschaubilder von i.ytimg.com (in der Datenschutzerklärung genannt). Ändert sich etwas an den Diensten (z. B. Statistik), muss `datenschutzSeite()` mit angepasst werden.
