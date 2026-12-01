@@ -855,6 +855,7 @@ function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verw
         url,
         description: text,
         inLanguage: "de",
+        dateModified: berlinDatum(),
         isPartOf: { "@type": "WebSite", name: "tubefilme", url: `${BASE_URL}/` },
         mainEntity: {
           "@type": "ItemList",
@@ -903,6 +904,59 @@ ${kopfbereich()}
 </footer>
 </body>
 </html>`;
+}
+
+// llms.txt (seit 01.12.2026): Kurzbeschreibung der Seite für KI-Systeme im
+// vorgeschlagenen Format (https://llmstxt.org): Was ist tubefilme, welche
+// Seiten gibt es, Fakten zur Herkunft der Filme. Kostet nichts; ob große
+// KI-Suchen die Datei lesen, ist nicht belegt (Stand 2026).
+function baueLlmsTxt(filme, kategorien) {
+  const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher);
+  const zahl = verfuegbar.length.toLocaleString("de-DE");
+  let quellen = 0;
+  try {
+    quellen = JSON.parse(fsSync.readFileSync("config/channels.json", "utf-8")).channels.length;
+  } catch {
+    quellen = 0;
+  }
+  const abschnitt = (prefix) =>
+    kategorien
+      .filter(([p]) => p.startsWith(prefix))
+      .map(([p, html, n]) => {
+        const titel = (html.match(/<h1>([^<]*)<\/h1>/) || [])[1] || p;
+        return `- [${titel.replace(/&amp;/g, "&")}](${BASE_URL}${p}): ${n.toLocaleString("de-DE")} Filme`;
+      })
+      .join("\n");
+  const datum = berlinDatum().split("-").reverse().join(".");
+  return `# tubefilme
+
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: ${zahl} ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: ${datum}, täglich aktualisiert.
+
+Wichtige Fakten:
+
+- tubefilme stellt selbst keine Filmdateien bereit; die Filme laufen über den eingebetteten YouTube-Player und werden von den jeweiligen YouTube-Kanälen kostenlos angeboten, häufig von Filmverleihern und Rechteinhabern.
+- Quellen: ${quellen ? `${quellen} ` : ""}YouTube-Kanäle und Playlists mit ganzen Spielfilmen auf Deutsch. Filme ohne deutsche Synchronfassung (Originalton mit Untertiteln) werden nicht aufgenommen.
+- Täglich prüft ein automatischer Lauf neue Uploads und ob alle Filme noch abspielbar sind; verschwundene Filme werden nach Möglichkeit durch einen anderen Upload desselben Films ersetzt.
+- Filmdaten (Poster, Inhaltsangabe, Besetzung, Bewertung) stammen aus TMDB, Altersfreigaben von der FSK.
+
+## Hauptseiten
+
+- [Startseite](${BASE_URL}/): Monats-Special, neue Filme, Top 10, Genres, Jahrzehnte, häufige Fragen
+- [Alle Filme](${BASE_URL}/alle): durchsuchbar nach Titel, Schauspieler und Regie; filterbar nach Genre, FSK und Jahrzehnt
+- Filmseiten: ${BASE_URL}/film/<titel>, z. B. ${BASE_URL}/film/die-zwoelf-geschworenen
+
+## Genres
+
+${abschnitt("/genre/")}
+
+## Jahrzehnte
+
+${abschnitt("/jahrzehnt/")}
+
+## Themen
+
+${abschnitt("/thema/")}
+`;
 }
 
 // Baut alle Kategorieseiten und gibt [pfad, html, anzahl] zurück.
@@ -1055,9 +1109,20 @@ function baueStartseite(filme, thema = null) {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": `${BASE_URL}/#organisation`,
+        name: "tubefilme",
+        url: `${BASE_URL}/`,
+        logo: `${BASE_URL}/icon-512.png`,
+        description: "Verzeichnis kostenloser YouTube-Filme auf Deutsch: ganze Spielfilme, die von den anbietenden Kanälen frei auf YouTube gezeigt werden.",
+      },
+      {
         "@type": "WebSite",
         name: "tubefilme",
         url: `${BASE_URL}/`,
+        inLanguage: "de",
+        dateModified: berlinDatum(),
+        publisher: { "@id": `${BASE_URL}/#organisation` },
         potentialAction: {
           "@type": "SearchAction",
           target: `${BASE_URL}/alle?q={search_term_string}`,
@@ -1248,7 +1313,7 @@ ${reihe("Klassiker vor 1980", klassiker, "/alle?sort=alt")}
 <p class="tmdb-hinweis">Filmdaten und Poster: <a href="https://www.themoviedb.org/" rel="noopener" style="color:inherit">TMDB</a>. Dieses Angebot nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder zertifiziert.</p>
 
 <footer>
-  <a href="/alle">Alle ${anzahl} Filme durchsuchen</a> -- Wiedergabe über YouTube
+  <a href="/alle">Alle ${anzahl} Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: ${berlinDatum().split("-").reverse().join(".")}, täglich aktualisiert
 </footer>
 </body>
 </html>`;
@@ -1476,7 +1541,17 @@ async function main() {
     `\n</urlset>\n`;
   await schreibeWennGeaendert("sitemap.xml", sitemap);
   await schreibeWennGeaendert("sitemap-videos.xml", videoSitemap(filme));
-  await schreibeWennGeaendert("robots.txt", `User-agent: *\nAllow: /\nDisallow: /review\n\nSitemap: ${BASE_URL}/sitemap.xml\nSitemap: ${BASE_URL}/sitemap-videos.xml\n`);
+  // robots.txt: Alle dürfen alles außer /review. KI-Crawler stehen
+  // zusätzlich ausdrücklich da (seit 01.12.2026) -- inhaltlich gleich, aber
+  // eindeutig für Betreiber, die nur nach ihrem eigenen Namen suchen.
+  const kiCrawler = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bingbot"];
+  await schreibeWennGeaendert(
+    "robots.txt",
+    `User-agent: *\nAllow: /\nDisallow: /review\n\n` +
+      kiCrawler.map((b) => `User-agent: ${b}\nAllow: /\nDisallow: /review\n`).join("\n") +
+      `\nSitemap: ${BASE_URL}/sitemap.xml\nSitemap: ${BASE_URL}/sitemap-videos.xml\n`
+  );
+  await schreibeWennGeaendert("llms.txt", baueLlmsTxt(filme, kategorien));
 
   const groesse = (JSON.stringify(index).length / 1048576).toFixed(2);
   console.log(`Adressen neu vergeben:   ${neueSlugs}`);

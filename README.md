@@ -587,6 +587,15 @@ Seit 01.12.2026 trägt jede abspielbare Filmseite im `Movie`-Eintrag ein `video`
 
 Die Bewertung meldete bis dahin immer `ratingCount: 1`; jetzt die echte Stimmenzahl von TMDB, ohne Stimmen keine Bewertung.
 
+## Für KI-Suchen
+
+Seit 01.12.2026 (`build-site.js`):
+
+- **`llms.txt`** im Format von llmstxt.org: was tubefilme ist, Fakten zur Herkunft der Filme, Hauptseiten und alle Kategorieseiten mit Filmzahl. Wird bei jedem Lauf neu geschrieben. Ob große KI-Suchen die Datei lesen, ist nicht belegt; sie kostet aber nichts.
+- **`robots.txt`**: neben `User-agent: *` stehen die KI-Crawler (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Google-Extended, Applebot-Extended, Bingbot) ausdrücklich mit `Allow: /`. Wer KI-Training ausschließen will, setzt bei GPTBot und Google-Extended `Disallow: /`.
+- **Strukturierte Daten**: Startseite mit `Organization` (Logo, Beschreibung), `WebSite` mit `dateModified` und Suchfeld, `FAQPage`; Kategorieseiten mit `dateModified`. Nachweislich hilfreich für KI-Suchen sind laut Studien vor allem saubere strukturierte Daten und klar gegliederte Texte mit Frage-Antwort-Teilen.
+- **Stand-Datum** im Fuß der Startseite („Stand: 01.12.2026, täglich aktualisiert“).
+
 ## Ladezeit von /alle
 
 `/alle` lud beim Öffnen `data/index.json` mit 3,2 MB. Seit 01.12.2026 (`build-site.js`, Abschnitt „Schlanker Index“):
