@@ -50,13 +50,25 @@ header.top nav{margin-left:auto;display:flex;gap:14px;align-items:center}
 header.top nav a{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap}
 header.top nav a.knopf{color:var(--text)}
 header.top nav a:hover{color:var(--text)}
+header.top .umbruch,header.top .filter-knopf{display:none}
+/* Handy (seit 01.12.2026): oben Logo, Alle Filme, Merkliste; darunter
+   Suche, Filter, Zufall. Genre/FSK/Jahre/Sortierung erst nach Tippen auf
+   "Filter" -- vorher war der Kopf rund 210 px hoch, jetzt rund 110 px. */
 @media(max-width:640px){
-  header.top{position:static;gap:8px;padding:12px 14px}
-  header.top .marke{font-size:18px}
-  header.top .search-wrap{order:3;max-width:none;width:100%}
-  header.top select{order:4;flex:1 1 calc(50% - 4px);min-width:0;width:calc(50% - 4px)}
-  header.top .kopf-form .knopf{order:5}
-  header.top nav{order:6;margin-left:auto}
+  header.top{position:static;gap:8px;padding:10px 14px}
+  header.top .marke{font-size:18px;order:0}
+  header.top nav{order:1;margin-left:auto;gap:12px}
+  header.top nav a.knopf{padding:8px 12px}
+  header.top .umbruch{display:block;order:2;flex-basis:100%;height:0}
+  header.top .search-wrap{order:3;flex:1 1 0;min-width:0;max-width:none}
+  header.top .filter-knopf{order:4;display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:8px;border:1px solid #333;background:#1a1a1a;color:var(--text);font-size:14px;font-family:inherit;cursor:pointer}
+  header.top.filter-offen .filter-knopf{border-color:var(--accent);color:var(--accent)}
+  header.top .kopf-form .knopf.zufall{order:5;padding:10px 12px}
+  header.top .knopf-text{display:none}
+  header.top .umbruch-filter{display:none;order:6}
+  header.top.filter-offen .umbruch-filter{display:block}
+  header.top select{display:none;order:7;flex:1 1 calc(50% - 4px);min-width:0;width:calc(50% - 4px)}
+  header.top.filter-offen select{display:block}
 }
 main{max-width:960px;margin:0 auto;padding:24px 20px 60px}
 h1{font-size:26px;margin:0 0 6px}
@@ -388,10 +400,13 @@ function kopfbereich() {
   const absenden = `onchange="this.form.requestSubmit ? this.form.requestSubmit() : this.form.submit()"`;
   return `<header class="top">
   <a class="marke" href="/">tube<span>filme</span></a>
+  <span class="umbruch" aria-hidden="true"></span>
   <form class="kopf-form" action="/alle" method="get" role="search" onsubmit="for(const e of this.elements){if(e.name&&!e.value)e.disabled=true}">
     <div class="search-wrap">
-      <input type="search" name="q" placeholder="Filme, Genre, Schauspieler oder Regie durchsuchen..." aria-label="Filme durchsuchen">
+      <input type="search" name="q" placeholder="Film, Genre oder Person suchen" aria-label="Filme durchsuchen">
     </div>
+    <button type="button" class="filter-knopf" aria-expanded="false" onclick="var h=this.closest('header'),o=h.classList.toggle('filter-offen');this.setAttribute('aria-expanded',o)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Filter</span></button>
+    <span class="umbruch umbruch-filter" aria-hidden="true"></span>
     <select name="genre" aria-label="Genre" ${absenden}>
       <option value="">Alle Genres</option>
       ${KOPF_GENRES.map((g) => `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`).join("")}
@@ -412,7 +427,7 @@ function kopfbereich() {
       <option value="neu">Neueste zuerst</option>
       <option value="alt">Älteste zuerst</option>
     </select>
-    <a class="knopf" href="/alle?zufall=1">&#127922; Zufall</a>
+    <a class="knopf zufall" href="/alle?zufall=1" aria-label="Zufällige Filme">&#127922;<span class="knopf-text"> Zufall</span></a>
   </form>
   <nav>
     <a href="/alle">Alle Filme</a>

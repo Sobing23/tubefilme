@@ -594,7 +594,7 @@ Seit 25.11.2026 haben Startseite, Filmseiten und `/alle` denselben Kopf: Suche, 
 
 - **Startseite und Filmseiten** (`kopfbereich()` in `build-site.js`): Der Kopf ist ein Formular auf `/alle`. Eine Auswahl oder Suche führt dorthin mit genau dieser Vorgabe (`?genre=Western`, `?fsk=12`, `?jahrzehnt=1980`, `?sort=bewertung`, `?q=…`, `?zufall=1`, `?merkliste=1`). Leere Felder werden vor dem Absenden abgeschaltet, damit die Adresse kurz bleibt. Genres und Jahrzehnte werden beim Bauen aus dem Bestand ermittelt, nach derselben Regel wie in `alle.html`.
 - **`/alle`** filtert weiter direkt auf der Seite; `ausAdresseUebernehmen()` liest die Vorgaben aus der Adresse, neu auch `zufall=1`.
-- **Schmale Bildschirme:** Die vier Auswahlfelder stehen in zwei Spalten. Auf Startseite und Filmseiten bleibt der Kopf dort nicht am oberen Rand kleben, damit er den Player nicht verdeckt.
+- **Handy (seit 01.12.2026):** oben Logo, „Alle Filme“ und „♥ Merkliste“; darunter Suche, „Filter“ und 🎲. Genre, FSK, Jahre und Sortierung klappen erst nach Tippen auf „Filter“ auf (zwei Spalten). Auf `/alle` zeigt der Knopf die Zahl aktiver Filter (z. B. „Filter 2“ bei Western und Beste Bewertung). Höhe des Kopfs: 210 → 111 px. Auf Startseite und Filmseiten bleibt der Kopf am Handy nicht am oberen Rand kleben, damit er den Player nicht verdeckt.
 
 ## Personen-Links auf der Filmseite
 

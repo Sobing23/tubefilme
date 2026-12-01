@@ -94,6 +94,10 @@
   }
   button:hover { border-color: var(--accent); }
   button.active { background: var(--accent); border-color: var(--accent); }
+  header .umbruch, .filter-knopf { display: none; }
+  .filter-knopf { align-items: center; gap: 6px; padding: 10px 12px; }
+  header.filter-offen .filter-knopf, .filter-knopf.hat-filter { border-color: var(--accent); color: var(--accent); }
+  .filter-zahl:not(:empty) { background: var(--accent); color: #fff; border-radius: 9px; font-size: 11px; font-weight: 700; padding: 1px 6px; }
 
   #status {
     padding: 40px 20px;
@@ -257,12 +261,22 @@
   }
 
   @media (max-width: 640px) {
-    header { padding: 12px 14px; gap: 8px; }
-    header .marke { font-size: 18px; }
-    .search-wrap { max-width: none; width: 100%; order: 3; }
-    select { order: 4; flex: 1 1 calc(50% - 4px); min-width: 0; width: calc(50% - 4px); }
-    #randomBtn { order: 5; }
-    header nav { order: 6; }
+    /* Handy (seit 01.12.2026): wie build-site.js -- oben Logo, Alle Filme,
+       Merkliste; darunter Suche, Filter, Zufall; Auswahlfelder erst nach
+       Tippen auf "Filter". Die Zahl am Knopf zeigt aktive Filter. */
+    header { padding: 10px 14px; gap: 8px; }
+    header .marke { font-size: 18px; order: 0; }
+    header nav { order: 1; gap: 12px; }
+    header nav button { padding: 8px 12px; }
+    header .umbruch { display: block; order: 2; flex-basis: 100%; height: 0; }
+    .search-wrap { order: 3; flex: 1 1 0; min-width: 0; max-width: none; }
+    .filter-knopf { order: 4; display: inline-flex; }
+    #randomBtn { order: 5; padding: 10px 12px; }
+    .knopf-text { display: none; }
+    header .umbruch-filter { display: none; order: 6; }
+    header.filter-offen .umbruch-filter { display: block; }
+    select { display: none; order: 7; flex: 1 1 calc(50% - 4px); min-width: 0; width: calc(50% - 4px); }
+    header.filter-offen select { display: block; }
     #grid { padding: 14px; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); }
     #count { padding: 0 14px; }
     .player-wrap { padding: 0 12px; margin: 70px auto 30px; }
@@ -351,10 +365,13 @@
 
 <header>
   <a class="marke" href="/">tube<span>filme</span></a>
+  <span class="umbruch" aria-hidden="true"></span>
   <div class="search-wrap" id="searchWrap">
-    <input type="search" id="search" placeholder="Filme, Genre, Schauspieler oder Regie durchsuchen...">
+    <input type="search" id="search" placeholder="Film, Genre oder Person suchen">
     <button type="button" class="search-clear" id="searchClear" aria-label="Suche löschen">×</button>
   </div>
+  <button type="button" class="filter-knopf" id="filterKnopf" aria-expanded="false" onclick="var h=this.closest('header'),o=h.classList.toggle('filter-offen');this.setAttribute('aria-expanded',o)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Filter</span><span class="filter-zahl" id="filterZahl"></span></button>
+  <span class="umbruch umbruch-filter" aria-hidden="true"></span>
   <select id="genreFilter">
     <option value="">Alle Genres</option>
   </select>
@@ -377,7 +394,7 @@
     <option value="neu">Neueste zuerst</option>
     <option value="alt">Älteste zuerst</option>
   </select>
-  <button id="randomBtn">🎲 Zufall</button>
+  <button id="randomBtn" aria-label="Zufällige Filme">🎲<span class="knopf-text"> Zufall</span></button>
   <nav>
     <a href="/alle">Alle Filme</a>
     <button id="watchlistBtn">♥ Merkliste</button>
@@ -648,6 +665,13 @@ function applyFilters() {
   }
   result = sortiere(result, document.getElementById("sortierung").value);
   lastFiltered = result;
+
+  // Handy: Zahl aktiver Filter am Knopf "Filter" (die Auswahlfelder sind
+  // dort eingeklappt und sonst nicht zu sehen)
+  const aktiv = [selectedGenre, selectedFsk, selectedJahrzehnt].filter(Boolean).length +
+    (document.getElementById("sortierung").value !== "relevanz" ? 1 : 0);
+  document.getElementById("filterZahl").textContent = aktiv ? String(aktiv) : "";
+  document.getElementById("filterKnopf").classList.toggle("hat-filter", aktiv > 0);
   renderGrid(result);
 }
 
