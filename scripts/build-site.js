@@ -1393,6 +1393,8 @@ function baueStartseite(filme, thema = null) {
 <meta property="og:description" content="${escapeHtml(beschreibung)}">
 <meta property="og:url" content="${BASE_URL}/">
 <link rel="preconnect" href="https://image.tmdb.org">
+<!-- Google Search Console: Bestätigung der Property https://www.tubefilme.de/ (01.12.2026) -- nicht entfernen -->
+<meta name="google-site-verification" content="T1UN8VfURmQHs0M82x0DUnbzso7C1t6k5wYw2CfvTVQ">
 ${ICON_KOPF}
 <link rel="stylesheet" href="/film/style.css">
 <script type="application/ld+json">${JSON.stringify(strukturDaten).replace(/</g, "\\u003c")}</script>
