@@ -606,6 +606,15 @@ Seit 01.12.2026 (`build-site.js`):
 
 Ergebnis: 3,2 → 1,5 MB (übertragen 1,03 → 0,55 MB). Lighthouse am Handy mit Kompression: Leistung 76 → 85, größtes Element 6,9 → 4,5 s. Suchtreffer unverändert (geprüft mit und ohne Suchbibliothek: „Leslie Nielsen“ 5, „Robert De Niro“ 18, „Die zwölf“ 4, `?q=frank+oz` 123).
 
+### Umbau 01.12.2026: „Genres“ statt „Alle Filme“, vorab gezeichnete Karten
+
+- Im Menü steht **Genres** (`/genre`, Datei `genre/index.html`, `genreUebersicht()`): alle Genre-Seiten mit Filmzahl und drei Beispielpostern, darunter Jahrzehnte (`#jahrzehnte`) und Themen (`#themen`). Die Brotkrumen der Kategorieseiten zeigen dorthin. `/alle` bleibt als Ziel der Suche, der Filter und der Merkliste.
+- `/alle` ohne Suche zeigt **die bestbewerteten Filme zuerst** (Sortierung „Empfohlen“ = Wert `relevanz`; mit Suche nach Treffergenauigkeit, ohne Suche gewichtete Note wie „Beste Bewertung“).
+- `build-site.js` (`vorabKarten()`) schreibt die ersten 24 Karten und die Filmzahl fertig in `alle.html` (zwischen `<!--vorab-->`/`<!--/vorab-->` und `<!--anzahl-->`/`<!--/anzahl-->`). Reihenfolge und Markup sind dieselben wie im Skript; stimmen sie überein, bleiben die Karten beim ersten Zeichnen stehen und nur der Rest wird angehängt. Mit Parametern in der Adresse werden sie sofort entfernt. `alle.html` wird deshalb von den Workflows mit committet.
+- Die Filmliste (`data/index.json`) wird erst nach dem Laden der Poster geholt (spätestens nach 1,5 s, sofort bei Parametern oder beim Antippen von Kopfzeile/Suche); die Suchbibliothek lädt mit `defer`.
+- Merkliste-Herz: ein Klick-Handler für das ganze Raster. Vorher hatten nachgeladene Karten (ab Nr. 121) keinen, ein Tipp aufs Herz öffnete dort den Film.
+- Lighthouse am Handy (Poster lokal nachgestellt, je 22 KB): Leistung 76 → 94–99, erstes Zeichnen 1,5 → 0,8 s, größtes Element 7,1–7,4 → 1,8 s, Layoutverschiebung 0.
+
 ## Kategorieseiten: Genres, Jahrzehnte, Themen
 
 Seit 01.12.2026 gibt es fertige Seiten statt nur `/alle?genre=…` (eine Liste, die erst im Browser entsteht und unter einer Adresse mit Parameter steht – Suchmaschinen werten das kaum). `baueKategorieseiten()` in `build-site.js`:

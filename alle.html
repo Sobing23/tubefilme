@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
 <style>
   :root {
     --bg: #121212;
@@ -405,7 +405,7 @@
     <option value="">Alle Jahre</option>
   </select>
   <select id="sortierung">
-    <option value="relevanz">Sortierung: Standard</option>
+    <option value="relevanz">Sortierung: Empfohlen</option>
     <option value="bewertung">Beste Bewertung</option>
     <option value="az">Titel A–Z</option>
     <option value="za">Titel Z–A</option>
@@ -415,15 +415,27 @@
   </select>
   <button id="randomBtn" aria-label="Zufällige Filme">🎲<span class="knopf-text"> Zufall</span></button>
   <nav>
-    <a href="/alle">Alle Filme</a>
+    <a href="/genre">Genres</a>
     <button id="watchlistBtn">♥ Merkliste</button>
   </nav>
 </header>
 
-<div id="status">Lade Filme...</div>
+<div id="status" style="display:none">Lade Filme...</div>
 <h1 class="seiten-titel">Alle kostenlosen YouTube-Filme auf Deutsch</h1>
-<div id="count"></div>
-<div id="grid"></div>
+<!-- Filmzahl und die ersten 24 Karten setzt build-site.js beim Bauen ein
+     (vorabKarten), damit sofort etwas zu sehen ist. Das Skript ersetzt sie
+     nach dem Laden durch dieselben Karten. -->
+<div id="count"><!--anzahl--><!--/anzahl--></div>
+<div id="grid"><!--vorab--><!--/vorab--></div>
+<script>
+  // Mit Suche, Filter, Merkliste oder Zufall in der Adresse passen die
+  // vorab gezeichneten Karten nicht -- dann bis zum Laden "Lade Filme..."
+  if (location.search.length > 1) {
+    document.getElementById("grid").innerHTML = "";
+    document.getElementById("count").textContent = "";
+    document.getElementById("status").style.display = "block";
+  }
+</script>
 <div id="nachlademarke" style="padding:24px 20px 60px;text-align:center;color:var(--text-dim);font-size:13px;"></div>
 
 <div id="randomOverlay">
@@ -575,20 +587,40 @@ function renderGrid(movies) {
   // spürbar ruckelt. Stattdessen wird portionsweise nachgeladen, sobald der
   // Besucher ans Ende scrollt.
   sichtbareAnzahl = Math.min(PORTION, movies.length);
-  grid.innerHTML = movies.slice(0, sichtbareAnzahl).map(m =>
-    `<a class="card" href="/film/${m.slug}">${movieCardHtml(m, wl)}</a>`
-  ).join("");
+  const karte = m => `<a class="card" href="/film/${m.slug}">${movieCardHtml(m, wl)}</a>`;
+
+  // Beim ersten Zeichnen: Stimmen die vorab gezeichneten Karten (build-site.js,
+  // vorabKarten) mit dem Ergebnis überein, bleiben sie stehen und nur der
+  // Rest wird angehängt. So lädt kein Bild doppelt und nichts flackert.
+  const vorab = vorabNochDa ? [...grid.querySelectorAll("a.card")] : [];
+  vorabNochDa = false;
+  const passt = vorab.length > 0 && vorab.length <= sichtbareAnzahl &&
+    vorab.every((a, i) => a.getAttribute("href") === `/film/${movies[i].slug}`);
+  if (passt) {
+    vorab.forEach((a, i) => a.querySelector("[data-fav]").classList.toggle("active", wl.has(movies[i].videoId)));
+    grid.insertAdjacentHTML("beforeend", movies.slice(vorab.length, sichtbareAnzahl).map(karte).join(""));
+  } else {
+    grid.innerHTML = movies.slice(0, sichtbareAnzahl).map(karte).join("");
+  }
   aktualisiereNachladen();
-  grid.querySelectorAll("[data-fav]").forEach(btn => {
-    btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const id = btn.dataset.fav;
-      const isActive = toggleWatchlist(id);
-      btn.classList.toggle("active", isActive);
-      if (watchlistMode) applyFilters(); // Karte verschwindet ggf. aus der Merkliste-Ansicht
-    });
-  });
 }
+
+// Ob die Karten aus dem Seiten-HTML noch im Raster stehen (nur bis zum
+// ersten renderGrid)
+let vorabNochDa = true;
+
+// Merkliste-Herz: ein Klick-Handler für das ganze Raster statt einer pro
+// Knopf -- gilt so auch für vorab gezeichnete und nachgeladene Karten.
+// preventDefault, weil der Knopf in einem Link steckt.
+document.getElementById("grid").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-fav]");
+  if (!btn) return;
+  e.preventDefault();
+  e.stopPropagation();
+  const isActive = toggleWatchlist(btn.dataset.fav);
+  btn.classList.toggle("active", isActive);
+  if (watchlistMode) applyFilters(); // Karte verschwindet ggf. aus der Merkliste-Ansicht
+});
 
 function escapeHtml(s) {
   return (s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -601,9 +633,9 @@ function escapeHtml(s) {
 let lastFiltered = [];
 function currentlyShown() { return lastFiltered; }
 
-// Sortiert die gefilterte Auswahl. "Standard" lässt die Reihenfolge so, wie
-// sie ankommt -- bei aktiver Suche ist das die Treffergenauigkeit, sonst die
-// Reihenfolge aus dem Index.
+// Sortiert die gefilterte Auswahl. "Empfohlen" (Wert "relevanz") heißt:
+// bei aktiver Suche nach Treffergenauigkeit, ohne Suche die bestbewerteten
+// zuerst (seit 01.12.2026; vorher die zufällige Reihenfolge des Index).
 // Einträge, deren Titel noch ein Werbesatz ist, stehen in jeder Sortierung
 // hinten -- sie sind erreichbar, aber nicht das Erste, was man sieht.
 function unsichereNachHinten(liste) {
@@ -695,7 +727,9 @@ function applyFilters() {
   if (themaName) {
     result = result.filter(m => m.thema);
   }
-  result = sortiere(result, document.getElementById("sortierung").value);
+  let sortModus = document.getElementById("sortierung").value;
+  if (!query && sortModus === "relevanz") sortModus = "bewertung";
+  result = sortiere(result, sortModus);
   lastFiltered = result;
 
   // Handy: Zahl aktiver Filter am Knopf "Filter" (die Auswahlfelder sind
@@ -811,7 +845,20 @@ document.getElementById("watchlistBtn").addEventListener("click", (e) => {
   applyFilters();
 });
 
-fetch(FILME_URL)
+// Die Filmliste (rund 0,5 MB) erst holen, wenn die Poster der vorab
+// gezeichneten Karten da sind (Ereignis "load", spätestens nach 1,5 s) --
+// sonst nimmt sie ihnen am Handy die Leitung weg. Sofort, wenn die Adresse
+// Suche/Filter enthält oder jemand Suche, Filter oder Merkliste antippt.
+let filmlisteLos;
+const filmlisteStart = new Promise(res => { filmlisteLos = res; });
+if (location.search.length > 1 || document.readyState === "complete") filmlisteLos();
+window.addEventListener("load", () => filmlisteLos());
+setTimeout(() => filmlisteLos(), 1500);
+document.querySelector("header").addEventListener("pointerdown", () => filmlisteLos());
+document.getElementById("search").addEventListener("focus", () => filmlisteLos());
+
+filmlisteStart
+  .then(() => fetch(FILME_URL, { priority: "low" }))
   .then(r => {
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     return r.json();
@@ -842,11 +889,21 @@ fetch(FILME_URL)
     // Die Suchbibliothek kommt von einem fremden Anbieter. Ist sie nicht
     // erreichbar, darf das nicht die ganze Seite lahmlegen -- dann wird auf
     // eine einfache Textsuche zurückgefallen.
-    if (typeof Fuse === "function") {
+    // Die Bibliothek lädt mit "defer" (blockiert so nicht mehr das erste
+    // Zeichnen der Seite). Ist sie beim Eintreffen des Index noch nicht da,
+    // wird nach dem Laden der Seite ein zweites Mal geprüft.
+    const fuseAnlegen = () => {
       fuse = new Fuse(allMovies, { keys: ["title", "originalTitle", "genreText", "cast", "director", "writer"], threshold: 0.3 });
+    };
+    if (typeof Fuse === "function") {
+      fuseAnlegen();
     } else {
       fuse = null;
-      console.warn("Suchbibliothek nicht geladen -- einfache Textsuche aktiv.");
+      window.addEventListener("load", () => {
+        if (typeof Fuse !== "function") { console.warn("Suchbibliothek nicht geladen -- einfache Textsuche aktiv."); return; }
+        fuseAnlegen();
+        if (document.getElementById("search").value.trim()) applyFilters();
+      });
     }
 
     populateGenreFilter(allMovies);
@@ -859,7 +916,9 @@ fetch(FILME_URL)
     ausAdresseUebernehmen();
   })
   .catch(err => {
-    document.getElementById("status").textContent = "Fehler beim Laden: " + err.message;
+    const st = document.getElementById("status");
+    st.style.display = "block";
+    st.textContent = "Fehler beim Laden: " + err.message;
   });
 
 // Beobachtet die Marke unterhalb des Rasters. Kommt sie in Sichtweite,

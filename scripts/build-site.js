@@ -98,6 +98,14 @@ main.kategorie{max-width:1400px}
 .knopf-gross{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
 .verwandt{margin-top:34px}
 .verwandt h2{font-size:18px;margin:0 0 12px}
+.genre-karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:18px}
+.genre-karte{display:flex;flex-direction:column;gap:2px;padding:14px;border-radius:12px;background:linear-gradient(135deg,#202020,#181818);border:1px solid #2a2a2a;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
+.genre-karte:hover{border-color:var(--accent);transform:translateY(-2px)}
+.genre-karte-bilder{display:flex;gap:6px;margin-bottom:10px}
+.genre-karte-bilder img{width:62px;height:93px;object-fit:cover;border-radius:5px;background:#222}
+.genre-karte b{font-size:16px;font-weight:600}
+.genre-karte>span:last-child{font-size:13px;color:var(--text-dim)}
+@media(max-width:640px){.genre-karten{grid-template-columns:repeat(2,1fr);gap:10px}.genre-karte{padding:10px}.genre-karte-bilder{gap:4px}.genre-karte-bilder img{width:calc((100% - 8px)/3);height:auto;aspect-ratio:2/3}.genre-karte b{font-size:14px}}
 .jahrzehnte{display:flex;flex-wrap:wrap;gap:8px}
 .jahrzehnte a{display:inline-flex;align-items:baseline;gap:6px;padding:9px 14px;border-radius:999px;background:#1c1c1c;border:1px solid #2e2e2e;color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
 .jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
@@ -547,7 +555,7 @@ function kopfbereich() {
       ${KOPF_JAHRZEHNTE.map((d) => `<option value="${d}">${d}er</option>`).join("")}
     </select>
     <select name="sort" aria-label="Sortierung" ${absenden}>
-      <option value="">Sortierung: Standard</option>
+      <option value="">Sortierung: Empfohlen</option>
       <option value="bewertung">Beste Bewertung</option>
       <option value="az">Titel A–Z</option>
       <option value="za">Titel Z–A</option>
@@ -558,7 +566,7 @@ function kopfbereich() {
     <a class="knopf zufall" href="/alle?zufall=1" aria-label="Zufällige Filme">&#127922;<span class="knopf-text"> Zufall</span></a>
   </form>
   <nav>
-    <a href="/alle">Alle Filme</a>
+    <a href="/genre">Genres</a>
     <a class="knopf" href="/alle?merkliste=1">&#9829; Merkliste</a>
   </nav>
 </header>
@@ -906,6 +914,129 @@ ${kopfbereich()}
 </html>`;
 }
 
+// Übersicht /genre (seit 01.12.2026): Ziel des Menüpunkts "Genres", der
+// "Alle Filme" ersetzt hat -- durch rund 7.000 Filme scrollt niemand. Zeigt
+// alle Genre-Seiten mit Filmzahl und drei Beispielpostern, darunter
+// Jahrzehnte und Themen (Sprungmarken #jahrzehnte und #themen für die
+// Brotkrumen der Kategorieseiten).
+function genreUebersicht(filme, kategorien) {
+  const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug);
+  const zahl = (n) => n.toLocaleString("de-DE");
+  const nachPfad = new Map(kategorien.map(([p, , n]) => [p, n]));
+  const genreKarten = Object.entries(GENRE_SEITEN)
+    .map(([name, [slug, plural]]) => {
+      const n = nachPfad.get(`/genre/${slug}`);
+      if (!n) return null;
+      const id = Number(Object.keys(GENRES).find((k) => GENRES[k] === name));
+      const beispiele = verfuegbar
+        .filter((m) => m.posterUrl && (m.genreIds || []).includes(id))
+        .sort((a, b) => gewichteteNote(b) - gewichteteNote(a))
+        .slice(0, 3);
+      return { slug, plural, n, beispiele };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.n - a.n);
+  const liste = (prefix) => kategorien.filter(([p]) => p.startsWith(prefix));
+  const h1Text = (html) => ((html.match(/<h1>([^<]*)<\/h1>/) || [])[1] || "").replace(/ kostenlos auf YouTube$/, "");
+  const url = `${BASE_URL}/genre`;
+  const daten = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Filme nach Genre",
+    url,
+    inLanguage: "de",
+    hasPart: genreKarten.map((g) => ({ "@type": "CollectionPage", name: `${g.plural} kostenlos auf YouTube`, url: `${BASE_URL}/genre/${g.slug}` })),
+  };
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filme nach Genre: kostenlose YouTube-Filme auf Deutsch | tubefilme</title>
+<meta name="description" content="Kostenlose YouTube-Filme auf Deutsch nach Genre: ${escapeHtml(genreKarten.slice(0, 6).map((g) => g.plural).join(", "))} und mehr, dazu Filme nach Jahrzehnt und Thema.">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Filme nach Genre: kostenlose YouTube-Filme auf Deutsch">
+<meta property="og:url" content="${url}">
+<link rel="preconnect" href="https://image.tmdb.org">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css">
+<script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie">
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Genres</span></nav>
+  <h1>Filme nach Genre</h1>
+  <p class="kategorie-text">Alle kostenlosen YouTube-Filme auf Deutsch, nach Genre geordnet. Jede Seite zeigt die bestbewerteten Filme zuerst. Einen bestimmten Film, Schauspieler oder Regisseur findest du über das Suchfeld oben.</p>
+  <div class="genre-karten">
+    ${genreKarten
+      .map(
+        (g, i) => `<a class="genre-karte" href="/genre/${g.slug}"><span class="genre-karte-bilder">${g.beispiele
+          .map((m) => `<img src="${escapeHtml(tmdbGroesse(m.posterUrl, 185))}" width="62" height="93" ${i < 4 ? "" : 'loading="lazy" '}decoding="async" alt="">`)
+          .join("")}</span><b>${escapeHtml(g.plural)}</b><span>${zahl(g.n)} Filme</span></a>`
+      )
+      .join("\n    ")}
+  </div>
+  <section class="verwandt" id="jahrzehnte"><h2>Filme nach Jahrzehnt</h2><div class="jahrzehnte">${liste("/jahrzehnt/")
+    .map(([p, , n]) => `<a href="${p}">${p.split("/").pop()}<span>${zahl(n)}</span></a>`)
+    .join("")}</div></section>
+  ${
+    liste("/thema/").length
+      ? `<section class="verwandt" id="themen"><h2>Themen</h2><div class="jahrzehnte">${liste("/thema/")
+          .map(([p, html, n]) => `<a href="${p}">${escapeHtml(h1Text(html))}<span>${zahl(n)}</span></a>`)
+          .join("")}</div></section>`
+      : ""
+  }
+</main>
+<footer>
+  <a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube
+</footer>
+</body>
+</html>
+`;
+}
+
+// Vorab gezeichnete Karten für /alle (seit 01.12.2026): Vorher war das
+// Raster leer, bis die Filmliste geladen war (am Handy rund 4,5 s). Jetzt
+// stehen die ersten 24 Karten der Standardansicht fertig in alle.html,
+// zwischen <!--vorab--> und <!--/vorab-->, dazu die Filmzahl zwischen
+// <!--anzahl--> und <!--/anzahl-->. Reihenfolge und Markup bilden das
+// Skript in alle.html genau nach (sortiereIntern "bewertung" über den Index:
+// Mittelwert C über alle Indexfilme, Filme ohne Note mit -1 ans Ende,
+// Werbetitel ganz hinten; movieCardHtml/posterHtml) -- so springt beim
+// Ersetzen nichts.
+function vorabKarten(filme) {
+  const imIndex = filme.filter((m) => m.verfuegbar !== false);
+  const M = 50;
+  let summe = 0;
+  let stimmen = 0;
+  for (const m of imIndex) if (m.voteCount && m.voteAverage) { summe += m.voteAverage * m.voteCount; stimmen += m.voteCount; }
+  const C = stimmen ? summe / stimmen : 6;
+  const w = (m) => (m.voteAverage ? ((m.voteCount || 0) / ((m.voteCount || 0) + M)) * m.voteAverage + (M / ((m.voteCount || 0) + M)) * C : -1);
+  const sortiert = [...imIndex].sort((a, b) => w(b) - w(a));
+  const reihe = sortiert.filter((m) => !m.titelUnsicher).concat(sortiert.filter((m) => m.titelUnsicher)).slice(0, 24);
+  const html = reihe
+    .map((m, i) => {
+      const laden = i < 6 ? 'fetchpriority="high"' : 'loading="lazy"';
+      let bild;
+      if (m.posterUrl) {
+        const klein = tmdbGroesse(m.posterUrl, 185);
+        const mittel = tmdbGroesse(m.posterUrl, 342);
+        bild = `<img class="" src="${mittel}" srcset="${klein} 185w, ${mittel} 342w" sizes="(max-width:640px) 33vw, 200px" ${laden} decoding="async" alt="${escapeHtml(m.title)}">`;
+      } else {
+        const gespeichert = `https://i.ytimg.com/vi/${m.videoId}/hqdefault.jpg`;
+        const hoch = `https://i.ytimg.com/vi/${m.videoId}/maxresdefault.jpg`;
+        const wechsel = `if(!this.dataset.r){this.dataset.r=1;this.src='${gespeichert}'}`;
+        const fallback = `onload="if(this.naturalWidth<=120){${wechsel}}" onerror="${wechsel}"`;
+        bild = `<div class="poster-yt "><img class="poster-yt-bg" src="${hoch}" ${fallback} alt="" aria-hidden="true"><img class="poster-yt-img" src="${hoch}" ${fallback} ${laden} alt="${escapeHtml(m.title)}"></div>`;
+      }
+      return `<a class="card" href="/${FILM_DIR}/${m.slug}"><div class="poster-frame">${m.matchConfidence === "niedrig" ? '<div class="low-confidence" title="Zuordnung unsicher">?</div>' : ""}${m.fsk ? `<div class="fsk-badge">FSK ${escapeHtml(String(m.fsk))}</div>` : ""}<button class="fav " data-fav="${m.videoId}">♥</button>${bild}</div><div class="meta"><div>${escapeHtml(m.title)}</div><div class="year">${jahrVon(m)} · ${escapeHtml(genreNamen(m.genreIds).slice(0, 2).join(", "))}</div></div></a>`;
+    })
+    .join("");
+  return { html, anzahl: imIndex.length, ids: reihe.map((m) => m.videoId) };
+}
+
 // llms.txt (seit 01.12.2026): Kurzbeschreibung der Seite für KI-Systeme im
 // vorgeschlagenen Format (https://llmstxt.org): Was ist tubefilme, welche
 // Seiten gibt es, Fakten zur Herkunft der Filme. Kostet nichts; ob große
@@ -980,7 +1111,7 @@ function baueKategorieseiten(filme) {
       alleLink: `/alle?genre=${encodeURIComponent(name)}`,
       alleText: `Alle ${liste.length.toLocaleString("de-DE")} ${plural} durchsuchen und filtern`,
       verwandt: genreVerweise.filter((v) => v.url !== `/genre/${slug}`),
-      brotkrumen: [{ name: "Genres", url: `${BASE_URL}/alle` }],
+      brotkrumen: [{ name: "Genres", url: `${BASE_URL}/genre` }],
     });
   }
 
@@ -1007,7 +1138,7 @@ function baueKategorieseiten(filme) {
       alleLink: `/alle?jahrzehnt=${d}`,
       alleText: `Alle ${liste.length.toLocaleString("de-DE")} Filme der ${d}er durchsuchen und filtern`,
       verwandt: dekVerweise.filter((v) => v.url !== `/jahrzehnt/${d}er`),
-      brotkrumen: [{ name: "Jahrzehnte", url: `${BASE_URL}/alle` }],
+      brotkrumen: [{ name: "Jahrzehnte", url: `${BASE_URL}/genre#jahrzehnte` }],
     });
   }
 
@@ -1031,7 +1162,7 @@ function baueKategorieseiten(filme) {
       alleLink: `/alle?thema=${encodeURIComponent(def.titel)}`,
       alleText: `Alle ${def.seite.name} durchsuchen`,
       verwandt: genreVerweise.slice(0, 8),
-      brotkrumen: [{ name: "Themen", url: `${BASE_URL}/alle` }],
+      brotkrumen: [{ name: "Themen", url: `${BASE_URL}/genre#themen` }],
     });
   }
 
@@ -1516,6 +1647,9 @@ async function main() {
     await fs.mkdir(path.dirname(datei), { recursive: true });
     await schreibeWennGeaendert(datei, html);
   }
+  // Übersicht /genre (genre/index.html, von Vercel als /genre ausgeliefert)
+  await schreibeWennGeaendert("genre/index.html", genreUebersicht(filme, kategorien));
+  katErwartet.add("genre/index.html");
   for (const ordner of ["genre", "jahrzehnt", "thema"]) {
     let dateien = [];
     try {
@@ -1525,6 +1659,15 @@ async function main() {
     }
     for (const d of dateien) if (d.endsWith(".html") && !katErwartet.has(`${ordner}/${d}`)) await fs.unlink(path.join(ordner, d));
   }
+  // Vorab-Karten in alle.html einsetzen (siehe vorabKarten)
+  {
+    const alle = await fs.readFile("alle.html", "utf-8");
+    const v = vorabKarten(filme);
+    const neu = alle
+      .replace(/<!--vorab-->[\s\S]*?<!--\/vorab-->/, () => `<!--vorab-->${v.html}<!--/vorab-->`)
+      .replace(/<!--anzahl-->[\s\S]*?<!--\/anzahl-->/, () => `<!--anzahl-->${v.anzahl.toLocaleString("de-DE")} Filme<!--/anzahl-->`);
+    await schreibeWennGeaendert("alle.html", neu);
+  }
   console.log(`Kategorieseiten:        ${kategorien.length} (${kategorien.map(([p, , n]) => `${p} ${n}`).join(", ")})`);
 
   // 4. Sitemap und robots.txt
@@ -1533,6 +1676,7 @@ async function main() {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     `  <url><loc>${BASE_URL}/</loc><lastmod>${heute}</lastmod><priority>1.0</priority></url>\n` +
     `  <url><loc>${BASE_URL}/alle</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
+    `  <url><loc>${BASE_URL}/genre</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
     kategorien.map(([pfad]) => `  <url><loc>${BASE_URL}${pfad}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n`).join("") +
     filme
       .filter((m) => m.verfuegbar !== false)
