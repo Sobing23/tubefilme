@@ -3,3 +3,4 @@ Allow: /
 Disallow: /review
 
 Sitemap: https://www.tubefilme.de/sitemap.xml
+Sitemap: https://www.tubefilme.de/sitemap-videos.xml
