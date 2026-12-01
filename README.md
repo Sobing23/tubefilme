@@ -587,6 +587,16 @@ Seit 01.12.2026 trägt jede abspielbare Filmseite im `Movie`-Eintrag ein `video`
 
 Die Bewertung meldete bis dahin immer `ratingCount: 1`; jetzt die echte Stimmenzahl von TMDB, ohne Stimmen keine Bewertung.
 
+## Kategorieseiten: Genres, Jahrzehnte, Themen
+
+Seit 01.12.2026 gibt es fertige Seiten statt nur `/alle?genre=…` (eine Liste, die erst im Browser entsteht und unter einer Adresse mit Parameter steht – Suchmaschinen werten das kaum). `baueKategorieseiten()` in `build-site.js`:
+
+- **`/genre/<slug>`** für 18 Genres (ab 15 Filmen), etwa `/genre/western` „Western kostenlos auf YouTube“ mit eigenem kurzem Text je Genre (`GENRE_SEITEN`).
+- **`/jahrzehnt/<1980er>`** für alle Jahrzehnte ab 10 Filmen, Text mit den drei bestbewerteten Filmen.
+- **`/thema/<slug>`** für Monats-Specials mit `seite` in `config/specials.json`: bisher `weihnachtsfilme` und `halloween-filme` (nur Stichwort-Treffer, ohne Horror außer an Halloween). Weitere Monate erst nach Prüfung der Trefferliste freischalten.
+
+Jede Seite: Titel „… kostenlos auf YouTube: 593 ganze Filme auf Deutsch“, Pfad-Navigation, kurzer Text, die 60 bestbewerteten Filme (gewichtete Note) als Raster, Link auf die vollständige gefilterte Liste, „Weiter stöbern“ mit den anderen Genres bzw. Jahrzehnten; strukturierte Daten `CollectionPage` mit `ItemList` und `BreadcrumbList`. Alle Seiten stehen in `sitemap.xml`. Genre-Kacheln und Jahrzehnt-Knöpfe der Startseite sowie die Genres in der Infozeile jeder Filmseite verlinken dorthin.
+
 ## Aufbau der Startseite
 
 Seit 01.12.2026 wechseln sich Text und Inhalte ab, statt 13 gleichförmiger Posterreihen mit je 18 Filmen (`baueStartseite()` in `build-site.js`):

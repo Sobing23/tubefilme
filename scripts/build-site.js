@@ -74,6 +74,30 @@ header.top .umbruch,header.top .filter-knopf{display:none}
 main{max-width:960px;margin:0 auto;padding:24px 20px 60px}
 h1{font-size:26px;margin:0 0 6px}
 .sub{color:var(--text-dim);font-size:14px;margin-bottom:18px}
+.sub a{color:inherit;text-decoration:underline;text-decoration-color:#555;text-underline-offset:3px}
+.sub a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+main.kategorie{max-width:1400px}
+.brotkrumen{font-size:13px;color:var(--text-dim);margin-bottom:10px}
+.brotkrumen a{color:var(--text-dim);text-decoration:none}
+.brotkrumen a:hover{color:var(--accent)}
+.kategorie-text{color:#cfcfcf;max-width:820px;margin:0 0 22px;line-height:1.65}
+.raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:22px 14px}
+.raster .kachel{display:block;text-decoration:none;color:var(--text)}
+.raster .kachel img,.raster .kachel-yt{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px;background:#222;display:block}
+.raster .kachel-yt{position:relative;overflow:hidden;background:#111}
+.raster .kachel-yt img.bg{position:absolute;inset:0;width:100%;height:100%;filter:blur(14px) brightness(.45);transform:scale(1.15)}
+.raster .kachel-yt img.fg{position:absolute;top:50%;left:50%;width:145%;height:auto;aspect-ratio:auto;transform:translate(-50%,-50%);background:none}
+.raster .kachel-titel{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;margin-top:6px;line-height:1.3}
+.raster .kachel-jahr{display:block;font-size:12px;color:var(--text-dim)}
+.kategorie-alle{margin:28px 0 8px;text-align:center}
+.knopf-gross{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.verwandt{margin-top:34px}
+.verwandt h2{font-size:18px;margin:0 0 12px}
+.jahrzehnte{display:flex;flex-wrap:wrap;gap:8px}
+.jahrzehnte a{display:inline-flex;align-items:baseline;gap:6px;padding:9px 14px;border-radius:999px;background:#1c1c1c;border:1px solid #2e2e2e;color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
+.jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
+.jahrzehnte a:hover{border-color:var(--accent)}
+@media(max-width:640px){.raster{grid-template-columns:repeat(3,1fr);gap:16px 10px}.raster .kachel-titel{font-size:12px}}
 .frei{margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);font-weight:600}
 .player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;cursor:pointer}
 .player img{width:100%;height:100%;object-fit:cover;display:block}
@@ -322,7 +346,7 @@ function filmSeite(m, aehnliche) {
   const infoZeile = [
     jahr,
     m.duration ? dauerLesbar(m.duration) : "",
-    genres.join(", "),
+    genres.length ? "@@GENRES@@" : "",
     m.fsk ? `FSK ${m.fsk}` : "",
     m.voteAverage ? `★ ${Number(m.voteAverage).toFixed(1)}` : "",
   ].filter(Boolean).join(" · ");
@@ -359,7 +383,7 @@ ${kopfbereich()}
 <main>
   <h1>${escapeHtml(m.title)}</h1>
   ${nichtVerfuegbar ? "" : `<p class="frei">Ganzer Film · kostenlos auf YouTube · Deutsch</p>`}
-  <div class="sub">${escapeHtml(infoZeile)}</div>
+  <div class="sub">${escapeHtml(infoZeile).replace("@@GENRES@@", genres.map((g) => `<a href="${genreSeitenLink(g)}">${escapeHtml(g)}</a>`).join(", "))}</div>
 
   ${nichtVerfuegbar ? `<div class="hinweis">
     <strong>Derzeit nicht abspielbar</strong>
@@ -686,6 +710,7 @@ export function themaDesMonats(filme, datum = berlinDatum()) {
     titel: def.titel,
     untertitel: def.untertitel || "",
     ids: new Set(treffer.map((t) => t.m.videoId)),
+    stichwortIds: new Set(treffer.filter((t) => t.perWort).map((t) => t.m.videoId)),
     anzahl: treffer.length,
     slider: pool.slice(0, 4),
   };
@@ -773,6 +798,187 @@ function topKachel(m, platz) {
 // Genres, Top 10, Jahrzehnte, Klassiker, häufige Fragen. Die Texte sind
 // zugleich der Suchmaschinentext der Seite; die Fragen stehen zusätzlich
 // als FAQPage-Daten (schema.org) im Kopf.
+// KATEGORIESEITEN (seit 01.12.2026): /genre/western, /jahrzehnt/1980er,
+// /thema/weihnachtsfilme. Bis dahin führten Genre-Links auf
+// /alle?genre=..., eine Liste, die erst im Browser entsteht und unter einer
+// Adresse mit Parameter steht -- Suchmaschinen werten das kaum. Diese Seiten
+// sind fertiges HTML mit eigener Überschrift, kurzem Text, den 60 besten
+// Filmen (gewichtete Note) und dem Link auf die vollständige Liste.
+const KATEGORIE_MAX = 60;
+
+const GENRE_SEITEN = {
+  Action: ["actionfilme", "Actionfilme", "Verfolgungsjagden, Schießereien und Kampfszenen: von Martial-Arts-Klassikern über Agentenfilme bis zu modernen Actionthrillern."],
+  Abenteuer: ["abenteuerfilme", "Abenteuerfilme", "Schatzsuchen, Expeditionen und Reisen in ferne Länder – Abenteuer für die ganze Familie und für Erwachsene."],
+  Animation: ["animationsfilme", "Animationsfilme", "Zeichentrick, Computeranimation und Stop-Motion – vor allem Filme für Kinder und Familien."],
+  Komödie: ["komoedien", "Komödien", "Von Slapstick und Klamauk über romantische Komödien bis zu schwarzem Humor."],
+  Krimi: ["krimis", "Krimis", "Ermittler, Detektive und Verbrecher: klassische Whodunits, Gangsterfilme und Polizeidramen."],
+  Drama: ["dramen", "Dramen", "Geschichten über Menschen in Ausnahmesituationen, Familien, Schicksale und große Gefühle."],
+  Familie: ["familienfilme", "Familienfilme", "Filme, die Kinder und Erwachsene gemeinsam schauen können – Märchen, Tierfilme und Abenteuer."],
+  Fantasy: ["fantasyfilme", "Fantasyfilme", "Magie, Fabelwesen und fremde Welten – von Märchenverfilmungen bis zu Sagen und Legenden."],
+  Historie: ["historienfilme", "Historienfilme", "Filme über historische Ereignisse und Persönlichkeiten, vom Altertum bis ins 20. Jahrhundert."],
+  Horror: ["horrorfilme", "Horrorfilme", "Geister, Monster und Psychoterror – vom klassischen Gruselfilm bis zum modernen Horror. Viele Titel sind erst ab 16 oder 18 Jahren freigegeben."],
+  Musik: ["musikfilme", "Musikfilme", "Filme rund um Musik, Bands und Bühnen – Musicals, Tanzfilme und Musikerbiografien."],
+  Mystery: ["mysteryfilme", "Mysteryfilme", "Rätselhafte Ereignisse, ungeklärte Fälle und übernatürliche Spannung."],
+  Romantik: ["liebesfilme", "Liebesfilme", "Romanzen, Liebeskomödien und große Gefühle – vom Heimatfilm bis zur modernen Romcom."],
+  "Science Fiction": ["science-fiction-filme", "Science-Fiction-Filme", "Raumschiffe, Zeitreisen, Roboter und Zukunftsvisionen – von B-Movie-Klassikern bis zu aktuellen Produktionen."],
+  "TV-Film": ["tv-filme", "TV-Filme", "Spielfilme, die fürs Fernsehen produziert wurden: Krimis, Romanzen, Familien- und Weihnachtsfilme."],
+  Thriller: ["thriller", "Thriller", "Spannung bis zur letzten Minute: Psychothriller, Verschwörungen, Entführungen und Katz-und-Maus-Spiele."],
+  Kriegsfilm: ["kriegsfilme", "Kriegsfilme", "Filme über Kriege und ihre Folgen, vom Ersten Weltkrieg bis zu modernen Konflikten."],
+  Western: ["western", "Western", "Cowboys, Revolverhelden und der Wilde Westen – amerikanische Klassiker und Italowestern."],
+};
+
+function genreSeitenLink(name) {
+  const g = GENRE_SEITEN[name];
+  return g ? `/genre/${g[0]}` : `/alle?genre=${encodeURIComponent(name)}`;
+}
+
+function rasterKachel(m) {
+  return kachel(m).replace('class="kachel"', 'class="kachel raster-kachel"');
+}
+
+function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verwandt, brotkrumen }) {
+  const zahl = filme.length.toLocaleString("de-DE");
+  const url = `${BASE_URL}${pfad}`;
+  const gezeigt = [...filme].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, KATEGORIE_MAX);
+  const beschreibung = `${h1}: ${zahl} ganze Filme kostenlos auf Deutsch, legal auf YouTube – ohne Konto, ohne Abo. ${text}`.slice(0, 158).replace(/\s+\S*$/, "") + "…";
+  const daten = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        name: h1,
+        url,
+        description: text,
+        inLanguage: "de",
+        isPartOf: { "@type": "WebSite", name: "tubefilme", url: `${BASE_URL}/` },
+        mainEntity: {
+          "@type": "ItemList",
+          numberOfItems: filme.length,
+          itemListElement: gezeigt.slice(0, 20).map((m, i) => ({ "@type": "ListItem", position: i + 1, url: `${BASE_URL}/${FILM_DIR}/${m.slug}`, name: m.title })),
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [{ name: "tubefilme", url: `${BASE_URL}/` }, ...brotkrumen, { name: h1, url }].map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b.name, item: b.url })),
+      },
+    ],
+  };
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${escapeHtml(titel)} | tubefilme</title>
+<meta name="description" content="${escapeHtml(beschreibung)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${escapeHtml(titel)}">
+<meta property="og:description" content="${escapeHtml(beschreibung)}">
+<meta property="og:url" content="${url}">
+${gezeigt[0] && gezeigt[0].posterUrl ? `<meta property="og:image" content="${escapeHtml(gezeigt[0].posterUrl)}">` : ""}
+<link rel="preconnect" href="https://image.tmdb.org">
+${ICON_KOPF}
+<link rel="stylesheet" href="/film/style.css">
+<script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie">
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a>${brotkrumen.map((b) => ` › <a href="${b.url.replace(BASE_URL, "")}">${escapeHtml(b.name)}</a>`).join("")} › <span>${escapeHtml(h1)}</span></nav>
+  <h1>${escapeHtml(h1)}</h1>
+  <p class="kategorie-text"><strong>${zahl} ganze Filme</strong>, die auf YouTube kostenlos und auf Deutsch laufen. ${escapeHtml(text)} Hier stehen die ${Math.min(KATEGORIE_MAX, filme.length)} bestbewerteten; alle findest du in der vollständigen Liste.</p>
+  <div class="raster">
+    ${gezeigt.map(rasterKachel).join("\n    ")}
+  </div>
+  ${filme.length > gezeigt.length ? `<p class="kategorie-alle"><a class="knopf-gross" href="${alleLink}">${escapeHtml(alleText)} &rarr;</a></p>` : ""}
+  ${verwandt.length ? `<section class="verwandt"><h2>Weiter stöbern</h2><div class="jahrzehnte">${verwandt.map((v) => `<a href="${v.url}">${escapeHtml(v.name)}${v.zahl ? `<span>${v.zahl.toLocaleString("de-DE")}</span>` : ""}</a>`).join("")}</div></section>` : ""}
+</main>
+<footer>
+  <a href="/alle">Alle kostenlosen YouTube-Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube
+</footer>
+</body>
+</html>`;
+}
+
+// Baut alle Kategorieseiten und gibt [pfad, html, anzahl] zurück.
+function baueKategorieseiten(filme) {
+  const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug);
+  const seiten = [];
+
+  // Genres
+  const nachGenre = new Map();
+  for (const m of verfuegbar) for (const id of m.genreIds || []) if (GENRES[id]) (nachGenre.get(GENRES[id]) || nachGenre.set(GENRES[id], []).get(GENRES[id])).push(m);
+  const genreListe = [...nachGenre].filter(([name, l]) => GENRE_SEITEN[name] && l.length >= 15).sort((a, b) => b[1].length - a[1].length);
+  const genreVerweise = genreListe.map(([name, l]) => ({ name: GENRE_SEITEN[name][1], url: genreSeitenLink(name), zahl: l.length }));
+  for (const [name, liste] of genreListe) {
+    const [slug, plural, text] = GENRE_SEITEN[name];
+    seiten.push({
+      pfad: `/genre/${slug}`,
+      titel: `${plural} kostenlos auf YouTube: ${liste.length.toLocaleString("de-DE")} ganze Filme auf Deutsch`,
+      h1: `${plural} kostenlos auf YouTube`,
+      text,
+      filme: liste,
+      alleLink: `/alle?genre=${encodeURIComponent(name)}`,
+      alleText: `Alle ${liste.length.toLocaleString("de-DE")} ${plural} durchsuchen und filtern`,
+      verwandt: genreVerweise.filter((v) => v.url !== `/genre/${slug}`),
+      brotkrumen: [{ name: "Genres", url: `${BASE_URL}/alle` }],
+    });
+  }
+
+  // Jahrzehnte
+  const nachDek = new Map();
+  for (const m of verfuegbar) {
+    const j = parseInt(jahrVon(m), 10);
+    if (j > 1880 && j < 2100) {
+      const d = Math.floor(j / 10) * 10;
+      (nachDek.get(d) || nachDek.set(d, []).get(d)).push(m);
+    }
+  }
+  const dekListe = [...nachDek].filter(([, l]) => l.length >= 10).sort((a, b) => a[0] - b[0]);
+  const dekVerweise = dekListe.map(([d, l]) => ({ name: `${d}er`, url: `/jahrzehnt/${d}er`, zahl: l.length }));
+  for (const [d, liste] of dekListe) {
+    const kurz = d >= 1950 && d < 2000 ? `${String(d).slice(2)}er` : `${d}er`;
+    const beste = [...liste].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, 3).map((m) => m.title);
+    seiten.push({
+      pfad: `/jahrzehnt/${d}er`,
+      titel: `Filme der ${kurz} kostenlos auf YouTube: ${liste.length.toLocaleString("de-DE")} ganze Filme auf Deutsch`,
+      h1: `Filme der ${d}er-Jahre kostenlos auf YouTube`,
+      text: `Spielfilme aus den Jahren ${d} bis ${d + 9}${beste.length ? `, darunter ${beste.join(", ")}` : ""}.`,
+      filme: liste,
+      alleLink: `/alle?jahrzehnt=${d}`,
+      alleText: `Alle ${liste.length.toLocaleString("de-DE")} Filme der ${d}er durchsuchen und filtern`,
+      verwandt: dekVerweise.filter((v) => v.url !== `/jahrzehnt/${d}er`),
+      brotkrumen: [{ name: "Jahrzehnte", url: `${BASE_URL}/alle` }],
+    });
+  }
+
+  // Themen aus config/specials.json, die eine eigene Seite haben ("seite")
+  for (const [monat, def] of Object.entries(SPECIALS)) {
+    if (!def || !def.seite || def.aus) continue;
+    const t = themaDesMonats(filme, `2026-${String(monat).padStart(2, "0")}-15`);
+    if (!t) continue;
+    // Wie im Slider: ohne die ausgeschlossenen Genres (Standard Horror) --
+    // "Jessy - Die Treppe in den Tod" (Black Christmas) ist ein Weihnachts-
+    // film, gehört aber nicht auf Platz 2 der Weihnachtsseite.
+    const ohne = new Set(def.ohneGenresImSlider ?? [27]);
+    const liste = verfuegbar.filter((m) => t.stichwortIds.has(m.videoId) && !(m.genreIds || []).some((g) => ohne.has(g)));
+    if (liste.length < 10) continue;
+    seiten.push({
+      pfad: `/thema/${def.seite.slug}`,
+      titel: `${def.seite.name} kostenlos auf YouTube: ${liste.length.toLocaleString("de-DE")} ganze Filme auf Deutsch`,
+      h1: `${def.seite.name} kostenlos auf YouTube`,
+      text: def.seite.text,
+      filme: liste,
+      alleLink: `/alle?thema=${encodeURIComponent(def.titel)}`,
+      alleText: `Alle ${def.seite.name} durchsuchen`,
+      verwandt: genreVerweise.slice(0, 8),
+      brotkrumen: [{ name: "Themen", url: `${BASE_URL}/alle` }],
+    });
+  }
+
+  return seiten.map((s) => [s.pfad, kategorieSeite(s), s.filme.length]);
+}
+
 function baueStartseite(filme, thema = null) {
   // Nur abspielbare Filme mit echtem Titel
   const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher);
@@ -1006,7 +1212,7 @@ ${reihe("Neu dazugekommen", neu, "/alle?sort=neu-aufgenommen")}
 <section class="block">
   <h2>Nach Genre stöbern</h2>
   <div class="genre-raster">
-    ${genres.map(([name, n], i) => `<a class="genre-kachel${i >= 10 ? " extra" : ""}" href="/alle?genre=${encodeURIComponent(name)}"><b>${escapeHtml(name)}</b><span>${zahl(n)} Filme</span></a>`).join("\n    ")}
+    ${genres.map(([name, n], i) => `<a class="genre-kachel${i >= 10 ? " extra" : ""}" href="${genreSeitenLink(name)}"><b>${escapeHtml(name)}</b><span>${zahl(n)} Filme</span></a>`).join("\n    ")}
   </div>
   ${genres.length > 10 ? `<button type="button" class="genre-mehr" onclick="this.previousElementSibling.classList.add('alle');this.remove()">Alle ${genres.length} Genres anzeigen</button>` : ""}
 </section>
@@ -1023,7 +1229,7 @@ ${
 <section class="block">
   <h2>Filme aus jedem Jahrzehnt</h2>
   <div class="jahrzehnte">
-    ${jahrzehnte.map(([d, n]) => `<a href="/alle?jahrzehnt=${d}">${d}er<span>${zahl(n)}</span></a>`).join("\n    ")}
+    ${jahrzehnte.map(([d, n]) => `<a href="/jahrzehnt/${d}er">${d}er<span>${zahl(n)}</span></a>`).join("\n    ")}
   </div>
 </section>
 
@@ -1222,12 +1428,34 @@ async function main() {
   // 3b. Startseite als fertiges HTML
   await schreibeWennGeaendert("index.html", baueStartseite(filme, thema));
 
+  // 3c. Kategorieseiten (/genre/..., /jahrzehnt/..., /thema/...); nicht mehr
+  // benötigte Seiten fallen weg
+  const kategorien = baueKategorieseiten(filme);
+  const katErwartet = new Set();
+  for (const [pfad, html] of kategorien) {
+    const datei = `${pfad.slice(1)}.html`;
+    katErwartet.add(datei);
+    await fs.mkdir(path.dirname(datei), { recursive: true });
+    await schreibeWennGeaendert(datei, html);
+  }
+  for (const ordner of ["genre", "jahrzehnt", "thema"]) {
+    let dateien = [];
+    try {
+      dateien = await fs.readdir(ordner);
+    } catch {
+      continue;
+    }
+    for (const d of dateien) if (d.endsWith(".html") && !katErwartet.has(`${ordner}/${d}`)) await fs.unlink(path.join(ordner, d));
+  }
+  console.log(`Kategorieseiten:        ${kategorien.length} (${kategorien.map(([p, , n]) => `${p} ${n}`).join(", ")})`);
+
   // 4. Sitemap und robots.txt
   const heute = new Date().toISOString().slice(0, 10);
   const sitemap =
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     `  <url><loc>${BASE_URL}/</loc><lastmod>${heute}</lastmod><priority>1.0</priority></url>\n` +
     `  <url><loc>${BASE_URL}/alle</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
+    kategorien.map(([pfad]) => `  <url><loc>${BASE_URL}${pfad}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n`).join("") +
     filme
       .filter((m) => m.verfuegbar !== false)
       .map((m) => `  <url><loc>${BASE_URL}/${FILM_DIR}/${m.slug}</loc><lastmod>${heute}</lastmod><priority>0.7</priority></url>`)

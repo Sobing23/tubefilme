@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Monats-Special oben auf der Startseite (build-site.js, themaDesMonats). Je Monat: titel, untertitel. Treffer über Stichwörter (reguläre Ausdrücke ab Wortanfang): 'woerter' im deutschen Titel, 'originalWoerter' im Originaltitel, 'inhaltWoerter' in der Beschreibung (nur eindeutige Begriffe); und/oder 'genres' (TMDB-Genre-IDs). 'ausschluss' verwirft Treffer anhand von Titel und Originaltitel. Filme mit Stichwort-Treffer stehen im Slider vor reinen Genre-Treffern. Slider: nur Filme mit Szenenbild, ab 'minBewertung' (Standard 5.8), höchstens 'maxFsk' (Standard 12; ohne FSK-Angabe zählt als erlaubt), ohne 'ohneGenresImSlider' (Standard: Horror). Täglich andere 4 Filme aus den 20 besten Treffern. 'aus': true schaltet einen Monat ab. Test eines Monats: THEMA_DATUM=2026-10-15 node scripts/build-site.js",
+  "_hinweis": "Monats-Special oben auf der Startseite (build-site.js, themaDesMonats). Je Monat: titel, untertitel. Treffer über Stichwörter (reguläre Ausdrücke ab Wortanfang): 'woerter' im deutschen Titel, 'originalWoerter' im Originaltitel, 'inhaltWoerter' in der Beschreibung (nur eindeutige Begriffe); und/oder 'genres' (TMDB-Genre-IDs). 'ausschluss' verwirft Treffer anhand von Titel und Originaltitel. Filme mit Stichwort-Treffer stehen im Slider vor reinen Genre-Treffern. Slider: nur Filme mit Szenenbild, ab 'minBewertung' (Standard 5.8), höchstens 'maxFsk' (Standard 12; ohne FSK-Angabe zählt als erlaubt), ohne 'ohneGenresImSlider' (Standard: Horror). Täglich andere 4 Filme aus den 20 besten Treffern. 'aus': true schaltet einen Monat ab. Test eines Monats: THEMA_DATUM=2026-10-15 node scripts/build-site.js 'seite' ({slug, name, text}) erzeugt zusätzlich eine dauerhafte Themenseite /thema/<slug> mit allen Stichwort-Treffern (nur für geprüfte Monate setzen).",
   "1": {
     "titel": "Winterzeit",
     "untertitel": "Schnee, Eis und lange Abende",
@@ -227,7 +227,7 @@
       "halloween",
       "geist(?!lich)",
       "spuk",
-      "hexe",
+      "hexe(?!r)",
       "vampir",
       "zombie",
       "dämon",
@@ -260,7 +260,12 @@
       "christmas",
       "x-?mas",
       "nikolaus"
-    ]
+    ],
+    "seite": {
+      "slug": "halloween-filme",
+      "name": "Halloween- und Gruselfilme",
+      "text": "Geister, Hexen, Vampire und Spukhäuser – Filme für die Halloween-Nacht, vom Gruselklassiker bis zum Horrorfilm."
+    }
   },
   "11": {
     "titel": "Krimi-Monat",
@@ -305,6 +310,11 @@
     ],
     "ausschluss": [
       "santana"
-    ]
+    ],
+    "seite": {
+      "slug": "weihnachtsfilme",
+      "name": "Weihnachtsfilme",
+      "text": "Romantische Weihnachtskomödien, Familienfilme und Klassiker rund um Heiligabend, Weihnachtsmann und Christkind."
+    }
   }
 }
