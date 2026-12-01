@@ -14,13 +14,25 @@ header.top nav{margin-left:auto;display:flex;gap:14px;align-items:center}
 header.top nav a{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap}
 header.top nav a.knopf{color:var(--text)}
 header.top nav a:hover{color:var(--text)}
+header.top .umbruch,header.top .filter-knopf{display:none}
+/* Handy (seit 01.12.2026): oben Logo, Alle Filme, Merkliste; darunter
+   Suche, Filter, Zufall. Genre/FSK/Jahre/Sortierung erst nach Tippen auf
+   "Filter" -- vorher war der Kopf rund 210 px hoch, jetzt rund 110 px. */
 @media(max-width:640px){
-  header.top{position:static;gap:8px;padding:12px 14px}
-  header.top .marke{font-size:18px}
-  header.top .search-wrap{order:3;max-width:none;width:100%}
-  header.top select{order:4;flex:1 1 calc(50% - 4px);min-width:0;width:calc(50% - 4px)}
-  header.top .kopf-form .knopf{order:5}
-  header.top nav{order:6;margin-left:auto}
+  header.top{position:static;gap:8px;padding:10px 14px}
+  header.top .marke{font-size:18px;order:0}
+  header.top nav{order:1;margin-left:auto;gap:12px}
+  header.top nav a.knopf{padding:8px 12px}
+  header.top .umbruch{display:block;order:2;flex-basis:100%;height:0}
+  header.top .search-wrap{order:3;flex:1 1 0;min-width:0;max-width:none}
+  header.top .filter-knopf{order:4;display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:8px;border:1px solid #333;background:#1a1a1a;color:var(--text);font-size:14px;font-family:inherit;cursor:pointer}
+  header.top.filter-offen .filter-knopf{border-color:var(--accent);color:var(--accent)}
+  header.top .kopf-form .knopf.zufall{order:5;padding:10px 12px}
+  header.top .knopf-text{display:none}
+  header.top .umbruch-filter{display:none;order:6}
+  header.top.filter-offen .umbruch-filter{display:block}
+  header.top select{display:none;order:7;flex:1 1 calc(50% - 4px);min-width:0;width:calc(50% - 4px)}
+  header.top.filter-offen select{display:block}
 }
 main{max-width:960px;margin:0 auto;padding:24px 20px 60px}
 h1{font-size:26px;margin:0 0 6px}

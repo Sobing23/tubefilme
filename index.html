@@ -80,10 +80,13 @@
 <body>
 <header class="top">
   <a class="marke" href="/">tube<span>filme</span></a>
+  <span class="umbruch" aria-hidden="true"></span>
   <form class="kopf-form" action="/alle" method="get" role="search" onsubmit="for(const e of this.elements){if(e.name&&!e.value)e.disabled=true}">
     <div class="search-wrap">
-      <input type="search" name="q" placeholder="Filme, Genre, Schauspieler oder Regie durchsuchen..." aria-label="Filme durchsuchen">
+      <input type="search" name="q" placeholder="Film, Genre oder Person suchen" aria-label="Filme durchsuchen">
     </div>
+    <button type="button" class="filter-knopf" aria-expanded="false" onclick="var h=this.closest('header'),o=h.classList.toggle('filter-offen');this.setAttribute('aria-expanded',o)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Filter</span></button>
+    <span class="umbruch umbruch-filter" aria-hidden="true"></span>
     <select name="genre" aria-label="Genre" onchange="this.form.requestSubmit ? this.form.requestSubmit() : this.form.submit()">
       <option value="">Alle Genres</option>
       <option value="Abenteuer">Abenteuer</option><option value="Action">Action</option><option value="Animation">Animation</option><option value="Drama">Drama</option><option value="Familie">Familie</option><option value="Fantasy">Fantasy</option><option value="Historie">Historie</option><option value="Horror">Horror</option><option value="Komödie">Komödie</option><option value="Kriegsfilm">Kriegsfilm</option><option value="Krimi">Krimi</option><option value="Musik">Musik</option><option value="Mystery">Mystery</option><option value="Romantik">Romantik</option><option value="Science Fiction">Science Fiction</option><option value="Thriller">Thriller</option><option value="TV-Film">TV-Film</option><option value="Western">Western</option>
@@ -104,7 +107,7 @@
       <option value="neu">Neueste zuerst</option>
       <option value="alt">Älteste zuerst</option>
     </select>
-    <a class="knopf" href="/alle?zufall=1">&#127922; Zufall</a>
+    <a class="knopf zufall" href="/alle?zufall=1" aria-label="Zufällige Filme">&#127922;<span class="knopf-text"> Zufall</span></a>
   </form>
   <nav>
     <a href="/alle">Alle Filme</a>
