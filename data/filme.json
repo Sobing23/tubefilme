@@ -174899,7 +174899,7 @@
     "runtime": 95,
     "plausibelVersion": 4,
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-11-28",
     "voteCount": 28,
     "stimmenStand": "2026-12-01"
@@ -188412,7 +188412,10 @@
     "runtime": 90,
     "plausibelVersion": 4,
     "voteCount": 130,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-02"
   },
   {
     "videoId": "fTd6HoCYwbE",
@@ -292525,12 +292528,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "GXCXvj_4IWc",
-    "youtubeTitle": "Johnny Guitar - Gejagt, gehaßt, gefürchtet | 4K | Westernfilm",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/GXCXvj_4IWc/hqdefault.jpg",
+    "videoId": "c2w0pOSmiVQ",
+    "youtubeTitle": "WESTERN EPOS | JOHNNY GUITAR - Gejagt, gehaßt, gefürchtet (Westernfilm, Legendenfilm, Filme Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/c2w0pOSmiVQ/hqdefault.jpg",
     "duration": "PT1H45M31S",
     "publishedAt": "2026-03-01T18:00:30Z",
-    "channelName": "Grjngo Westernfilme",
+    "channelName": "Bronco",
     "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
     "tmdbId": 26596,
     "title": "Johnny Guitar - Wenn Frauen hassen",
@@ -352038,9 +352041,9 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "_-novGBtkWU",
-    "youtubeTitle": "🚨Empfohlen für alle Fans spannungsgeladener Filme! Der Killer geht auf die Jagd | Ganzer auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/_-novGBtkWU/hqdefault.jpg",
+    "videoId": "ynvHaHlIqdY",
+    "youtubeTitle": "Dieser Film lässt Sie den Atem anhalten🎬Der Voyeur – Von einem Spanner verfolgt 🎬 Ganzer auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ynvHaHlIqdY/hqdefault.jpg",
     "duration": "PT1H29M27S",
     "publishedAt": "2026-07-17T18:23:16Z",
     "channelName": "NEORA",
@@ -352080,9 +352083,6 @@
     ],
     "fsk": null,
     "slug": "der-voyeur-von-einem-spanner-verfolgt",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-22",
     "voteCount": 9,
     "stimmenStand": "2026-12-01"
   },
@@ -359928,9 +359928,6 @@
     ],
     "fsk": "6",
     "slug": "der-kapitaen",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-30",
     "voteCount": 5,
     "stimmenStand": "2026-12-01"
   },
@@ -369477,5 +369474,405 @@
     "writer": [],
     "fsk": null,
     "slug": "flavor-of-death"
+  },
+  {
+    "videoId": "i3xvphxZfRY",
+    "youtubeTitle": "Witch Game (2023 | Ein VR-Spiel öffnet das Tor zur Hexenwelt | Ganzer Film | HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/i3xvphxZfRY/hqdefault.jpg",
+    "duration": "PT1H26M22S",
+    "publishedAt": "2026-12-02T18:15:10Z",
+    "channelName": "ZOMBIEWORLD",
+    "channelId": "UCDD1U4CEvLz6kKuIQwGivdg",
+    "tmdbId": 1067833,
+    "title": "Witch Game",
+    "originalTitle": "Juego de brujas",
+    "overview": "Gamerin Mara (Lourdes Mansilla) ist stocksauer – haben ihre Eltern (Martin Borisenko, Alexia Moyano) ihr doch die von ihr geplante Party zu ihrem 18. Geburtstag verboten. Während sie noch schmollt, entdeckt Mara vor der Haustür ein an sie adressiertes Päckchen. Bei dem zunächst vergeblichen Versuch, den Kasten zu öffnen, verletzt sich das Mädchen am Finger. Offenbar öffnet ihr Bluttropfen dann jedoch die hölzerne Box, in deren Inneren sie eine spacig aussehende Virtual-Reality-Brille findet. Spontan setzt Mara das Gerät auf und trifft in der virtuellen Welt auf Aram, die sich als eine mächtige Hexe vorstellt.",
+    "releaseDate": "2024-12-30",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/h9eOalWeLTQFY52olih7WENULYG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gIYgzSRz3w3cvNrj8awd4lCo9l8.jpg",
+    "voteAverage": 6.8,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Lourdes Mansilla",
+      "Ezequiel Rodríguez",
+      "Virginia Lombardo",
+      "Natalia Grinberg",
+      "Alexia Moyano"
+    ],
+    "director": [
+      "Fabián Forte"
+    ],
+    "writer": [
+      "Fabián Forte"
+    ],
+    "fsk": null,
+    "voteCount": 21,
+    "stimmenStand": "2026-12-02",
+    "slug": "witch-game"
+  },
+  {
+    "videoId": "smt8XFARAN0",
+    "youtubeTitle": "Godless - Der Exorzismus der Lara Levonde (HORRORFILM nach WAHREN BEGEBENHEITEN ganzer Film Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/smt8XFARAN0/hqdefault.jpg",
+    "duration": "PT1H32M2S",
+    "publishedAt": "2026-12-02T18:00:36Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 1088157,
+    "title": "Godless - Der Exorzismus der Lara Levonde",
+    "originalTitle": "Godless: The Eastfield Exorcism",
+    "overview": "Lara und Ron suchen Hilfe, nachdem die junge Frau plötzlich beginnt, beängstigende Halluzinationen zu haben. Lara, die in der Vergangenheit bereits längere Zeit in einer Psychiatrie verbracht hat, entwickelt zudem eine Überempfindlichkeit gegenüber bestimmten Geräuschen. All ihre Symptome deuten auf Schizophrenie hin, aber ihr Mann ist überzeugt, dass etwas Übernatürliches im Spiel sein muss, und will einen Exorzisten engagieren. Damit ein Priester diese Dämonenaustreibung durchführen kann, brauchen die zwei jedoch eine Bescheinigung von Laras Psychiaterin, dass sie nicht behandelbar ist. Als die Ärztin sich allerdings weigert, das Schriftstück auszustellen, engagiert Ron kurzerhand den charismatischen Daniel. Der hat zwar keinerlei kirchliche Qualifikation, ist aber bereit, genau das zu tun, was Ron für richtig hält. Eine fatale Entscheidung, wie sich schon bald herausstellen soll …\r Das Horror-Drama basiert auf einigen realen Vorkommnissen in Australien während der 1990er.",
+    "releaseDate": "2023-03-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bvC7uYJlA2sUXdvCsUnKFKH8M0l.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qvuJpcFl1P2LPOFtcUks6G44aSQ.jpg",
+    "voteAverage": 6.5,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 92,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Georgia Eyers",
+      "Dan Ewing",
+      "Tim Pocock",
+      "Eliza Matengu",
+      "John Wood"
+    ],
+    "director": [
+      "Nick Kozakis"
+    ],
+    "writer": [
+      "Alexander Angliss-Wilson"
+    ],
+    "fsk": "16",
+    "voteCount": 132,
+    "stimmenStand": "2026-12-02",
+    "slug": "godless-der-exorzismus-der-lara-levonde"
+  },
+  {
+    "videoId": "BKGfNL9BidI",
+    "youtubeTitle": "MacLintock | 4K | John Wayne | Westernfilm | Maureen O’Hara | Liebesfilm",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/BKGfNL9BidI/hqdefault.jpg",
+    "duration": "PT2H2M5S",
+    "publishedAt": "2026-12-02T18:00:26Z",
+    "channelName": "Grjngo Westernfilme",
+    "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
+    "tmdbId": 15263,
+    "title": "MacLintock!",
+    "originalTitle": "McLintock!",
+    "overview": "Der Viehbaron George Washington McLintock ist der reichste und mächtigste Mann der Stadt, die man nach ihm benannt hat. Nur seine wilde und ungestüme rothaarige Frau Catherine lässt sich von ihm nichts befehlen, geht ihren eigenen Weg. Um endlich seine Autorität zu behaupten, jagt er eines Tages Catherine im Unterrock durch die Stadt, legt die Wildkatze zur Gaudi der Einwohner übers Knie und verprügelt sie öffentlich. Da erst merkt Catherine, wie sehr das Rauhbein McLintock sie liebt.",
+    "releaseDate": "1963-11-12",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rSKUkB28YPbfTh4zt42fdsMbRwR.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cPAabDXqphKbEa8uCNb4uqATGwP.jpg",
+    "voteAverage": 6.578,
+    "genreIds": [
+      37,
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 127,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "John Wayne",
+      "Maureen O'Hara",
+      "Patrick Wayne",
+      "Stefanie Powers",
+      "Jack Kruschen"
+    ],
+    "director": [
+      "Andrew V. McLaglen"
+    ],
+    "writer": [
+      "James Edward Grant"
+    ],
+    "fsk": "6",
+    "voteCount": 269,
+    "stimmenStand": "2026-12-02",
+    "slug": "maclintock"
+  },
+  {
+    "videoId": "PoAXBWfz1cs",
+    "youtubeTitle": "Die Olsenbande schlägt wieder zu - Komödie | 1977 | HD | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/PoAXBWfz1cs/hqdefault.jpg",
+    "duration": "PT1H36M35S",
+    "publishedAt": "2026-12-02T14:00:18Z",
+    "channelName": "DEFA Filmwelt",
+    "channelId": "UCSKbHQcEk-42lL--03lbbIw",
+    "tmdbId": 12711,
+    "title": "Die Olsenbande schlägt wieder zu",
+    "originalTitle": "Olsen-banden deruda'",
+    "overview": "Irgendwann ist jeder zu alt. Das zumindest reden alle Egon ein: \"Senilkonfus\" soll er sein. Dabei ist es der durchgeknallte Neffe von Yvonne, Georg, der eigentlich dringend zum Psychiater müsste. Egon plant inzwischen nicht den Einbruch in die Weltbank, sondern den Ausbruch. Dafür kann er dann sogar den Computerexperten Georg gebrauchen. Ach ja, zu allem Überfluss macht Yvonne auch noch Fahrschule und in einer rasanten Verfolgungsjagd stellt sie ihr fahrerisches Können unter Beweis.",
+    "releaseDate": "1977-09-30",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1oSNPkRjrxBHn9On7EZeJSJ2Byo.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/i2JxbXPMfga2rXjpMU3AGE4mhNC.jpg",
+    "voteAverage": 7,
+    "genreIds": [
+      10751,
+      35,
+      80
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ove Sprogøe",
+      "Morten Grunwald",
+      "Poul Bundgaard",
+      "Kirsten Walther",
+      "Claus Ryskjær"
+    ],
+    "director": [
+      "Erik Balling"
+    ],
+    "writer": [
+      "Henning Bahs",
+      "Erik Balling"
+    ],
+    "fsk": "12",
+    "voteCount": 50,
+    "stimmenStand": "2026-12-02",
+    "slug": "die-olsenbande-schlaegt-wieder-zu"
+  },
+  {
+    "videoId": "48ndhu0W6rg",
+    "youtubeTitle": "Laurel und Hardy: Die Klotzköpfe | 1938 | Dick und Doof Klassiker auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/48ndhu0W6rg/hqdefault.jpg",
+    "duration": "PT53M27S",
+    "publishedAt": "2026-12-02T18:00:24Z",
+    "channelName": "Artflix",
+    "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
+    "tmdbId": 43841,
+    "title": "Dick und Doof - Die Klotzköpfe",
+    "originalTitle": "Block-Heads",
+    "overview": "Am ersten Jahrestag seiner Hochzeit erfährt Oliver, daß sein Freund Stan aus dem Ersten Krieg heimgekehrt ist, nachdem er von 1918 bis 1938 an der Westfront immer noch seinen Posten gehalten hatte. Er bringt seinen Freund zu sich nach Hause, doch der Weg vom Veteranenheim bis zu Olivers Wohnung in einem vielgeschossigen Mietshaus wird zur wahren Odyssee, an deren Ende Verwicklungen von geradezu zerstörerischen Ausmaßen stehen.",
+    "releaseDate": "1938-08-19",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8lTW5qHCwaDjivoWu3tx8bbCVng.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ooLP48cPeoNhdai9bID2UdI31I7.jpg",
+    "voteAverage": 6.968,
+    "genreIds": [
+      35,
+      10752
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 57,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Stan Laurel",
+      "Oliver Hardy",
+      "Patricia Ellis",
+      "Minna Gombell",
+      "Billy Gilbert"
+    ],
+    "director": [
+      "John G. Blystone"
+    ],
+    "writer": [
+      "James Parrott",
+      "Harry Langdon",
+      "Felix Adler"
+    ],
+    "fsk": "6",
+    "voteCount": 156,
+    "stimmenStand": "2026-12-02",
+    "slug": "dick-und-doof-die-klotzkoepfe"
+  },
+  {
+    "videoId": "b1Q2PQ2EHr8",
+    "youtubeTitle": "Eingekesselt von der Wehrmacht – Sie wagen den Ausbruch | STURM AUF FESTUNG BREST | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/b1Q2PQ2EHr8/hqdefault.jpg",
+    "duration": "PT2H18M26S",
+    "publishedAt": "2026-12-02T17:00:05Z",
+    "channelName": "Pandastorm Pictures",
+    "channelId": "UCg4OrITaT-hkDpv4mwko20w",
+    "tmdbId": 50618,
+    "title": "Sturm auf Festung Brest",
+    "originalTitle": "Брестская крепость",
+    "overview": "Die Festung der weißrussischen Stadt Brest ist eines der ersten Ziele der Deutschen Wehrmacht zu Beginn des Russlandfeldzuges. Die in der Festung stationierten 300 Offiziersfamilien und 9000 Soldaten werden von dem Angriff im Schlaf überrascht und erleiden heftige Verluste. Es herrscht Panik, doch den Offizieren Gawrilow, Kischewatow und Fomin gelingt es, die Verteidigung an drei Frontabschnitten zu organisieren und die Deutschen zurückzudrängen. Die Wehrmacht reagiert auf die unerwartet starke Gegenwehr mit dem Einsatz von Stukas und Panzern. In der Festung werden Munition, Essen und Wasser knapp, die ärztliche Versorgung ist katastrophal. Die drei Offiziere entscheiden sich zum Ausbruch aus dem deutschen Kessel. Ein Kampf bis zum letzten Mann beginnt.",
+    "releaseDate": "2010-11-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z4i8E890UUB8PLATPGMTOVfin6s.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fszKktAJqDnWsp2iOhpa4gk2cfm.jpg",
+    "voteAverage": 7.072,
+    "genreIds": [
+      10752,
+      18,
+      36,
+      28
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 138,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Andrei Merslikin",
+      "Павел Деревянко",
+      "Вероника Никонова",
+      "Jewgeni Zyganow",
+      "Анна Цуканова-Котт"
+    ],
+    "director": [
+      "Александр Котт"
+    ],
+    "writer": [
+      "Владимир Ерёмин",
+      "Константин Воробьев",
+      "Игорь Угольников"
+    ],
+    "fsk": "16",
+    "voteCount": 214,
+    "stimmenStand": "2026-12-02",
+    "slug": "sturm-auf-festung-brest"
+  },
+  {
+    "videoId": "8MF0g2seaNQ",
+    "youtubeTitle": "Running Time (1997) [Thriller] [Action] | Echtzeit-Thriller Bruce Campbell | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/8MF0g2seaNQ/hqdefault.jpg",
+    "duration": "PT1H3M51S",
+    "publishedAt": "2026-12-02T17:00:17Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": 81048,
+    "title": "Running Time",
+    "originalTitle": "Running Time",
+    "overview": "Nach fünf Jahren im Gefängnis, die er hauptsächlich deshalb zubrachte, weil ihn sein Kumpel Patrick hüfthoch in den Schlamassel ritt, kommt Carl aus dem Knast und sinnt allen gegenteiligen Beteuerungen zum trotz auf den nächsten großen Coup. Auf das Schmiergeld aus der illegalen Knastwäscherei hat er es abgesehen, seine Partner sind ein nervöser Junkie, ein unfähiger Tresorknacker und ausgerechnet Patrick. Ob es danach noch eine Zukunft für Carl und seine Jugendliebe Janie gibt? Frisch aus dem Knast entlassen plant Carl sofort einen Raubzug gegen den korrupten Gefängniswärter.",
+    "releaseDate": "1997-12-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/f8mduE3FgPFWKWPsfM6rbE6paHO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lbq606b9dQiqrLObLcsemgwFX4X.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      80,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 70,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Bruce Campbell",
+      "Jeremy Roberts",
+      "Anita Barone",
+      "William Stanford Davis",
+      "Gordon Jennison Noice"
+    ],
+    "director": [
+      "Josh Becker"
+    ],
+    "writer": [
+      "Peter Choi",
+      "Josh Becker"
+    ],
+    "fsk": "12",
+    "voteCount": 42,
+    "stimmenStand": "2026-12-02",
+    "slug": "running-time"
+  },
+  {
+    "videoId": "_cE2Q-sJh-4",
+    "youtubeTitle": "Ein Weihnachtsfest vor dem Aus 🎄: RETTET DAS SANTALAND (Familienfilm)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/_cE2Q-sJh-4/hqdefault.jpg",
+    "duration": "PT1H30M50S",
+    "publishedAt": "2026-12-02T14:30:06Z",
+    "channelName": "Fantasja",
+    "channelId": "UCn8xSBNGvaaU20JCJBuVPlQ",
+    "tmdbId": 759872,
+    "title": "Rettet das Santaland",
+    "originalTitle": "The Farmer and the Belle: Saving Santaland",
+    "overview": "Belle ist eine bekannte Schauspielerin, die während eines Werbe-Events schlimm gedemütigt wird, weil genau in diesem Moment in den Boulevard-Medien bekannt wird, dass ihr Verlobter sie in aller Öffentlichkeit mit anderen Frauen betrogen hat. Belle entschließt sich kurzerhand, in der Vorweihnachtszeit in ihre frühere Heimat zu fahren und dort Abstand zu gewinnen. Eigentlich sollte dort jetzt das »Santaland« auf einer Farm stattfinden, das für die ganze Gegend große Bedeutung hat. Doch das Event steht auf der Kippe, weil die Gelder fehlen. Sie stellt fest, dass ein Kindheitsfreund der heutige Betreiber ist, ein Witwer mit Kind. Belle und er beschließen, das »Santaland« zu retten und Weihnachten auf diese Weise lebendig werden zu lassen.",
+    "releaseDate": "2020-11-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4bztoAb01vgrDpJXw99Zwv0qigk.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qEBIJ2ZjyoteV2ACAh91IrowJfK.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      10751,
+      35,
+      10749
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Corbin Bernsen",
+      "John Schneider",
+      "Natasha Bure",
+      "Jenn Gotzon Chandler",
+      "Jeff Rose"
+    ],
+    "director": [
+      "Wes Llewellyn"
+    ],
+    "writer": [
+      "Billy Falcon",
+      "Bob Sáenz",
+      "James M. De Vince"
+    ],
+    "fsk": "6",
+    "voteCount": 10,
+    "stimmenStand": "2026-12-02",
+    "slug": "rettet-das-santaland"
+  },
+  {
+    "videoId": "d7kWLGFXfgE",
+    "youtubeTitle": "😧 Ein gnadenloser WESTERN! Ein einarmiger Sheriff jagt eine brutale Bande! | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/d7kWLGFXfgE/hqdefault.jpg",
+    "duration": "PT1H52M57S",
+    "publishedAt": "2026-12-02T15:00:20Z",
+    "channelName": "KinoWelt Deutsch",
+    "channelId": "UCy5ahYyXTmSoetwtNXibbCQ",
+    "tmdbId": 1149559,
+    "title": "The Perfect Hand",
+    "originalTitle": "The Perfect Hand",
+    "overview": "",
+    "releaseDate": "2023-08-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AtZIh40x5lZ1wfD6r5r2fP4ntK4.jpg",
+    "backdropUrl": null,
+    "voteAverage": 0,
+    "genreIds": [
+      37
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Michael Fredianelli",
+      "Bryan Hurd",
+      "Daniel Edward Miller",
+      "Sydney Van Delft",
+      "Jeffrey Alan Foster"
+    ],
+    "director": [
+      "Michael Fredianelli"
+    ],
+    "writer": [
+      "Michael Fredianelli"
+    ],
+    "fsk": null,
+    "voteCount": 0,
+    "stimmenStand": "2026-12-02",
+    "slug": "the-perfect-hand"
   }
 ]

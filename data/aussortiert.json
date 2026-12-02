@@ -11312,5 +11312,15 @@
     "title": "multiverse",
     "tmdbId": 641556,
     "channelName": "daredo TV"
+  },
+  {
+    "datum": "2026-12-02",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 94 min, Video 65 min) -- wird neu gesucht",
+    "videoId": "99Qs2SNtRH8",
+    "youtubeTitle": "Spasmo | GANZER FILM | 4K | Angst und Zweifel",
+    "title": "Spasmo",
+    "tmdbId": 94069,
+    "channelName": "Deutsch Film Hub"
   }
 ]

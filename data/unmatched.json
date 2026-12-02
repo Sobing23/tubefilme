@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "videoId": "hmLpmz3CPpQ",
+    "youtubeTitle": "Die Figuren aus seinen Büchern verfolgen ihn | THRILLERFILM",
+    "suchbegriff": "Die Figuren aus seinen Büchern verfolgen ihn",
+    "erwartetesJahr": null,
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 16)",
+    "tmdbTopKandidat": {
+      "id": 1258016,
+      "title": "Smile, c'était écrit",
+      "release_date": "2024-03-12"
+    }
+  },
+  {
+    "videoId": "oBBOYRCipJ4",
+    "youtubeTitle": "🏈 Eine zweite Chance, sein Schicksal zu verändern! Filme deutsch komplet 4K",
+    "suchbegriff": "Eine zweite Chance, sein Schicksal zu verändern! Filme deutsch komplet 4K",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Touchback\" ohne Jahr/Besetzung -- Rest des Titels (\"zweite chance sein schicksal verandern filme komplet\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 75074,
+      "title": "Touchback",
+      "release_date": "2011-04-13"
+    }
+  },
+  {
+    "videoId": "KVK_O-i5cUo",
+    "youtubeTitle": "ht dazu (1957) | Deutsche Filmklassiker | Romantik & Unterhaltung",
+    "suchbegriff": "ht dazu",
+    "erwartetesJahr": "1957",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  }
+]
