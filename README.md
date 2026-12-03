@@ -915,3 +915,10 @@ Seit 01.12.2026 melden Scan, Neu-Zuordnung und Verfügbarkeitsprüfung nach jede
 - Schlüsseldatei: `347e79cc767bc24145f6e4b283849af7.txt` im Hauptverzeichnis (Inhalt = Schlüssel). Schlüssel und Datei nur gemeinsam ändern.
 - Trockenlauf: `node scripts/indexnow.js --trocken <commit>` zeigt die Liste, ohne zu senden.
 - Kontrolle: Bing Webmaster Tools → IndexNow.
+
+## Filme ohne TMDB-Daten: Diagnose und Handprüfung (03.12.2026)
+
+- `node scripts/match-tmdb.js --diagnose` (Workflow „Diagnose Filme ohne TMDB“, nur auf Knopfdruck) prüft alle aus YouTube übernommenen Filme erneut und schreibt `diagnose-ohne-tmdb.json` als Artefakt: Ablehnungsgrund, bester Kandidat samt Laufzeit, gleichnamige Serie, Artikel nachgestellt. Ändert keine Daten.
+- Ergebnis für 1.529 Filme: 613 ohne jeden TMDB-Treffer, 825 mit abgelehntem Kandidaten (überwiegend zu Recht), 62 Treffer ohne Beleg, 29 zuordenbar.
+- 142 Kandidaten (exakter Titel + Laufzeit auf 5 min, fast gleicher Titel + Laufzeit auf 3 min, „zuordenbar“) wurden von Hand gegen die Videobeschreibung geprüft: 119 bestätigt → `data/manual-matches.json` (49 davon stehen schon von einem anderen Kanal in der Bibliothek und werden Duplikate), 17 eindeutig falsch → `data/rejected-matches.json`, 6 offen gelassen.
+- Dabei behoben: Von Hand zugeordnete Filme hatten nie Genres (Einzelabfrage liefert `genres`, gelesen wurde `genre_ids`) – wird einmalig nachgetragen (`genresGeprueft`). Bereits als Duplikat abgelegte Handzuordnungen werden nicht mehr bei jedem Lauf neu abgefragt. Fehlt bei TMDB die deutsche Beschreibung, bleibt die bisherige stehen.

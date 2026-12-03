@@ -1152,11 +1152,38 @@ async function main() {
   }
 
   let overridesApplied = 0;
+  let genresRepariert = 0;
 
   for (const [videoId, tmdbId] of Object.entries(manualMatches)) {
     const existingIdx = matched.findIndex((m) => m.videoId === videoId);
     if (existingIdx !== -1 && matched[existingIdx].tmdbId === tmdbId) {
-      continue; // schon korrekt, nichts zu tun
+      // Einmalige Reparatur (03.12.2026): Von Hand zugeordnete Filme hatten
+      // nie Genres -- die Einzelabfrage liefert "genres" statt "genre_ids",
+      // und nur letzteres wurde gelesen. Betroffen waren alle 66 Einträge,
+      // sie fehlten damit auf den Genre-Seiten. "genresGeprueft" verhindert,
+      // dass Filme ohne Genres bei TMDB jedes Mal neu abgefragt werden.
+      const e = matched[existingIdx];
+      if (!(e.genreIds || []).length && !e.genresGeprueft) {
+        const r = await fetch(`${TMDB_BASE}/movie/${tmdbId}?language=de-DE`, {
+          headers: { Authorization: `Bearer ${BEARER_TOKEN}`, accept: "application/json" },
+        });
+        if (r.ok) {
+          const j = await r.json();
+          e.genreIds = (j.genres || []).map((g) => g.id);
+          e.genresGeprueft = true;
+          genresRepariert++;
+        }
+        await sleep(DELAY_MS);
+      }
+      continue; // schon korrekt, nichts weiter zu tun
+    }
+    // Schon als Duplikat dieses Films abgelegt (der Film steht von einem
+    // anderen Kanal in der Bibliothek) -- ebenfalls erledigt. Ohne diese
+    // Prüfung wurde so ein Eintrag bei jedem Lauf neu von TMDB geholt und
+    // erneut als Duplikat eingetragen (seit 03.12.2026 relevant: viele von
+    // Hand bestätigte Zuordnungen sind solche Duplikate).
+    if (existingIdx === -1 && duplicates.some((d) => d.videoId === videoId && d.tmdbId === tmdbId)) {
+      continue;
     }
 
     const video = candById.get(videoId);
@@ -1173,7 +1200,13 @@ async function main() {
       continue;
     }
     const movie = await res.json();
+    // Die Einzelabfrage liefert "genres: [{id, name}]", buildEntry liest
+    // "genre_ids" (Format der Suche).
+    if (!movie.genre_ids && Array.isArray(movie.genres)) movie.genre_ids = movie.genres.map((g) => g.id);
 
+    // Beschreibung des bisherigen Eintrags merken: TMDB hat bei Nischentiteln
+    // manchmal keine deutsche -- dann bleibt die bisherige stehen.
+    const alteBeschreibung = existingIdx !== -1 ? matched[existingIdx].overview : null;
     if (existingIdx !== -1) {
       tmdbIdToChannel.delete(matched[existingIdx].tmdbId);
       matched.splice(existingIdx, 1);
@@ -1184,6 +1217,10 @@ async function main() {
     if (dpIdx !== -1) duplicates.splice(dpIdx, 1);
 
     addResult(video, movie, "manuell", "hoch");
+    const neuerEintrag = matched[matched.length - 1];
+    if (alteBeschreibung && neuerEintrag && neuerEintrag.videoId === videoId && !neuerEintrag.overview) {
+      neuerEintrag.overview = alteBeschreibung;
+    }
     alreadyProcessed.add(videoId);
     overridesApplied++;
     console.log(`   Manueller Override angewendet: "${video.title}" -> "${movie.title}"`);
@@ -1198,7 +1235,8 @@ async function main() {
       `${newCandidates.length} neu zu prüfen. (${overridesApplied} manuelle Overrides angewendet)`
   );
 
-  if (newCandidates.length === 0 && overridesApplied === 0) {
+  if (genresRepariert) console.log(`Genres bei von Hand zugeordneten Filmen nachgetragen: ${genresRepariert}`);
+  if (newCandidates.length === 0 && overridesApplied === 0 && genresRepariert === 0) {
     console.log("Nichts Neues zu tun.");
     return;
   }
