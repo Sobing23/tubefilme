@@ -88,7 +88,7 @@ const IGNORED_PATH = "data/ignored.json"; // manuell als "nicht auffindbar" mark
 const KORREKTUREN_PATH = "data/titel-korrekturen.json"; // von Hand ermittelte Titel für Werbesatz-Videos
 
 const TMDB_BASE = "https://api.themoviedb.org/3";
-const DELAY_MS = 120; // kleine Pause zwischen Requests, um TMDB nicht zu stressen
+const DELAY_MS = process.env.TEST_OHNE_PAUSE ? 0 : 120; // kleine Pause zwischen Requests, um TMDB nicht zu stressen
 
 if (!BEARER_TOKEN) {
   console.error("Fehler: TMDB_BEARER_TOKEN ist nicht gesetzt.");
@@ -1111,7 +1111,7 @@ async function main() {
   const nochZurueck = zurueckgestellt.filter((z) => (Date.now() - Date.parse(z.seit)) / 86400000 < ZURUECKGESTELLT_TAGE);
   if (nochZurueck.length !== zurueckgestellt.length) {
     console.log(`Zurückgestellte Videos wieder in der Suche: ${zurueckgestellt.length - nochZurueck.length}`);
-    await fs.writeFile(ZURUECKGESTELLT_PATH, JSON.stringify(nochZurueck, null, 2), "utf-8");
+    if (!DIAGNOSE) await fs.writeFile(ZURUECKGESTELLT_PATH, JSON.stringify(nochZurueck, null, 2), "utf-8");
   }
 
   const alreadyProcessed = new Set([
@@ -1137,6 +1137,12 @@ async function main() {
   // Sondermodus der Neu-Zuordnung: nur die aus YouTube übernommenen Filme
   // erneut bei TMDB suchen, sonst nichts. Manuelle Overrides und neue Videos
   // hat der vorherige, normale Aufruf im selben Workflow bereits erledigt.
+  // Reiner Prüflauf: schreibt nur den Bericht, ändert keine Daten.
+  if (DIAGNOSE) {
+    await diagnoseOhneTmdb(matched, candById, tmdbIdToChannel);
+    return;
+  }
+
   if (NACHSUCHE) {
     const behalten = matched; // wird von youtubeNachsuche direkt verändert
     await youtubeNachsuche(behalten, duplicates, candById, tmdbIdToChannel);
@@ -1314,6 +1320,8 @@ async function main() {
 // Titel (data/titel-korrekturen.json) -- das sind wenige Dutzend, deshalb
 // läuft diese Variante auch im nächtlichen Scan.
 const NACHSUCHE = process.argv.includes("--youtube-nachsuche");
+const DIAGNOSE = process.argv.includes("--diagnose");
+const DIAGNOSE_BERICHT = "diagnose-ohne-tmdb.json";
 const NACHSUCHE_NUR_KORREKTUREN = process.argv.includes("--nur-korrekturen");
 const NACHSUCHE_LIMIT = (() => {
   const i = process.argv.indexOf("--limit");
@@ -1523,6 +1531,168 @@ async function youtubeNachsuche(matched, duplicates, candById, tmdbIdToChannel) 
     console.log(`\nAls Duplikat verschoben (Film steht schon in der Bibliothek):`);
     for (const e of zuDuplikaten) console.log(`   ${e.alt}  ->  ${e.neu} (${e.jahr || "?"}), vorhanden auf ${e.kanal}`);
   }
+}
+
+// -- Diagnose der Filme ohne TMDB-Daten (seit 03.12.2026) --
+//
+//   node scripts/match-tmdb.js --diagnose [--limit N]
+//
+// Sucht jeden aus YouTube übernommenen, verfügbaren Film noch einmal mit der
+// normalen Logik (findBestMatch) und hält fest, WARUM er nicht zugeordnet
+// wird -- samt bestem Kandidaten, dessen Laufzeit und drei Zusatzproben
+// (Serie bei TMDB? Artikel nachgestellt? Kandidat schon in der Bibliothek?).
+// Ändert KEINE Daten: Ergebnis ist nur die Datei diagnose-ohne-tmdb.json,
+// die der Workflow "Diagnose" als Artefakt ablegt.
+async function tmdbSearchTv(query) {
+  const params = new URLSearchParams({ query, language: "de-DE", include_adult: "false" });
+  const res = await fetch(`${TMDB_BASE}/search/tv?${params}`, {
+    headers: { Authorization: `Bearer ${BEARER_TOKEN}`, accept: "application/json" },
+  });
+  if (res.status === 429) {
+    await sleep(1000);
+    return tmdbSearchTv(query);
+  }
+  if (!res.ok) return [];
+  return (await res.json()).results || [];
+}
+
+// "Man Inside, The" -> "The Man Inside"
+function artikelNachVorn(titel) {
+  const m = (titel || "").match(/^(.+),\s*(The|A|An|Der|Die|Das|Ein|Eine|Le|La|Les|Il|El)$/i);
+  return m ? `${m[2]} ${m[1]}` : null;
+}
+
+async function diagnoseOhneTmdb(matched, candById, tmdbIdToChannel) {
+  let korrekturen = {};
+  try {
+    korrekturen = JSON.parse(await fs.readFile(KORREKTUREN_PATH, "utf-8")).titel || {};
+  } catch {
+    // keine Korrekturdatei
+  }
+
+  const ziele = matched.filter(istUebernommen).filter((m) => m.verfuegbar !== false).slice(0, NACHSUCHE_LIMIT);
+  console.log(`Diagnose: ${ziele.length} verfügbare Filme ohne TMDB-Daten werden geprüft (keine Datenänderung).`);
+
+  const bericht = [];
+  const zaehler = {};
+  const zaehle = (k) => (zaehler[k] = (zaehler[k] || 0) + 1);
+  let n = 0;
+
+  for (const eintrag of ziele) {
+    n++;
+    if (n % 100 === 0) console.log(`... ${n} / ${ziele.length}`);
+    const zeile = {
+      videoId: eintrag.videoId,
+      titel: eintrag.title,
+      youtubeTitel: eintrag.youtubeTitle,
+      kanal: eintrag.channelName,
+      minuten: Math.round(videoMinuten(eintrag.duration)),
+      titelUnsicher: !!eintrag.titelUnsicher,
+    };
+    const video = candById.get(eintrag.videoId);
+    if (!video) {
+      zeile.kategorie = "kein Rohdatensatz";
+      zaehle(zeile.kategorie);
+      bericht.push(zeile);
+      continue;
+    }
+
+    const korrektur = korrekturen[eintrag.videoId] || null;
+    const vorab = extractSearchInfo(video);
+    zeile.jahr = (korrektur && korrektur.jahr) || vorab.year || null;
+    zeile.personen = vorab.cast.length + vorab.directors.length;
+    zeile.quelle = vorab.source;
+
+    let res;
+    try {
+      res = await findBestMatch(video, [eintrag.title], korrektur);
+    } catch (err) {
+      zeile.kategorie = "Fehler bei der Abfrage";
+      zeile.fehler = err.message;
+      zaehle(zeile.kategorie);
+      bericht.push(zeile);
+      continue;
+    }
+    zeile.grund = res.reason || null;
+
+    // Kandidat: der Treffer selbst oder der beste abgelehnte
+    const kand = res.match || res.topCandidate || null;
+    if (kand) {
+      const laufzeit = (res.belege && res.belege.runtime) || (await fetchRuntime(kand.id));
+      await sleep(DELAY_MS);
+      zeile.kandidat = {
+        tmdbId: kand.id,
+        titel: kand.title,
+        originaltitel: kand.original_title || null,
+        jahr: (kand.release_date || "").slice(0, 4) || null,
+        laufzeit,
+        laufzeitDiff: laufzeit ? Math.round(Math.abs(laufzeit - videoMinuten(video.duration))) : null,
+        stimmen: kand.vote_count ?? null,
+        schonInBibliothekAuf: tmdbIdToChannel.get(kand.id) || null,
+      };
+      if (res.match) {
+        zeile.konfidenz = res.confidence;
+        zeile.belege = res.belege;
+        zeile.hinweis = res.yearNote;
+      }
+    }
+
+    // Einordnung nach den Regeln der Nachsuche
+    if (!kand) {
+      zeile.kategorie = "kein TMDB-Treffer";
+    } else if (res.match && !nachsucheAblehnung(res)) {
+      zeile.kategorie = zeile.kandidat.schonInBibliothekAuf
+        ? "zuordenbar, aber Film schon in der Bibliothek (Duplikat)"
+        : "zuordenbar mit heutigen Regeln (Jahr/Besetzung)";
+    } else if (res.match) {
+      const lz = await laufzeitAblehnung(res, video, (korrektur && korrektur.titel) || eintrag.title);
+      zeile.nachsucheAblehnung = nachsucheAblehnung(res);
+      zeile.laufzeitAblehnung = lz;
+      if (!lz) {
+        zeile.kategorie = zeile.kandidat.schonInBibliothekAuf
+          ? "zuordenbar, aber Film schon in der Bibliothek (Duplikat)"
+          : "zuordenbar über Laufzeit";
+      } else {
+        zeile.kategorie = "Treffer vorhanden, Beleg fehlt";
+      }
+    } else {
+      zeile.kategorie = "Kandidat vorhanden, von der Bewertung abgelehnt";
+    }
+
+    // Zusatzproben nur für alles, was nicht zuordenbar ist
+    if (!zeile.kategorie.startsWith("zuordenbar")) {
+      const suchtitel = (korrektur && korrektur.titel) || eintrag.title;
+      if (!eintrag.titelUnsicher && /[a-z]/.test(normalizeTitle(suchtitel)) && suchtitel.length <= MAX_SUCHBEGRIFF) {
+        const tv = await tmdbSearchTv(suchtitel);
+        await sleep(DELAY_MS);
+        const nq = normalizeTitle(suchtitel);
+        const serie = tv.find((t) => normalizeTitle(t.name) === nq || normalizeTitle(t.original_name || "") === nq);
+        if (serie) {
+          zeile.serie = { tmdbId: serie.id, name: serie.name, jahr: (serie.first_air_date || "").slice(0, 4) || null, stimmen: serie.vote_count ?? null };
+        }
+        const gedreht = artikelNachVorn(suchtitel);
+        if (gedreht) {
+          const r = await tmdbSearch(gedreht, null);
+          await sleep(DELAY_MS);
+          const ng = normalizeTitle(gedreht);
+          const exakt = r.filter((x) => normalizeTitle(x.title) === ng || normalizeTitle(x.original_title || "") === ng);
+          zeile.artikelNachVorn = { suchbegriff: gedreht, exakteTreffer: exakt.slice(0, 3).map((x) => ({ tmdbId: x.id, titel: x.title, jahr: (x.release_date || "").slice(0, 4) || null, stimmen: x.vote_count })) };
+        }
+      }
+      if (/\b(serie|folge|episode|staffel|season)\b/i.test(eintrag.youtubeTitle || "")) zeile.serienwortImTitel = true;
+    }
+
+    zaehle(zeile.kategorie);
+    bericht.push(zeile);
+    await sleep(DELAY_MS);
+  }
+
+  await fs.writeFile(DIAGNOSE_BERICHT, JSON.stringify({ erstellt: new Date().toISOString(), anzahl: bericht.length, kategorien: zaehler, filme: bericht }, null, 1), "utf-8");
+
+  console.log(`\nDiagnose abgeschlossen (${bericht.length} Filme) -> ${DIAGNOSE_BERICHT}`);
+  for (const [k, v] of Object.entries(zaehler).sort((a, b) => b[1] - a[1])) console.log(`   ${String(v).padStart(5)}  ${k}`);
+  console.log(`   ${String(bericht.filter((z) => z.serie).length).padStart(5)}  davon mit gleichnamiger Serie bei TMDB`);
+  console.log(`   ${String(bericht.filter((z) => z.artikelNachVorn && z.artikelNachVorn.exakteTreffer.length).length).padStart(5)}  davon mit Treffer nach Umstellen des Artikels`);
 }
 
 function buildEntry(video, tmdbMovie, matchSource, matchConfidence, hinweis) {

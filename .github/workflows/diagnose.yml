@@ -1,0 +1,47 @@
+name: Diagnose Filme ohne TMDB (nur Bericht)
+
+# Läuft NUR auf Knopfdruck. Prüft jeden aus YouTube übernommenen Film noch
+# einmal gegen TMDB und schreibt einen Bericht, warum er nicht zugeordnet
+# wird. Ändert keine Daten und committet nichts -- der Bericht liegt als
+# Artefakt "diagnose-ohne-tmdb" am Lauf.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Nur die ersten N Filme prüfen (leer = alle)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Filme ohne TMDB-Daten prüfen
+        env:
+          TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          if [ -n "$LIMIT" ]; then
+            node scripts/match-tmdb.js --diagnose --limit "$LIMIT"
+          else
+            node scripts/match-tmdb.js --diagnose
+          fi
+
+      - name: Sicherstellen, dass keine Daten geändert wurden
+        run: git diff --exit-code -- data/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnose-ohne-tmdb
+          path: diagnose-ohne-tmdb.json
+          retention-days: 30
