@@ -1,33 +1,57 @@
 [
   {
-    "videoId": "hmLpmz3CPpQ",
-    "youtubeTitle": "Die Figuren aus seinen Büchern verfolgen ihn | THRILLERFILM",
-    "suchbegriff": "Die Figuren aus seinen Büchern verfolgen ihn",
+    "videoId": "mYECcy3Uaos",
+    "youtubeTitle": "Der Vater erkennt im Räuber den Freund seiner Tochter | KRIMIFILM",
+    "suchbegriff": "Der Vater erkennt im Räuber den Freund seiner Tochter",
     "erwartetesJahr": null,
-    "grund": "Kein ausreichend plausibler Treffer (bester Wert 16)",
+    "grund": "Ein-Wort-Suchbegriff \"Der Fremde\" ohne Jahr/Besetzung -- Rest des Titels (\"vater erkennt rauber den freund seiner tochter\") fehlt im Treffer",
     "tmdbTopKandidat": {
-      "id": 1258016,
-      "title": "Smile, c'était écrit",
-      "release_date": "2024-03-12"
+      "id": 1429348,
+      "title": "Der Fremde",
+      "release_date": "2025-10-29"
     }
   },
   {
-    "videoId": "oBBOYRCipJ4",
-    "youtubeTitle": "🏈 Eine zweite Chance, sein Schicksal zu verändern! Filme deutsch komplet 4K",
-    "suchbegriff": "Eine zweite Chance, sein Schicksal zu verändern! Filme deutsch komplet 4K",
+    "videoId": "tu1kaMP9Gw4",
+    "youtubeTitle": "FORSAKEN – MISSION MARS – Ein Astronaut stürzt auf dem Mars ab und entdeckt etwas Unglaubliches!",
+    "suchbegriff": "Forsaken - Mission Mar",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"Touchback\" ohne Jahr/Besetzung -- Rest des Titels (\"zweite chance sein schicksal verandern filme komplet\") fehlt im Treffer",
+    "grund": "Ein-Wort-Suchbegriff \"FORSAKEN\" ohne Jahr/Besetzung -- Rest des Titels (\"mission mars astronaut sturzt auf dem mars entdeckt etwas unglaubliches\") fehlt im Treffer",
     "tmdbTopKandidat": {
-      "id": 75074,
-      "title": "Touchback",
-      "release_date": "2011-04-13"
+      "id": 461708,
+      "title": "Forsaken",
+      "release_date": "2017-06-13"
     }
   },
   {
-    "videoId": "KVK_O-i5cUo",
-    "youtubeTitle": "ht dazu (1957) | Deutsche Filmklassiker | Romantik & Unterhaltung",
-    "suchbegriff": "ht dazu",
-    "erwartetesJahr": "1957",
+    "videoId": "99Qs2SNtRH8",
+    "youtubeTitle": "Spasmo | GANZER FILM | 4K | Angst und Zweifel",
+    "suchbegriff": "Spasmo",
+    "erwartetesJahr": null,
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 37)",
+    "tmdbTopKandidat": {
+      "id": 315011,
+      "title": "Shin Godzilla",
+      "release_date": "2016-07-29"
+    }
+  },
+  {
+    "videoId": "q4erYkNgXts",
+    "youtubeTitle": "Das Familiengeheimnis - The Myth of Fingerprints (1997) | Ganzer Film auf Deutsch",
+    "suchbegriff": "Das Familiengeheimnis - The Myth of Fingerprints",
+    "erwartetesJahr": "1997",
+    "grund": "Ein-Wort-Suchbegriff \"Das Familiengeheimnis\" ohne Jahr/Besetzung -- Rest des Titels (\"myth fingerprints\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 20079,
+      "title": "Camilla Läckberg - Das Familiengeheimnis",
+      "release_date": "2007-11-02"
+    }
+  },
+  {
+    "videoId": "SBeAEDLxdgc",
+    "youtubeTitle": "Wenn Träume zerbrechen: Findet sie neues Glück am See? | Lilly Schönauer XXL",
+    "suchbegriff": "Wenn Träume zerbrechen: Findet sie neues Glück am See?",
+    "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   }

@@ -171,28 +171,13 @@
       "permanent": true
     },
     {
-      "source": "/film/vincent-will-das-geld-2",
-      "destination": "/film/vincent-will-das-geld",
-      "permanent": true
-    },
-    {
       "source": "/film/us-sniper-4",
       "destination": "/film/us-sniper",
       "permanent": true
     },
     {
-      "source": "/film/vincent-will-das-geld-3",
-      "destination": "/film/vincent-will-das-geld",
-      "permanent": true
-    },
-    {
       "source": "/film/russland-1941-teil-1-konvoi-in-den-tod",
       "destination": "/film/russland-1941-teil-1-konvoi-in-den-tod-5",
-      "permanent": true
-    },
-    {
-      "source": "/film/vincent-will-das-geld-4",
-      "destination": "/film/vincent-will-das-geld",
       "permanent": true
     },
     {
@@ -251,11 +236,6 @@
       "permanent": true
     },
     {
-      "source": "/film/ex-next-door-2",
-      "destination": "/film/ex-next-door",
-      "permanent": true
-    },
-    {
       "source": "/film/dating-to-kill-2",
       "destination": "/film/dating-to-kill",
       "permanent": true
@@ -273,11 +253,6 @@
     {
       "source": "/film/locust-2",
       "destination": "/film/locust-4",
-      "permanent": true
-    },
-    {
-      "source": "/film/vincent-will-das-geld-7",
-      "destination": "/film/vincent-will-das-geld",
       "permanent": true
     },
     {
@@ -348,11 +323,6 @@
     {
       "source": "/film/prince-of-persia-die-legende-von-omar-2",
       "destination": "/film/prince-of-persia-die-legende-von-omar",
-      "permanent": true
-    },
-    {
-      "source": "/film/vincent-will-das-geld-5",
-      "destination": "/film/vincent-will-das-geld",
       "permanent": true
     },
     {
@@ -536,11 +506,6 @@
       "permanent": true
     },
     {
-      "source": "/film/vincent-will-das-geld-6",
-      "destination": "/film/vincent-will-das-geld",
-      "permanent": true
-    },
-    {
       "source": "/film/drachenflug-ins-zauberland",
       "destination": "/film/drachenflug-ins-zauberland-2",
       "permanent": true
@@ -656,11 +621,6 @@
       "permanent": true
     },
     {
-      "source": "/film/ex-next-door-3",
-      "destination": "/film/ex-next-door",
-      "permanent": true
-    },
-    {
       "source": "/film/tarzan-3d-2",
       "destination": "/film/tarzan-3d",
       "permanent": true
@@ -688,11 +648,6 @@
     {
       "source": "/film/kommissar-klefisch-tod-am-meer-4",
       "destination": "/film/kommissar-klefisch-tod-am-meer-2",
-      "permanent": true
-    },
-    {
-      "source": "/film/die-koenigin-von-spanien-2",
-      "destination": "/film/die-koenigin-von-spanien",
       "permanent": true
     },
     {
@@ -1176,11 +1131,6 @@
       "permanent": true
     },
     {
-      "source": "/film/the-line-2",
-      "destination": "/film/the-line",
-      "permanent": true
-    },
-    {
       "source": "/film/locust-6",
       "destination": "/film/locust-4",
       "permanent": true
@@ -1316,16 +1266,6 @@
       "permanent": true
     },
     {
-      "source": "/film/vincent-will-das-geld-8",
-      "destination": "/film/vincent-will-das-geld",
-      "permanent": true
-    },
-    {
-      "source": "/film/vincent-will-das-geld-9",
-      "destination": "/film/vincent-will-das-geld",
-      "permanent": true
-    },
-    {
       "source": "/film/ein-halleluja-fuer-2-schlitzohren-2",
       "destination": "/film/ein-halleluja-fuer-2-schlitzohren",
       "permanent": true
@@ -1421,11 +1361,6 @@
       "permanent": true
     },
     {
-      "source": "/film/vincent-will-das-geld-10",
-      "destination": "/film/vincent-will-das-geld",
-      "permanent": true
-    },
-    {
       "source": "/film/kommissar-klefisch-tod-am-meer-6",
       "destination": "/film/kommissar-klefisch-tod-am-meer-2",
       "permanent": true
@@ -1433,11 +1368,6 @@
     {
       "source": "/film/the-night-after-tomorrow-3",
       "destination": "/film/the-night-after-tomorrow",
-      "permanent": true
-    },
-    {
-      "source": "/film/jet-li-once-upon-a-time-in-china-america-2",
-      "destination": "/film/once-upon-a-time-in-china-and-america",
       "permanent": true
     },
     {
@@ -1563,11 +1493,6 @@
     {
       "source": "/film/schulmaedchen-horror-4",
       "destination": "/film/schulmaedchen-horror-3",
-      "permanent": true
-    },
-    {
-      "source": "/film/vincent-will-das-geld-11",
-      "destination": "/film/vincent-will-das-geld",
       "permanent": true
     },
     {
@@ -1716,11 +1641,6 @@
       "permanent": true
     },
     {
-      "source": "/film/jet-li-once-upon-a-time-in-china-america-kung-fu-im-wilden-w",
-      "destination": "/film/once-upon-a-time-in-china-and-america",
-      "permanent": true
-    },
-    {
       "source": "/film/charles-dickens-ein-weihnachtslied-in-prosa-oder-eine-geiste-2",
       "destination": "/film/charles-dickens-ein-weihnachtslied-in-prosa-oder-eine-geiste",
       "permanent": true
@@ -1801,11 +1721,6 @@
       "permanent": true
     },
     {
-      "source": "/film/jet-li-once-upon-a-time-in-china-america",
-      "destination": "/film/once-upon-a-time-in-china-and-america",
-      "permanent": true
-    },
-    {
       "source": "/film/eine-entfuehrung-nur-eine-zeugin-ace-the-case-olivia-allein",
       "destination": "/film/ace-the-case-olivia-allein-zu-haus",
       "permanent": true
@@ -1882,7 +1797,7 @@
     },
     {
       "source": "/film/aire-die-letzte-zuflucht-ganzerfilm",
-      "destination": "/film/aire-die-letzte-zuflucht",
+      "destination": "/film/aire",
       "permanent": true
     },
     {

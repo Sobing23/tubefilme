@@ -3832,5 +3832,15 @@
     "title": "Power of Rome",
     "tmdbId": 799299,
     "channelName": "Alle Filme Auf Deutsch"
+  },
+  {
+    "datum": "2026-12-03",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "apbRCUlMn1M",
+    "youtubeTitle": "Le Favolose | Die Fabelhaften | Erinnerung und Freiheit | Ganzer Film 4K",
+    "title": "Le favolose",
+    "tmdbId": 970229,
+    "channelName": "Kino Deutsch"
   }
 ]
