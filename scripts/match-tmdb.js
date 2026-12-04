@@ -20,6 +20,7 @@
 // INKREMENTELL: Videos, die schon in data/filme.json, data/unmatched.json
 // ODER data/duplicates.json stehen, werden nicht erneut gegen TMDB gesucht.
 
+import { kopfzeileAusBeschreibung, ermittleKopfzeilenKanaele } from "./lib/kopfzeile.js";
 import fs from "fs/promises";
 import { titelHinterVorsatz } from "./lib/titel-vorsatz.js";
 import { extractPeople, personenAnteil } from "./lib/namen.js";
@@ -410,54 +411,6 @@ function firstDashSegment(title) {
   return first ? first.trim() : (title || "").trim();
 }
 
-// Strenge Fassung, wörtlich aus absorb-unmatched.js übernommen. Die frühere
-// lockere Variante durchsuchte die ersten vier Zeilen und fand dadurch bei
-// fast jedem Kanal irgendetwas -- die Kanalregel (Trefferquote >= 50 %) wurde
-// so wirkungslos und ließ auch Werbung wie "Stromkosten senken" durch.
-const KEIN_TITEL =
-  /^(cast\s*&\s*crew|besetzung|darsteller|regie|inhalt|die handlung|handlung|imdb|fsk|filmname|originaltitel|originalname|trailer|highlights|kapitel|timestamps|danke|abonn|viel spa|folge uns|mehr filme|jetzt ansehen|hinweis|genre|lizenz|quelle|warum)/i;
-const NUR_GATTUNG = new Set([
-  "action", "thriller", "horror", "drama", "western", "komödie", "komoedie",
-  "krimi", "film", "deutsch", "abenteuer", "fantasy", "mystery", "romantik",
-  "klassiker", "spielfilm", "dokumentation",
-]);
-
-function kopfzeileAusBeschreibung(desc, videoTitel) {
-  const zeilen = (desc || "").split(/\n+/).map((z) => z.trim()).filter(Boolean);
-  const vt = String(videoTitel || "").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 25);
-
-  for (const zeile of zeilen.slice(0, 3)) {
-    const vergleich = zeile.toLowerCase().replace(/[^a-z0-9]/g, "");
-    if (vt && vergleich.startsWith(vt)) continue; // wiederholter Videotitel
-    if (/https?:\/\//.test(zeile)) continue; // Verweiszeile
-
-    // Ab hier gilt: Das ist die erste echte Inhaltszeile. Passt sie nicht,
-    // gibt es in dieser Beschreibung keinen brauchbaren Titel.
-    if (/#/.test(zeile)) return null;
-    if (/^\d{1,2}:\d{2}/.test(zeile)) return null; // Zeitmarke
-    if (zeile.length < 2 || zeile.length > 60) return null;
-    if (/[.:]$/.test(zeile)) return null;
-    if (/:\s/.test(zeile)) return null; // Strukturzeile wie "Regie: X"
-    if (/^[A-ZÄÖÜ]{4,}$/.test(zeile)) return null; // Einzelwort in Großbuchstaben
-    if (zeile.split(/\s+/).length > 8) return null;
-    if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]$/u.test(zeile)) return null;
-
-    // Erst Symbole und Anführungszeichen entfernen, DANN gegen die
-    // Ausschlussliste prüfen. Sonst rutschen Zeilen wie "🎬 Regie & Cast"
-    // durch, weil das führende Zeichen den Wortanfang verdeckt.
-    const sauber = zeile
-      .replace(/^[^\p{L}\p{N}(]+/u, "")
-      .replace(/[„“"»«]+/g, "")
-      .trim();
-    if (sauber.length < 2) return null;
-    if (KEIN_TITEL.test(sauber)) return null;
-    if (NUR_GATTUNG.has(sauber.toLowerCase())) return null;
-    return sauber;
-  }
-  return null;
-}
-
-
 // Zieht den echten Filmtitel aus reißerischen Videotiteln heraus. Zwei
 // Muster, die mehrere Kanäle verwenden:
 //
@@ -532,6 +485,56 @@ function ohneHashtagUndStar(text) {
   return t.length >= 2 && t !== text.trim() ? t : null;
 }
 
+// -- Kopfzeilen-Kanäle (seit 04.12.2026) --
+//
+// Bei Kanälen wie CinemaLegenden ist der Videotitel ein Werbesatz ("Er musste
+// eine Tasche mit illegaler Ware transportieren ...") und der Film heißt so
+// wie die erste Beschreibungszeile ("Glassland"). Bisher wurde mit dem
+// Werbesatz zuerst gesucht, die Kopfzeile kam erst ganz am Schluss -- und die
+// Ein-Wort-Regel verglich den Treffer mit dem Werbesatz und lehnte ab. Jetzt
+// wird für diese Kanäle zuerst mit der Kopfzeile gesucht, in bereinigten
+// Varianten, und die Belegregeln beziehen sich auf die Kopfzeile.
+//
+// Varianten (Beispiele aus den Daten):
+//   "Ready 2 Die (DE)"                        -> "Ready 2 Die"
+//   "DANGEROUS MAN, A (Leonine)"              -> "A Dangerous Man"
+//   "Man Inside, The"                         -> "The Man Inside"
+//   "Exorcism in Utero (Exorcismo En El Vientre)" -> beide Titel
+//   "Payroll - Korrupt bis in den Tod"        -> zusätzlich "Payroll"
+function kopfzeilenVarianten(kopf) {
+  if (!kopf) return [];
+  const varianten = [];
+  const add = (q) => {
+    const t = (q || "").replace(/\s{2,}/g, " ").trim();
+    if (t.length >= 2 && !varianten.includes(t)) varianten.push(t);
+  };
+  const artikelVorn = (t) => {
+    const m = t.match(/^(.+?),\s*(The|A|An|Der|Die|Das|Ein|Eine|Le|La|Les|Il|El)$/i);
+    return m ? `${m[2]} ${m[1]}` : t;
+  };
+  // Klammer am Ende: Länderkürzel/Verleih fallen weg, ein Alternativtitel
+  // (mind. zwei Wörter) wird zusätzlich gesucht
+  let kern = kopf;
+  let alternativ = null;
+  const kl = kopf.match(/^(.+?)\s*\(([^()]+)\)\s*$/);
+  if (kl) {
+    kern = kl[1];
+    if (kl[2].trim().split(/\s+/).length >= 2) alternativ = kl[2].trim();
+  }
+  kern = artikelVorn(kern.trim());
+  add(kern);
+  if (alternativ) add(artikelVorn(alternativ));
+  // Untertitel hinter " - " abtrennen
+  const teil = kern.split(/\s+[-–—]\s+/)[0];
+  if (teil !== kern) add(teil);
+  return varianten;
+}
+
+function kopfzeileFuer(video) {
+  if (!KOPFZEILEN_KANAELE.has(video.channelName)) return null;
+  return kopfzeileAusBeschreibung(video.description, video.title);
+}
+
 function buildQueryCandidates(info, video) {
   const candidates = [];
   const seen = new Set();
@@ -556,6 +559,10 @@ function buildQueryCandidates(info, video) {
   };
 
   const profil = channelProfile(video.channelId);
+
+  // Kopfzeilen-Kanäle: die Kopfzeile ist der Filmtitel, der Videotitel ein
+  // Werbesatz -- also zuerst mit ihr suchen (siehe kopfzeilenVarianten).
+  kopfzeilenVarianten(kopfzeileFuer(video)).forEach(add);
 
   // Werbetitel zuerst: Steht der echte Name erkennbar im Videotitel, ist er
   // die verlässlichste Quelle -- verlässlicher als der Rest des Titels.
@@ -924,8 +931,76 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
   // und Schnell"): Der Rest des Titels fehlt im Treffer -- dann ist es fast
   // immer ein anderer, bekannterer Film gleichen Namens. Akzeptiert nur mit
   // Jahr oder Besetzung als Beleg.
-  const restWoerter = fehlendeTitelWoerter(info.fallbackQuery || video.title, best.query, best.r);
-  if (bedeutungsWoerter(normalizeTitle(best.query)).length <= 1 && restWoerter.length >= 2 && !best.personConfirmed) {
+  // Kopfzeilen-Kanäle: Maßstab ist die Kopfzeile, nicht der Werbesatz im
+  // Videotitel. Sonst "fehlte" bei "Glassland" der halbe Werbesatz im Treffer.
+  const kopf = kopfzeileFuer(video);
+  const ausKopfzeile = !!kopf && kopfzeilenVarianten(kopf).some((v) => v.toLowerCase() === best.query.toLowerCase());
+  if (ausKopfzeile && !best.personConfirmed) {
+    const trefferJahr = parseInt((best.r.release_date || "").slice(0, 4), 10);
+    const jahrOk = info.year && trefferJahr && Math.abs(trefferJahr - parseInt(info.year, 10)) <= 1;
+    if (!jahrOk) {
+      const topCandidate = { id: best.r.id, title: best.r.title, release_date: best.r.release_date };
+      // Nennt das Video ein Jahr und passt es nicht (mehr als 1 Jahr Abstand,
+      // sonst wären wir nicht hier), wird nicht über die Laufzeit angenommen
+      // -- strenger als die allgemeine Regel (ab 6 Jahren), weil die Laufzeit
+      // allein ein schwacher Beleg ist. Gefunden in der Gegenprobe am 04.12.:
+      // "Das Ouija Experiment 6" (Video 2011, TMDB 2015).
+      if (info.year && trefferJahr) {
+        return { match: null, info, reason: `Titel aus der Beschreibung, aber Jahr widerspricht (Video ${info.year}, TMDB ${trefferJahr})`, topCandidate };
+      }
+      // Ein-Wort-Titel ("Rosie", "Rain", "Sappho"): Titel und Laufzeit passten
+      // bei der Handprüfung am 03.12. auch bei falschen Filmen -- ohne Jahr
+      // oder Besetzung nicht annehmen.
+      if (bedeutungsWoerter(normalizeTitle(best.query)).length <= 1) {
+        return { match: null, info, reason: `Ein-Wort-Titel "${best.query}" aus der Beschreibung ohne Jahr/Besetzung`, topCandidate };
+      }
+      // Mehrere Wörter: exakter Titel, alle Wörter der Kopfzeile im TMDB-Titel
+      // und Laufzeit auf 5 Minuten -- und zwar bei GENAU EINEM Film. Passen
+      // mehrere gleichnamige ("Sleeping Beauty" gibt es oft), bleibt es offen.
+      // "Alle Wörter", weil "exakt" nur zum Suchbegriff gilt und der eine
+      // gekürzte Variante sein kann ("Payroll" aus "Payroll - Korrupt bis in
+      // den Tod"); dann zählt die volle Kopfzeile oder ihr Alternativtitel.
+      const vmin = videoMinuten(video.duration);
+      const varianten = kopfzeilenVarianten(kopf);
+      const vollTitel = varianten[0];
+      const ganzeTitel = [vollTitel, ...varianten.slice(1).filter((v) => !vollTitel.toLowerCase().startsWith(v.toLowerCase()))];
+      const alleWoerter = (k) => {
+        const tw = normalizeTitle(`${k.r.title} ${k.r.original_title || ""}`).split(" ");
+        return ganzeTitel.some((v) => bedeutungsWoerter(normalizeTitle(v)).every((w) => tw.includes(w)));
+      };
+      const exakteKandidaten = rangliste.filter((k) => k.exactTitle && alleWoerter(k)).slice(0, 4);
+      if (exakteKandidaten.length === 0) {
+        return { match: null, info, reason: `Titel aus der Beschreibung ("${vollTitel}") nicht exakt und vollständig bei TMDB, ohne Jahr/Besetzung`, topCandidate };
+      }
+      for (const k of exakteKandidaten) {
+        if (!k.runtime) {
+          k.runtime = await fetchRuntime(k.r.id);
+          await sleep(DELAY_MS);
+        }
+      }
+      const passend = exakteKandidaten.filter((k) => vmin >= 60 && k.runtime >= 60 && Math.abs(k.runtime - vmin) <= 5);
+      if (passend.length !== 1) {
+        return {
+          match: null,
+          info,
+          reason:
+            passend.length === 0
+              ? `Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB ${exakteKandidaten.map((k) => k.runtime).join("/")} min, Video ${Math.round(vmin)} min)`
+              : `Titel aus der Beschreibung passt zu ${passend.length} gleichnamigen Filmen mit ähnlicher Laufzeit`,
+          topCandidate,
+        };
+      }
+      const gewaehltJahr = parseInt((passend[0].r.release_date || "").slice(0, 4), 10);
+      if (info.year && gewaehltJahr && Math.abs(gewaehltJahr - parseInt(info.year, 10)) > 1) {
+        return { match: null, info, reason: `Titel aus der Beschreibung, aber Jahr widerspricht (Video ${info.year}, TMDB ${gewaehltJahr})`, topCandidate };
+      }
+      best = passend[0];
+      best.laufzeitBeleg = true;
+    }
+  }
+
+  const restWoerter = fehlendeTitelWoerter(ausKopfzeile ? kopf : info.fallbackQuery || video.title, best.query, best.r);
+  if (!ausKopfzeile && bedeutungsWoerter(normalizeTitle(best.query)).length <= 1 && restWoerter.length >= 2 && !best.personConfirmed) {
     const trefferJahr = parseInt((best.r.release_date || "").slice(0, 4), 10);
     const jahrOk = info.year && trefferJahr && Math.abs(trefferJahr - parseInt(info.year, 10)) <= 1;
     if (!jahrOk) {
@@ -944,7 +1019,9 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
   let mehrdeutigNote = null;
   let mehrdeutigOffen = false;
   const exakte = rangliste.filter((k) => k.exactTitle);
-  if (exakte.length >= 2 && !info.year && !best.personConfirmed) {
+  // Über die Kopfzeile belegte Treffer haben die Mehrdeutigkeit schon oben
+  // geprüft (genau ein gleichnamiger Film mit passender Laufzeit).
+  if (exakte.length >= 2 && !info.year && !best.personConfirmed && !best.laufzeitBeleg) {
     const vmin = videoMinuten(video.duration);
     if (vmin >= 40) {
       for (const k of exakte.slice(0, 4)) {
@@ -998,10 +1075,12 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
   else if (best.score >= 95) confidence = "mittel";
   else confidence = "niedrig";
   if (mehrdeutigOffen && confidence === "hoch") confidence = "mittel";
+  if (best.laufzeitBeleg && confidence === "hoch") confidence = "mittel";
 
   const notes = [];
   if (personNote) notes.push(personNote);
   if (mehrdeutigNote) notes.push(mehrdeutigNote);
+  if (best.laufzeitBeleg) notes.push(`Titel aus der Beschreibung, belegt durch Laufzeit (TMDB ${best.runtime} min)`);
   if (info.year) {
     const ry = (best.r.release_date || "").slice(0, 4);
     if (ry && Math.abs(parseInt(ry, 10) - parseInt(info.year, 10)) > 1) {
@@ -1022,6 +1101,7 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
     belege: {
       exactTitle: !!best.exactTitle,
       personConfirmed: !!best.personConfirmed,
+      laufzeitBeleg: !!best.laufzeitBeleg,
       mehrdeutigOffen,
       runtime: best.runtime, // nur gesetzt, wenn die Mehrdeutigkeitsprüfung sie geholt hat
     },
@@ -1030,30 +1110,8 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
 
 
 // Kanäle, bei denen die erste Beschreibungszeile verlässlich der Filmtitel
-// ist -- aus den Daten ermittelt, siehe gleichnamige Logik in
-// absorb-unmatched.js. Bei allen anderen Kanälen erwischt die Kopfzeile
-// Werbung oder Überschriften, die als Suchbegriff zu Fehltreffern führen.
-const KOPFZEILE_MINDESTANTEIL = 0.5;
-const KOPFZEILE_MINDESTVIDEOS = 10;
+// ist (Ermittlung in lib/kopfzeile.js).
 let KOPFZEILEN_KANAELE = new Set();
-
-function ermittleKopfzeilenKanaele(candidates) {
-  const gesamt = new Map();
-  const treffer = new Map();
-  for (const c of candidates) {
-    gesamt.set(c.channelName, (gesamt.get(c.channelName) || 0) + 1);
-    if (kopfzeileAusBeschreibung(c.description, c.title)) {
-      treffer.set(c.channelName, (treffer.get(c.channelName) || 0) + 1);
-    }
-  }
-  const ergebnis = new Set();
-  for (const [kanal, n] of gesamt) {
-    if (n >= KOPFZEILE_MINDESTVIDEOS && (treffer.get(kanal) || 0) / n >= KOPFZEILE_MINDESTANTEIL) {
-      ergebnis.add(kanal);
-    }
-  }
-  return ergebnis;
-}
 
 async function main() {
   await ladeProfile();
@@ -1428,11 +1486,14 @@ async function youtubeNachsuche(matched, duplicates, candById, tmdbIdToChannel) 
 
   const ziele = matched
     .filter(istUebernommen)
-    .filter((m) => !NACHSUCHE_NUR_KORREKTUREN || korrekturen[m.videoId])
+    // Seit 04.12.2026 auch in der täglichen Nachsuche: übernommene Filme der
+    // Kopfzeilen-Kanäle, einmalig je Film ("kopfzeileGeprueft"). So werden die
+    // vorhandenen Filme dieser Kanäle einmal mit dem echten Titel gesucht.
+    .filter((m) => !NACHSUCHE_NUR_KORREKTUREN || korrekturen[m.videoId] || (KOPFZEILEN_KANAELE.has(m.channelName) && !m.kopfzeileGeprueft))
     .slice(0, NACHSUCHE_LIMIT);
   console.log(
     `Nachsuche: ${ziele.length} aus YouTube übernommene Filme werden erneut bei TMDB gesucht` +
-      (NACHSUCHE_NUR_KORREKTUREN ? " (nur Einträge mit von Hand ermitteltem Titel)." : ".")
+      (NACHSUCHE_NUR_KORREKTUREN ? " (Einträge mit von Hand ermitteltem Titel und noch nicht geprüfte Kopfzeilen-Kanäle)." : ".")
   );
 
   const ersetzt = [];
@@ -1471,6 +1532,7 @@ async function youtubeNachsuche(matched, duplicates, candById, tmdbIdToChannel) 
     if (nurLaufzeit) {
       const titelWoerter = bedeutungsWoerter(normalizeTitle((korrektur && korrektur.titel) || eintrag.title));
       if (titelWoerter.length < 2 || eintrag.titelUnsicher || videoMinuten(video.duration) < 60) {
+        if (KOPFZEILEN_KANAELE.has(eintrag.channelName)) eintrag.kopfzeileGeprueft = true;
         gruende["weder Jahr noch Besetzung, Titel zu kurz für Laufzeitbeleg (nicht gesucht)"] =
           (gruende["weder Jahr noch Besetzung, Titel zu kurz für Laufzeitbeleg (nicht gesucht)"] || 0) + 1;
         continue;
@@ -1486,13 +1548,19 @@ async function youtubeNachsuche(matched, duplicates, candById, tmdbIdToChannel) 
       continue;
     }
 
-    let ablehnung = nachsucheAblehnung(res);
+    // Treffer über die Kopfzeile wurden in findBestMatch schon streng
+    // geprüft (exakter Titel, alle Wörter, Laufzeit auf 5 Minuten).
+    let ablehnung = res.match && res.belege.laufzeitBeleg ? null : nachsucheAblehnung(res);
     let laufzeitBeleg = null;
     if (ablehnung && nurLaufzeit) {
       ablehnung = await laufzeitAblehnung(res, video, (korrektur && korrektur.titel) || eintrag.title);
       if (!ablehnung) laufzeitBeleg = `Laufzeit bestätigt (TMDB ${res.belege.runtime} min, Video ${Math.round(videoMinuten(video.duration))} min)`;
     }
     if (ablehnung) {
+      // Kopfzeilen-Kanäle werden in der täglichen Nachsuche nur einmal
+      // versucht (siehe Filter oben) -- danach erst wieder bei einer
+      // vollständigen Nachsuche (Workflow "Neu zuordnen").
+      if (KOPFZEILEN_KANAELE.has(eintrag.channelName)) eintrag.kopfzeileGeprueft = true;
       const schluessel = (ablehnung.startsWith("Konfidenz") ? "Konfidenz unter \"hoch\"" : ablehnung) + (nurLaufzeit ? " [Laufzeitweg]" : "");
       gruende[schluessel] = (gruende[schluessel] || 0) + 1;
       await sleep(DELAY_MS);
@@ -1608,7 +1676,18 @@ async function diagnoseOhneTmdb(matched, candById, tmdbIdToChannel) {
     // keine Korrekturdatei
   }
 
-  const ziele = matched.filter(istUebernommen).filter((m) => m.verfuegbar !== false).slice(0, NACHSUCHE_LIMIT);
+  // --nur-kopfzeilen: nur Kopfzeilen-Kanäle; --mit-handzuordnungen: auch die
+  // von Hand zugeordneten Filme dieser Kanäle (Gegenprobe: Findet die Regel
+  // sie selbst?); --ohne-sperrliste: gesperrte Fehlzuordnungen nicht
+  // ausblenden (Gegenprobe: Nimmt die Regel einen bekannten Fehler an?)
+  const NUR_KOPF = process.argv.includes("--nur-kopfzeilen");
+  const MIT_HAND = process.argv.includes("--mit-handzuordnungen");
+  if (process.argv.includes("--ohne-sperrliste")) GESPERRT = {};
+  const ziele = matched
+    .filter((m) => istUebernommen(m) || (MIT_HAND && m.matchSource === "manuell"))
+    .filter((m) => m.verfuegbar !== false)
+    .filter((m) => !NUR_KOPF || KOPFZEILEN_KANAELE.has(m.channelName))
+    .slice(0, NACHSUCHE_LIMIT);
   console.log(`Diagnose: ${ziele.length} verfügbare Filme ohne TMDB-Daten werden geprüft (keine Datenänderung).`);
 
   const bericht = [];
@@ -1622,6 +1701,8 @@ async function diagnoseOhneTmdb(matched, candById, tmdbIdToChannel) {
     const zeile = {
       videoId: eintrag.videoId,
       titel: eintrag.title,
+      bisherTmdbId: eintrag.tmdbId || null,
+      kopfzeile: candById.get(eintrag.videoId) ? kopfzeileFuer(candById.get(eintrag.videoId)) : null,
       youtubeTitel: eintrag.youtubeTitle,
       kanal: eintrag.channelName,
       minuten: Math.round(videoMinuten(eintrag.duration)),
@@ -1678,7 +1759,7 @@ async function diagnoseOhneTmdb(matched, candById, tmdbIdToChannel) {
     // Einordnung nach den Regeln der Nachsuche
     if (!kand) {
       zeile.kategorie = "kein TMDB-Treffer";
-    } else if (res.match && !nachsucheAblehnung(res)) {
+    } else if (res.match && (res.belege.laufzeitBeleg || !nachsucheAblehnung(res))) {
       zeile.kategorie = zeile.kandidat.schonInBibliothekAuf
         ? "zuordenbar, aber Film schon in der Bibliothek (Duplikat)"
         : "zuordenbar mit heutigen Regeln (Jahr/Besetzung)";
