@@ -119738,5 +119738,32 @@
     "tmdbId": null,
     "title": "A Mother's Testimony",
     "hinweis": "bei YouTube nicht mehr abspielbar (geloescht), durch anderen Upload ersetzt"
+  },
+  {
+    "videoId": "-0CUO9uDEuI",
+    "youtubeTitle": "Django und Sabata - Wie blutige Geier (Western I spannende Spielfilme auf deutsch, Westernfilme)",
+    "channelName": "Draco Actionfilme",
+    "tmdbId": 83140,
+    "title": "Django - Schieß mir das Lied vom Sterben",
+    "bereitsVorhandenAufKanal": "Retroflix"
+  },
+  {
+    "videoId": "aYl2xZOX-3o",
+    "youtubeTitle": "Schlacht um Stalingrad (ganzer Film auf Deutsch)",
+    "channelName": "Filmalarm",
+    "tmdbId": 251794,
+    "title": "Briefe aus Stalingrad",
+    "bereitsVorhandenAufKanal": "weloadtv"
+  },
+  {
+    "videoId": "MOHgmmBjdF8",
+    "youtubeTitle": "🍿🤣 Eine Verrückte Ehekomödie, in Der Sich Jeder Wiedererkennt! | Ganzer Film auf Deutsch",
+    "channelName": "Kinohof",
+    "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ",
+    "tmdbId": 10801,
+    "title": "Das Superweib",
+    "bereitsVorhandenAufKanal": "Lichtprojektor",
+    "ersatzFuer": "FroD8DfNRB4",
+    "hinweis": "bei der Übernahme aus YouTube erkannt: derselbe Film (gleicher Titel, gleiche Laufzeit)"
   }
 ]
