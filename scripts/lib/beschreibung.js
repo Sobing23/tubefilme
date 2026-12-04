@@ -25,7 +25,7 @@ const ZEILE_WEG = [
 const SATZ_WEG = [
   /abonnier|abo\b|kanal\b|channel|newsletter/i,
   /\blike\b|liken|daumen|kommentar|teile(n)? (das|dieses) video|glocke/i,
-  /ganze[rn]? film|full movie|kostenlos|gratis|in voller länge|auf deutsch\b|in hd\b|\bhd\b/i,
+  /ganze[rn]? \S*film|full movie|kostenlos|gratis|in voller länge|auf deutsch\b|in hd\b|\bhd\b/i,
   /schau (dir )?(jetzt )?(den|diesen) film|jetzt ansehen|viel spaß|gute unterhaltung|danke(,| für| dass)/i,
   /dein ansehen|unterstützung/i,
   /^(genres?|stichworte|tags|kategorie)\s*:/i,
@@ -89,7 +89,7 @@ export function inhaltAusBeschreibung(video, filmTitel, kanalZeilen) {
   for (const roh of (video.description || "").split(/\n+/)) {
     // Emojis am Zeilenanfang sind Deko ("🛑 Als Shanice erfährt ...") -- weg,
     // bevor geprüft wird; sonst fiele der ganze erste Satz als "Aufhänger" weg
-    const zeile = ws(roh).replace(/^[\s\p{Extended_Pictographic}\uFE0F\u200D]+/u, "");
+    const zeile = ws(roh).replace(/^[\s~\p{Extended_Pictographic}\uFE0F\u200D]+/u, "");
     if (!zeile) continue;
     if ((kanalZeilen.get(`${video.channelName}|${zeile}`) || 0) >= 3) continue;
     if (ZEILE_WEG.some((r) => r.test(zeile))) continue;
@@ -101,7 +101,9 @@ export function inhaltAusBeschreibung(video, filmTitel, kanalZeilen) {
       if (SATZ_WEG.some((r) => r.test(s))) continue;
       if (istAufhaenger(s)) continue;
       if (s.length < 25) continue;
-      behalten.push(s.replace(/^[\s\p{Extended_Pictographic}️|:–-]+/u, ""));
+      // "~ Originaltitel: Mustang Sally Sie sind jung ..." -> Vorspann weg
+      const ohneVorspann = s.replace(/^[~\s]*(?:[Oo]riginaltitel|ORIGINALTITEL)\s*:\s*[^.!?]*?\s(?=[A-ZÄÖÜ][a-zäöüß]*\s+[a-zäöüß])/u, "");
+      behalten.push(ohneVorspann.replace(/^[\s~\p{Extended_Pictographic}\uFE0F|:–-]+/u, ""));
     }
   }
   let text = ws(behalten.join(" ").replace(/\*+/g, "")); // Markdown-Sternchen

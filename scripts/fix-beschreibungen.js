@@ -60,17 +60,24 @@ async function main() {
   }
   const istBaustein = (m) => (titelJeText.get(`${m.channelName}|${ws(m.overview)}`) || new Set()).size >= 3;
 
-  const z = { ersetzt: 0, geleert: 0, ohneErsatz: 0, unbrauchbar: 0 };
+  const z = { ersetzt: 0, geleert: 0, ohneErsatz: 0, unbrauchbar: 0, unveraendert: 0 };
   const beispiele = [];
   for (const m of filme) {
     const alt = ws(m.overview);
     const muell = !!alt && (istMuell(alt) || istBaustein(m));
-    const unbrauchbar = !alt || alt.length < 80 || muell;
+    // Schon aus YouTube übernommene Texte werden jedes Mal neu geschnitten --
+    // so wirken Verbesserungen an lib/beschreibung.js auch auf sie.
+    const ausYoutube = m.overviewQuelle === "youtube";
+    const unbrauchbar = !alt || alt.length < 80 || muell || ausYoutube;
     if (!unbrauchbar) continue;
-    z.unbrauchbar++;
 
     const video = videoById.get(m.videoId);
     const neu = video ? inhaltAusBeschreibung(video, m.title, kanalZeilen) : "";
+    if (ausYoutube && neu === alt) {
+      z.unveraendert++; // schon sauber übernommen
+      continue;
+    }
+    z.unbrauchbar++;
     if (neu && neu !== alt) {
       z.ersetzt++;
       beispiele.push({ m, alt, neu });
@@ -90,7 +97,9 @@ async function main() {
     }
   }
 
-  console.log(`Beschreibungen: ${z.unbrauchbar} unbrauchbar -> ${z.ersetzt} ersetzt, ${z.geleert} Werbemüll geleert, ${z.ohneErsatz} ohne Ersatz (bleiben).`);
+  console.log(
+    `Beschreibungen: ${z.unbrauchbar} unbrauchbar -> ${z.ersetzt} ersetzt, ${z.geleert} Werbemüll geleert, ${z.ohneErsatz} ohne Ersatz (bleiben); ${z.unveraendert} schon aus YouTube übernommen, unverändert.`
+  );
 
   if (BEISPIELE) {
     // gleichmäßig über die Liste verteilt, damit alle Kanäle vorkommen
