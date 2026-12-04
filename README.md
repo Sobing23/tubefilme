@@ -945,3 +945,11 @@ Bereits übernommene Filme dieser Kanäle prüft die tägliche Nachsuche einmali
 - Ersetzte Texte: `overviewQuelle: "youtube"`. Ohne Ersatz wird Werbemüll geleert, kurze sachliche Texte bleiben.
 - Erster Lauf: 778 ersetzt, 5 Werbemüll geleert, 93 ohne Ersatz. Probe: keine brauchbare Beschreibung (auch keine TMDB-Beschreibung) verändert, kein anderes Feld verändert, zweiter Lauf ohne Änderung.
 - Probe: `node scripts/fix-beschreibungen.js --beispiele 25` zeigt Vorher/Nachher, ändert nichts.
+
+## IMDb-Messlauf und zweite Handprüfung (04.12.2026)
+
+Workflow „IMDb-Messlauf“ (`scripts/imdb-messlauf.js`, nur auf Knopfdruck, ändert nichts): schlägt alle Filme ohne TMDB-Daten in den IMDb-Datensätzen nach (Originaltitel + deutsche/österreichische/schweizerische Titelfassungen, nur Spiel- und TV-Filme). Treffer nur bei exaktem Titel und genau einem IMDb-Film mit Laufzeit auf 5 Minuten (Jahr auf 1 Jahr, falls bekannt); dann TMDB über `/find/{imdb_id}`.
+
+Ergebnis für 1.391 Filme: 871 nicht bei IMDb, 264 Laufzeit/Jahr passt nicht, 31 mehrdeutig, 10 ohne TMDB-Eintrag, 215 eindeutig mit TMDB-Eintrag (103 neu, 112 schon in der Bibliothek). Alle 215 von Hand gegen die Videobeschreibung geprüft: 192 bestätigt → `data/manual-matches.json`, 11 falsch → `data/rejected-matches.json` (z. B. „Sappho“ ≠ Stummfilm 1921, „Elvis“ mit Jonathan Rhys Meyers ≠ Carpenter-Film 1979, „Shadowman“ = „Nuits rouges“), 7 offen, 5 ausgelassen, weil die automatische Plausibilitätsprüfung den TMDB-Film für dieses Video früher gesperrt hat.
+
+IMDb dient nur als Suchhilfe (Datensätze nur für private/nicht-kommerzielle Nutzung); gespeichert und angezeigt werden ausschließlich TMDB-Daten. Nicht in den täglichen Scan eingebaut.
