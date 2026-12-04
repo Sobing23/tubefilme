@@ -11,6 +11,10 @@ on:
         description: "Nur die ersten N Filme prüfen (leer = alle)"
         required: false
         default: ""
+      optionen:
+        description: "Zusatzoptionen, z. B. --nur-kopfzeilen --mit-handzuordnungen --ohne-sperrliste"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -30,15 +34,27 @@ jobs:
         env:
           TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
           LIMIT: ${{ inputs.limit }}
+          OPTIONEN: ${{ inputs.optionen }}
         run: |
+          # Nur bekannte Schalter durchlassen
+          ARGS=""
+          for o in $OPTIONEN; do
+            case "$o" in
+              --nur-kopfzeilen|--mit-handzuordnungen|--ohne-sperrliste) ARGS="$ARGS $o" ;;
+              *) echo "Unbekannte Option ignoriert: $o" ;;
+            esac
+          done
           if [ -n "$LIMIT" ]; then
-            node scripts/match-tmdb.js --diagnose --limit "$LIMIT"
+            node scripts/match-tmdb.js --diagnose --limit "$LIMIT" $ARGS
           else
-            node scripts/match-tmdb.js --diagnose
+            node scripts/match-tmdb.js --diagnose $ARGS
           fi
 
       - name: Sicherstellen, dass keine Daten geändert wurden
         run: git diff --exit-code -- data/
+
+      - name: Bericht im Protokoll ausgeben
+        run: node scripts/diagnose-zeilen.js
 
       - uses: actions/upload-artifact@v4
         with:
