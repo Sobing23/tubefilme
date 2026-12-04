@@ -1,3 +1,4 @@
 .env
 node_modules/
 diagnose-ohne-tmdb.json
+imdb-messlauf.json

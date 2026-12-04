@@ -1,0 +1,43 @@
+name: IMDb-Messlauf (nur Bericht)
+
+# Läuft NUR auf Knopfdruck. Prüft, wie viele Filme ohne TMDB-Daten sich über
+# die IMDb-Datensätze (deutsche Titelfassungen) finden ließen. Ändert keine
+# Daten, committet nichts. IMDb-Datensätze: nur private/nicht-kommerzielle
+# Nutzung (https://developer.imdb.com/non-commercial-datasets/).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  messlauf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: IMDb-Datensätze laden
+        run: |
+          mkdir -p /tmp/imdb
+          curl -fsSL -o /tmp/imdb/title.basics.tsv.gz https://datasets.imdbws.com/title.basics.tsv.gz
+          curl -fsSL -o /tmp/imdb/title.akas.tsv.gz https://datasets.imdbws.com/title.akas.tsv.gz
+          ls -la /tmp/imdb
+
+      - name: Messlauf
+        env:
+          TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
+        run: node scripts/imdb-messlauf.js /tmp/imdb/title.basics.tsv.gz /tmp/imdb/title.akas.tsv.gz
+
+      - name: Sicherstellen, dass keine Daten geändert wurden
+        run: git diff --exit-code -- data/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imdb-messlauf
+          path: imdb-messlauf.json
+          retention-days: 30
