@@ -6300,6 +6300,16 @@
     "totSeit": "2026-11-12"
   },
   {
+    "videoId": "J5qiXyoCXAM",
+    "title": "Christmas on the Rocks",
+    "channelName": "NEORA",
+    "tmdbId": 1031357,
+    "grund": "geloescht",
+    "detail": "Video nicht mehr abrufbar",
+    "geprueftAm": "2026-12-04",
+    "totSeit": "2026-12-04"
+  },
+  {
     "videoId": "HDNFa94R4_s",
     "title": "Killer Switch - Der Tod sitzt im Gepäck",
     "channelName": "NEORA",
@@ -6428,6 +6438,16 @@
     "detail": "Video nicht mehr abrufbar",
     "geprueftAm": "2026-12-04",
     "totSeit": "2026-11-27"
+  },
+  {
+    "videoId": "kGyyn_Tr8cU",
+    "title": "Im Schatten der Geister",
+    "channelName": "NEORA",
+    "tmdbId": null,
+    "grund": "geloescht",
+    "detail": "Video nicht mehr abrufbar",
+    "geprueftAm": "2026-12-04",
+    "totSeit": "2026-12-04"
   },
   {
     "videoId": "yX5gOtt_8O0",
@@ -6918,5 +6938,15 @@
     "detail": "nur in anderen Ländern freigegeben",
     "geprueftAm": "2026-12-04",
     "totSeit": "2026-12-01"
+  },
+  {
+    "videoId": "Eh-O_GBLLnE",
+    "title": "Borderline - Kein Weg zurück",
+    "channelName": "NEORA",
+    "tmdbId": 129187,
+    "grund": "geloescht",
+    "detail": "Video nicht mehr abrufbar",
+    "geprueftAm": "2026-12-04",
+    "totSeit": "2026-12-04"
   }
 ]

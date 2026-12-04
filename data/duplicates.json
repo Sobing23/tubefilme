@@ -118836,19 +118836,19 @@
     "bereitsVorhandenAufKanal": "KinoWucht"
   },
   {
-    "videoId": "hd5vM_PtV6M",
-    "youtubeTitle": "Paranormal Investigations 3 - Tödliche Geister",
-    "channelName": "Lichtprojektor",
-    "tmdbId": null,
-    "title": "Paranormal Investigations 3 - Tödliche Geister",
-    "hinweis": "bei YouTube nicht mehr abspielbar (geloescht), durch anderen Upload ersetzt"
-  },
-  {
     "videoId": "Ac0wE80eQ9w",
     "youtubeTitle": "30,000 Meilen unter dem Meer",
     "channelName": "Unfassbare Filme",
     "tmdbId": null,
     "title": "30,000 Meilen unter dem Meer",
     "hinweis": "bei YouTube nicht mehr abspielbar (geloescht), durch anderen Upload ersetzt"
+  },
+  {
+    "videoId": "hd5vM_PtV6M",
+    "youtubeTitle": "Ein Horrorfilm, der dich erschrecken wird! Etwas Schreckliches geschah in einem verlassenen Gebäude",
+    "channelName": "Lichtprojektor",
+    "tmdbId": 27370,
+    "title": "Paranormal Investigations 3 - Tödliche Geister",
+    "bereitsVorhandenAufKanal": "CinemaLegenden"
   }
 ]
