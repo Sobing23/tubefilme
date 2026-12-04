@@ -161,18 +161,8 @@
       "permanent": true
     },
     {
-      "source": "/film/us-sniper-3",
-      "destination": "/film/us-sniper",
-      "permanent": true
-    },
-    {
       "source": "/film/american-soldiers-ein-tag-im-irak-3",
       "destination": "/film/american-soldiers-ein-tag-im-irak",
-      "permanent": true
-    },
-    {
-      "source": "/film/us-sniper-4",
-      "destination": "/film/us-sniper",
       "permanent": true
     },
     {
@@ -237,12 +227,7 @@
     },
     {
       "source": "/film/dating-to-kill-2",
-      "destination": "/film/dating-to-kill",
-      "permanent": true
-    },
-    {
-      "source": "/film/deadly-patient-2",
-      "destination": "/film/deadly-patient",
+      "destination": "/film/seduced-by-a-killer",
       "permanent": true
     },
     {
@@ -287,7 +272,7 @@
     },
     {
       "source": "/film/die-prasenz",
-      "destination": "/film/die-prasenz-2",
+      "destination": "/film/die-praesenz",
       "permanent": true
     },
     {
@@ -303,11 +288,6 @@
     {
       "source": "/film/train-apocalypse-keiner-kann-ihn-stoppen-2",
       "destination": "/film/train-apocalypse-keiner-kann-ihn-stoppen",
-      "permanent": true
-    },
-    {
-      "source": "/film/der-mann-aus-stahl-2",
-      "destination": "/film/der-mann-aus-stahl-3",
       "permanent": true
     },
     {
@@ -353,11 +333,6 @@
     {
       "source": "/film/serienkiller-massaker",
       "destination": "/film/serienkiller-massaker-2",
-      "permanent": true
-    },
-    {
-      "source": "/film/soldier-terminators-2",
-      "destination": "/film/soldier-terminators",
       "permanent": true
     },
     {
@@ -411,11 +386,6 @@
       "permanent": true
     },
     {
-      "source": "/film/african-poltergeist",
-      "destination": "/film/african-poltergeist-2",
-      "permanent": true
-    },
-    {
       "source": "/film/helden-der-hoelle-2",
       "destination": "/film/helden-der-hoelle",
       "permanent": true
@@ -436,11 +406,6 @@
       "permanent": true
     },
     {
-      "source": "/film/faeuste-colts-und-totengraeber",
-      "destination": "/film/faeuste-colts-und-totengraeber-2",
-      "permanent": true
-    },
-    {
       "source": "/film/die-drei-musketiere-der-neuzeit-2",
       "destination": "/film/die-drei-musketiere-der-neuzeit-4",
       "permanent": true
@@ -458,11 +423,6 @@
     {
       "source": "/film/water-war",
       "destination": "/film/water-war-2",
-      "permanent": true
-    },
-    {
-      "source": "/film/schulmaedchen-horror",
-      "destination": "/film/schulmaedchen-horror-3",
       "permanent": true
     },
     {
@@ -596,11 +556,6 @@
       "permanent": true
     },
     {
-      "source": "/film/das-wunder-von-san-francisco-2",
-      "destination": "/film/das-wunder-von-san-francisco",
-      "permanent": true
-    },
-    {
       "source": "/film/mommy-s-cheating-scandal-2",
       "destination": "/film/mommy-s-cheating-scandal",
       "permanent": true
@@ -608,21 +563,6 @@
     {
       "source": "/film/locust-3",
       "destination": "/film/locust-4",
-      "permanent": true
-    },
-    {
-      "source": "/film/liebeswahn-2",
-      "destination": "/film/liebeswahn",
-      "permanent": true
-    },
-    {
-      "source": "/film/a-deadly-lullaby-2",
-      "destination": "/film/a-deadly-lullaby",
-      "permanent": true
-    },
-    {
-      "source": "/film/tarzan-3d-2",
-      "destination": "/film/tarzan-3d",
       "permanent": true
     },
     {
@@ -706,18 +646,13 @@
       "permanent": true
     },
     {
-      "source": "/film/tiger-team-2",
-      "destination": "/film/tiger-team",
-      "permanent": true
-    },
-    {
       "source": "/film/dating-to-kill-3",
-      "destination": "/film/dating-to-kill",
+      "destination": "/film/seduced-by-a-killer",
       "permanent": true
     },
     {
       "source": "/film/a-deadly-surrogacy-2",
-      "destination": "/film/a-deadly-surrogacy",
+      "destination": "/film/the-baby-swindler",
       "permanent": true
     },
     {
@@ -748,11 +683,6 @@
     {
       "source": "/film/russland-1941-teil-1-konvoi-in-den-tod-2",
       "destination": "/film/russland-1941-teil-1-konvoi-in-den-tod-5",
-      "permanent": true
-    },
-    {
-      "source": "/film/us-sniper-5",
-      "destination": "/film/us-sniper",
       "permanent": true
     },
     {
@@ -847,7 +777,7 @@
     },
     {
       "source": "/film/hondo-und-die-apachen-2",
-      "destination": "/film/hondo-und-die-apachen",
+      "destination": "/film/hondo",
       "permanent": true
     },
     {
@@ -873,11 +803,6 @@
     {
       "source": "/film/grosser-adler-haeuptling-der-cheyenne-2",
       "destination": "/film/grosser-adler-haeuptling-der-cheyenne",
-      "permanent": true
-    },
-    {
-      "source": "/film/lederstrumpf-und-chingachgook-2",
-      "destination": "/film/lederstrumpf-und-chingachgook",
       "permanent": true
     },
     {
@@ -1107,7 +1032,7 @@
     },
     {
       "source": "/film/tempelritter-bruderschaft-des-todes",
-      "destination": "/film/tempelritter-bruderschaft-des-todes-2",
+      "destination": "/film/templar-knight-ritter-des-boesen",
       "permanent": true
     },
     {
@@ -1156,11 +1081,6 @@
       "permanent": true
     },
     {
-      "source": "/film/liebeswahn-3",
-      "destination": "/film/liebeswahn",
-      "permanent": true
-    },
-    {
       "source": "/film/max-und-moritz",
       "destination": "/film/max-und-moritz-2",
       "permanent": true
@@ -1177,17 +1097,12 @@
     },
     {
       "source": "/film/the-spring-of-my-life-2",
-      "destination": "/film/the-spring-of-my-life",
+      "destination": "/film/la-primavera-della-mia-vita",
       "permanent": true
     },
     {
       "source": "/film/11-11-11-deine-letzten-tage-haben-begonnen-2",
       "destination": "/film/11-11-11-deine-letzten-tage-haben-begonnen",
-      "permanent": true
-    },
-    {
-      "source": "/film/schulmaedchen-horror-2",
-      "destination": "/film/schulmaedchen-horror-3",
       "permanent": true
     },
     {
@@ -1236,11 +1151,6 @@
       "permanent": true
     },
     {
-      "source": "/film/mask-under-mask-2",
-      "destination": "/film/mask-under-mask",
-      "permanent": true
-    },
-    {
       "source": "/film/battle-of-new-york-5",
       "destination": "/film/battle-of-new-york",
       "permanent": true
@@ -1261,11 +1171,6 @@
       "permanent": true
     },
     {
-      "source": "/film/mask-under-mask-3",
-      "destination": "/film/mask-under-mask",
-      "permanent": true
-    },
-    {
       "source": "/film/ein-halleluja-fuer-2-schlitzohren-2",
       "destination": "/film/ein-halleluja-fuer-2-schlitzohren",
       "permanent": true
@@ -1278,11 +1183,6 @@
     {
       "source": "/film/11-11-11-deine-letzten-tage-haben-begonnen-4",
       "destination": "/film/11-11-11-deine-letzten-tage-haben-begonnen",
-      "permanent": true
-    },
-    {
-      "source": "/film/us-sniper-6",
-      "destination": "/film/us-sniper",
       "permanent": true
     },
     {
@@ -1303,11 +1203,6 @@
     {
       "source": "/film/falada-und-die-gaensemagd-3",
       "destination": "/film/falada-und-die-gaensemagd",
-      "permanent": true
-    },
-    {
-      "source": "/film/freiheit-john-newton-s-amazing-grace-2",
-      "destination": "/film/freiheit-john-newton-s-amazing-grace",
       "permanent": true
     },
     {
@@ -1353,11 +1248,6 @@
     {
       "source": "/film/american-marines-die-elite-einheit-2",
       "destination": "/film/american-marines-die-elite-einheit",
-      "permanent": true
-    },
-    {
-      "source": "/film/soldier-terminators-3",
-      "destination": "/film/soldier-terminators",
       "permanent": true
     },
     {
@@ -1412,7 +1302,7 @@
     },
     {
       "source": "/film/havoc-playing-with-death-2",
-      "destination": "/film/havoc-playing-with-death",
+      "destination": "/film/playing-with-dolls-havoc",
       "permanent": true
     },
     {
@@ -1451,18 +1341,13 @@
       "permanent": true
     },
     {
-      "source": "/film/soldier-terminators-4",
-      "destination": "/film/soldier-terminators",
-      "permanent": true
-    },
-    {
       "source": "/film/john-wayne-shadow-of-the-eagle-2",
       "destination": "/film/john-wayne-shadow-of-the-eagle",
       "permanent": true
     },
     {
       "source": "/film/ich-wollt-ich-waer-wie-frankenstein-2",
-      "destination": "/film/ich-wollt-ich-waer-wie-frankenstein",
+      "destination": "/film/zwei-nummern-zu-gross",
       "permanent": true
     },
     {
@@ -1488,11 +1373,6 @@
     {
       "source": "/film/the-embryo-2",
       "destination": "/film/the-embryo",
-      "permanent": true
-    },
-    {
-      "source": "/film/schulmaedchen-horror-4",
-      "destination": "/film/schulmaedchen-horror-3",
       "permanent": true
     },
     {
@@ -1577,7 +1457,7 @@
     },
     {
       "source": "/film/gumshoe-2",
-      "destination": "/film/gumshoe",
+      "destination": "/film/help-my-gumshoe-s-an-idiot",
       "permanent": true
     },
     {
@@ -1597,7 +1477,7 @@
     },
     {
       "source": "/film/dating-to-kill-4",
-      "destination": "/film/dating-to-kill",
+      "destination": "/film/seduced-by-a-killer",
       "permanent": true
     },
     {
@@ -1721,11 +1601,6 @@
       "permanent": true
     },
     {
-      "source": "/film/eine-entfuehrung-nur-eine-zeugin-ace-the-case-olivia-allein",
-      "destination": "/film/ace-the-case-olivia-allein-zu-haus",
-      "permanent": true
-    },
-    {
       "source": "/film/dvd-fuehrt-frau-in-albtraeume-voller-blut-wahnsinn",
       "destination": "/film/all-hallows-eve-ii",
       "permanent": true
@@ -1743,11 +1618,6 @@
     {
       "source": "/film/josefine-preuss-laurence-rupp-im-wien-der-intrigen-drama-das",
       "destination": "/film/das-sacher-in-bester-gesellschaft-3",
-      "permanent": true
-    },
-    {
-      "source": "/film/toedliches-schweigen-wer-zahlt-den-preis-fuer-die-vergangenh",
-      "destination": "/film/swept-under-unermessliche-gier",
       "permanent": true
     },
     {
@@ -1811,11 +1681,6 @@
       "permanent": true
     },
     {
-      "source": "/film/i-am-an-alien-als-mensch-geboren-und-doch-nicht-von-dieser-w",
-      "destination": "/film/i-am-an-alien",
-      "permanent": true
-    },
-    {
       "source": "/film/er-kam-auf-die-insel-auf-der-die-jagd-begann",
       "destination": "/film/the-most-dangerous-game-ein-toedliches-spiel",
       "permanent": true
@@ -1832,7 +1697,7 @@
     },
     {
       "source": "/film/sie-flohen-fuer-ein-besseres-leben-doch-verloren-das-wertvol",
-      "destination": "/film/a-different-sun-es-wird-alles-wieder-gut",
+      "destination": "/film/a-different-sun",
       "permanent": true
     },
     {
