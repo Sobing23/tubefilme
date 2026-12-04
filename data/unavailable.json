@@ -3810,16 +3810,6 @@
     "totSeit": "2026-10-31"
   },
   {
-    "videoId": "hd5vM_PtV6M",
-    "title": "Paranormal Investigations 3 - Tödliche Geister",
-    "channelName": "Lichtprojektor",
-    "tmdbId": 27370,
-    "grund": "geloescht",
-    "detail": "Video nicht mehr abrufbar",
-    "geprueftAm": "2026-12-04",
-    "totSeit": "2026-10-27"
-  },
-  {
     "videoId": "QFOuvXXgLvY",
     "title": "Bei Anruf Liebe",
     "channelName": "Free Films Emotion",
@@ -3871,9 +3861,9 @@
   },
   {
     "videoId": "A2zRQOnXYWk",
-    "title": "Walk of Fame (Evrit-memoeuro)",
+    "title": "Walk of Fame",
     "channelName": "CinemaLegenden",
-    "tmdbId": null,
+    "tmdbId": 425124,
     "grund": "geloescht",
     "detail": "Video nicht mehr abrufbar",
     "geprueftAm": "2026-12-04",
@@ -3934,16 +3924,6 @@
     "title": "Deadly Closure",
     "channelName": "Unfassbare Filme",
     "tmdbId": null,
-    "grund": "geloescht",
-    "detail": "Video nicht mehr abrufbar",
-    "geprueftAm": "2026-12-04",
-    "totSeit": "2026-10-13"
-  },
-  {
-    "videoId": "Ac0wE80eQ9w",
-    "title": "30,000 Meilen unter dem Meer",
-    "channelName": "Unfassbare Filme",
-    "tmdbId": 20609,
     "grund": "geloescht",
     "detail": "Video nicht mehr abrufbar",
     "geprueftAm": "2026-12-04",
@@ -6320,6 +6300,16 @@
     "totSeit": "2026-11-12"
   },
   {
+    "videoId": "HDNFa94R4_s",
+    "title": "Killer Switch - Der Tod sitzt im Gepäck",
+    "channelName": "NEORA",
+    "tmdbId": 407454,
+    "grund": "geloescht",
+    "detail": "Video nicht mehr abrufbar",
+    "geprueftAm": "2026-12-04",
+    "totSeit": "2026-12-04"
+  },
+  {
     "videoId": "ZZEcbu3kFS0",
     "title": "A Mother's Testimony",
     "channelName": "NEORA",
@@ -6448,6 +6438,16 @@
     "detail": "nur in anderen Ländern freigegeben",
     "geprueftAm": "2026-12-04",
     "totSeit": "2026-11-12"
+  },
+  {
+    "videoId": "WtMkwiUSIjI",
+    "title": "Bambola di Satana",
+    "channelName": "NEORA",
+    "tmdbId": null,
+    "grund": "geloescht",
+    "detail": "Video nicht mehr abrufbar",
+    "geprueftAm": "2026-12-04",
+    "totSeit": "2026-12-04"
   },
   {
     "videoId": "0WGYpPbQEI4",

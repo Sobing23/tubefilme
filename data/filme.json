@@ -150142,12 +150142,12 @@
     "genresGeprueft": true
   },
   {
-    "videoId": "hd5vM_PtV6M",
-    "youtubeTitle": "Ein Horrorfilm, der dich erschrecken wird! Etwas Schreckliches geschah in einem verlassenen Gebäude",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/hd5vM_PtV6M/hqdefault.jpg",
+    "videoId": "Ao3ca1YI0wo",
+    "youtubeTitle": "😱 Der Horrorfilm, der dich nicht schlafen lässt | Auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Ao3ca1YI0wo/hqdefault.jpg",
     "duration": "PT1H27M56S",
     "publishedAt": "2026-08-25T15:21:22Z",
-    "channelName": "Lichtprojektor",
+    "channelName": "CinemaLegenden",
     "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
     "tmdbId": 27370,
     "title": "Paranormal Investigations 3 - Tödliche Geister",
@@ -150180,9 +150180,6 @@
     "posterLocal": "img/posters/27370.jpg",
     "slug": "paranormal-investigations-3-toedliche-geister",
     "runtime": 88,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-27",
     "voteCount": 132,
     "stimmenStand": "2026-12-01",
     "genresGeprueft": true
@@ -158004,7 +158001,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "st-daisy"
+    "slug": "st-daisy",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "AhrSVyA6tKQ",
@@ -158030,7 +158028,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "das-geheimnis-von-loch-ness"
+    "slug": "das-geheimnis-von-loch-ness",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "O2m29nKyyc0",
@@ -158056,7 +158055,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "come-back-or-die-tryin"
+    "slug": "come-back-or-die-tryin",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "KX_YJq7mjKg",
@@ -158082,7 +158082,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "man-inside-the"
+    "slug": "man-inside-the",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "IV3Wn_j72Qk",
@@ -158108,7 +158109,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "der-wagner-clan"
+    "slug": "der-wagner-clan",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "6lEprk9OUNU",
@@ -158135,7 +158137,8 @@
     "writer": [],
     "fsk": null,
     "slug": "er-kam-nur-fuer-kurze-zeit-auf-die-insel-fand-dort-aber-die",
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "zgNbTFx9vE8",
@@ -158161,7 +158164,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "liebeswahn"
+    "slug": "liebeswahn",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "DteXIcDQ6LQ",
@@ -158187,7 +158191,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "tarzan-3d"
+    "slug": "tarzan-3d",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "-9Mqc-UZTQI",
@@ -158213,7 +158218,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "flug-666-das-grauen-ueber-den-wolken"
+    "slug": "flug-666-das-grauen-ueber-den-wolken",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "E7bBAhiit_M",
@@ -158239,7 +158245,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "giallo"
+    "slug": "giallo",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "0geT33rvfS0",
@@ -158265,7 +158272,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "birds-like-us"
+    "slug": "birds-like-us",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "FGK74sEpgm0",
@@ -158291,7 +158299,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "almost-paradise"
+    "slug": "almost-paradise",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "hhvucw8ExNs",
@@ -158317,7 +158326,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-pawn-ein-cop-rechnet-ab"
+    "slug": "the-pawn-ein-cop-rechnet-ab",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "zas4Kb67X-w",
@@ -158343,7 +158353,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "dating-to-kill"
+    "slug": "dating-to-kill",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "MIYI1VaM9b8",
@@ -158369,7 +158380,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "die-abrechnung-eine-tochter-kehrt-heim"
+    "slug": "die-abrechnung-eine-tochter-kehrt-heim",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Dg-nE1atE7M",
@@ -158395,7 +158407,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "payroll-korrupt-bis-in-den-tod"
+    "slug": "payroll-korrupt-bis-in-den-tod",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "nCFYXpY5KWQ",
@@ -158421,7 +158434,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "a-deadly-lullaby"
+    "slug": "a-deadly-lullaby",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "MxZ4nHAPd0A",
@@ -158447,7 +158461,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "barbaren-staerker-als-feuer-und-eisen"
+    "slug": "barbaren-staerker-als-feuer-und-eisen",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "sBRX5MapSfI",
@@ -158473,7 +158488,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "a-deadly-abduction"
+    "slug": "a-deadly-abduction",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "5Nj9FTDbumE",
@@ -158499,33 +158515,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "deadly-patient"
-  },
-  {
-    "videoId": "ncxg1saiogU",
-    "youtubeTitle": "ACTIONFILM AUF DEUTSCH | Nach der Haft rächt er sich an denen, die ihn ins Gefängnis brachten",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/ncxg1saiogU/hqdefault.jpg",
-    "duration": "PT1H30M11S",
-    "publishedAt": "2026-05-08T15:01:32Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "DANGEROUS MAN, A (Leonine)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "dangerous-man-a-leonine"
+    "slug": "deadly-patient",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "ieaNhuin71c",
@@ -158551,33 +158542,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "april-s-daughter"
-  },
-  {
-    "videoId": "tx1oOg_ueJM",
-    "youtubeTitle": "Animationsfilm auf Deutsch | Ein Fisch flieht in den Ozean und findet Freunde und Abenteuer",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/tx1oOg_ueJM/hqdefault.jpg",
-    "duration": "PT1H16M44S",
-    "publishedAt": "2026-04-23T15:01:27Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Izzie's Way Home (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "izzie-s-way-home-de"
+    "slug": "april-s-daughter",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "-m2DKNNbuEc",
@@ -158646,33 +158612,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "transmorphers-de"
-  },
-  {
-    "videoId": "2wsMiYnacFs",
-    "youtubeTitle": "Dieser ABENTEUERFILM nimmt dich mit auf eine Reise voller Spannung und Magie | AUF DEUTSCH",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/2wsMiYnacFs/hqdefault.jpg",
-    "duration": "PT1H28M35S",
-    "publishedAt": "2026-04-05T15:00:08Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Sleeping Beauty (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "sleeping-beauty-de"
+    "slug": "transmorphers-de",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "CRD4mshTBYQ",
@@ -158698,7 +158639,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "ready-2-die-de"
+    "slug": "ready-2-die-de",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "XtOKe6_4MoQ",
@@ -158724,7 +158666,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "exorcism-in-utero-exorcismo-en-el-vientre"
+    "slug": "exorcism-in-utero-exorcismo-en-el-vientre",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "KEl7K3NDmqQ",
@@ -158750,33 +158693,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "killers-de"
-  },
-  {
-    "videoId": "SUVurfTLgHE",
-    "youtubeTitle": "Dieser ABENTEUERFILM lässt dich nicht vom Bildschirm los | AUF DEUTSCH",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/SUVurfTLgHE/hqdefault.jpg",
-    "duration": "PT1H27M42S",
-    "publishedAt": "2026-03-25T16:00:42Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Princess and the Pony (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "princess-and-the-pony-de"
+    "slug": "killers-de",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "06Zc1UNQISo",
@@ -158786,23 +158704,41 @@
     "publishedAt": "2026-03-23T16:00:02Z",
     "channelName": "CinemaLegenden",
     "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Night Harvest (DE)",
-    "originalTitle": null,
+    "tmdbId": 1290740,
+    "title": "Night Harvest",
+    "originalTitle": "Night Harvest",
     "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
+    "releaseDate": "2024-09-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2xpjxQsp9Gr3QbrKfI5YBJNeCEp.jpg",
     "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
+    "voteAverage": 0,
+    "genreIds": [
+      27,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Night Harvest (DE)\" · Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 78 min) · Zuordnungswert 68 (Suchbegriff: \"Night Harvest\")",
+    "runtime": 78,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Faith McCoy",
+      "Scot Scurlock",
+      "Garius Kemp",
+      "Madelyn Hopfensperger",
+      "Tanner Bluewolf"
+    ],
+    "director": [
+      "Charlie Steeds"
+    ],
+    "writer": [
+      "Charlie Steeds"
+    ],
     "fsk": null,
-    "slug": "night-harvest-de"
+    "voteCount": 0,
+    "stimmenStand": "2026-12-04",
+    "slug": "night-harvest"
   },
   {
     "videoId": "yAQ6A3n7D4c",
@@ -158828,7 +158764,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "lord-of-wolves-de"
+    "slug": "lord-of-wolves-de",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "369H11JvNjw",
@@ -158854,7 +158791,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "nocturne-de"
+    "slug": "nocturne-de",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "0Cs9tFpM7os",
@@ -158880,33 +158818,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "intersection-breaking-glass"
-  },
-  {
-    "videoId": "0ZjjPXS9vt4",
-    "youtubeTitle": "Ein FILM, der Sie bis zum Ende in SPANNUNG hält | Auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/0ZjjPXS9vt4/hqdefault.jpg",
-    "duration": "PT1H40M28S",
-    "publishedAt": "2026-03-18T16:00:01Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Lost Child (Niño Perdido)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "lost-child-nino-perdido"
+    "slug": "intersection-breaking-glass",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "pCfGyFElXN4",
@@ -158916,23 +158829,42 @@
     "publishedAt": "2026-03-10T16:01:16Z",
     "channelName": "CinemaLegenden",
     "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Man in the Hat, The",
-    "originalTitle": null,
+    "tmdbId": 737195,
+    "title": "The Man in the Hat",
+    "originalTitle": "The Man in the Hat",
     "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
+    "releaseDate": "2020-09-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hYLhSAbVW1Wa9mRX05DGCL5X20w.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kTkAdzFxj4wSJW6j43sV9QHpkuB.jpg",
+    "voteAverage": 6.2,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Man in the Hat, The\" · Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 95 min) · Zuordnungswert 105 (Suchbegriff: \"The Man in the Hat\")",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ciarán Hinds",
+      "Stephen Dillane",
+      "Maïwenn",
+      "Amit Shah",
+      "Brigitte Roüan"
+    ],
+    "director": [
+      "John-Paul Davidson",
+      "Stephen Warbeck"
+    ],
+    "writer": [
+      "Stephen Warbeck",
+      "John-Paul Davidson"
+    ],
     "fsk": null,
-    "slug": "man-in-the-hat-the"
+    "voteCount": 18,
+    "stimmenStand": "2026-12-04",
+    "slug": "the-man-in-the-hat"
   },
   {
     "videoId": "XT04FcIV6zo",
@@ -158942,23 +158874,40 @@
     "publishedAt": "2026-03-09T16:36:03Z",
     "channelName": "CinemaLegenden",
     "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Insidious Inferno (Las Puertas del Infierno )",
-    "originalTitle": null,
+    "tmdbId": 1173559,
+    "title": "Insidious Inferno",
+    "originalTitle": "Insidious Inferno",
     "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
+    "releaseDate": "2024-11-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8kljUAovBatZRYp2ye2RZr239hU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8HbNKB2pMiD3mfLgbxe7DgAKjdS.jpg",
+    "voteAverage": 5,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Insidious Inferno (Las Puertas del Infierno )\" · Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 97 min) · Zuordnungswert 105 (Suchbegriff: \"Insidious Inferno\")",
+    "runtime": 97,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Stephanie Leet",
+      "Neil Green",
+      "Chynna Rae Shurts",
+      "Steve Larkin",
+      "Erik Skybak"
+    ],
+    "director": [
+      "Calvin Morie McCarthy"
+    ],
+    "writer": [
+      "Calvin Morie McCarthy"
+    ],
     "fsk": null,
-    "slug": "insidious-inferno-las-puertas-del-infierno"
+    "voteCount": 37,
+    "stimmenStand": "2026-12-04",
+    "slug": "insidious-inferno"
   },
   {
     "videoId": "A2zRQOnXYWk",
@@ -158968,52 +158917,43 @@
     "publishedAt": "2026-02-24T16:00:24Z",
     "channelName": "CinemaLegenden",
     "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Walk of Fame (Evrit-memoeuro)",
-    "originalTitle": null,
+    "tmdbId": 425124,
+    "title": "Walk of Fame",
+    "originalTitle": "Walk of Fame",
     "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "walk-of-fame-evrit-memoeuro",
+    "releaseDate": "2017-03-24",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nUW9ksEmRVEx4DRTRNTBFfz5SNy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2adwaXn341GZ4Y8cuLFjaKM9n0S.jpg",
+    "voteAverage": 3.6,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Walk of Fame (Evrit-memoeuro)\" · Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 83 min) · Zuordnungswert 105 (Suchbegriff: \"Walk of Fame\")",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13"
-  },
-  {
-    "videoId": "2CXp7yPZjfQ",
-    "youtubeTitle": "😮 Ein spannender Kriminalfilm, der dich ab der ersten Sekunde fesselt | MUSS MAN SEHEN",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/2CXp7yPZjfQ/hqdefault.jpg",
-    "duration": "PT1H47M35S",
-    "publishedAt": "2026-02-19T16:00:04Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Original Gangster (Fizzemotion)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
+    "runtime": 83,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Scott Eastwood",
+      "Laura Ashley Samuels",
+      "Malcolm McDowell",
+      "Chris Kattan",
+      "Jamie Kennedy"
+    ],
+    "director": [
+      "Jesse Thomas"
+    ],
+    "writer": [
+      "Jesse Thomas"
+    ],
     "fsk": null,
-    "slug": "original-gangster-fizzemotion"
+    "voteCount": 38,
+    "stimmenStand": "2026-12-04",
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "slug": "walk-of-fame"
   },
   {
     "videoId": "rbX6-5AJBDU",
@@ -159086,85 +159026,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "the-dakota-war-attack-on-fort-ridgely"
-  },
-  {
-    "videoId": "e3FOOCxsRUc",
-    "youtubeTitle": "🔥 Ein Actionfilm, der dich keine Sekunde entspannen lässt | Auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/e3FOOCxsRUc/hqdefault.jpg",
-    "duration": "PT1H26M28S",
-    "publishedAt": "2026-02-10T16:00:55Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Ardennes Fury (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "ardennes-fury-de"
-  },
-  {
-    "videoId": "9V_m3qZpciI",
-    "youtubeTitle": "Abenteuerfilm, den du immer wieder anschauen willst | Auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/9V_m3qZpciI/hqdefault.jpg",
-    "duration": "PT1H24M58S",
-    "publishedAt": "2026-02-08T16:00:11Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Jurassic School (DE)",
-    "originalTitle": null,
-    "overview": "Jurassic School ist ein warmherziger Familien-Abenteuerfilm über Freundschaft und Verantwortung. Der schüchterne Schüler Tommy erschafft versehentlich einen Baby-Dinosaurier, und zwischen ihnen entsteht eine besondere Verbindung. Als der Dino entkommt, muss Tommy schnell handeln, um seinen Freund zu retten.",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "jurassic-school-de"
-  },
-  {
-    "videoId": "AlyauNc7H4c",
-    "youtubeTitle": "🔥 Ein ACTIONFILM, der bis zum allerletzten Moment fesselt | Auf Deutsch ansehen",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/AlyauNc7H4c/hqdefault.jpg",
-    "duration": "PT1H28M49S",
-    "publishedAt": "2026-02-06T16:00:15Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "In the Name of Ben- Hur (DE)",
-    "originalTitle": null,
-    "overview": "Der einst legendäre Gladiator Juda Ben-Hur hat die Arena hinter sich gelassen – doch nicht seinen Kampf. Als seine Heimat unter römischer Herrschaft leidet, wird er zum Mentor junger Mutiger, die von Freiheit träumen. Eine epische Geschichte über Ehre, Entscheidungen und Hoffnung.",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "in-the-name-of-ben-hur-de"
+    "slug": "the-dakota-war-attack-on-fort-ridgely",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Pwgc1zyF6EU",
@@ -159190,7 +159053,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "lo-irritarono-e-santana-fece-piazza-pulita"
+    "slug": "lo-irritarono-e-santana-fece-piazza-pulita",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "vFxmf97Yqqc",
@@ -159216,33 +159080,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "anonyma-eine-frau-in-berlin-kinofassun-g"
-  },
-  {
-    "videoId": "gdsZvt6Nr-g",
-    "youtubeTitle": "Film auf Deutsch | Action, Fantasy | Bösewichte kämpfen um das Schicksal der Welt",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/gdsZvt6Nr-g/hqdefault.jpg",
-    "duration": "PT1H29M52S",
-    "publishedAt": "2026-01-25T16:01:03Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Sinister Squad (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "sinister-squad-de"
+    "slug": "anonyma-eine-frau-in-berlin-kinofassun-g",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "FOjb2R9svT4",
@@ -159268,85 +159107,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "zombie-night-de"
-  },
-  {
-    "videoId": "PIBGdAQ9ZeQ",
-    "youtubeTitle": "😮 Dieser FILM lässt dich das Ende der Welt hautnah erleben | Auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/PIBGdAQ9ZeQ/hqdefault.jpg",
-    "duration": "PT1H29M34S",
-    "publishedAt": "2026-01-18T16:00:38Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Road Wars (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "road-wars-de"
-  },
-  {
-    "videoId": "sQoEr-VwRNc",
-    "youtubeTitle": "😱 Der FILM, der den Meeresgrund in einen Albtraum verwandelt | Auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/sQoEr-VwRNc/hqdefault.jpg",
-    "duration": "PT1H25M13S",
-    "publishedAt": "2026-01-17T16:01:18Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "30,000 Leagues Under the Sea (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "30-000-leagues-under-the-sea-de"
-  },
-  {
-    "videoId": "Ao3ca1YI0wo",
-    "youtubeTitle": "😱 Der Horrorfilm, der dich nicht schlafen lässt | Auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/Ao3ca1YI0wo/hqdefault.jpg",
-    "duration": "PT1H27M52S",
-    "publishedAt": "2026-01-15T16:00:13Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Paranormal Entity (DE)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "paranormal-entity-de"
+    "slug": "zombie-night-de",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "dGKjxjBJe0M",
@@ -159372,7 +159134,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "soft-kill-the"
+    "slug": "soft-kill-the",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "lucNmQpA4IM",
@@ -159382,23 +159145,42 @@
     "publishedAt": "2026-01-12T16:01:18Z",
     "channelName": "CinemaLegenden",
     "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Children of the Night (DE)",
-    "originalTitle": null,
+    "tmdbId": 1126492,
+    "title": "Children of the Night",
+    "originalTitle": "Children of the Night",
     "overview": "Ein verwundeter britischer Soldat findet nach dem Krieg Zuflucht in einem seltsamen französischen Haus, doch die Ruhe verwandelt sich schnell in ein unheimliches Geheimnis. Verborgenes und eine dunkle Präsenz ändern alles.",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
+    "releaseDate": "2023-07-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2T4bJRhTc2Ot0oX5YjUqI4X8cY9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/z6JhezYIGl7DGJ2H1gj1JW45ucc.jpg",
+    "voteAverage": 2.8,
+    "genreIds": [
+      27,
+      10752,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Children of the Night (DE)\" · Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 87 min) · Zuordnungswert 98 (Suchbegriff: \"Children of the Night\")",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Johnny Vivash",
+      "David Lenik",
+      "Ivan du Pontavice",
+      "Harry Giubileo",
+      "Jay O'Connell"
+    ],
+    "director": [
+      "William Stead"
+    ],
+    "writer": [
+      "William Stead"
+    ],
     "fsk": null,
-    "slug": "children-of-the-night-de"
+    "voteCount": 7,
+    "stimmenStand": "2026-12-04",
+    "slug": "children-of-the-night"
   },
   {
     "videoId": "3A-UMHLAMRY",
@@ -159424,7 +159206,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "game-ends-the"
+    "slug": "game-ends-the",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "yFHgdL08pL0",
@@ -159450,7 +159233,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "jesse-james-quan-trill-s-raiders"
+    "slug": "jesse-james-quan-trill-s-raiders",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "zZL8TKuDKXg",
@@ -159476,7 +159260,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "auf-eine-kleinstadt-greifen-mensch-hunde-wesen-an"
+    "slug": "auf-eine-kleinstadt-greifen-mensch-hunde-wesen-an",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "bYQlnpvyBqs",
@@ -159502,33 +159287,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "elementarte-ilchen"
-  },
-  {
-    "videoId": "NeLYQ51wtj8",
-    "youtubeTitle": "Animationsfilm für die ganze Familie | Auf Deutsch | EMPFOHLEN ZUM ANSEHEN",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/NeLYQ51wtj8/hqdefault.jpg",
-    "duration": "PT1H31M55S",
-    "publishedAt": "2025-12-14T09:00:38Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "JUSTIN AND THE KNIGHTS OF VALOUR (3D)",
-    "originalTitle": null,
-    "overview": "Dein Ansehen ist die beste Unterstützung für die Weiterentwicklung unserer Filmwelt ❤️",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "justin-and-the-knights-of-valour-3d"
+    "slug": "elementarte-ilchen",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "hBZvZtDOwyo",
@@ -159554,7 +159314,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "ein-junge-lueftet-das-geheimnis-des-alten-hauses"
+    "slug": "ein-junge-lueftet-das-geheimnis-des-alten-hauses",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "h6NgKNc8UVk",
@@ -159580,7 +159341,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "einer-der-besten-krimi-thriller-auf-deutsch"
+    "slug": "einer-der-besten-krimi-thriller-auf-deutsch",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "9wH3mIYMKZ4",
@@ -159606,7 +159368,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "eine-kleine-luege-entfacht-grosse-feindseligkeit"
+    "slug": "eine-kleine-luege-entfacht-grosse-feindseligkeit",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "K6cI_eJONI0",
@@ -159632,7 +159395,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "d-o-a-d-ead-or-alive"
+    "slug": "d-o-a-d-ead-or-alive",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "op0btrdfjY8",
@@ -159658,7 +159422,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "women-the"
+    "slug": "women-the",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "d60_q3gIDlw",
@@ -159684,33 +159449,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "sartana-nella-valle-degli-awoltoi"
-  },
-  {
-    "videoId": "_kNcKWJGhhI",
-    "youtubeTitle": "Ein Passagierflugzeug gerät in ein Portal, das es in die Vergangenheit versetzt | Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/_kNcKWJGhhI/hqdefault.jpg",
-    "duration": "PT1H25M8S",
-    "publishedAt": "2025-11-26T15:01:19Z",
-    "channelName": "CinemaLegenden",
-    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
-    "tmdbId": null,
-    "title": "Flight World War II (DE)",
-    "originalTitle": null,
-    "overview": "Ein Passagierflugzeug gerät in ein Portal, das es in die Vergangenheit versetzt | Ganzer Film",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "flight-world-war-ii-de"
+    "slug": "sartana-nella-valle-degli-awoltoi",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "GriBwrTKbe8",
@@ -162605,7 +162345,8 @@
     "slug": "deadly-closure",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "WAy6NpYbpxw",
@@ -162631,15 +162372,16 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "a-deadly-surrogacy"
+    "slug": "a-deadly-surrogacy",
+    "kopfzeileGeprueft": true
   },
   {
-    "videoId": "Ac0wE80eQ9w",
-    "youtubeTitle": "Die Reise in 30.000 Meilen Tiefe enthüllt ein Geheimnis, das die Welt erschüttert! Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/Ac0wE80eQ9w/hqdefault.jpg",
+    "videoId": "sQoEr-VwRNc",
+    "youtubeTitle": "😱 Der FILM, der den Meeresgrund in einen Albtraum verwandelt | Auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/sQoEr-VwRNc/hqdefault.jpg",
     "duration": "PT1H25M14S",
     "publishedAt": "2025-11-25T15:00:19Z",
-    "channelName": "Unfassbare Filme",
+    "channelName": "CinemaLegenden",
     "channelId": "UCxjFB79ChibMp-hr1vlK7sg",
     "tmdbId": 20609,
     "title": "30,000 Meilen unter dem Meer",
@@ -162675,9 +162417,6 @@
     "slug": "30-000-meilen-unter-dem-meer",
     "runtime": 90,
     "plausibelVersion": 4,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13",
     "voteCount": 32,
     "stimmenStand": "2026-12-01"
   },
@@ -162705,7 +162444,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "er-trifft-auf-die-gefaehrlichsten-soeldner-der-geschichte"
+    "slug": "er-trifft-auf-die-gefaehrlichsten-soeldner-der-geschichte",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "oGT_YVGBwNc",
@@ -162731,7 +162471,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "wenn-das-flugzeug-zum-albtraum-wird"
+    "slug": "wenn-das-flugzeug-zum-albtraum-wird",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "r72XF1L1NbU",
@@ -162757,7 +162498,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "die-party-die-in-einem-albtraum-endete"
+    "slug": "die-party-die-in-einem-albtraum-endete",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "tN4uK1WeloY",
@@ -168060,7 +167802,8 @@
     "slug": "forgotten-abduction",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-14"
+    "nichtVerfuegbarSeit": "2026-10-14",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "9rwZnm8d2eU",
@@ -168089,7 +167832,8 @@
     "slug": "the-secret-life-of-college-escorts",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "nicht_oeffentlich",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "eZHAQEk1A6g",
@@ -168118,7 +167862,8 @@
     "slug": "mommy-s-cheating-scandal",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "nicht_oeffentlich",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "oroEG4BJRfk",
@@ -168144,7 +167889,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "west-virginia"
+    "slug": "west-virginia",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "K7JRl5cLHow",
@@ -168170,7 +167916,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "assault-at-west-point"
+    "slug": "assault-at-west-point",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "PBAvVzISSIE",
@@ -174543,7 +174290,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "30-and-single"
+    "slug": "30-and-single",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "K6D5fnKFFpg",
@@ -174572,7 +174320,8 @@
     "slug": "hotel-new-hampshire",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "qpHo3s1qnXQ",
@@ -174651,7 +174400,8 @@
     "slug": "veraengstigt-scared",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "8SILH6FPZMo",
@@ -177437,7 +177187,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "po-orama"
+    "slug": "po-orama",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "nracE19zXH8",
@@ -177645,7 +177396,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "tiger-team"
+    "slug": "tiger-team",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "T-cDwdSTmrw",
@@ -177953,7 +177705,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-fire-dragon-chronicles-dragon-quest"
+    "slug": "the-fire-dragon-chronicles-dragon-quest",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "S0gNO7rar4U",
@@ -199393,7 +199146,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "er-enthuellt-das-schreckliche-geheimnis-seiner-stiefmutter"
+    "slug": "er-enthuellt-das-schreckliche-geheimnis-seiner-stiefmutter",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "gQeCpAyQjms",
@@ -199419,7 +199173,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "das-sacher-in-bester-gesellschaft-2"
+    "slug": "das-sacher-in-bester-gesellschaft-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "6wq7wN3_Cec",
@@ -199448,7 +199203,8 @@
     "slug": "die-nebel-von-avalon",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-01"
+    "nichtVerfuegbarSeit": "2026-11-01",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "T0DmaS5ay0Y",
@@ -199474,7 +199230,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "death-race-3000"
+    "slug": "death-race-3000",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "RWOfCC2-q74",
@@ -199500,7 +199257,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "krieger-der-nacht"
+    "slug": "krieger-der-nacht",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "xOp1JrbCpVU",
@@ -199529,7 +199287,8 @@
     "slug": "ein-mystischer-sturm-fuehrt-ins-kriegschaos",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-15"
+    "nichtVerfuegbarSeit": "2026-10-15",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "v8lwx5ozepA",
@@ -199555,7 +199314,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "tom-s-geheimer-garten"
+    "slug": "tom-s-geheimer-garten",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "gcnu039Scpg",
@@ -207964,7 +207724,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "actionfilm-voller-adrenalin-und-ueberraschungen"
+    "slug": "actionfilm-voller-adrenalin-und-ueberraschungen",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "dOBJOtR0x9Y",
@@ -207990,7 +207751,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "jean-claude-van-damme"
+    "slug": "jean-claude-van-damme",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "F6zu4dvF7PI",
@@ -208285,7 +208047,8 @@
     "slug": "eine-der-staerksten-familiendramen-die-lange-im-gedaechtnis",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-20"
+    "nichtVerfuegbarSeit": "2026-10-20",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "56DSQiz4264",
@@ -208623,7 +208386,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "die-hexe-sie-war-vor-euch-hier"
+    "slug": "die-hexe-sie-war-vor-euch-hier",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "cbeBCHejU2k",
@@ -210967,32 +210731,6 @@
     "slug": "stahlkampf"
   },
   {
-    "videoId": "q3uM0OuEtOE",
-    "youtubeTitle": "🍿💰3 Millionen Dollar, ein Van und drei völlig durchgeknallte Freundinnen! 😂 | Ganzer Film kostenlos",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/q3uM0OuEtOE/hqdefault.jpg",
-    "duration": "PT1H34M20S",
-    "publishedAt": "2026-10-03T13:30:31Z",
-    "channelName": "Lichtprojektor",
-    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
-    "tmdbId": null,
-    "title": "Concrete Blondes (AV)",
-    "originalTitle": null,
-    "overview": "Zunächst sehen die Frauen in diesem Fund die Chance, ihre finanziellen Sorgen hinter sich zu lassen und neu anzufangen. Sie beschließen, das Geld zu behalten und außer Landes zu schaffen. Doch schnell wird ihnen klar, dass gefährliche Gestalten Jagd auf die Millionen machen – und keineswegs gewillt sind, sich das Vermögen entgehen zu lassen. Was wie ein unglaublicher Glücksfall begann, entwickelt sich zu einem tödlichen Spiel. Nun müssen die drei Freundinnen schnell, clever und furchtlos handeln, denn es geht nicht nur um das Geld, sondern um ihr Leben. Als die Kriminellen sie in die Enge treiben, müssen sich die Frauen einem finalen Showdown stellen, bei dem ein einziger Fehler alles kosten könnte.",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "concrete-blondes-av"
-  },
-  {
     "videoId": "tbE35eDIT-M",
     "youtubeTitle": "Polizeirevier Los Angeles-West - The New Centurions (1972) | Ganzer Film auf Deutsch",
     "youtubeThumbnail": "https://i.ytimg.com/vi/tbE35eDIT-M/hqdefault.jpg",
@@ -211731,7 +211469,8 @@
     "slug": "run-fast-or-fly-high",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-15"
+    "nichtVerfuegbarSeit": "2026-11-15",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "e-Vopob9duY",
@@ -212175,7 +211914,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "mists-of-avalon-the"
+    "slug": "mists-of-avalon-the",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "hRk72SthXeM",
@@ -224691,7 +224431,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "das-blut-der-templer-3"
+    "slug": "das-blut-der-templer-3",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "qMDCGV9sv8k",
@@ -224725,7 +224466,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "der-12-mann"
+    "slug": "der-12-mann",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "IVUQGxcVk6k",
@@ -224796,7 +224538,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "a-killer-behind-closed-doors"
+    "slug": "a-killer-behind-closed-doors",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "57RykVhW5Sc",
@@ -224823,7 +224566,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "sierra-sisters-the-hunt-for-red-hand-s-treasure"
+    "slug": "sierra-sisters-the-hunt-for-red-hand-s-treasure",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "ON_NIH5twEA",
@@ -224856,7 +224600,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "the-wait"
+    "slug": "the-wait",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "D86nMEFyPlU",
@@ -224890,7 +224635,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "2-live-and-die"
+    "slug": "2-live-and-die",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "COi619e80EU",
@@ -225012,7 +224758,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "american-homefront"
+    "slug": "american-homefront",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "xf1JlNjtSZo",
@@ -225092,7 +224839,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "devil-s-lake-2"
+    "slug": "devil-s-lake-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "uuTbkZ7-8s0",
@@ -225126,7 +224874,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "the-lost-thoughts-of-midnight"
+    "slug": "the-lost-thoughts-of-midnight",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "McBMKwRJdG8",
@@ -225160,7 +224909,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "drei-verlorene-seelen-auf-der-suche-nach-sich-selbst"
+    "slug": "drei-verlorene-seelen-auf-der-suche-nach-sich-selbst",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "_nzbzqnO4aQ",
@@ -225194,7 +224944,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "zwei-beste-freunde-fliehen-vor-einer-welt-voller-gefahren"
+    "slug": "zwei-beste-freunde-fliehen-vor-einer-welt-voller-gefahren",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "26-b7XhKjFU",
@@ -225228,7 +224979,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "love-market"
+    "slug": "love-market",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "oMaog5K8rEg",
@@ -225307,7 +225059,8 @@
     "slug": "gefaehrliches-experiment-ausser-kontrolle",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-24"
+    "nichtVerfuegbarSeit": "2026-11-24",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "X-Qbj-4-Hm8",
@@ -225345,7 +225098,8 @@
     "slug": "canvas",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-24"
+    "nichtVerfuegbarSeit": "2026-11-24",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "jyvqbKo6yiQ",
@@ -225427,7 +225181,8 @@
     "slug": "nach-dem-tod-seines-bruders-zerbricht-seine-ganze-familie",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-24"
+    "nichtVerfuegbarSeit": "2026-11-24",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "bLAXypVN1P4",
@@ -225461,7 +225216,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "korrupter-cop-der-verraten-wurde-kehrt-zur-abrechnung-zuruec"
+    "slug": "korrupter-cop-der-verraten-wurde-kehrt-zur-abrechnung-zuruec",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "kSe8Q4w9O70",
@@ -225539,7 +225295,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "zwei-diebe-werden-nach-einem-casino-raub-angeworben"
+    "slug": "zwei-diebe-werden-nach-einem-casino-raub-angeworben",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "RiPwZPjZnlM",
@@ -225577,7 +225334,8 @@
     "slug": "jesse-james-quantrill-s-raiders",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-24"
+    "nichtVerfuegbarSeit": "2026-11-24",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "9GR407cClSM",
@@ -225612,7 +225370,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "locust-4"
+    "slug": "locust-4",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "FU9J-6szsdQ",
@@ -226674,7 +226433,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "apocalypse-island"
+    "slug": "apocalypse-island",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "iU-DZxLZ9fE",
@@ -226925,7 +226685,8 @@
     "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-11-03",
     "titelKorrigiert": true,
-    "slug": "trolland-das-geheimnis-liegt-zu-euren-fuessen"
+    "slug": "trolland-das-geheimnis-liegt-zu-euren-fuessen",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "j08mpC_E35o",
@@ -226994,7 +226755,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "the-end-of-time"
+    "slug": "the-end-of-time",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "EEaM57cHfKg",
@@ -227061,7 +226823,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "dead-7-de"
+    "slug": "dead-7-de",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "jFAvCQ5-HYg",
@@ -227579,7 +227342,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "the-traveler"
+    "slug": "the-traveler",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "AcfkdfFhcGk",
@@ -227632,7 +227396,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "rosie"
+    "slug": "rosie",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "nbpUDeA0fPU",
@@ -227658,7 +227423,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "one-and-two"
+    "slug": "one-and-two",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "6rfVWhKVHHM",
@@ -227684,7 +227450,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "rock"
+    "slug": "rock",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "SEW0IeI0bVM",
@@ -227713,7 +227480,8 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "gesperrt_de",
     "slug": "scared",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "u3eZpADC_FA",
@@ -228110,7 +227878,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "die-halbstarken"
+    "slug": "die-halbstarken",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "t4PddQHWYvQ",
@@ -228136,7 +227905,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "bandits-2"
+    "slug": "bandits-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "A3pjLDF34Xs",
@@ -228162,7 +227932,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "die-friseuse"
+    "slug": "die-friseuse",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "PgZHC4ChS9Y",
@@ -228188,7 +227959,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "hostage-x"
+    "slug": "hostage-x",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "OoAHO80GDfc",
@@ -228214,7 +227986,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "safe"
+    "slug": "safe",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "V2S2c2lF4fY",
@@ -228240,7 +228013,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "make-up"
+    "slug": "make-up",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Ne-pi9g5a74",
@@ -228266,7 +228040,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "crawlspace"
+    "slug": "crawlspace",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "fIA1PZy-kR8",
@@ -228292,7 +228067,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "beast"
+    "slug": "beast",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "5ExrIJNLTyQ",
@@ -228318,7 +228094,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "monsoon"
+    "slug": "monsoon",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "MLmTlNLby2E",
@@ -228344,7 +228121,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "exit-0"
+    "slug": "exit-0",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "q2Xb1XSB-QM",
@@ -228370,7 +228148,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "garringo"
+    "slug": "garringo",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "0cHNSkC_thI",
@@ -228396,7 +228175,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "courier-the"
+    "slug": "courier-the",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "p77bF-NcdQo",
@@ -228595,7 +228375,8 @@
     "slug": "earth",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-19"
+    "nichtVerfuegbarSeit": "2026-11-19",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "seZvDL05yAQ",
@@ -229246,7 +229027,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "siberia"
+    "slug": "siberia",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "yUcIwZqMFIM",
@@ -229988,7 +229770,8 @@
     "slug": "american-sophomore",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-11"
+    "nichtVerfuegbarSeit": "2026-11-11",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "vUnqpkuoM1g",
@@ -230017,7 +229800,8 @@
     "slug": "unmarked",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-20"
+    "nichtVerfuegbarSeit": "2026-10-20",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "fuGqpI7oicc",
@@ -230046,7 +229830,8 @@
     "slug": "todesmelodie",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-20"
+    "nichtVerfuegbarSeit": "2026-10-20",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "fSZlHAjQVEo",
@@ -230101,7 +229886,8 @@
     "slug": "locusts",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-07"
+    "nichtVerfuegbarSeit": "2026-11-07",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "IpKDIBoVFUQ",
@@ -230483,7 +230269,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "persuasion"
+    "slug": "persuasion",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "jNNkdUbv8Zk",
@@ -231265,7 +231052,8 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
     "slug": "the-californians",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "eGQ40WTg0Ws",
@@ -231294,7 +231082,8 @@
     "slug": "windfall",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-20"
+    "nichtVerfuegbarSeit": "2026-10-20",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "CYvbjWmz9BQ",
@@ -231320,7 +231109,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "deception"
+    "slug": "deception",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Y1rIdLRtS3Y",
@@ -231349,7 +231139,8 @@
     "slug": "eve",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-14"
+    "nichtVerfuegbarSeit": "2026-10-14",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "40v_nxiWaY0",
@@ -231375,7 +231166,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "sappho"
+    "slug": "sappho",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "tZDaJHBwu1c",
@@ -231401,7 +231193,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "appleton"
+    "slug": "appleton",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "GAiNCuYPh64",
@@ -231430,7 +231223,8 @@
     "slug": "mercy",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-14"
+    "nichtVerfuegbarSeit": "2026-10-14",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "THHEifNp9hQ",
@@ -231456,7 +231250,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "silhouettes"
+    "slug": "silhouettes",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "7PBlUqqi-cM",
@@ -231485,7 +231280,8 @@
     "slug": "the-grifters",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-14"
+    "nichtVerfuegbarSeit": "2026-10-14",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "ox2Od_Ij7ys",
@@ -231733,7 +231529,8 @@
     "slug": "cannonball",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-20"
+    "nichtVerfuegbarSeit": "2026-10-20",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "lUcag8OyUZw",
@@ -231759,7 +231556,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "gumshoe"
+    "slug": "gumshoe",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "jdJ1bA14Y9U",
@@ -231788,7 +231586,8 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
     "slug": "silvio",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Vdw7SapdxS4",
@@ -231817,7 +231616,8 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
     "slug": "der-fremde-2",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "gpv19RNbmIY",
@@ -231846,7 +231646,8 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
     "slug": "godforsaken",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "lgYyaXARGkg",
@@ -231875,7 +231676,8 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
     "slug": "hide",
-    "nichtVerfuegbarSeit": "2026-10-13"
+    "nichtVerfuegbarSeit": "2026-10-13",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "cFbQCL5EET8",
@@ -231904,7 +231706,8 @@
     "slug": "exhumed",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-12"
+    "nichtVerfuegbarSeit": "2026-11-12",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "1M2fch-CcD4",
@@ -231930,7 +231733,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "frost"
+    "slug": "frost",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "RH_yMXsFdhE",
@@ -231964,7 +231768,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "viktor-2"
+    "slug": "viktor-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "utTUZ-4uaig",
@@ -231998,7 +231803,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "slug": "rash"
+    "slug": "rash",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "IgwbVzzdCfU",
@@ -232236,23 +232042,44 @@
     "publishedAt": "2026-10-12T13:53:56Z",
     "channelName": "Lichtprojektor",
     "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
-    "tmdbId": null,
-    "title": "All in Time (TomCat)",
-    "originalTitle": null,
+    "tmdbId": 419917,
+    "title": "All in Time",
+    "originalTitle": "All in Time",
     "overview": "Eine Tragikomödie über Träume, Liebe, Freundschaft und den steinigen Weg zum Erfolg. Charlie kündigt seinen Job in New York und kehrt in seine Heimat Pennsylvania zurück, um Manager seiner geliebten lokalen Rockband zu werden. Er glaubt fest daran, dass die besten Zeiten für Musiker noch vor ihnen liegen und ist bereit, alles zu geben, um ihnen zum Durchbruch zu verhelfen. Seine Freundin unterstützt seinen ehrgeizigen Plan und teilt seine Leidenschaft für Musik, doch der Gitarrist der Band, der die harte Realität des Musikgeschäfts bereits kennengelernt hat, teilt Charlies Optimismus überhaupt nicht. Ständige Streitereien und Meinungsverschiedenheiten lassen Charlies Pläne scheitern. Schon bald gerät er in einen Strudel aus finanziellen Schwierigkeiten, emotionalen Krisen und Problemen in seinem Privatleben. Nachdem er sowohl die Band als auch seine Freundin verloren hat, erreicht er den",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
+    "releaseDate": "2016-10-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/g9OIwT6RQFEHAPRzQBxnHdOCRce.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qncS5gSDSZglicdo1SzOrnmDkaT.jpg",
+    "voteAverage": 3.7,
+    "genreIds": [
+      10402,
+      35,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"All in Time (TomCat)\" · Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 98 min) · Zuordnungswert 98 (Suchbegriff: \"All in Time\")",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Sean Modica",
+      "Lynn Cohen",
+      "Jean-Luc Bilodeau",
+      "Vanessa Ray",
+      "Joshua Burrow"
+    ],
+    "director": [
+      "Christopher Fetchko",
+      "Marina Donahue"
+    ],
+    "writer": [
+      "Christopher Fetchko",
+      "Marina Donahue"
+    ],
     "fsk": null,
-    "slug": "all-in-time-tomcat"
+    "voteCount": 7,
+    "stimmenStand": "2026-12-04",
+    "slug": "all-in-time"
   },
   {
     "videoId": "RpzCjoVe2OA",
@@ -232279,7 +232106,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "the-adventures-of-jurassic-pet-return-to-the-wild"
+    "slug": "the-adventures-of-jurassic-pet-return-to-the-wild",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "An0hSghEaZs",
@@ -232749,7 +232577,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "a-different-sun-es-wird-alles-wieder-gut"
+    "slug": "a-different-sun-es-wird-alles-wieder-gut",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "QznwiL1oUBE",
@@ -233312,7 +233141,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "dreamgirl"
+    "slug": "dreamgirl",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "VngLrMFBLho",
@@ -234764,7 +234594,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "conceived-in-lies"
+    "slug": "conceived-in-lies",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "890bN7M-Wn8",
@@ -262545,7 +262376,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "13-3"
+    "slug": "13-3",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "qYAiLsFJEF8",
@@ -263143,7 +262975,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "earth-killer"
+    "slug": "earth-killer",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "HE5KhQbpwuM",
@@ -322174,7 +322007,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "das-ouija-experiment-6-das-erwachen-des-boesen"
+    "slug": "das-ouija-experiment-6-das-erwachen-des-boesen",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "CPpMR8YfdQ0",
@@ -323300,7 +323134,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-surrogate"
+    "slug": "the-surrogate",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "lnppSpWDl2M",
@@ -323390,7 +323225,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "zoe-2"
+    "slug": "zoe-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "FiyN50Zj7Gg",
@@ -325643,7 +325479,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "generation-um"
+    "slug": "generation-um",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "FvnnLEGDwXE",
@@ -326107,7 +325944,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "stealing-in-suburbia"
+    "slug": "stealing-in-suburbia",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "DHw_viiQLug",
@@ -326759,7 +326597,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-chaser-2"
+    "slug": "the-chaser-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "eCSMXvOBV8U",
@@ -327853,32 +327692,6 @@
     "writer": [],
     "fsk": null,
     "slug": "der-korsar-der-kaiserin-pirat-und-freiheitskaempfer"
-  },
-  {
-    "videoId": "bQzLs2eeF6U",
-    "youtubeTitle": "🔥 Harter Actionfilm | Zu Unrecht im Gefängnis – jetzt müssen alle Beteiligten dafür büßen! | FILM HD",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/bQzLs2eeF6U/hqdefault.jpg",
-    "duration": "PT1H30M12S",
-    "publishedAt": "2026-10-31T14:17:45Z",
-    "channelName": "Lichtprojektor",
-    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
-    "tmdbId": null,
-    "title": "DANGEROUS MAN, A",
-    "originalTitle": null,
-    "overview": "Ein intensiver Action-Thriller, in dem für einen Mann nach sechs Jahren unschuldiger Haft endlich die Freiheit beginnt. Shane Daniels erhält vom Bundesstaat Arizona eine offizielle Entschuldigung für ein Verbrechen, das er nie begangen hat – er hofft auf einen Neuanfang. Doch das Schicksal hat andere Pläne: Nur wenige Stunden nach seiner Freilassung wird Shane unfreiwillig Zeuge einer brutalen Auseinandersetzung zwischen der chinesischen Mafia und der Polizei. Plötzlich steckt er mitten in einer gefährlichen kriminellen Verschwörung, bei der es um ein entführtes Mädchen und eine riesige Summe Drogengeld geht. Anstatt tatenlos zuzusehen, beschließt er, dem Mädchen bei der Rettung ihres Onkels zu helfen. Dafür muss Shane ein ungewöhnliches Bündnis mit der russischen Mafia eingehen – deren Boss steht bei ihm noch in der Schuld. Es erwarten ihn gefährliche Verfolgungsjagden, Verrat, heftige ",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "dangerous-man-a"
   },
   {
     "videoId": "EuU1M6EmsMA",
@@ -329517,7 +329330,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "nanny-s-killer-scandal-2"
+    "slug": "nanny-s-killer-scandal-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Un_ytaXYrws",
@@ -329569,7 +329383,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "gnadenloser-kampf-ums-ueberleben"
+    "slug": "gnadenloser-kampf-ums-ueberleben",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "WY7yJG67qeY",
@@ -330846,7 +330661,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-danger-of-positive-thinking"
+    "slug": "the-danger-of-positive-thinking",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "7ebhdOYIiIo",
@@ -330872,7 +330688,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "fallout"
+    "slug": "fallout",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "aEjQwkwEIFc",
@@ -331427,7 +331244,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "eastside-auf-welcher-seite-stehst-du-2"
+    "slug": "eastside-auf-welcher-seite-stehst-du-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "eHuDKlwb7W4",
@@ -331784,7 +331602,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "ein-knallharter-rache-thriller"
+    "slug": "ein-knallharter-rache-thriller",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "7O0kk-7tCwY",
@@ -348866,7 +348685,10 @@
     "fsk": "16",
     "slug": "killer-switch-der-tod-sitzt-im-gepaeck",
     "voteCount": 19,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-04"
   },
   {
     "videoId": "BJbYPmCuhms",
@@ -355219,7 +355041,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "der-feind-in-meinem-haus"
+    "slug": "der-feind-in-meinem-haus",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "kGyyn_Tr8cU",
@@ -355245,7 +355068,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "im-schatten-der-geister"
+    "slug": "im-schatten-der-geister",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "bsilgKPyZSw",
@@ -355271,7 +355095,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "rain"
+    "slug": "rain",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Y5bw4-9d0mA",
@@ -355297,7 +355122,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "smile"
+    "slug": "smile",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "gvQILL995Yw",
@@ -355323,7 +355149,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "monache-di-sant-arcangelo"
+    "slug": "monache-di-sant-arcangelo",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "uf4siFu8elU",
@@ -355349,7 +355176,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "borderline"
+    "slug": "borderline",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "FgBRFGbWbzc",
@@ -355375,7 +355203,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-pawn"
+    "slug": "the-pawn",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "yX5gOtt_8O0",
@@ -355404,7 +355233,8 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "gesperrt_de",
     "nichtVerfuegbarSeit": "2026-11-12",
-    "slug": "django-leck-staub-von-meinem-colt-2"
+    "slug": "django-leck-staub-von-meinem-colt-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "WtMkwiUSIjI",
@@ -355430,7 +355260,11 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "bambola-di-satana"
+    "slug": "bambola-di-satana",
+    "kopfzeileGeprueft": true,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-04"
   },
   {
     "videoId": "096-l-lsGRY",
@@ -355456,7 +355290,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "perilous"
+    "slug": "perilous",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "-XXQMp3cY2U",
@@ -355528,7 +355363,8 @@
     "slug": "due-maschi-per-alexa",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-12-01"
+    "nichtVerfuegbarSeit": "2026-12-01",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "jJYMD92X0dM",
@@ -355557,7 +355393,8 @@
     "slug": "the-avenger",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-12-01"
+    "nichtVerfuegbarSeit": "2026-12-01",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "oKPJ2meFFY0",
@@ -355634,7 +355471,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "malpractice"
+    "slug": "malpractice",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "e1LroSIfV4E",
@@ -355660,7 +355498,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "showdown"
+    "slug": "showdown",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "8SVOgKaYmw8",
@@ -355728,7 +355567,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "seduced-by-a-thief"
+    "slug": "seduced-by-a-thief",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "qdWztQBSds4",
@@ -355757,7 +355597,8 @@
     "slug": "undertow",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-19"
+    "nichtVerfuegbarSeit": "2026-11-19",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "YaKmyuLH_l0",
@@ -356363,7 +356204,8 @@
     "slug": "a-clean-kill",
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-12-01"
+    "nichtVerfuegbarSeit": "2026-12-01",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "QC5lYv7hCaw",
@@ -357906,7 +357748,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "pretty-little-victim"
+    "slug": "pretty-little-victim",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "G9zVhel_c_o",
@@ -358193,7 +358036,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "deadly-dormitory"
+    "slug": "deadly-dormitory",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Dsbt7SyL5_k",
@@ -358219,7 +358063,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "komoedie-fuer-die-ganze-familie"
+    "slug": "komoedie-fuer-die-ganze-familie",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "kSymh4ezF5E",
@@ -358297,7 +358142,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-perception"
+    "slug": "the-perception",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "0XaopmHcTLQ",
@@ -358893,7 +358739,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "killer-in-law"
+    "slug": "killer-in-law",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "BOUtoiQwqII",
@@ -358919,7 +358766,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "2-frauen-2-maenner"
+    "slug": "2-frauen-2-maenner",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "bgoLoWzBI8k",
@@ -360837,7 +360685,8 @@
     "writer": [],
     "fsk": null,
     "titelKorrigiert": true,
-    "slug": "bachelor-night-auf-nach-vegas"
+    "slug": "bachelor-night-auf-nach-vegas",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Pv0LMVNy8Dc",
@@ -360863,7 +360712,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "die-hebamme-2-die-hebamme-2"
+    "slug": "die-hebamme-2-die-hebamme-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "uMl3_pB5ou8",
@@ -361236,7 +361086,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "verzweifelt-eine-mutter-schoepft-verdacht"
+    "slug": "verzweifelt-eine-mutter-schoepft-verdacht",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "aA3gc1asYvE",
@@ -363042,7 +362893,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-inevitable"
+    "slug": "the-inevitable",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "85AzeQauRRc",
@@ -364582,7 +364434,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "dancing-through-christmas"
+    "slug": "dancing-through-christmas",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "YVK05U6zJ3w",
@@ -365694,7 +365547,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "deleted-video"
+    "slug": "deleted-video",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "KDwvI9DgLII",
@@ -365720,7 +365574,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "der-zementgarten-the-cement-garden"
+    "slug": "der-zementgarten-the-cement-garden",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "89KiCaUgWgA",
@@ -365746,7 +365601,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "x0KAQW67IDc",
@@ -366073,7 +365929,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "friends-in-deadly-places"
+    "slug": "friends-in-deadly-places",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "oBVC-CXmmpQ",
@@ -366177,7 +366034,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "xkOCj6qHT_Y",
@@ -366211,7 +366069,8 @@
     ],
     "writer": [],
     "fsk": null,
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "6sl_PFzNY_c",
@@ -366539,7 +366398,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "flavor-of-death"
+    "slug": "flavor-of-death",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "i3xvphxZfRY",
@@ -370297,7 +370157,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "smile-it-was-written"
+    "slug": "smile-it-was-written",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "KVK_O-i5cUo",
