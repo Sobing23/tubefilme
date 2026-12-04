@@ -935,3 +935,13 @@ Ohne passendes Jahr und ohne bestätigte Besetzung wird ein Treffer über die Ko
 Konfidenz dann „mittel“, Hinweis „Titel aus der Beschreibung, belegt durch Laufzeit“.
 
 Bereits übernommene Filme dieser Kanäle prüft die tägliche Nachsuche einmalig (`kopfzeileGeprueft`). Gegenprobe vor dem Einschalten (Diagnose mit `--nur-kopfzeilen --mit-handzuordnungen --ohne-sperrliste`): von Hand bestätigte Filme ohne Abweichung gefunden, eine bekannte Fehlzuordnung mit Jahreswiderspruch angenommen → Jahresregel ergänzt.
+
+## Beschreibungen bereinigen (04.12.2026)
+
+`scripts/fix-beschreibungen.js` (Scan und Neu-Zuordnung, nach `fix-titles.js`) ersetzt unbrauchbare Beschreibungen durch den Inhaltstext aus der YouTube-Beschreibung (`scripts/lib/beschreibung.js`).
+
+- Unbrauchbar: leer, unter 80 Zeichen, Kanalspruch („Dein Ansehen ist die beste Unterstützung …“, „spielfilme im internet kostenlos …“, „Willkommen auf dem … Kanal“) oder wortgleich bei mindestens 3 verschiedenen Filmen eines Kanals (Mehrteiler zählen als ein Titel). Links allein machen einen Text nicht zu Müll (TMDB-Texte enden oft mit „Quelle: moviepilot …“).
+- Herausschneiden: Kanalbausteine (Zeile bei ≥ 3 Videos des Kanals gleich), Links, Hashtags, „Mit:“-/„Regie:“-Zeilen, Aufzählungen, Titelzeilen; in Zeilen Sätze mit Abo-/Like-Aufrufen, „Ganzer Film“, „kostenlos“ sowie Aufhänger (Emoji, GROSSBUCHSTABEN-Wörter, kurze Sätze mit „du/dich/euch“). Mindestens 120 Zeichen deutscher Fließtext, höchstens etwa 600 (Schnitt am Satzende).
+- Ersetzte Texte: `overviewQuelle: "youtube"`. Ohne Ersatz wird Werbemüll geleert, kurze sachliche Texte bleiben.
+- Erster Lauf: 778 ersetzt, 5 Werbemüll geleert, 93 ohne Ersatz. Probe: keine brauchbare Beschreibung (auch keine TMDB-Beschreibung) verändert, kein anderes Feld verändert, zweiter Lauf ohne Änderung.
+- Probe: `node scripts/fix-beschreibungen.js --beispiele 25` zeigt Vorher/Nachher, ändert nichts.

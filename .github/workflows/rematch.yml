@@ -95,6 +95,15 @@ jobs:
       - name: Werbeüberschriften in Titeln bereinigen
         run: node scripts/fix-titles.js
 
+
+      # Unbrauchbare Beschreibungen (Kanalsprüche, leer) durch den Inhaltstext
+
+      # aus der YouTube-Beschreibung ersetzen (seit 04.12.2026)
+
+      - name: Beschreibungen bereinigen
+
+        run: node scripts/fix-beschreibungen.js
+
       # Mehrfacheinträge ohne TMDB zusammenführen (gleicher Titel, gleiche
       # Laufzeit) -- nach fix-titles, weil erst der bereinigte Titel manche
       # Gleichheit zeigt. Weggefallene Adressen leitet build-site weiter.
