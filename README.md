@@ -922,3 +922,16 @@ Seit 01.12.2026 melden Scan, Neu-Zuordnung und Verfügbarkeitsprüfung nach jede
 - Ergebnis für 1.529 Filme: 613 ohne jeden TMDB-Treffer, 825 mit abgelehntem Kandidaten (überwiegend zu Recht), 62 Treffer ohne Beleg, 29 zuordenbar.
 - 142 Kandidaten (exakter Titel + Laufzeit auf 5 min, fast gleicher Titel + Laufzeit auf 3 min, „zuordenbar“) wurden von Hand gegen die Videobeschreibung geprüft: 119 bestätigt → `data/manual-matches.json` (49 davon stehen schon von einem anderen Kanal in der Bibliothek und werden Duplikate), 17 eindeutig falsch → `data/rejected-matches.json`, 6 offen gelassen.
 - Dabei behoben: Von Hand zugeordnete Filme hatten nie Genres (Einzelabfrage liefert `genres`, gelesen wurde `genre_ids`) – wird einmalig nachgetragen (`genresGeprueft`). Bereits als Duplikat abgelegte Handzuordnungen werden nicht mehr bei jedem Lauf neu abgefragt. Fehlt bei TMDB die deutsche Beschreibung, bleibt die bisherige stehen.
+
+## Kopfzeilen-Kanäle: Suche mit dem Titel aus der Beschreibung (04.12.2026)
+
+Bei Kanälen, deren Videotitel ein Werbesatz ist und der Film in der ersten Beschreibungszeile steht (CinemaLegenden, KinoWelt Deutsch, Lichtprojektor, NEORA, KinoWucht, Kinohof, Unfassbare Filme, ZOMBIEWORLD; ermittelt in `scripts/lib/kopfzeile.js`, gemeinsam mit `fix-titles.js`), sucht `match-tmdb.js` zuerst mit dieser Kopfzeile, in bereinigten Varianten (`kopfzeilenVarianten`: „(DE)“/Verleih in Klammern weg, Alternativtitel in Klammern zusätzlich, „Man Inside, The“ → „The Man Inside“, Teil vor „ - “ zusätzlich).
+
+Ohne passendes Jahr und ohne bestätigte Besetzung wird ein Treffer über die Kopfzeile nur angenommen, wenn
+- der Titel aus mindestens zwei bedeutungstragenden Wörtern besteht (Ein-Wort-Titel wie „Rosie“ oder „Rain“ trafen bei der Handprüfung auch falsche Filme),
+- er bei TMDB exakt und vollständig vorkommt,
+- genau ein solcher Film eine Laufzeit auf 5 Minuten wie das Video hat,
+- und das Video kein abweichendes Jahr nennt.
+Konfidenz dann „mittel“, Hinweis „Titel aus der Beschreibung, belegt durch Laufzeit“.
+
+Bereits übernommene Filme dieser Kanäle prüft die tägliche Nachsuche einmalig (`kopfzeileGeprueft`). Gegenprobe vor dem Einschalten (Diagnose mit `--nur-kopfzeilen --mit-handzuordnungen --ohne-sperrliste`): von Hand bestätigte Filme ohne Abweichung gefunden, eine bekannte Fehlzuordnung mit Jahreswiderspruch angenommen → Jahresregel ergänzt.

@@ -940,6 +940,14 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
     const jahrOk = info.year && trefferJahr && Math.abs(trefferJahr - parseInt(info.year, 10)) <= 1;
     if (!jahrOk) {
       const topCandidate = { id: best.r.id, title: best.r.title, release_date: best.r.release_date };
+      // Nennt das Video ein Jahr und passt es nicht (mehr als 1 Jahr Abstand,
+      // sonst wären wir nicht hier), wird nicht über die Laufzeit angenommen
+      // -- strenger als die allgemeine Regel (ab 6 Jahren), weil die Laufzeit
+      // allein ein schwacher Beleg ist. Gefunden in der Gegenprobe am 04.12.:
+      // "Das Ouija Experiment 6" (Video 2011, TMDB 2015).
+      if (info.year && trefferJahr) {
+        return { match: null, info, reason: `Titel aus der Beschreibung, aber Jahr widerspricht (Video ${info.year}, TMDB ${trefferJahr})`, topCandidate };
+      }
       // Ein-Wort-Titel ("Rosie", "Rain", "Sappho"): Titel und Laufzeit passten
       // bei der Handprüfung am 03.12. auch bei falschen Filmen -- ohne Jahr
       // oder Besetzung nicht annehmen.
@@ -981,6 +989,10 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
               : `Titel aus der Beschreibung passt zu ${passend.length} gleichnamigen Filmen mit ähnlicher Laufzeit`,
           topCandidate,
         };
+      }
+      const gewaehltJahr = parseInt((passend[0].r.release_date || "").slice(0, 4), 10);
+      if (info.year && gewaehltJahr && Math.abs(gewaehltJahr - parseInt(info.year, 10)) > 1) {
+        return { match: null, info, reason: `Titel aus der Beschreibung, aber Jahr widerspricht (Video ${info.year}, TMDB ${gewaehltJahr})`, topCandidate };
       }
       best = passend[0];
       best.laufzeitBeleg = true;
