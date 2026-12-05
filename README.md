@@ -669,6 +669,16 @@ Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 13
 
 Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
 
+## Themenseiten (05.12.2026)
+
+Ganzjährige Themen unter `/thema/<slug>`, zusätzlich zu den Monats-Specials (Weihnachten, Halloween): Italowestern, Märchenfilme, DEFA-Filme, Kinderfilme ohne Altersbeschränkung (FSK 0), Martial-Arts-Filme, Stummfilme, Zombiefilme, Haifilme, Agentenfilme, Heimatfilme, Christliche Filme, Hunde- und Pferdefilme, Piratenfilme, Sandalenfilme, Dinosaurierfilme, Sherlock-Holmes-Filme (Stand: 16 Seiten, 18 bis 248 Filme).
+
+- **Regeln** in `config/themen.json`: Ein Film gehört dazu, wenn eine Regel passt (Titel, Beschreibung, Kanal, Personen, Genres, FSK, Jahre) und kein Ausschluss greift. Zuordnung in `scripts/lib/themen.js`.
+- **Vor jeder Änderung prüfen:** `node scripts/themen-pruefen.js` zeigt die Zahlen, `node scripts/themen-pruefen.js italowestern` alle Filme eines Themas mit der Regel, die gegriffen hat. Regeln über die Beschreibung sind am unsichersten (am 05.12. u. a. „Megalodon Rising“ als Agentenfilm, „El Cid“ als christlicher Film) — dort immer Genres eingrenzen.
+- **Text je Thema** steht in der Datei; nur Dinge nennen, die es im Bestand gibt (am 05.12. geprüft: kein Harold Lloyd, kein Maciste).
+- Unter 10 Filmen keine Seite. Alle Filme eines Themas stehen auf der Seite (bis 400), weil /alle nicht nach diesen Themen filtern kann.
+- Filmseiten nennen ihre Themen („Themen: Italowestern“) mit Link; /genre#themen, Sitemap, llms.txt und IndexNow enthalten sie automatisch.
+
 ## Personenseiten (05.12.2026)
 
 Eine Seite je Schauspieler und Regie mit mindestens 8 veröffentlichten Filmen: `/person/john-wayne`, `/person/heinz-ruehmann` (Stand: 330 Seiten), dazu die Übersicht `/person`. Gesucht wird „John Wayne Filme kostenlos“ — vorher gab es dafür nur die Suche in /alle, die Google nicht sieht.

@@ -21,6 +21,7 @@ import fs from "fs/promises";
 import fsSync from "fs";
 import path from "path";
 import crypto from "crypto";
+import { themenZuordnen } from "./lib/themen.js";
 
 const FILME_PATH = "data/filme.json";
 const WEITERLEITUNGEN_PATH = "data/weiterleitungen.json";
@@ -344,6 +345,32 @@ const PERSON_DIR = "person";
 const PERSON_PLATZHALTER = /^(k\.?\s?a\.?|n\/?a|unbekannt|unknown|various|diverse)$/i;
 let PERSONEN = new Map(); // Name -> { name, slug, filme, spielt, regie }
 
+// THEMENSEITEN (seit 05.12.2026): /thema/italowestern, /thema/maerchenfilme
+// usw. aus config/themen.json (Regeln: scripts/lib/themen.js, prüfen mit
+// node scripts/themen-pruefen.js). Anders als die Monats-Specials ganzjährig.
+// Unter THEMA_MIN Filmen keine Seite. Alle Filme stehen auf der Seite (bis
+// THEMA_MAX), weil /alle nicht nach diesen Themen filtern kann.
+const THEMA_MIN = 10;
+const THEMA_MAX = 400;
+let THEMEN = []; // [{ slug, name, text, filme }]
+const THEMEN_JE_FILM = new Map(); // videoId -> [{ slug, name }]
+
+function themenErmitteln(filme) {
+  let config = { themen: [] };
+  try {
+    config = JSON.parse(fsSync.readFileSync("config/themen.json", "utf-8"));
+  } catch {
+    return [];
+  }
+  const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug);
+  const aus = themenZuordnen(verfuegbar, config)
+    .filter(({ filme: t }) => t.length >= THEMA_MIN)
+    .map(({ thema, filme: t }) => ({ slug: thema.slug, name: thema.name, text: thema.text, filme: t.map((x) => x.m) }));
+  THEMEN_JE_FILM.clear();
+  for (const t of aus) for (const m of t.filme) (THEMEN_JE_FILM.get(m.videoId) || THEMEN_JE_FILM.set(m.videoId, []).get(m.videoId)).push({ slug: t.slug, name: t.name });
+  return aus;
+}
+
 function personenErmitteln(filme) {
   const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug);
   const roh = new Map();
@@ -494,6 +521,7 @@ ${kopfbereich()}
     <p>${escapeHtml(m.overview || "Für diesen Film liegt keine Beschreibung vor.")}</p>
     ${m.cast && m.cast.length ? `<p><span class="label">Mit:</span> ${personenLinks(m.cast)}</p>` : ""}
     ${m.director && m.director.length ? `<p><span class="label">Regie:</span> ${personenLinks(m.director)}</p>` : ""}
+    ${THEMEN_JE_FILM.has(m.videoId) ? `<p><span class="label">Themen:</span> ${THEMEN_JE_FILM.get(m.videoId).map((t) => `<a href="/thema/${t.slug}">${escapeHtml(t.name)}</a>`).join(", ")}</p>` : ""}
     ${m.originalTitle && m.originalTitle !== m.title ? `<p><span class="label">Originaltitel:</span> ${escapeHtml(m.originalTitle)}</p>` : ""}
     <p><span class="label">Quelle:</span> ${escapeHtml(m.channelName)} auf YouTube</p>
   </div>
@@ -961,10 +989,10 @@ function rasterKachel(m) {
   return kachel(m).replace('class="kachel"', 'class="kachel raster-kachel"');
 }
 
-function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verwandt, brotkrumen, einleitung = null, ueber = null, verwandtTitel = "Weiter stöbern" }) {
+function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verwandt, brotkrumen, einleitung = null, ueber = null, verwandtTitel = "Weiter stöbern", max = KATEGORIE_MAX }) {
   const zahl = filme.length.toLocaleString("de-DE");
   const url = `${BASE_URL}${pfad}`;
-  const gezeigt = [...filme].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, KATEGORIE_MAX);
+  const gezeigt = [...filme].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, max);
   const beschreibung = `${h1}: ${zahl} ganze Filme kostenlos auf Deutsch, legal auf YouTube – ohne Konto, ohne Abo. ${text}`.slice(0, 158).replace(/\s+\S*$/, "") + "…";
   const daten = {
     "@context": "https://schema.org",
@@ -1393,6 +1421,27 @@ function baueKategorieseiten(filme) {
       alleLink: `/alle?thema=${encodeURIComponent(def.titel)}`,
       alleText: `Alle ${def.seite.name} durchsuchen`,
       verwandt: genreVerweise.slice(0, 8),
+      brotkrumen: [{ name: "Themen", url: `${BASE_URL}/genre#themen` }],
+    });
+  }
+
+  // Ganzjährige Themen aus config/themen.json (siehe themenErmitteln)
+  const themenVerweise = THEMEN.map((t) => ({ name: t.name, url: `/thema/${t.slug}`, zahl: t.filme.length }));
+  for (const t of THEMEN) {
+    const zahl = t.filme.length.toLocaleString("de-DE");
+    const beste = [...t.filme].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, 3).map((m) => `„${m.title}“`);
+    seiten.push({
+      pfad: `/thema/${t.slug}`,
+      titel: `${t.name} kostenlos auf YouTube: ${zahl} ganze Filme auf Deutsch`,
+      h1: `${t.name} kostenlos auf YouTube`,
+      text: t.text,
+      einleitung: `<strong>${zahl} ${escapeHtml(t.name)}</strong>, die auf YouTube kostenlos und auf Deutsch laufen. ${escapeHtml(t.text)}${beste.length >= 2 ? ` Am besten bewertet: ${escapeHtml(beste.join(", "))}.` : ""} Die bestbewerteten stehen zuerst.`,
+      filme: t.filme,
+      max: THEMA_MAX,
+      alleLink: "/alle",
+      alleText: "Alle Filme durchsuchen",
+      verwandt: themenVerweise.filter((v) => v.url !== `/thema/${t.slug}`),
+      verwandtTitel: "Weitere Themen",
       brotkrumen: [{ name: "Themen", url: `${BASE_URL}/genre#themen` }],
     });
   }
@@ -1929,6 +1978,8 @@ async function main() {
   // Namen auf den Filmseiten verlinken auf sie (personenLinks)
   notenMittelSetzen(filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher));
   PERSONEN = personenErmitteln(filme);
+  THEMEN = themenErmitteln(filme);
+  console.log(`Themenseiten:           ${THEMEN.length} (${THEMEN.map((t) => `${t.slug} ${t.filme.length}`).join(", ")})`);
 
   // 2. Eine Seite je Film
   let neu = 0;

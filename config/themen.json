@@ -1,0 +1,279 @@
+{
+  "_hinweis": "Themenseiten /thema/<slug> (seit 05.12.2026). Ein Film gehört zum Thema, wenn mindestens EINE Regel unter 'regeln' passt und kein 'ausschluss' greift. Innerhalb einer Regel müssen ALLE genannten Bedingungen passen: titel (Regex auf Titel + Originaltitel), inhalt (Regex auf die Beschreibung), kanal (Kanalnamen), personen (Regex auf Besetzung + Regie), genres (TMDB-Genre-IDs, eine reicht), ohneGenres (keine davon), fsk (Liste), jahrVon/jahrBis. Regex ohne Groß-/Kleinschreibung. Seiten mit weniger als 10 Filmen entfallen. Prüfen: node scripts/themen-pruefen.js",
+  "themen": [
+    {
+      "slug": "italowestern",
+      "name": "Italowestern",
+      "text": "Spaghetti-Western aus Italien und Spanien: Django, Sartana, Ringo und Halleluja, mit Franco Nero, Terence Hill, Lee Van Cleef, Klaus Kinski und Anthony Steffen. Härter, staubiger und zynischer als die amerikanischen Klassiker.",
+      "regeln": [
+        {
+          "genres": [
+            37
+          ],
+          "titel": "django|sartana|ringo|halleluja|sabata|trinity|spaghetti|italowestern"
+        },
+        {
+          "genres": [
+            37
+          ],
+          "personen": "^(Sergio Leone|Sergio Corbucci|Sergio Sollima|Enzo G\\. Castellari|Demofilo Fidani|Giuliano Carnimeo|Franco Nero|Anthony Steffen|Fernando Sancho|Gianni Garko|George Hilton|Giuliano Gemma|Lee Van Cleef|Terence Hill|Bud Spencer|Tomas Milian|Peter Lee Lawrence|Klaus Kinski|William Berger|Luigi Pistilli|Giorgio Ardisson|Craig Hill|Robert Woods|Hunt Powers|Jeff Cameron|Gordon Mitchell|Gianni Garko|Frank Wolff|Antonio Sabato|Montgomery Wood|Brad Harris|Richard Harrison|Guy Madison|Lincoln Tate|Alberto Dell'Acqua|Paolo Casella|Aldo Sambrell|Eduardo Fajardo|Spartaco Conversi|Gianni Rizzo)$",
+          "jahrVon": 1960,
+          "jahrBis": 1980
+        }
+      ],
+      "ausschluss": "sukiyaki"
+    },
+    {
+      "slug": "maerchenfilme",
+      "name": "Märchenfilme",
+      "text": "Märchen der Brüder Grimm, von Hans Christian Andersen und aus aller Welt: Prinzessinnen, Hexen, Riesen und verzauberte Königreiche – als Realfilm und als Zeichentrick, viele davon für Kinder geeignet.",
+      "regeln": [
+        {
+          "titel": "märchen|grimm|dornröschen|aschenputtel|schneewittchen|rumpelstilzchen|rotkäppchen|hänsel|froschkönig|frau holle|rapunzel|bremer stadtmusikanten|gestiefelte kater|kleine meerjungfrau|schneekönigin|tischlein deck|des kaisers neue|könig drosselbart|sterntaler|zwerg nase|kalif storch|däumeling|prinzessin auf der erbse|schneeweißchen|goldene gans|sieben raben|jack and the|bohnenstange",
+          "ohneGenres": [
+            27
+          ]
+        },
+        {
+          "genres": [
+            14,
+            10751,
+            16
+          ],
+          "inhalt": "brüder grimm|hans christian andersen|märchen der brüder"
+        }
+      ],
+      "ausschluss": "avengers|claire coffee|weihnachtsmärchen|wintermärchen|massaker|verpiss|mode, märchen|automärchen|karibisches märchen"
+    },
+    {
+      "slug": "defa-filme",
+      "name": "DEFA-Filme",
+      "text": "Filme aus den Babelsberger DEFA-Studios der DDR – Märchen, Komödien, Kinderfilme und Dramen – dazu ausländische Filme in DEFA-Synchronfassung wie die Olsenbande, alle vom Kanal DEFA Filmwelt.",
+      "regeln": [
+        {
+          "kanal": [
+            "DEFA Filmwelt"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kinderfilme-fsk-0",
+      "name": "Kinderfilme ohne Altersbeschränkung",
+      "text": "Familien-, Tier- und Zeichentrickfilme mit FSK 0 – freigegeben ohne Altersbeschränkung und damit auch für die Kleinsten geeignet.",
+      "regeln": [
+        {
+          "fsk": [
+            "0"
+          ],
+          "genres": [
+            10751,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "martial-arts-filme",
+      "name": "Martial-Arts-Filme",
+      "text": "Kung Fu, Karate und Shaolin: Eastern-Klassiker der Shaw Brothers, Hongkong-Action mit Jackie Chan und Sammo Hung, Ninja- und Kickbox-Filme der 80er und 90er.",
+      "regeln": [
+        {
+          "titel": "kung.?fu|shaolin|karate|martial arts|ninja|kickbox|drunken master|todeskralle|tiger.*kralle|wu.?tang|eastern|samurai|zatoichi|ip man|bloodsport"
+        },
+        {
+          "genres": [
+            28
+          ],
+          "inhalt": "kung.?fu|shaolin|karate|martial.?arts|kampfkunst|kampfsport|ninja|kickbox|samurai"
+        },
+        {
+          "genres": [
+            28
+          ],
+          "personen": "^(Chang Cheh|Jackie Chan|Bruce Lee|Jet Li|Sammo Hung|Phillip Ko Fai|Lau Kar-leung|Lo Lieh|Gordon Liu|Donnie Yen|Cynthia Rothrock|Jean-Claude Van Damme|Ti Lung|David Chiang|Jimmy Wang Yu|Yuen Woo-ping|Joseph Kuo|Chen Kuan-tai|Alexander Fu Sheng|Bolo Yeung|Hwang Jang-lee|Don 'The Dragon' Wilson|Michelle Yeoh|Tony Jaa)$"
+        }
+      ]
+    },
+    {
+      "slug": "stummfilme",
+      "name": "Stummfilme",
+      "text": "Filmgeschichte aus den 1910er- und 1920er-Jahren: Slapstick von Buster Keaton und Charlie Chaplin, Horrorklassiker wie „Das Phantom der Oper“ und frühe Monumentalfilme.",
+      "regeln": [
+        {
+          "jahrVon": 1890,
+          "jahrBis": 1928
+        }
+      ]
+    },
+    {
+      "slug": "zombiefilme",
+      "name": "Zombiefilme",
+      "text": "Untote, Seuchen und Apokalypse: Zombie-Horror von den Klassikern bis zu Splatter-Komödien – die meisten erst ab 16 oder 18 Jahren freigegeben.",
+      "regeln": [
+        {
+          "titel": "zombie|untote|living dead|walking dead|dead rising"
+        },
+        {
+          "inhalt": "zombie",
+          "genres": [
+            27,
+            35,
+            878
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "haifilme",
+      "name": "Haifilme",
+      "text": "Weiße Haie, Mega-Haie und Sharknado: Tierhorror im und am Wasser – vom ernsten Survival-Thriller bis zum absichtlich absurden Trash.",
+      "regeln": [
+        {
+          "titel": "\\bhai(e|fisch)?\\b|shark|megalodon|sharknado|jaws"
+        },
+        {
+          "inhalt": "\\bhaie\\b|\\bhaien\\b|haifisch|weiße[nr]? hai\\b|megalodon|hai-?angriff"
+        }
+      ],
+      "ausschluss": "sacramento"
+    },
+    {
+      "slug": "agentenfilme",
+      "name": "Agentenfilme",
+      "text": "Spione, Doppelagenten und Geheimdienste: Kalter-Krieg-Thriller, Eurospy-Abenteuer der 60er und moderne Agenten-Action.",
+      "regeln": [
+        {
+          "genres": [
+            28,
+            53,
+            12
+          ],
+          "ohneGenres": [
+            16,
+            10751,
+            27,
+            878,
+            14
+          ],
+          "inhalt": "\\bspion(in|e|en|age)?\\b|geheimagent|doppelagent|\\bkgb\\b|\\bmi6\\b|\\bmi-6\\b|kalten krieg|ostblock|eiserne[nm] vorhang"
+        },
+        {
+          "titel": "spion|agent|\\b007\\b|secret service|geheimauftrag",
+          "ohneGenres": [
+            16,
+            10751,
+            878
+          ]
+        }
+      ],
+      "ausschluss": "fbi"
+    },
+    {
+      "slug": "heimatfilme",
+      "name": "Heimatfilme",
+      "text": "Almen, Förster, Wilderer und Dorfliebe: deutsche und österreichische Heimatfilme der 50er- bis 70er-Jahre, vom Schwarzwald über die Lüneburger Heide bis nach Tirol.",
+      "regeln": [
+        {
+          "jahrVon": 1945,
+          "jahrBis": 1979,
+          "titel": "heimat|\\balm\\b|almen|förster|schwarzwald|wilderer|wildschütz|sennerin|jäger von|edelweiß|\\bheide\\b|tirol|zillertal|wörthersee|wolfgangsee|tegernsee|wachau|salzkammergut|bergdoktor|\\bdorf\\b|lindenwirt|enzian|alpen|schützenkönig|hochzeitsglocken|grün ist|grünes tal|herrgott|bernina|moorhof|silberwald|waldheimat|sonnenhof|klosterjäger|seelenbräu|mittenwald|ammergau"
+        }
+      ],
+      "ausschluss": "ben und charlie|sklavin"
+    },
+    {
+      "slug": "christliche-filme",
+      "name": "Christliche Filme",
+      "text": "Filme über Glauben, Hoffnung und Vergebung: Familiendramen, wahre Geschichten und Weihnachtsfilme mit christlicher Botschaft, viele vom Kanal Himmlisches Kino.",
+      "regeln": [
+        {
+          "kanal": [
+            "Himmlisches Kino"
+          ]
+        },
+        {
+          "genres": [
+            18,
+            10751
+          ],
+          "inhalt": "christlich|glauben an gott|gottes (liebe|plan|wort|hilfe)|jesus christus|evangelium|predig|missionar|bibel(film|geschichte)|apostel",
+          "ohneGenres": [
+            27,
+            53,
+            80,
+            28,
+            37,
+            36
+          ],
+          "jahrVon": 1990
+        }
+      ],
+      "ausschluss": "exorzis|teufel|satan|dämon|vampir|kolle|bruce lee|eiserne lady|jerusalem-syndrom"
+    },
+    {
+      "slug": "hunde-und-pferdefilme",
+      "name": "Hunde- und Pferdefilme",
+      "text": "Treue Hunde, wilde Pferde und große Freundschaften zwischen Mensch und Tier – Familienfilme und Abenteuer für alle, die Tiere lieben.",
+      "regeln": [
+        {
+          "genres": [
+            10751
+          ],
+          "titel": "\\bhund\\b|\\bhunde?\\b|\\bdogs?\\b|welpe|lassie|beethoven|pferd|pony|hengst|stute|black beauty|fohlen|mustang|dackel"
+        }
+      ],
+      "ausschluss": "baskerville|hundertjährige|struwwelpeter|aztec|einer für alle"
+    },
+    {
+      "slug": "piratenfilme",
+      "name": "Piratenfilme",
+      "text": "Säbel, Schatzkarten und Seeschlachten: Freibeuter und Korsaren in Abenteuerfilmen von den Klassikern bis zu Familienabenteuern.",
+      "regeln": [
+        {
+          "titel": "pirat|freibeuter|korsar|seeräuber|schatzinsel|blackbeard|captain kidd|bukanier"
+        }
+      ],
+      "ausschluss": "edelweißpiraten|sweet inspirations"
+    },
+    {
+      "slug": "sandalenfilme",
+      "name": "Sandalenfilme",
+      "text": "Herkules, Ursus, Gladiatoren und römische Kaiser: italienische Monumental- und Abenteuerfilme der 50er und 60er, dazu Antiken- und Bibelepen wie „David und Goliath“.",
+      "regeln": [
+        {
+          "jahrBis": 1975,
+          "titel": "herkules|hercules|maciste|samson|ursus|goliath|gladiator|sparta|kleopatra|cleopatra|cäsar|caesar|pharao|römische|trojan|odysseus|ulysses|theseus|perseus|atlantis|babylon|sodom|attila|messalina|spartacus|ben hur|quo vadis"
+        }
+      ],
+      "ausschluss": "schwarze|parfüm|sartana"
+    },
+    {
+      "slug": "dinosaurierfilme",
+      "name": "Dinosaurierfilme",
+      "text": "Saurier, Urzeit und vergessene Welten: Abenteuer, Monsterfilme und Trash rund um Dinosaurier.",
+      "regeln": [
+        {
+          "titel": "dinosaur|saurier|jurassic|t-rex|raptor|verlorene welt|lost world|versunkene welt|vergessene[nr]? (welt|land)"
+        },
+        {
+          "inhalt": "dinosaurier|saurier|t-rex|velociraptor"
+        }
+      ]
+    },
+    {
+      "slug": "sherlock-holmes-filme",
+      "name": "Sherlock-Holmes-Filme",
+      "text": "Der Meisterdetektiv aus der Baker Street: Sherlock Holmes und Dr. Watson in klassischen und neueren Verfilmungen, darunter zwei Filme mit Basil Rathbone und mehrere Fassungen von „Der Hund von Baskerville“.",
+      "regeln": [
+        {
+          "titel": "sherlock|holmes|baskerville"
+        },
+        {
+          "inhalt": "sherlock holmes"
+        }
+      ],
+      "ausschluss": "sherlock jr"
+    }
+  ]
+}
