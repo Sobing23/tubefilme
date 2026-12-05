@@ -5,7 +5,7 @@ Serverless betriebenes Archiv deutschsprachiger Filme, die auf YouTube legal in 
 - **Repository:** `Sobing23/tubefilme`
 - **Hosting:** Vercel, verbunden mit `main` — jeder Commit löst eine Auslieferung aus
 - **Domain:** `tubefilme.de` (bei Strato, per A-Record und CNAME auf Vercel gezeigt)
-- **Bestand (13.11.2026):** rund 8.600 Filme aus 68 Quellen (63 Kanäle, 5 Playlist-Anbieter); seit 05.12.2026 76 Quellen, davon rund 7.900 abspielbar; rund 6.700 mit TMDB-Treffer
+- **Bestand (13.11.2026):** rund 8.600 Filme aus 68 Quellen (63 Kanäle, 5 Playlist-Anbieter); seit 05.12.2026 80 Quellen, davon rund 7.900 abspielbar; rund 6.700 mit TMDB-Treffer
 
 ---
 
@@ -465,7 +465,7 @@ Die Kanäle unterscheiden sich systematisch im Aufbau von Titel und Beschreibung
 
 Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also ohne Eintrag.
 
-### Die 76 Quellen
+### Die 80 Quellen
 
 | Kanal | Rechteinhaber | Profil |
 |---|---|---|
@@ -510,6 +510,7 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 | Heimatfilme | Beta Film GmbH | |
 | Heimatkino | PLAION PICTURES | |
 | Highresworld Deutsch | PLAION PICTURES | |
+| Himmlisches Kino | eigener Sender auf Joyn; Filme u. a. von Pure Flix, Gerth Medien | `mindestMinuten` 40, Mehrteiler/Dokus raus (neu 05.12.2026, Kanalsuche) |
 | Kino Deutsch | keine Angabe | |
 | Kinohof | keine Angabe | |
 | KinoWelt Deutsch | keine Angabe |  |
@@ -522,6 +523,8 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 | Movie360 | keine Angabe; Schwesterkanal von Alle Filme Auf Deutsch | Playlist „Movie360 auf Deutsch“; `ausschlussMuster` (Mehrteiler, Full Movie, Película, Film Englisch) |
 | Moviedome | PLAION PICTURES | |
 | Movies Select | PLAION PICTURES | |
+| myMOVIE | Studio Hamburg (Mediathek des TV-Senders myMovie) | `mindestMinuten` 40, Zweiteiler/Dokus raus (neu 05.12.2026, Kanalsuche) |
+| myMOVIE Action | OneGate (laut Betreiber der Seite), Schwesterkanal von myMOVIE | `mindestMinuten` 60, Serienfolgen („Lexx“) raus (neu 05.12.2026, Kanalsuche) |
 | Nanoki | PLAION PICTURES | `mindestMinuten: 40`, `ausschlussMuster` (Schul-, Lehr- und Lernfilme, Kinder- und Trickserien, vorgelesene Bilderbücher, Mehrteiler) |
 | NEORA | keine Angabe | Titel steht in Zeile 2 der Beschreibung (Kopfzeilen-Regel greift von selbst) |
 | Netzkino | PLAION PICTURES | |
@@ -529,6 +532,7 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 | Planet Movies | Tiberius Film | |
 | Rashland | keine Angabe | `ausschlussMuster` |
 | Retroflix | keine Angabe |  |
+| Retrospective Deutschland | „vom jeweiligen Rechteinhaber lizenziert“ (alle Videos) | `mindestMinuten` 70, Folgen/Staffeln/Pakete raus – überwiegend TV-Serien, nur die Filme (neu 05.12.2026, Kanalsuche) |
 | Screamtime | PLAION PICTURES | |
 | Sony Pics at Home DE | Sony Pictures HE | |
 | Starkino | PLAION PICTURES | |
@@ -573,7 +577,7 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 - **Babel Movies** — englischsprachiger „World Cinema"-Kanal, passt nicht zum deutschsprachigen Profil
 - **Braventa Films** (UCz8hnri6mJv2ZmHJrSvGyAA) — erwies sich nach dem ersten Scan als spanischsprachig (Kanal hatte keine Beschreibung); die 107 Videos stehen in `ignored.json`. Erneut geprüft 25.11.2026: 63 von 169 Videos haben inzwischen eine deutsche Beschreibung, aber nur Werbesatz-Titel ohne Filmnamen
 - **Kanalsuche 05.12.2026, abgelehnt:** **CinemaHimmel** (UCwyfsf1nsh0WC3ww1JTgwMg), **KinoInsel** (UCC-SArOviofu-2E18HcLsMA), **FrameWelt** (UCg9lmSxIyNBWKEfq2lZBkOw), **Western Klassiker Deutsch** (UCM0kzxwd7LBtJX0yc5iiE2A) — gegründet 2025/26, nur Werbesatz-Titel ohne Filmnamen, kein glaubwürdiger Lizenzhinweis, dazwischen Studiofilme (Sydney Sweeney, „Yves Saint Laurent“); **Boxoffice | Ganzer Filme auf Deutsch** (UCz96-K7zJLxrye1iKPz6E_A, nicht unser „Boxoffice“) — Studiofilme mit Adam Sandler und Jamie Foxx trotz „100 % legal“; **AUX Film Production** (UCYZyOUfuvcnLcXCtOcvLHug) — Filme von United Artists
-- **Kanalsuche 05.12.2026, noch offen (kein Lizenzhinweis, genauer prüfen):** Himmlisches Kino (UC1l_Jg95Dxb7jHiWVRt1J0Q), myMOVIE (UC3x3L-gXzgPu0AEkkS1vAEw), myMOVIE Action (UCawxUoqklwBy31e2FgPETVQ), Filme für Dich (UC0Y6o6PYxKpxYL2puzvEVVg), Retrospective Deutschland (UCLuaTDCBgOSUIkKdG57zv4w)
+- **Filme für Dich** (UC0Y6o6PYxKpxYL2puzvEVVg) — saubere Titel, aber nirgends ein Rechteinhaber; US-TV-Filme großer Sender (Kanalsuche 05.12.2026)
 - **Bombay Nights** (PLAION, UCtHTtZzMkLYGeOTq1nWYCGA) — Hindi mit deutschen Untertiteln; die Seite listet nur deutsch synchronisierte Filme
 - **Kinderfilme** (PLAION, UCmZUsl5MLqXIhuSTVP6x-EA) — hat keine eigenen Uploads, nur Playlists mit Videos anderer Kanäle; wieder entfernt
 
