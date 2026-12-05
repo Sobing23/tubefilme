@@ -11372,5 +11372,25 @@
     "title": "Village of Darkness",
     "tmdbId": 891253,
     "channelName": "Adrenalin"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Jahr widerspricht (TMDB 2012, Video 2002) -- wird neu gesucht",
+    "videoId": "h7l4tbqs6x0",
+    "youtubeTitle": "Julius Caesar | Ganzer Film auf Deutsch HD | Mit Richard Harris & Christopher Walken",
+    "title": "Julius Caesar",
+    "tmdbId": 116577,
+    "channelName": "Westernfilme auf Deutsch"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 7 min, Video 83 min) -- wird neu gesucht",
+    "videoId": "jDvPRmErBrw",
+    "youtubeTitle": "The Cage (2021) | ganzer Film (deutsch) ᴴᴰ",
+    "title": "The Cage",
+    "tmdbId": 1165034,
+    "channelName": "CiNENET SciFi"
   }
 ]

@@ -2714,5 +2714,26 @@
     "zielSlug": "santas-wunsch-zu-weihnachten-2",
     "seit": "2026-11-27",
     "grund": "zusammengeführt"
+  },
+  {
+    "von": "film-4",
+    "zielVideoId": "La-y-4WRzig",
+    "zielSlug": "the-white-monkey-warrior",
+    "seit": "2026-12-05",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "film-7",
+    "zielVideoId": "0qlmJd8tvEU",
+    "zielSlug": "two-tails",
+    "seit": "2026-12-05",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "film-8",
+    "zielVideoId": "HVtltXtEXEg",
+    "zielSlug": "mein-opa-ist-der-weihnachtsmann",
+    "seit": "2026-12-05",
+    "grund": "Titel geändert"
   }
 ]

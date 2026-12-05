@@ -386,6 +386,11 @@
       "permanent": true
     },
     {
+      "source": "/film/african-poltergeist",
+      "destination": "/film/african-poltergeist-2",
+      "permanent": true
+    },
+    {
       "source": "/film/helden-der-hoelle-2",
       "destination": "/film/helden-der-hoelle",
       "permanent": true
@@ -1723,6 +1728,21 @@
     {
       "source": "/film/santas-wunsch-zu-weihnachten",
       "destination": "/film/santas-wunsch-zu-weihnachten-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/film-4",
+      "destination": "/film/the-white-monkey-warrior",
+      "permanent": true
+    },
+    {
+      "source": "/film/film-7",
+      "destination": "/film/two-tails",
+      "permanent": true
+    },
+    {
+      "source": "/film/film-8",
+      "destination": "/film/mein-opa-ist-der-weihnachtsmann",
       "permanent": true
     }
   ]
