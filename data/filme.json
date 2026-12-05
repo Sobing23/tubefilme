@@ -31935,7 +31935,10 @@
     "runtime": 100,
     "plausibelVersion": 4,
     "voteCount": 11,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-05"
   },
   {
     "videoId": "ODQ810GT3Bw",
@@ -34280,12 +34283,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "C5VAAWdif60",
-    "youtubeTitle": "Der Teufel im Detail (SPANNENDER THRILLER mit RAY LIOTTA, Actionthriller Filme auf Deutsch komplett)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/C5VAAWdif60/hqdefault.jpg",
+    "videoId": "-OyVSlX0bk8",
+    "youtubeTitle": "Der Teufel im Detail [HD] (Thriller in voller Länge)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/-OyVSlX0bk8/hqdefault.jpg",
     "duration": "PT1H40M18S",
     "publishedAt": "2024-03-25T18:00:04Z",
-    "channelName": "Netzkino",
+    "channelName": "weloadtv",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 173980,
     "title": "Der Teufel im Detail",
@@ -34455,7 +34458,10 @@
     "runtime": 85,
     "plausibelVersion": 4,
     "voteCount": 58,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-05"
   },
   {
     "videoId": "Kl7IPpGhZL8",
@@ -71838,12 +71844,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "HlBwqTT1iMA",
-    "youtubeTitle": "Dark Island - Lost in Paradise (SCIENCE FICTION THRILLER auf Deutsch, Sci Fi Filme in voller Länge)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/HlBwqTT1iMA/hqdefault.jpg",
+    "videoId": "i2wTI8EFV0A",
+    "youtubeTitle": "Sie haben eine Waffe erschaffen, die in Menschen eindringt und sie kontrolliert | ACTIONFILM",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/i2wTI8EFV0A/hqdefault.jpg",
     "duration": "PT1H26M49S",
     "publishedAt": "2024-04-03T17:00:17Z",
-    "channelName": "Netzkino",
+    "channelName": "CinemaLegenden",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 37816,
     "title": "Dark Island - Lost in Paradise",
@@ -85117,12 +85123,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "YjlYalkYulU",
-    "youtubeTitle": "Mr. Nobody - unglaublicher Fantasy-Thriller mit JARED LETO - Ganzer Film bei Moviedome",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/YjlYalkYulU/hqdefault.jpg",
+    "videoId": "bI1lzuIvTJo",
+    "youtubeTitle": "Mr. Nobody - mit Jared Leto und Diane Kruger, ganzer Film auf Deutsch kostenlos schauen in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/bI1lzuIvTJo/hqdefault.jpg",
     "duration": "PT2H19M13S",
     "publishedAt": "2026-07-14T14:00:20Z",
-    "channelName": "Moviedome",
+    "channelName": "Free Films Emotion",
     "channelId": "UCh4JH8axA_jUjB8YoRnm0cg",
     "tmdbId": 31011,
     "title": "Mr. Nobody",
@@ -92266,12 +92272,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "EcCucbBGBRM",
-    "youtubeTitle": "WESTERN-DRAMA | Der Henker wartet schon (Ein ehemaliger Sträfling kämpft um seine letzte Chance)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/EcCucbBGBRM/hqdefault.jpg",
+    "videoId": "GSKdEaq_kyM",
+    "youtubeTitle": "Der Henker wartet schon | Western Spielfilm | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/GSKdEaq_kyM/hqdefault.jpg",
     "duration": "PT1H25M42S",
     "publishedAt": "2026-05-23T17:30:24Z",
-    "channelName": "Dzango",
+    "channelName": "Sony Pics at Home DE",
     "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
     "tmdbId": 60647,
     "title": "Der Henker wartet schon",
@@ -119973,7 +119979,10 @@
     "runtime": 97,
     "plausibelVersion": 4,
     "voteCount": 32,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-05"
   },
   {
     "videoId": "tJcHJcDAW98",
@@ -122088,7 +122097,10 @@
     "runtime": 98,
     "plausibelVersion": 4,
     "voteCount": 124,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-05"
   },
   {
     "videoId": "9QTYgbvTOF0",
@@ -251394,7 +251406,10 @@
     "fsk": null,
     "slug": "let-s-kill-ward-s-wife",
     "voteCount": 185,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-05"
   },
   {
     "videoId": "hS29Rw1jBik",
@@ -332102,12 +332117,12 @@
     "genresGeprueft": true
   },
   {
-    "videoId": "9BgUVJEBNPM",
-    "youtubeTitle": "In ihm erwacht das Monster: Wolves (2014) (HD)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/9BgUVJEBNPM/hqdefault.jpg",
+    "videoId": "jSFhkZjvGak",
+    "youtubeTitle": "Wolves (WERWOLF ACTION mit JASON MOMOA, ganzer Film Deutsch, Action Filme Deutsch komplett neu 2026)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jSFhkZjvGak/hqdefault.jpg",
     "duration": "PT1H30M51S",
     "publishedAt": "2026-11-11T19:15:37Z",
-    "channelName": "Screamtime",
+    "channelName": "Netzkino",
     "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA",
     "tmdbId": 290555,
     "title": "Wolves",
@@ -344530,9 +344545,9 @@
     "overviewQuelle": "youtube"
   },
   {
-    "videoId": "GafuNsEWVa0",
-    "youtubeTitle": "Harter KRIMINALTHRILLER🚨Seine Familie gerät ins Visier brutaler Verbrecher ❌ Ganzer Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/GafuNsEWVa0/hqdefault.jpg",
+    "videoId": "UTNZHWrdoAs",
+    "youtubeTitle": "😱 Ein Film Der Gänsehaut Verursacht! 🎬 Seine Familie Geriet In Eine Tödliche Falle 🎬 Ganzer",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/UTNZHWrdoAs/hqdefault.jpg",
     "duration": "PT1H28M16S",
     "publishedAt": "2026-08-29T16:39:31Z",
     "channelName": "NEORA",
@@ -344568,9 +344583,6 @@
     "writer": [],
     "fsk": null,
     "slug": "clover-bend",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-22",
     "voteCount": 4,
     "stimmenStand": "2026-12-01"
   },
@@ -369203,5 +369215,517 @@
     "voteCount": 1,
     "stimmenStand": "2026-12-04",
     "slug": "the-wait-l-attesa"
+  },
+  {
+    "videoId": "74q6Lw4glYI",
+    "youtubeTitle": "BRUTALER MARTIAL-ARTS-FILM – BLOODFIST VII – MANHUNT: Don Wilson gegen alle! (Filme Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/74q6Lw4glYI/hqdefault.jpg",
+    "duration": "PT1H21M59S",
+    "publishedAt": "2026-12-04T18:30:11Z",
+    "channelName": "Dzango",
+    "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
+    "tmdbId": 86524,
+    "title": "Bloodfist VII - Manhunt",
+    "originalTitle": "Bloodfist 7: Manhunt",
+    "overview": "Der Herumtreiber Jim Trudell errettet die hübsche Stephanie vor ein paar Schlägern. Er nimmt sie mit sich in ein Motel, doch am nächsten Morgen ist sie samt Jim's Auto verschwunden. Jim stellt Nachforschungen an, macht ihre Wohnung ausfindig, doch dort tötet er einen korrupten Cop in Notwehr. Von Captain Doyle, korrupten Cops und einer Straßengang wird Jim nun ohne zu wissen warum, durch die ganze Stadt gejagt.",
+    "releaseDate": "1995-10-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eakonizynrr2Kdws2wUwuzpvFQW.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jGlW9pFR6zpPrCRhI8423vamEvV.jpg",
+    "voteAverage": 4.3,
+    "genreIds": [
+      28,
+      53
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Don Wilson",
+      "Jillian McWhirter",
+      "Jonathan Penner",
+      "Steven Williams",
+      "Mindy Seeger"
+    ],
+    "director": [
+      "Jonathan Winfrey"
+    ],
+    "writer": [
+      "Rob Kerchner",
+      "Brendan Broderick"
+    ],
+    "fsk": "18",
+    "voteCount": 16,
+    "stimmenStand": "2026-12-05",
+    "slug": "bloodfist-vii-manhunt"
+  },
+  {
+    "videoId": "LUqtj35mF4M",
+    "youtubeTitle": "[HD] Headless Horseman – Pakt mit dem Teufel (Horror 2022, ganzer Film auf Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/LUqtj35mF4M/hqdefault.jpg",
+    "duration": "PT1H24M22S",
+    "publishedAt": "2026-12-04T16:00:21Z",
+    "channelName": "Highresworld Deutsch",
+    "channelId": "UCJ1l7ArIR1jhnF2qLSJ-TZQ",
+    "tmdbId": 1004466,
+    "title": "Headless Horseman",
+    "originalTitle": "Headless Horseman",
+    "overview": "Nachdem er von Drogendealern brutal niedergeschossen und zum Sterben zurückgelassen wurde, geht Brandon einen verhängnisvollen Pakt mit dem Teufel ein. Als Dämon mit brennendem Kürbiskopf und einer klingenbewährten Klaue, ist er nun mit seiner Harley auf Rachefeldzug, um seine Freundin Sophia aus den Händen der Drogengang zu retten!",
+    "releaseDate": "2022-10-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aEXnLU8qfQgjdQix1I8IuP1iP3d.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zRlr6nyVNX4dACT52NsTYogCrV5.jpg",
+    "voteAverage": 4,
+    "genreIds": [
+      27,
+      28,
+      14
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Michael Paré",
+      "Nic Caruccio",
+      "Amanda Jones",
+      "Sean Whalen",
+      "Ethan Daniel Corbett"
+    ],
+    "director": [
+      "Jose Prendes"
+    ],
+    "writer": [
+      "Jose Prendes"
+    ],
+    "fsk": "16",
+    "voteCount": 9,
+    "stimmenStand": "2026-12-05",
+    "slug": "headless-horseman-2"
+  },
+  {
+    "videoId": "7RoREFy3iPg",
+    "youtubeTitle": "Stomp the Yard 2: Homecoming (2010) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/7RoREFy3iPg/hqdefault.jpg",
+    "duration": "PT1H27M56S",
+    "publishedAt": "2026-12-04T15:00:15Z",
+    "channelName": "Comfy Movies",
+    "channelId": "UCMJcQ2tSjxO9ea5h0GWSTVw",
+    "tmdbId": 33473,
+    "title": "Stomp the Yard 2",
+    "originalTitle": "Stomp the Yard 2: Homecoming",
+    "overview": "Im Vorfeld eines nationalen Stepptanzwettbewerbs flammen die Rivalitäten an der Truth University auf. Die Theta Nus setzen mit ihrem Fuchs Chance Harris auf Sieg. Doch der lässt sich von persönlichen Problemen ablenken. Während er mit seinem Vater im Clinch liegt, in Beziehungsprobleme verstrickt ist und wegen offener Schulden von einer Streetgang bedroht wird, muss Chance herausfinden, was ihm wirklich wichtig ist und sein Leben in die richtige Bahn lenken.",
+    "releaseDate": "2010-10-10",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ttwEygvi7j1TNhDTvfBROEHtHEY.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ZfF3s8AS02XraXEOVyLFEgKbVU.jpg",
+    "voteAverage": 5.5,
+    "genreIds": [
+      18,
+      10402
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kiely Williams",
+      "Tika Sumpter",
+      "Stephen 'tWitch' Boss",
+      "Collins Pennie",
+      "Columbus Short"
+    ],
+    "director": [
+      "Rob Hardy"
+    ],
+    "writer": [
+      "Albert Leon",
+      "Meena Payne"
+    ],
+    "fsk": "12",
+    "voteCount": 116,
+    "stimmenStand": "2026-12-05",
+    "slug": "stomp-the-yard-2"
+  },
+  {
+    "videoId": "XKDs1fW55dc",
+    "youtubeTitle": "Turlis Abenteuer - Kinderfilm, Abenteuer und Fantasy (1967) - DEFA",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/XKDs1fW55dc/hqdefault.jpg",
+    "duration": "PT1H11M34S",
+    "publishedAt": "2026-12-04T13:54:18Z",
+    "channelName": "DEFA Filmwelt",
+    "channelId": "UCSKbHQcEk-42lL--03lbbIw",
+    "tmdbId": 371685,
+    "title": "Turlis Abenteuer",
+    "originalTitle": "Turlis Abenteuer",
+    "overview": "Spielzeugmacher Kasimir hat den Kasper Turli kaum zu Ende geschnitzt, da wird der schon lebendig und beginnt allerlei Unfug anzustellen allerdings nicht in schlechter Absicht. Trotz aller Ermahnungen schwänzt Turli die Schule, richtet im Puppentheater Verwirrung an und fällt schließlich auf den bösen Viehhändler Muriel herein. Muriel nutzt die Faulheit der Kinder aus, verwandelt sie in Esel und lässt diese für sich arbeiten. Mit Hilfe der Fee Euphrosina gelingt Turli schließlich die Flucht. Doch neue Abenteuer lassen nicht lange auf sich warten",
+    "releaseDate": "1967-11-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xny6liol3vdItiNJJxZXb81uHs1.jpg",
+    "backdropUrl": null,
+    "voteAverage": 6.5,
+    "genreIds": [
+      14,
+      10751
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 70,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Martin Flörchinger",
+      "Alfred Müller",
+      "Vera Oelschlegel",
+      "Peter Pollatschek",
+      "Martin Hellberg"
+    ],
+    "director": [
+      "Walter Beck"
+    ],
+    "writer": [
+      "Carlo Collodi",
+      "Walter Beck",
+      "Gudrun Deubener"
+    ],
+    "fsk": "6",
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "turlis-abenteuer"
+  },
+  {
+    "videoId": "tzV6I4IqJNA",
+    "youtubeTitle": "Was ist Blut wert? - Bloodworth (2010) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/tzV6I4IqJNA/hqdefault.jpg",
+    "duration": "PT1H35M21S",
+    "publishedAt": "2026-12-04T17:00:38Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": 67198,
+    "title": "Bloodworth - Was ist Blut wert?",
+    "originalTitle": "Bloodworth",
+    "overview": "Vor 40 Jahren verließ E.F. Bloodworth seine liebende Ehefrau und seine Söhne, um ein rastloses Leben zu führen. Nun, am Ende seiner Reise, kehrt Bloodworth zurück und erntet die bitteren Früchte seiner damaligen Entscheidung: Seine Exfrau Julia ist psychisch labil und seine drei Söhne - Warren, Boyd und Brady - sind von Wut zerfressen. Bloodworths einziger Trost ist die zart keimende Freundschaft zu Fleming, seinem Enkel, dem er zum ersten Mal begegnet. Doch als Fleming seine Traumfrau Raven kennenlernt, wird sich zeigen, ob Bloodworths Anwesenheit eine Wiederholung der Geschichte heraufbeschwört.",
+    "releaseDate": "2010-02-06",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uHP7HCOxMp5xa3y7hEIzrjIg8G.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7tcCCbMR2kF38teW1cC4upWR2KC.jpg",
+    "voteAverage": 6.5,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 128 (Suchbegriff: \"Was ist Blut wert? - Bloodworth\")",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kris Kristofferson",
+      "Val Kilmer",
+      "Hilary Duff",
+      "Reece Thompson",
+      "Dwight Yoakam"
+    ],
+    "director": [
+      "Shane Dax Taylor"
+    ],
+    "writer": [
+      "W. Earl Brown"
+    ],
+    "fsk": "16",
+    "voteCount": 36,
+    "stimmenStand": "2026-12-05",
+    "slug": "bloodworth-was-ist-blut-wert"
+  },
+  {
+    "videoId": "aQiODx0tDzA",
+    "youtubeTitle": "Snowmageddon - Hölle aus Eis und Feuer | Eine Schneekugel löst Chaos aus | ganzer Film in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/aQiODx0tDzA/hqdefault.jpg",
+    "duration": "PT1H25M5S",
+    "publishedAt": "2026-12-05T08:00:00Z",
+    "channelName": "Planet Movies",
+    "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw",
+    "tmdbId": 81179,
+    "title": "Snowmageddon: Hölle aus Eis und Feuer",
+    "originalTitle": "Snowmageddon",
+    "overview": "Familie Miller findet an Weihnachten ein mysteriöses Geschenkpaket vor ihrer Haustüre. Dabei können sie noch nicht ahnen, welche unvorstellbare Gefahr Ihnen droht. Im Paket finden sie eine Schneekugel mit einer haargenauen Nachbildung ihrer Heimatstadt. Als die Schneekugel geschüttelt wird, entfesselt sich eine Kette schrecklicher Ereignisse und bedroht die Existenz der gesamten Stadt. Die Familie muss zusammenhalten und alles tun, um die Kugel zu zerstören – bevor es für immer zu spät ist.",
+    "releaseDate": "2011-12-10",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tCToeT0GjHCEEIGA8n4tJFavYx6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/35CW8S5lnxZAebyBoqKASuMVw6w.jpg",
+    "voteAverage": 5.6,
+    "genreIds": [
+      12,
+      878,
+      10770
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 86,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "David Cubitt",
+      "Laura Harris",
+      "Dylan Matzke",
+      "Magda Apanowicz",
+      "Jeffrey Ballard"
+    ],
+    "director": [
+      "Sheldon Wilson"
+    ],
+    "writer": [
+      "Rudy Thauberger"
+    ],
+    "fsk": null,
+    "voteCount": 65,
+    "stimmenStand": "2026-12-05",
+    "slug": "snowmageddon-hoelle-aus-eis-und-feuer"
+  },
+  {
+    "videoId": "AT4Xk6-qRtY",
+    "youtubeTitle": "Eine Riesenboa tief im Regenwald: Megaboa (2021) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/AT4Xk6-qRtY/hqdefault.jpg",
+    "duration": "PT1H25M5S",
+    "publishedAt": "2026-12-04T16:15:30Z",
+    "channelName": "Mockbuster",
+    "channelId": "UCXxH-t5DOtijabDffEEdMOQ",
+    "tmdbId": 920081,
+    "title": "Megaboa",
+    "originalTitle": "Megaboa",
+    "overview": "Im Horrorfilm Megaboa reist eine Gruppe von Studenten in den kolumbianischen Regenwald, um nach Höhlenmalereien zu suchen. Vor Ort wird ein Mitglied der Gruppe von einer giftigen Spinne gebissen, und das einzig verfügbare Gegenmittel ist eine Orchidee, die tief im Dschungel wächst. Auf der Suche lauern jedoch zahllose Gefahren - darunter auch eine gigantische Boa Constrictor, die eigentlich als ausgestorben galt.",
+    "releaseDate": "2021-11-26",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sAnAMv3eyQiGI1z2k8NsvH0Y6r5.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gvNmnvu13TPAewP54hvCyuHwNwR.jpg",
+    "voteAverage": 6.3,
+    "genreIds": [
+      28,
+      27,
+      878,
+      10770
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 100,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Eric Roberts",
+      "Michelle Elizabeth O'Shea",
+      "Emilia Torello",
+      "Joe Herrera",
+      "Garrett Schulte"
+    ],
+    "director": [
+      "Mario N. Bonassin"
+    ],
+    "writer": [
+      "Alex Heerman"
+    ],
+    "fsk": "16",
+    "voteCount": 473,
+    "stimmenStand": "2026-12-05",
+    "slug": "megaboa"
+  },
+  {
+    "videoId": "KTyn06vP_OQ",
+    "youtubeTitle": "Liebe ist zollfrei (1941) – Charmante Liebeskomödie | Deutscher Filmklassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/KTyn06vP_OQ/hqdefault.jpg",
+    "duration": "PT1H30M12S",
+    "publishedAt": "2026-12-04T18:21:31Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 266192,
+    "title": "Liebe ist zollfrei",
+    "originalTitle": "Liebe ist zollfrei",
+    "overview": "Die österreichische Regierung befindet sich mal wieder in akuter Geldnot und so kommt man auf die verwegene Idee, die Zölle an ein Schweizer Banken-Konsortium zu verpachten. Die Angelegenheit soll natürlich möglichst lange streng geheim bleiben. Alles unter Dach und Fach fährt der Schweizer Gesandte mit dem Zug nach Hause. Er muss jedoch durch den Zoll bei Feldkirch. Dort verrichtet der ehrgeizige Zollwachinspektor Laurenz Hasenhüttl seinen Dienst. Nur allzu gern möchte er Oberinspektor werden und so untersucht er den Zug von Wien nach Zürich besonders gründlich. Im Übereifer hält er den Schweizer Bankgesandten und die zufällig mit ihm reisende Geliebte des Finanzminister für ein gesuchtes Betrüger-Pärchen. Der gefundene Zollvertrag – für ihn völlig unfassbar – bestärkt ihn noch mehr in dieser Ansicht.",
+    "releaseDate": "1941-04-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2dwPE6d98nFJQXtivFbPeJ0luWn.jpg",
+    "backdropUrl": null,
+    "voteAverage": 6,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Hans Moser",
+      "Oskar Sima",
+      "Fritz Imhoff",
+      "Robert Freitag",
+      "Hans Olden"
+    ],
+    "director": [
+      "E. W. Emo"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 5,
+    "stimmenStand": "2026-12-05",
+    "slug": "liebe-ist-zollfrei"
+  },
+  {
+    "videoId": "d1YeXlocj6w",
+    "youtubeTitle": "Der Prinz von Arkadien (1932) – Ein Klassiker der goldenen Filmära",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/d1YeXlocj6w/hqdefault.jpg",
+    "duration": "PT1H24M32S",
+    "publishedAt": "2026-12-04T16:50:17Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 291507,
+    "title": "Der Prinz von Arkadien",
+    "originalTitle": "Der Prinz von Arkadien",
+    "overview": "Der Prinz von Arkadien lebt der nach seiner ihm gar nicht unwillkommenen Abdankung an der Riviera. Ganz aristokratischer Privatier gerät er in einige höchst unterhaltsame, romantische Verwicklungen die nach amourösen Turbulenzen im Happy-End für alle Beteiligten münden.",
+    "releaseDate": "1932-05-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/28ADbWVxxunztkPaEj9wBOH8pVd.jpg",
+    "backdropUrl": null,
+    "voteAverage": 7.5,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Willi Forst",
+      "Liane Haid",
+      "Hedwig Bleibtreu",
+      "Ingeborg Grahn",
+      "Albert Paulig"
+    ],
+    "director": [
+      "Karl Hartl"
+    ],
+    "writer": [
+      "Walter Reisch"
+    ],
+    "fsk": null,
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "der-prinz-von-arkadien"
+  },
+  {
+    "videoId": "0eFbWRGYin0",
+    "youtubeTitle": "Play Dead (1983) [Horror] [Thriller] | Rottweiler auf Rachefeldzug | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/0eFbWRGYin0/hqdefault.jpg",
+    "duration": "PT1H23M47S",
+    "publishedAt": "2026-12-04T17:00:32Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": 108563,
+    "title": "Play Dead",
+    "originalTitle": "Play Dead",
+    "overview": "Es ist wie ein Alptraum! Die hübsche Audrey ist nach dem Tod ihrer Eltern am Rande der Verzweiflung. Es ist als ob ein Fluch über ihrer Familie liegen würde.\r Audrey's Tante Hester Ramsay schenkt ihr als neuen treuen Weggefährten den Rottweiler Greta. Kurze Zeit später kommt auch Audrey's Bruder Stephan auf mysteriöse Weise ums Leben.\r Audrey's Alptraum findet kein Ende, immer mehr Menschen werden zerfleischt und ermordet. Hat der Satan sie verdammt und seinen Höllenhund nach ihr geschickt?",
+    "releaseDate": "1983-07-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/inTmSTAfhDzukgVPYTncXB9K78t.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gPagQgltTWnIqn1JMHRhqbYsFeQ.jpg",
+    "voteAverage": 4.1,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 86,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Yvonne De Carlo",
+      "Stephanie Dunnam",
+      "Ron Jackson",
+      "Glenn Kezer",
+      "David Ellzey"
+    ],
+    "director": [
+      "Peter Wittman"
+    ],
+    "writer": [
+      "Lothrop W. Jordan"
+    ],
+    "fsk": "16",
+    "voteCount": 22,
+    "stimmenStand": "2026-12-05",
+    "slug": "play-dead"
+  },
+  {
+    "videoId": "CqypHLeNsfg",
+    "youtubeTitle": "Terry's Show | Il prezzo di un quadro falso | Film Completo HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/CqypHLeNsfg/hqdefault.jpg",
+    "duration": "PT1H35M",
+    "publishedAt": "2026-12-04T17:00:04Z",
+    "channelName": "Movie360",
+    "channelId": "UCsMdJzPiTH_TGpWSLg9fPrA",
+    "tmdbId": 955752,
+    "title": "Terry's Show",
+    "originalTitle": "Terry's Show",
+    "overview": "",
+    "releaseDate": "2022-03-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gCR5AIIPP7oOqLVAPmBCDt8c9tI.jpg",
+    "backdropUrl": null,
+    "voteAverage": 1,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 98 (Suchbegriff: \"Terry's Show\")",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "terry-s-show"
+  },
+  {
+    "videoId": "ZciubjhMjBM",
+    "youtubeTitle": "Das Fotomodell - The Model Shop (1969) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ZciubjhMjBM/hqdefault.jpg",
+    "duration": "PT1H36M52S",
+    "publishedAt": "2026-12-04T17:00:23Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 85942,
+    "title": "Das Fotomodell",
+    "originalTitle": "Model Shop",
+    "overview": "Die knapp 24 Stunden währende Romanze zwischen einem herumstreunenden Amerikaner in Los Angeles, der kurz vor der Einberufung zum Militär steht, und einer geschiedenen, als Fotomodell arbeitenden Französin, die ihre Rückkehr nach Europa vorbereitet.",
+    "releaseDate": "1969-02-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qFKyjFcGzpoj7GS5FM5L2gvhLXo.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rjD9PqjeTxf3Q7U7dKYkKPHRDCV.jpg",
+    "voteAverage": 6.481,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Gary Lockwood",
+      "Anouk Aimée",
+      "Alexandra Hay",
+      "Carol Cole",
+      "Tom Holland"
+    ],
+    "director": [
+      "Jacques Demy"
+    ],
+    "writer": [
+      "Jacques Demy"
+    ],
+    "fsk": null,
+    "voteCount": 77,
+    "stimmenStand": "2026-12-05",
+    "slug": "das-fotomodell"
   }
 ]
