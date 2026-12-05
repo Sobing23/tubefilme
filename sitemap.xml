@@ -218,10 +218,12 @@
   <url><loc>https://www.tubefilme.de/person/jeff-fahey</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/jet-li</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/judd-nelson</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/person/louis-mandylor</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/luke-goss</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/meryl-streep</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/michael-pare</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/rene-perez</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/person/rutger-hauer</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/stephen-baldwin</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/tomas-milian</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/ulli-lommel</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -252,13 +254,11 @@
   <url><loc>https://www.tubefilme.de/person/lo-lieh</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/lou-diamond-phillips</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/louis-gossett-jr</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/person/louis-mandylor</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/manfred-krug</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/marianne-hold</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/massimo-serato</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/maximilian-schell</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/oskar-sima</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/person/rutger-hauer</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/tony-todd</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/umberto-lenzi</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/vinnie-jones</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -269,6 +269,7 @@
   <url><loc>https://www.tubefilme.de/person/bruce-willis</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/buster-keaton</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/claus-biederstaedt</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/person/craig-sheffer</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/daniel-baldwin</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/dee-wallace</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/george-montgomery</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -325,7 +326,6 @@
   <url><loc>https://www.tubefilme.de/person/charlie-chaplin</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/christopher-ray</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/claudio-undari</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/person/craig-sheffer</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/cuba-gooding-jr</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/david-a-prior</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/donald-pleasence</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -4193,6 +4193,7 @@
   <url><loc>https://www.tubefilme.de/film/zombie-onslaught</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/hacked-to-pieces</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/30-and-single</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.tubefilme.de/film/flying-virus-ein-stich-und-du-bist-tot</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/wir-sind-das-volk-liebe-kennt-keine-grenzen</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/die-junge-katharina</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/die-melodie-der-liebe</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
@@ -8445,7 +8446,6 @@
   <url><loc>https://www.tubefilme.de/film/clean-break-die-schmutzige-wahrheit</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/deleted-video</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/der-zementgarten-the-cement-garden</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.tubefilme.de/film/flying-virus</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/5th-passenger</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/kraftprobe-in-den-bergen</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/froehliche-weihnacht</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
@@ -8926,7 +8926,6 @@
   <url><loc>https://www.tubefilme.de/film/sabine-ball-sehnsucht-nach-leben-portrait</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/josef-mueller-ziemlich-bester-schurke-portrait</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/tulsa-ein-maedchen-gibt-nicht-auf</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.tubefilme.de/film/lucky-s-treasure</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/johnny-jeder-mensch-hat-eine-mission-2</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/wenn-die-liebe-siegt</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/vier-pfoten-retten-weihnachten</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
@@ -8947,13 +8946,12 @@
   <url><loc>https://www.tubefilme.de/film/grump-auf-der-suche-nach-dem-escort</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/die-dirigentin-die-wahre-geschichte-von-antonia-brico</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/from-italy-with-amore</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.tubefilme.de/film/discovering-love</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.tubefilme.de/film/discovering-love-auf-der-jagd-nach-der-verlorenen-liebe</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/die-liebeswette-a-bet-with-the-matchmaker</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/der-verliebte-weihnachtswichtel-secret-santa-admirer</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/elm-grove-ein-engel-auf-erden</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/und-den-weihnachtsmann-gibt-s-doch</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/die-pferderanch-du-musst-dich-entscheiden</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.tubefilme.de/film/tyson-s-run</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/solo-the-rhythm-of-love</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/love-lost-and-found</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/home-for-a-royal-heart-prinz-sucht-eigenheim</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>

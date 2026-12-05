@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=cf421318">
+<link rel="stylesheet" href="/film/style.css?v=3621ef3a">
 </head>
 <body>
 <header class="top">
@@ -66,8 +66,8 @@
   <div class="sub">1997 · 1 Std 44 Min · <a href="/genre/dramen">Drama</a>, <a href="/genre/thriller">Thriller</a> · ★ 4.4</div>
 
   <div class="player" id="player" data-video="tIdA7kPSJWQ">
-    <img src="https://image.tmdb.org/t/p/w500/44TM8OWnhL4JXHcCcAQChJ5LGnx.jpg" alt="Missbrauchte Liebe" >
-    <div class="play" aria-label="Film abspielen">
+    <img src="https://image.tmdb.org/t/p/w500/44TM8OWnhL4JXHcCcAQChJ5LGnx.jpg" alt="" >
+    <div class="play" role="button" tabindex="0" aria-label="Film abspielen">
       <svg viewBox="0 0 68 48"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .7 34 .7 34 .7s-22 0-26.9 1.3A8 8 0 0 0 1.5 7.7C0 12.6 0 24 0 24s0 11.4 1.5 16.3a8 8 0 0 0 5.6 5.7C12 47.3 34 47.3 34 47.3s22 0 26.9-1.3a8 8 0 0 0 5.6-5.7C68 35.4 68 24 68 24s0-11.4-1.5-16.3z"/><path fill="#fff" d="M45 24 27 14v20z"/></svg>
     </div>
   </div>
@@ -134,6 +134,11 @@ if (playerEl) playerEl.addEventListener("click", function () {
   this.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
     '?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
 }, { once: true });
+// Tastatur: Enter oder Leertaste auf dem Abspielknopf (seit 05.12.2026)
+var playKnopf = document.querySelector(".player .play");
+if (playKnopf) playKnopf.addEventListener("keydown", function (e) {
+  if (e.key === "Enter" || e.key === " ") { e.preventDefault(); playerEl.click(); }
+});
 </script>
 </body>
 </html>
