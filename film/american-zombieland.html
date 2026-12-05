@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der Möchtegern-Horrorfilm-Regisseur Sam träumt davon, Hollywoods nächste große Nummer zu werden. Um dieses Ziel zu erreichen, dreht er einen Horrorfilm nach dem anderen - einer unerträglicher und schlechter als der vorherige. Seine &#39;Werke&#39; reicht er bei jedem erdenklichen Filmfestival des Landes ein und erntet nur Absagen. »Sie sind ein talentloser Sack voller Scheiße!« ist da noch eine der höflicheren Zurückweisungen. Doch zumindest seine Mutter ist auf seiner Seite und ist vom Talent ihres Sohnes überzeugt. Doch dann bietet sich Sam eine unerwartete Chance: Eine tatsächliche Zombie-Apokalypse bricht über Texas herein! DIE Gelegenheit für erstklassige, kostenlose Spezialeffekte und um blutrünstige Horden von Zombies vor die Kamera zu bekommen. Sam ruft für die Dreharbeiten all seine Freunde zusammen, um mit »Angriff der Fettarsch-Zombies« einen echten Film-Hit zu landen</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=kayla+vosburg">Kayla Vosburg</a>, <a class="person" href="/alle?q=gregg+daniel">Gregg Daniel</a>, <a class="person" href="/alle?q=kristen+renton">Kristen Renton</a>, <a class="person" href="/alle?q=sondra+currie">Sondra Currie</a>, <a class="person" href="/alle?q=thomas+calabro">Thomas Calabro</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=george+j.+bennett">George J. Bennett</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     <p><span class="label">Originaltitel:</span> Fat Ass Zombies</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="American Zombieland" data-video="gf8xsHr1pno" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der ehemalige NATO-Geheimagent Jacob Keane wird durch einen Anschlag auf seine ehemalige Partnerin Marta in die Schattenwelt der Spionage zurückgeholt. Marta taucht 17Jahre nach ihrem Verschwinden plötzlich in Keanes Fotostudio in Berlin wieder auf. Sie kann sich an kaum etwas erinnern, aber kaltblütige Killer sind ihr auf den Fersen. Mit Hilfe des Geheimdienstanalysten finden sie heraus, dass Marta ein neuartiges Wahrheitsserum mit dem Codenamen Delphi verabreicht bekommen hatte, um Ihr geheime Zugangscodes zu einem illegalen Regierungskonto in der Schweiz zu entlocken. Doch der Versuch ging schief, und nun droht Marta, als Nebenwirkung des neuen Serums, alles zu vergessen. Ein Wettlauf gegen die Zeit beginnt.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=robert+gant">Robert Gant</a>, <a class="person" href="/alle?q=shannen+doherty">Shannen Doherty</a>, <a class="person" href="/alle?q=fraser+brown">Fraser Brown</a>, <a class="person" href="/person/john-rhys-davies">John Rhys-Davies</a>, <a class="person" href="/alle?q=nathan+whitaker">Nathan Whitaker</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=ron+oliver">Ron Oliver</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/agentenfilme">Agentenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/agentenfilme">Agentenfilme</a></p>
     <p><span class="label">Originaltitel:</span> Kiss Me Deadly</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Kiss Me Deadly - Codename: Delphi" data-video="HqMcMnlq-DM" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

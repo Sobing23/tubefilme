@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Lyle Rogers und Chuck Clarke, zwei gnadenlos untalentierte Schnulzensänger, träumen vom großen Ruhm. Doch das einzige Engagement, das ihnen angeboten wird, ist in einem Hotel in Marokko. Das Duo nimmt an, fliegt los – doch schon bei der Zwischenlandung im Zwergstaat Ishtar beginnt der Ärger: eine geheimnisvolle Schönheit namens Shirra überredet Lyle, ihr seinen Pass zu geben – sie sei in Gefahr und müßte das Land verlassen. Bald stellt sich heraus, daß Shirra Anführerin einer Befreiungsbewegung gegen den diktatorischen Emir Ishtars ist, doch es ist schon zu spät: An die Fersen der vermeintlichen Umstürzler Lyle und Chuck heftet sich der CIA, der KGB, die Killer des Emirs, die Schergen Ghaddafis und ein mysteriöser Spion aus Oberammergau. Es bleibt nur die Flucht in die Wüste.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=warren+beatty">Warren Beatty</a>, <a class="person" href="/alle?q=dustin+hoffman">Dustin Hoffman</a>, <a class="person" href="/alle?q=isabelle+adjani">Isabelle Adjani</a>, <a class="person" href="/alle?q=charles+grodin">Charles Grodin</a>, <a class="person" href="/alle?q=jack+weston">Jack Weston</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=elaine+may">Elaine May</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/agentenfilme">Agentenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/agentenfilme">Agentenfilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/comfy-movies">Comfy Movies</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/comfy-movies">Comfy Movies</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Ishtar" data-video="7eD9dbeLi94" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

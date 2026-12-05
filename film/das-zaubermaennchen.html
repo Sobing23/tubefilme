@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Die Prahlsucht des Müllers Kunz bringt dessen Tochter Marie als Gefangene in das Schloß. Kunz hatte behauptet, sie könne Stroh zu Gold spinnen, und so soll sie nun die leeren Kassen des Königs füllen. Der verzweifelten Marie erscheint plötzlich ein Männchen und spinnt das ganze Stroh zu Gold. Diese Hilfe aber hat ihren Preis: Das Männchen verlangt das erste Kind von ihr. Nach einem Jahr, Marie ist inzwischen die Frau des Königs, kommt ihr Kind zur Welt. Das Männchen will nun seine Belohnung. Die erschrockene Marie fleht das Männchen an, ihr das Kind zu lassen. Dieses zeigt Großmut und ist unter der Bedingung, daß Marie seinen Namen errät, zum Verzicht bereit. Mit Hilfe des Müllerburschen Hans kommt es zum glücklichen Ende.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=karl-heinz+rothin">Karl-Heinz Rothin</a>, <a class="person" href="/alle?q=karin+lesch">Karin Lesch</a>, <a class="person" href="/alle?q=reinhard+michalke">Reinhard Michalke</a>, <a class="person" href="/alle?q=peter+dommisch">Peter Dommisch</a>, <a class="person" href="/alle?q=nikolaus+paryla">Nikolaus Paryla</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=erwin+anders">Erwin Anders</a>, <a class="person" href="/alle?q=christoph+engel">Christoph Engel</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/defa-filme">DEFA-Filme</a>, <a href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/defa-filme">DEFA-Filme</a>, <a class="person" href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Das Zaubermännchen" data-video="KfyzDfRI-p0" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

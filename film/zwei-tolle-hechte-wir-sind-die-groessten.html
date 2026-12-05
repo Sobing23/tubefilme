@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Beim Baden in einem See findet der Tagesdieb Nick einen roten Hut. Er behält ihn - und wird in den Kampf zwischen den Bewohnern von Little Lake und der Bande von El Moro hineingezogen. Der Hut gehörte Red Jack, einem berüchtigten Pistolero. Den hatten die Siedler von Little Lake angeheuert, damit er sie von El Moro befreit. Doch Red Jack wurde von El Moro hinterrück erschossen. Nick ist kein Held - doch die 20.000 Dollar Belohnung lassen ihn mutig werden. Zum Glück hat er tapfere Helfer: Johnny, der mit den Postkarten ebenso virtuos umgehen kann wie mit seiner Gitarre, und vier Artisten-Schwetern. Und natürlich Penelope, die sich bisher noch in jeden der 13 Sheriffs des Orts verliebt hat. Ihr Vater, der Leichenbestatter, musste sie leider alle begraben...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/george-hilton">George Hilton</a>, <a class="person" href="/alle?q=rinaldo+talamonti">Rinaldo Talamonti</a>, <a class="person" href="/person/piero-lulli">Piero Lulli</a>, <a class="person" href="/alle?q=herbert+fux">Herbert Fux</a>, <a class="person" href="/alle?q=sonja+jeannine">Sonja Jeannine</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/franz-antel">Franz Antel</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/italowestern">Italowestern</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/italowestern">Italowestern</a></p>
     <p><span class="label">Originaltitel:</span> Prima ti suono e poi ti sparo</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Zwei tolle Hechte – Wir sind die Größten" data-video="wD8iurYwSGo" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

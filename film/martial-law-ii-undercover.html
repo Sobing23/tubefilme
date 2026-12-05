@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Billie Blake und Sean Thompson sind das Beste, was die Polizei-Spezialeinheit Martial Law zu bieten hat.  Als sich Drogenhandel, Prostitution und Gewaltverbrechen auch auf die Vororte von Los Angeles ausbreiten,  und die Gangs die Bewohner terrorisieren, wird Sean als Einsatzleiter in eines dieser Reviere versetzt.  Dort trifft er seinen alten Freund Tony wieder, der eines Nachts auf mysteriöse Weise tödlich verunglückt.  Sean ist sicher, daß es kein Unfall war.  Bei dem Versuch, das zu beweisen, entgeht er nur knapp dem Tod.  Jetzt kann nur noch eine helfen Billie Blake, Meisterin aller Kampftechniken, eine menschliche Waffe.  Beide treten ein Heer bewaffneter Killer an.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/cynthia-rothrock">Cynthia Rothrock</a>, <a class="person" href="/alle?q=jeff+wincott">Jeff Wincott</a>, <a class="person" href="/alle?q=paul+johansson">Paul Johansson</a>, <a class="person" href="/alle?q=evan+lurie">Evan Lurie</a>, <a class="person" href="/alle?q=charles+taylor">Charles Taylor</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=kurt+anderson">Kurt Anderson</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Martial Law II: Undercover" data-video="0w6yOtr5qVs" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Im mittelalterlichen China macht eine brutale Räuberbande eine kleine Landprovinz unsicher. Als der Räuberhauptmann erneut Durchreisende kidnapped, greift Wing Chun (Michelle Yeoh) ein und rettet die Reisenden in einer spektakulären Aktion. Der gedemütigte Räuberhauptmann schwört ihr blutige Rache und nimmt die Verfolgung auf. In die Enge getrieben, muß sich Wing Chun der Übermacht stellen...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=michelle+yeoh">Michelle Yeoh</a>, <a class="person" href="/alle?q=donnie+yen">Donnie Yen</a>, <a class="person" href="/alle?q=waise+lee">Waise Lee</a>, <a class="person" href="/alle?q=%E8%8B%91%E7%93%8A%E4%B8%B9">苑瓊丹</a>, <a class="person" href="/alle?q=catherine+hung+yan">Catherine Hung Yan</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=yuen+woo-ping">Yuen Woo-ping</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 詠春</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Wing Chun - Gefährlich wie eine Pantherkatze" data-video="odZ1HWDIERQ" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

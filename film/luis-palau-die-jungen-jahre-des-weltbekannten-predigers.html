@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Luis Palau wächst mit seinen Eltern und seinen sechs Geschwistern in Buenos Aires auf. Bereits früh verstirbt sein Vater - er muss seine Schule abbrechen und arbeiten, um seine Familie finanziell unterstützen zu können. Schon in jungen Jahren findet Luis durch den Evangelisten Billy Graham zum Glauben an Jesus Christus. Er verspürt den Wunsch, Menschen genau wie Graham das Evangelium zu verkünden und beginnt in seiner Jugend, auf den argentinischen Straßen zu predigen. Als er in die USA eingeladen und ihm dort ein theologisches Studium finanziert wird, weiß er noch nicht, dass dies der Beginn einer langen, einflussreichen Reise ist, an dessen Ende er als einer der bekanntesten Evangelisten Südamerikas in die Geschichte eingeht. Luis Palau verstarb am 11. März 2021.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=gast%C3%B3n+pauls">Gastón Pauls</a>, <a class="person" href="/alle?q=alexandra+bard">Alexandra Bard</a>, <a class="person" href="/alle?q=daniel+roebuck">Daniel Roebuck</a>, <a class="person" href="/alle?q=estela+garelli">Estela Garelli</a>, <a class="person" href="/alle?q=ramiro+mendez+roy">Ramiro Mendez Roy</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=kevin+knoblock">Kevin Knoblock</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/christliche-filme">Christliche Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/christliche-filme">Christliche Filme</a></p>
     <p><span class="label">Originaltitel:</span> Palau</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Luis Palau - Die jungen Jahre des weltbekannten Predigers" data-video="jcB3khMpRp0" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der Shogun von Tokugawa schickt den mit mit vielen Waffen und spezieller Ausrüstung ausgestatteten Einzelkämpfer Ling Fung in die Provinz Satusma. Der dortige Fürst will sich nämlich von holländischen Waffenhändlern Gewehre besorgen, um damit eine Revolte gegen den Shogun zu starten. Ling Fung wird auf seinem Weg von einem trotteligen Helferlein begleitet und trifft auf die Spionin Kageru. Gemeinsam versuchen sie den Krieg zwischen Tokugawa und Satsuma zu verhindern...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=tomisabur%C5%8D+wakayama">Tomisaburō Wakayama</a>, <a class="person" href="/alle?q=yumiko+nogawa">Yumiko Nogawa</a>, <a class="person" href="/alle?q=%E7%9C%9F%E5%B1%B1%E7%9F%A5%E5%AD%90">真山知子</a>, <a class="person" href="/alle?q=%E8%97%A4%E5%B2%A1%E9%87%8D%E6%85%B6">藤岡重慶</a>, <a class="person" href="/alle?q=%E6%BD%AE%E5%81%A5%E5%85%90">潮健児</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=shigehiro+ozawa">Shigehiro Ozawa</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/agentenfilme">Agentenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/agentenfilme">Agentenfilme</a></p>
     <p><span class="label">Originaltitel:</span> 賞金稼ぎ</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Ling Fung - Das glorreiche Schwert" data-video="nVMoo4UOwC8" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

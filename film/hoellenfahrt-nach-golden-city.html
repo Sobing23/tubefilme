@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Paul Driscoll und seine Braut sind als Verräter vor Gericht gestellt und erzählen dort, was sie erlebt haben: Driscoll ist auf dem Weg nach Arizona, um das Land, das ihm die Regierung zur Verfügung gestellt hat, in Besitz zu nehmen; daneben will er auch die hübsche Sängerin Mary heiraten, die ihn begleitet. Sie haben sich einem Siedlertreck angeschlossen, der von einer Militärpatrouille begleitet wird, und erleben den Überfall der Indianer unter Führung ihres Häuptlings Geronimo. Die Gruppe verschanzt sich im verlassenen Fort Grant, wo der Widerstandswille der Siedler durch die pausenlosen Angriffe der Belagerer, die aufkeimende Langeweile und die herrschende Wasserknappheit immer bröckeliger wird. Driscoll unternimmt alles, um die Verteidiger an ihre Ehre und Freiheit zu erinnern, die auf dem Spiel stehen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=mariano+vidal+molina">Mariano Vidal Molina</a>, <a class="person" href="/alle?q=germ%C3%A1n+cobos">Germán Cobos</a>, <a class="person" href="/alle?q=aldo+sambrell">Aldo Sambrell</a>, <a class="person" href="/alle?q=luis+villar">Luis Villar</a>, <a class="person" href="/alle?q=cris+huerta">Cris Huerta</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=jos%C3%A9+mar%C3%ADa+elorrieta">José María Elorrieta</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/italowestern">Italowestern</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/italowestern">Italowestern</a></p>
     <p><span class="label">Originaltitel:</span> Fuerte perdido</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Höllenfahrt nach Golden City" data-video="xSZ14_opeu0" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

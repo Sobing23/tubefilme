@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Wer wird dem 11-jährigen Felix jemals glauben, dass er die von allen gehasste Schuldirektorin Dr. Schmitt-Gössenwein auf die Größe von 15 Zentimeter „geschrumpft“ hat? Er weiß ja selbst nicht, wie das passiert ist und ob es vielleicht etwas mit dem Geist des Schulgründers zu tun hat? Aber das Problem hat er nun am Hals, genauer gesagt im Rucksack. Denn da steckt sie nun, die kleine Direktorin, und schimpft immer noch. Gemeinsam mit seiner Freundin Ella und gegen den Widerstand seines Rivalen Mario und dessen Vater muss er alles versuchen, um sie wieder auf ihre normale Größe zu bekommen. Wenn sie dabei doch nur nicht so nerven würde!</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=oskar+keymer">Oskar Keymer</a>, <a class="person" href="/alle?q=lina+h%C3%BCesker">Lina Hüesker</a>, <a class="person" href="/alle?q=axel+stein">Axel Stein</a>, <a class="person" href="/alle?q=justus+von+dohn%C3%A1nyi">Justus von Dohnányi</a>, <a class="person" href="/alle?q=anja+kling">Anja Kling</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=sven+unterwaldt">Sven Unterwaldt</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/comfy-movies">Comfy Movies</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/comfy-movies">Comfy Movies</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Hilfe, ich hab meine Lehrerin geschrumpft" data-video="Eus-U6L66Tg" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

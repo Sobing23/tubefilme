@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Achilles hat 30 Jahre lang beim Chemie-Kombinat Bitterfeld gearbeitet, es 1945 mit aufgebaut. Nun geht er mit 65 Jahren als Meister in Rente, auch wenn ihm der Betriebsarzt sagt, dass er mit seiner guten Konstitution noch einige Jahre arbeiten könnte. Achilles jedoch hat sich dagegen entschieden, weil er, so gibt er vor, mehr Zeit mit seiner Familie verbringen will. Sein Verhältnis zu Sohn Ernst ist zerrüttet, seine Tochter hat er seit zwei Jahren nicht mehr gesehen, die Enkelin erkennt ihn nicht. Nur die adoptierte Beate ist bei ihm geblieben. Er selbst lebt mit seiner neuen Lebensgefährtin Marga zusammen und die Kollegin munkeln, dass diese im Haus nicht viel zu sagen habe.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/erwin-geschonneck">Erwin Geschonneck</a>, <a class="person" href="/alle?q=jutta+wachowiak">Jutta Wachowiak</a>, <a class="person" href="/person/fred-delmare">Fred Delmare</a>, <a class="person" href="/alle?q=wolfgang+winkler">Wolfgang Winkler</a>, <a class="person" href="/person/hermann-beyer">Hermann Beyer</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=roland+gr%C3%A4f">Roland Gräf</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/defa-filme">DEFA-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/defa-filme">DEFA-Filme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Bankett für Achilles" data-video="YPuX3S-g8Ok" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

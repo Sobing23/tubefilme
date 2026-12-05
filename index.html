@@ -6,6 +6,7 @@
 <title>YouTube-Filme kostenlos: 8.547 ganze Filme auf Deutsch | tubefilme</title>
 <meta name="description" content="Kostenlose YouTube-Filme auf Deutsch: 8.547 ganze Spielfilme, legal auf YouTube, nach Genre, FSK und Jahrzehnt sortiert – ohne Konto, ohne Abo, täglich neue Filme.">
 <link rel="canonical" href="https://www.tubefilme.de/">
+<link rel="alternate" type="application/rss+xml" title="tubefilme: neue Filme" href="https://www.tubefilme.de/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kostenlose YouTube-Filme: 8.547 ganze Filme auf Deutsch">
 <meta property="og:image" content="https://www.tubefilme.de/icon-512.png">
@@ -106,6 +107,9 @@ main.kategorie{max-width:1400px}
 .meta .label{color:var(--text-dim);font-size:13px}
 .meta a.person{color:inherit;text-decoration:underline;text-decoration-color:#555;text-underline-offset:3px}
 .meta a.person:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.meta .melden{font-size:13px;color:var(--text-dim)}
+.meta .melden button{background:none;border:1px solid #3a3a3a;border-radius:6px;color:var(--text);padding:4px 10px;font:inherit;cursor:pointer}
+.meta .melden button:hover{border-color:var(--accent)}
 .similar{margin-top:34px}
 .similar h2{font-size:15px;color:var(--text-dim);font-weight:normal;margin:0 0 10px}
 .similar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
@@ -118,20 +122,25 @@ footer .recht{margin-left:auto;white-space:nowrap}
 footer .fuss-nav a,footer .recht a{color:inherit}
 .quellen .regeln{margin:0 0 10px;padding-left:20px;line-height:1.55;color:#d4d4d4;font-size:15px}
 .quellen .regeln li{margin:6px 0}
-.tabelle-rahmen{overflow-x:auto}
-.quellen-tabelle{width:100%;border-collapse:collapse;font-size:14px}
-.quellen-tabelle th,.quellen-tabelle td{text-align:left;padding:8px 10px;border-bottom:1px solid #2a2a2a;vertical-align:top}
-.quellen-tabelle th{color:var(--text-dim);font-weight:600;font-size:12px}
-.quellen-tabelle .zahl{text-align:right;white-space:nowrap}
-.quellen-tabelle a{color:var(--text)}
-.quellen-tabelle .leise{color:var(--text-dim)}
-@media (max-width:640px){.quellen-tabelle th:nth-child(4),.quellen-tabelle td:nth-child(4){display:none}.quellen-tabelle th,.quellen-tabelle td{padding:8px 6px}}
 .quellen .faq details{border-bottom:1px solid #2a2a2a;padding:10px 0}
 .quellen .faq summary{cursor:pointer;font-weight:600}
 .quellen .faq p{color:#d4d4d4;line-height:1.55;font-size:15px}
 .sprung{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:14px}
 .sprung a{color:var(--text-dim)}
 .kategorie-text a{color:var(--text)}
+.leise{color:var(--text-dim);font-weight:normal}
+.liste{list-style:none;margin:20px 0 0;padding:0}
+.eintrag{display:grid;grid-template-columns:34px 110px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid #2a2a2a;align-items:start}
+.eintrag .platz{font-size:22px;font-weight:700;color:var(--text-dim);text-align:right}
+.eintrag-bild{display:block;border-radius:6px;overflow:hidden;aspect-ratio:2/3;background:#1c1c1c}
+.eintrag-bild img{width:100%;height:100%;object-fit:cover;display:block}
+.eintrag-text h2{font-size:18px;margin:0 0 6px}
+.eintrag-text h2 a{color:var(--text);text-decoration:none}
+.eintrag-text p{margin:0 0 8px;color:#d4d4d4;line-height:1.5;font-size:15px}
+.eintrag-text .eckdaten{font-size:13px;color:var(--text-dim)}
+.eintrag-text .eckdaten a.person{color:inherit}
+.eintrag-text .ansehen{color:var(--accent);font-weight:600;text-decoration:none;font-size:14px}
+@media (max-width:640px){.eintrag{grid-template-columns:26px 84px 1fr;gap:10px}.eintrag .platz{font-size:18px}.eintrag-text h2{font-size:16px}.eintrag-text p{font-size:14px}}
 .abschnitt{font-size:18px;margin:24px 0 12px}
 .rechtstext{max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.6}
 .rechtstext h1{font-size:26px;margin:0 0 18px}
@@ -359,7 +368,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 </section>
 
 <section class="reihe">
-    <h2>Neu dazugekommen <a class="mehr" href="/alle?sort=neu-aufgenommen" aria-label="Neu dazugekommen: alle ansehen">alle ansehen</a></h2>
+    <h2>Neu dazugekommen <a class="mehr" href="/neu" aria-label="Neu dazugekommen: alle ansehen">alle ansehen</a></h2>
     <div class="reihe-strip"><a class="kachel" href="/film/ju-on-the-curse">
     <img src="https://image.tmdb.org/t/p/w185/nKFYEzSQZ5evn5kJpp0dLYUSRN8.jpg" srcset="https://image.tmdb.org/t/p/w185/nKFYEzSQZ5evn5kJpp0dLYUSRN8.jpg 185w, https://image.tmdb.org/t/p/w342/nKFYEzSQZ5evn5kJpp0dLYUSRN8.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="Ju-on: The Curse">
     <span class="kachel-titel">Ju-on: The Curse</span>
@@ -519,6 +528,14 @@ main#inhalt{max-width:none;margin:0;padding:0}
 </section>
 
 <section class="block entdecken">
+  <h2>Bestenlisten <a class="mehr" href="/liste" aria-label="Alle Bestenlisten ansehen">alle ansehen</a></h2>
+  <div class="jahrzehnte">
+    <a href="/liste/beste-western">Western</a>
+    <a href="/liste/beste-horrorfilme">Horrorfilme</a>
+    <a href="/liste/weihnachtsfilme-fuer-die-familie">Weihnachtsfilme für die Familie</a>
+    <a href="/liste/beste-kinderfilme">Kinderfilme</a>
+    <a href="/liste/beste-filmklassiker">Filmklassiker</a>
+  </div>
   <h2>Themen <a class="mehr" href="/genre#themen" aria-label="Alle Themen ansehen">alle ansehen</a></h2>
   <div class="jahrzehnte">
     <a href="/thema/italowestern">Italowestern<span>173</span></a>
@@ -626,7 +643,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 
 <footer>
   <span><a href="/alle">Alle 8.547 Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: 05.12.2026, täglich aktualisiert</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 </body>
 </html>

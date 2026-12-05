@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Die Handlung ist im Jahr 1848 angesiedelt. Zwei Karawanen von Auswanderern vereinigen sich in Kansas und reisen 2.000 Meilen westwärts, um in Oregon ein neues Leben zu beginnen. Auf dem Weg erleiden sie eine Reihe von Entbehrungen wie Hunger und schlechtes Wetter. Überdies verwickelt Sam Woodhull, der Anführer der Karawane, die Siedler in Auseinandersetzungen mit Indianern und weckt in einigen das Goldfieber, als die Nachricht von Goldfunden die Siedler erreicht. Es kommt zum Streit und viele verlassen die Karawane und ziehen nach Kalifornien. Sam Woodhull, der sich mit Will Banion in einen Machtkampf um die Führung der Karawane und ebenso um die Gunst der jungen Molly Wingate verstrickt hat, wird in Notwehr erschossen. Sein Konkurrent Will Banion erhält die Hand von Molly und erreicht mit ihrem Vater und nur wenigen anderen das Ziel.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=lois+wilson">Lois Wilson</a>, <a class="person" href="/alle?q=alan+hale">Alan Hale</a>, <a class="person" href="/alle?q=ernest+torrence">Ernest Torrence</a>, <a class="person" href="/alle?q=tully+marshall">Tully Marshall</a>, <a class="person" href="/alle?q=charles+ogle">Charles Ogle</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=james+cruze">James Cruze</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/stummfilme">Stummfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/stummfilme">Stummfilme</a></p>
     <p><span class="label">Originaltitel:</span> The Covered Wagon</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Die Karawane" data-video="zFmYWNeVDM4" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

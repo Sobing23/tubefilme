@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Hinter jeder Maus steht ein Mann: Schon als Junge malt der kleine Walt allerlei Bilder und lässt bereits früh im Leben ein einzigartiges Talent aus seinen Zeichnungen hervorblitzen, mit dem er das Leben seiner Mitmenschen verändern will. Eine Inspirationsquelle dabei ist ihm die Farm in Minnesota, auf der er aufwächst, die die Familie jedoch verlassen muss, als Walts Vater Elias erkrankt und diese nicht mehr halten kann. Elias findet schließlich Arbeit in Kansas und lässt seine Söhne für sich arbeiten. Das damit verdiente Geld wird in Kunststunden gesteckt und Walt kann sein Talent und seine Liebe zur Animation weiter ausbauen. Im Alter von 16 Jahren meldet er sich unter falschen Angaben sein Alter betreffend beim Militär. Er gibt nie auf und hält unbeirrt an seinem Traum fest, Animationen zu entwerfen. Dank seines erstaunlichen Ideenreichtums und dem Optimismus, den er nie verliert, wird er schließlich zu einem der einflussreichsten Menschen der Filmgeschichte: Walt Disney</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=travis+tritt">Travis Tritt</a>, <a class="person" href="/alle?q=olan+rogers">Olan Rogers</a>, <a class="person" href="/alle?q=ryan+dunlap">Ryan Dunlap</a>, <a class="person" href="/alle?q=mark+stuart">Mark Stuart</a>, <a class="person" href="/alle?q=william+haynes">William Haynes</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=logan+sekulow">Logan Sekulow</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
     <p><span class="label">Originaltitel:</span> As Dreamers Do</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Ein Mann und seine Maus - Die Walt Disney Story" data-video="byeYmpbx9zw" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

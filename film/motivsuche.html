@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Dokumentarfilmer Rüdiger Stein, ein Enddreißiger, hat sich vor allem mit Filmen über &quot;Renaissanceriesen&quot; beschäftigt. Doch er möchte endlich das wirkliche Leben vor die Kamera bekommen. Da läuft ihm ein minderjähriges Pärchen über den Weg, Klaus und Manuela. Sie ist schwanger, und die beiden wollen zusammen leben. Ein Stoff für Stein. Er setzt sein Projekt im Studio durch, scheitert aber an den Protagonisten, die nicht so wollen wie er. Sie zerstreiten sich. Als der Vater von Klaus stirbt, soll Stein Vormund werden. Er nimmt an, versucht die jungen Leute zu versöhnen. Es mißlingt. Auch seine eigene Beziehung scheitert. Stein sucht Unterschlupf bei seinem Mündel Klaus, während Manuela mit ihrem Kind bei einem anderen Mann lebt.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=peter+zimmermann">Peter Zimmermann</a>, <a class="person" href="/alle?q=arianne+borbach">Arianne Borbach</a>, <a class="person" href="/alle?q=dorothea+rohde">Dorothea Rohde</a>, <a class="person" href="/alle?q=mario+klaszynski">Mario Klaszynski</a>, <a class="person" href="/alle?q=florian+martens">Florian Martens</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=dietmar+hochmuth">Dietmar Hochmuth</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/defa-filme">DEFA-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/defa-filme">DEFA-Filme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Motivsuche" data-video="b_v1ZRrGHpE" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

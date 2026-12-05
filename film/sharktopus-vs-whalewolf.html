@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Das Schicksal spielt dem meist betrunkenen Kapitän Ray Brady übel mit. Endlich hat er nach langer Zeit wieder einmal einen neuen Job und kann dafür sein Schiff für eine Seebestattung vermieten. Doch ehe die Zeremonie zu Ende gebracht werden kann, greift wie aus dem Nichts eine Hai-Kreatur mit Tintenfischtentakeln an und schnappt sich den Leichnam und gleich noch Teile der versammelten Trauergäste. Von einem Voodoo-Priester erhält Ray anschließend den Auftrag, das Monster zur Strecke zu bringen. Zur selben Zeit will die Wissenschaftlerin Dr. Elsa Reinhart den Baseballspieler Felix Rosa in Form bringen, indem sie seine DNA mit der eines Wales und eines Wolfs kreuzt. Das Experiment geht nach hinten los und schon bald treibt Rosa als Whalewolf sein Unwesen. Er und der Sharktopus prallen unweigerlich aufeinander...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/casper-van-dien">Casper Van Dien</a>, <a class="person" href="/alle?q=catherine+oxenberg">Catherine Oxenberg</a>, <a class="person" href="/alle?q=jennifer+wenger">Jennifer Wenger</a>, <a class="person" href="/alle?q=sarodj+bertin">Sarodj Bertin</a>, <a class="person" href="/alle?q=akari+endo">Akari Endo</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=kevin+o'neill">Kevin O&#39;Neill</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/haifilme">Haifilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/haifilme">Haifilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Sharktopus vs. Whalewolf" data-video="Vc4WwDSshvU" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

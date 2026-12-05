@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Sieben Monate sind vergangen, seit die Toten die Herrschaft auf der Erde übernommen haben. Fast alle Großstädte auf der Welt sind inzwischen verlassen und menschenleer. Die Gesellschaft versucht sich neu aus dem Chaos zu ordnen, und das verbleibende Militär kämpft mit allen Mitteln gegen die Zombiehorden. Durch die Straßen streichen bis an die Zähne bewaffnete Patrouillen, die den Krieg gegen die Untoten nicht verloren geben wollen und Jagd auf jeden Zombie machen. Jillian Hurst, eine ehemalige Journalistin und Dokumentarfilmerin, hat sich den Deadheads, einer nordamerikanischen Truppe von „Jägern“ angeschlossen, um Propaganda für den Kampf gegen die Zombiehorden zu machen. Beim Kampf ums nackte Überleben erkennt sie jedoch, dass die Zombies nicht die einzigen „Unmenschen“ sind...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=emily+alatalo">Emily Alatalo</a>, <a class="person" href="/alle?q=lionel+boodlal">Lionel Boodlal</a>, <a class="person" href="/alle?q=colin+paradine">Colin Paradine</a>, <a class="person" href="/alle?q=erin+stuart">Erin Stuart</a>, <a class="person" href="/alle?q=alex+mallari+jr.">Alex Mallari Jr.</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=reese+eveneshen">Reese Eveneshen</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Dead Genesis" data-video="eG70d-Jzb4U" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

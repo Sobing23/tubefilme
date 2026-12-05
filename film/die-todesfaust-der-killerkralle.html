@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Lung, den man den Drachen nennt, wird am Hongkonger Flughafen Zeuge einer Entführung einer Frau und deren Jungen. Mit Hilfe eines geheimnisvollen Fremden gelingt es ihm, den Jungen zu retten. Die Frau ist die Gattin eines reichen Geschäftsmannes. Der Geschäftsmann hatte schon bei einem der größten Kung-Fu-Kämpfer um Schutz gebeten. Doch Fung wurde hinterrücks ermordet. Als Lung das erfährt, ist er voller Zorn, denn Fung war sein Lehrmeister. Lung macht sich auf den Weg seinen Lehrmeister zu rächen...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=siu-lung+leung">Siu-Lung Leung</a>, <a class="person" href="/alle?q=yasuaki+kurata">Yasuaki Kurata</a>, <a class="person" href="/alle?q=%E6%9D%8E%E5%AE%B6%E9%BC%8E">李家鼎</a>, <a class="person" href="/alle?q=%E9%99%B3%E6%A8%93">陳樓</a>, <a class="person" href="/alle?q=bolo+yeung">Bolo Yeung</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=peng+chien">Peng Chien</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 神拳飛龍</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/dzango">Dzango</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/dzango">Dzango</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Die Todesfaust der Killerkralle" data-video="SLKXykZas_c" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

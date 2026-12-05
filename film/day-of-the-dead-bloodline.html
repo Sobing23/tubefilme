@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Fünf Jahre ist es her, dass eine Zombie-Apokalypse praktisch die ganze Menschheit ausgelöscht hat. Die seinerzeit angehend Ärztin Zoe war dabei, als Patient X in ihrem Institut für den Ausbruch sorgte. Seitdem lebt sie in einem militärischen Bunker, wo sie Forschungen betreibt, um die Epidemie doch noch in den Griff zu bekommen. Da man die Untersuchungen nicht ohne Versuche am „lebenden“ Objekt betreiben kann, dienen Untote vor den Toren der Basis als Versuchsobjekte. Als Zoe mit einem Einsatzteam Medikamente besorgen will, stoßen sie auf weitere Zombies. Einer von denen kann die Verfolgung aufnehmen und sich in die Basis einschleichen. Als er Zoe gegenüber steht, beißt er jedoch nicht zu. Die Ärztin erkennt, dass es sich um Max handelt. Sein Blut scheint eine hohe Konzentrationen von Immunität zu enthalten, dass er nicht zum völlig mutiert ist. Er könnte der Schlüssel für ein Heilmittel sein.…</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=sophie+skelton">Sophie Skelton</a>, <a class="person" href="/alle?q=johnathon+schaech">Johnathon Schaech</a>, <a class="person" href="/alle?q=cristina+serafini">Cristina Serafini</a>, <a class="person" href="/alle?q=teodora+duhovnikova">Teodora Duhovnikova</a>, <a class="person" href="/alle?q=jeff+gum">Jeff Gum</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=h%C3%A8ctor+hern%C3%A1ndez+vicens">Hèctor Hernández Vicens</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/movies-select">Movies Select</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/movies-select">Movies Select</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Day of the Dead: Bloodline" data-video="_nwN2D5OYs0" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

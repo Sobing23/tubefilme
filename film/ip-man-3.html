@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Hong Kong, 1959: Der legendäre Wing Chun-Kampfsportler Ip Man (Donnie Yen) führt ein ruhiges Leben mit seiner gesundheitlich eingeschränkten Frau Wing-sing (Lynn Hung) und seinem Sohn Ip Ching. Doch als der korrupte US-Bauträger Frank (Mike Tyson) und seine Schergen mit Gewalt das Land, auf dem die Schule von Ips Sohn gebaut ist, an sich reißen wollen, schreitet der Meister ein. Zusammen mit dem begabten Wing Chun-Wettkämpfer Cheung Tin-chi (Zhang Jin), dem Vater von Ip Chings Mitschüler Cheung Fung, macht es sich Ip Man zur Aufgabe, die Schule mit allen Mitteln vor dem raffgierigen Frank zu schützen. Als Ip schließlich Frank gegenübersteht, fordert der korrupte Bauträger den rechtschaffenen Kampfsportler zu einem dreiminütigen Kampf auf, der entscheiden über das Schicksal der Schule entscheiden soll...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=donnie+yen">Donnie Yen</a>, <a class="person" href="/alle?q=zhang+jin">Zhang Jin</a>, <a class="person" href="/alle?q=lynn+hung+doi-lam">Lynn Hung Doi-Lam</a>, <a class="person" href="/alle?q=%E8%AD%9A%E8%80%80%E6%96%87">譚耀文</a>, <a class="person" href="/alle?q=mike+tyson">Mike Tyson</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=wilson+yip">Wilson Yip</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 葉問3</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Ip Man 3" data-video="Pi02ecWGXeo" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

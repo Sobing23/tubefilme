@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der Schriftsteller Jason Scott kehrt zurück nach Alaska, um Stoff für ein neues Buch zu sammeln. Kaum angekommen, trifft er auf seinen treuen Freund Wolfsblut, den er seinerzeit bei den Eskimos zurücklassen musste. Aber auch ein anderer Mann ist zwischenzeitlich nach Klondyke zurückgekehrt - ein eiskalter Verbrecher, der unter dem Namen Beauty Smith viel Unheil angerichtet hatte und Jason und der Justiz einst entwischt war. Mit Unterstützung des korrupten Polizeichefs Leclerc beherrscht Smith die Stadt und zieht den Goldsuchern auf übelste Weise das Geld aus der Tasche. Jason hat sich geschworen, diesem üblen &quot;Teufel&quot; endgültig das Handwerk zu legen...und Wolfsblut hilft ihm auf seine Weise...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/franco-nero">Franco Nero</a>, <a class="person" href="/alle?q=virna+lisi">Virna Lisi</a>, <a class="person" href="/person/john-steiner">John Steiner</a>, <a class="person" href="/alle?q=raimund+harmstorf">Raimund Harmstorf</a>, <a class="person" href="/alle?q=yanti+somer">Yanti Somer</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/lucio-fulci">Lucio Fulci</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/italowestern">Italowestern</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/italowestern">Italowestern</a></p>
     <p><span class="label">Originaltitel:</span> Il ritorno di Zanna Bianca</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Die Teufelsschlucht der wilden Wölfe" data-video="-eYVG1Z2hcI" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

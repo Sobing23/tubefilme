@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Die zehnjährige Amanda hat erst vor kurzem ihre Mutter verloren und mag es überhaupt nicht, dass ihr Vater schon wieder anbandelt mit einer Neuen, die sich obendrein als Ersatzmutter geriert. Ablenkung verspricht da der Job als Pferdepflegerin auf der Ranch des reichen Mr. Canton. Der besitzt ein Rennpferd namens Misty, das jedoch meistens Scherereien macht. Amanda aber verliebt sich in den Zossen und glaubt, Misty zu neuer Topform führen zu können. Unterstützung erfährt sie von Cantons Pferdetrainerin, Widerstand von dessen zickiger Tochter.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/john-schneider">John Schneider</a>, <a class="person" href="/alle?q=candi+brooks">Candi Brooks</a>, <a class="person" href="/alle?q=kyla+kenedy">Kyla Kenedy</a>, <a class="person" href="/alle?q=aiden+flowers">Aiden Flowers</a>, <a class="person" href="/alle?q=madeline+thelton">Madeline Thelton</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=teddy+smith">Teddy Smith</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a>, <a href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a>, <a class="person" href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
     <p><span class="label">Originaltitel:</span> A Gift Horse</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/bigtime">Bigtime</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/bigtime">Bigtime</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Mein Pferd und ich" data-video="gGDNZGG_Cjw" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Biddle Farnsworth und seine Familie leben in den 50er Jahren auf einer Pferde Ranch in Montana. Die Arbeit ist hart, aber der tägliche Umgang mit den Pferden macht allen Spaß. Als Biddle eines Tages bei einem Reitunfall vom Pferd abgeworfen wird, verletzt er sich so schwer, dass er beinahe sein Sehvermögen und ein Auge verliert. Der Junge ist traumatisiert und verflucht alle Pferde. Er betet sogar sie mögen komplett aus seinem Leben verschwinden. Erst als ein Erzähler namens Seven, mit seiner imposanten und eigenwilligen Stute Amanda auftaucht und sich beide beginnen mit Biddle auseinander zu setzen verändert sich für den kleinen Jungen plötzlich alles.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=kieran+culkin">Kieran Culkin</a>, <a class="person" href="/alle?q=dennis+haysbert">Dennis Haysbert</a>, <a class="person" href="/alle?q=alice+krige">Alice Krige</a>, <a class="person" href="/alle?q=chris+mulkey">Chris Mulkey</a>, <a class="person" href="/alle?q=erik+von+detten">Erik von Detten</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=bobby+roth">Bobby Roth</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
     <p><span class="label">Originaltitel:</span> Amanda</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Amanda -Das Wunderpferd" data-video="TCQ3sM8K-sw" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

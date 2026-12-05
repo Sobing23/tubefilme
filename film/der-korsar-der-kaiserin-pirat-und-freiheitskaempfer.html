@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,16 +76,29 @@
     <p>Die Handlung verfolgt das außergewöhnliche, unglaubliche Leben von Ioannis Varvakis, einem griechischen Piraten des 18. Jahrhunderts, der sich in einen internationalen Luxuskaufmann und Freiheitskämpfer verwandelt. Nach seinen Anfängen als kühner Kaperfahrer, der osmanische Schiffe in der Ägäis überfällt, verbündet sich Varvakis während des Russisch-Türkischen Krieges mit Russland und erlangt schließlich eine Audienz am kaiserlichen Hof von Katharina der Großen. Mit den exklusiven Fischereirechten für das Kaspische Meer ausgestattet, baut er durch die Industrialisierung des Beluga-Kaviar-Exports nach Westeuropa ein riesiges Handelsimperium auf. Doch der immense Wohlstand bringt ihm keinen inneren Frieden. Varvakis lässt sein großes Vermögen hinter sich und kehrt in seine Heimat zurück, um den Griechischen Unabhängigkeitskrieg zu finanzieren. Am Ende opfert er seine Macht und sein Leben f</p>
     
     
-    <p><span class="label">Themen:</span> <a href="/thema/piratenfilme">Piratenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/piratenfilme">Piratenfilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/fff-kino">FFF Kino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/fff-kino">FFF Kino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="DER KORSAR DER KAISERIN - Pirat und Freiheitskämpfer" data-video="nLBUTia2ciM" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

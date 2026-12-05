@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Aliens gelangen durch ein Portal auf der dunklen Seite des Mondes in die Nähe der Erde. Mit ihren Raumschiffen greifen sie sogleich den Blauen Planeten an. Abgesehen haben sie es auf die Vernichtung der gesamten Menschheit. So attackieren die aggressiven Invasoren aus der Luft und vom Boden aus an. Doch das ist nicht das Schlimmste, denn wer mit ihnen in Berührung kommt, verwandelt sich außerdem noch in einen Zombie... die Bedrohung lauert also überall. Und so wächst die Zahl der Opfer der Alien-Attacke stetig und mittlerweile gibt es nur noch wenige Überlebende. Der erfahrene Militärwissenschaftler Bruce und ein paar Mitstreiter setzen in einem Geheimlabor alles daran, schnell Fortschritte bei der Entwicklung einer neuen Waffentechnologie zu machen, um die Menschheit vor dem endgültigen Untergang zu bewahren und die Außerirdischen in die Flucht zu schlagen…</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=brian+lally">Brian Lally</a>, <a class="person" href="/alle?q=marlene+mc'cohen">Marlene Mc&#39;Cohen</a>, <a class="person" href="/person/robert-woods">Robert Woods</a>, <a class="person" href="/alle?q=genna+mc'cohen">Genna Mc&#39;Cohen</a>, <a class="person" href="/alle?q=toby+maka">Toby Maka</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=marlene+mc'cohen">Marlene Mc&#39;Cohen</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     <p><span class="label">Originaltitel:</span> Interstellar Wars</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/planet-movies">Planet Movies</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/planet-movies">Planet Movies</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Independence Wars - Die Rückkehr" data-video="wlkJt3w4FC8" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

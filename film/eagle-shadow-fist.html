@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>1937. Der Zweite Japanisch-Chinesische Krieg bricht aus; die umfassende Invasion der Japaner in China erfasst auch eine kleine Theatergruppe, die wegen einer illegalen Aufführung eines patriotischen Stükkes Ärger mit den Unterdrückern bekommen. Nachdem Tang und Shi Tzer zusammen mit den anderen Mitgliedern die übel auftretenden Soldaten niedergeprügelt haben und sich danach noch eine Grenzkontrolle durchbrechen, befinden sie sich auf der Flucht. Beide trennen sich zur Sicherheit von ihrer Truppe und finden Unterschlupf bei Feng Chi und ihrem kranken Großvater. Doch die Gegend wird ebenfalls durchsucht.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=%E7%8E%8B%E9%9D%92">王青</a>, <a class="person" href="/person/jackie-chan">Jackie Chan</a>, <a class="person" href="/alle?q=yuen+qiu">Yuen Qiu</a>, <a class="person" href="/alle?q=alex+lung">Alex Lung</a>, <a class="person" href="/alle?q=chiang+nan">Chiang Nan</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=%E6%9C%B1%E7%89%A7">朱牧</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 顶天立地</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Eagle Shadow Fist" data-video="cO_GV7nvRyM" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

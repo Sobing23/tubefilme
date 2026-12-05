@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Im Königreich des Löwen betrauern König und Königin ihren verschwundenen Sohn Jindrich. Der Prinz hatte sich in das Bildnis der wunderschönen Prinzessin vom Diamantenen Berg verliebt und war ausgezogen, sie zu freien. Doch er kehrte nie zurück. Eines Tages weissagt eine junge Gauklerin der Königin, dass sie in einem Jahr sehr glücklich sein werde und in drei Jahren ihr verschwundener Sohn Jindrich heimkehrt. So wird sie Mutter der wundersam schnell wachsenden Zwillinge Jaromir und Jaroslav. Das Brüderpaar wird jedes Jahr gleich um sieben Jahre älter. Nur einer von beiden kann der Thronfolger werden.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=libu%C5%A1e+%C5%A1afr%C3%A1nkov%C3%A1">Libuše Šafránková</a>, <a class="person" href="/alle?q=pavel+tr%C3%A1vn%C3%AD%C4%8Dek">Pavel Trávníček</a>, <a class="person" href="/alle?q=lud%C4%9Bk+munzar">Luděk Munzar</a>, <a class="person" href="/alle?q=jana+hlav%C3%A1%C4%8Dov%C3%A1">Jana Hlaváčová</a>, <a class="person" href="/alle?q=ji%C5%99%C3%AD+barto%C5%A1ka">Jiří Bartoška</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=anton%C3%ADn+moskalyk">Antonín Moskalyk</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/defa-filme">DEFA-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/defa-filme">DEFA-Filme</a></p>
     <p><span class="label">Originaltitel:</span> Třetí princ</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/defa-filmwelt">DEFA Filmwelt</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Der dritte Prinz" data-video="cGZ_n0EeQZQ" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

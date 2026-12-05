@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der König veranstaltet ein großes Fest und lädt allerhand hochrangige Gäste zu sich ein. Die Vorbereitungen sind schon in vollem Gange und die Bewohner der Burg voller Aufregung, da treiben die Hofburschen jede Menge Schabernack und Späßchen. Nicht zuletzt auf die schönen Damen des Hauses haben die Knaben rund um Janek (Matous Ruml) ein Auge geworfen. Dem Schüler hat es vor allem die schön anzusehende Prinzessin Amália (Monika Timková) angetan, doch hat er überhaupt eine Chance bei des Königs Tochter? Als drei fremde Gäste unter der Führung des mysteriösen Lord Dietrich (Maros Kramár) auf der Burg eintreffen, ändert sich die Feststimmung. Denn die meinen, bestohlen worden zu sein und beschuldigen ausgerechnet den armen Janek. Dieser taucht bei Amália unter und zusammen versuchen die zwei, den wahren Übeltäter ausfindig zu machen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=matou%C5%A1+ruml">Matouš Ruml</a>, <a class="person" href="/alle?q=monika+timkov%C3%A1">Monika Timková</a>, <a class="person" href="/alle?q=ji%C5%99%C3%AD+barto%C5%A1ka">Jiří Bartoška</a>, <a class="person" href="/alle?q=maro%C5%A1+kram%C3%A1r">Maroš Kramár</a>, <a class="person" href="/alle?q=ji%C5%99%C3%AD+h%C3%A1na">Jiří Hána</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=karel+jan%C3%A1k">Karel Janák</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
     <p><span class="label">Originaltitel:</span> Princezna a písař</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/mymovie">myMOVIE</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/mymovie">myMOVIE</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Die Prinzessin und der Schüler" data-video="8V3OT0wyVu0" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

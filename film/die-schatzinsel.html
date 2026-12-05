@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Im England des frühen 18. Jahrhundert erfährt der junge Jim Hawkins von einem dem Tode geweihten Piraten das Versteck eines Schatzes auf einer fernen Insel. Hawkins heuert neben diversen wenig vertrauenerweckenden Galgenvögeln und einer mysteriösen Lady auf einer Fregatte mit Kurs auf die Südsee an und schenkt sein Vertrauen ausgerechnet dem alles andere als koscheren, einbeinigen Schiffskoch John Silver. Kaum auf der Insel angekommen, töten sich die Beteiligten wechselseitig, um an das Gold zu gelangen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=g%C3%A9rard+jugnot">Gérard Jugnot</a>, <a class="person" href="/alle?q=alice+taglioni">Alice Taglioni</a>, <a class="person" href="/alle?q=jean-paul+rouve">Jean-Paul Rouve</a>, <a class="person" href="/alle?q=vincent+rottiers">Vincent Rottiers</a>, <a class="person" href="/alle?q=fran%C3%A7ois+levantal">François Levantal</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=alain+berb%C3%A9rian">Alain Berbérian</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/piratenfilme">Piratenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/piratenfilme">Piratenfilme</a></p>
     <p><span class="label">Originaltitel:</span> L&#39;Île Aux Trésors</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/daredo-tv">daredo TV</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/daredo-tv">daredo TV</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Die Schatzinsel" data-video="vBM9m6FEbGo" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

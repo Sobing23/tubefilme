@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Für den Fall seines Todes hinterlässt Yakuza-Boss Tsukamoto 100 Millionen Dollar für denjenigen, der sich an seinem Mörder rächt. Der Auftragskiller Fi und sein Agent Ngok Lo wollen die Summe kassieren. Aber auch Tsukamot&#39;s Enkel und diverse andere Killer sind hinter dem Geld her.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/jet-li">Jet Li</a>, <a class="person" href="/alle?q=%E6%A2%81%E8%A9%A0%E7%90%AA">梁詠琪</a>, <a class="person" href="/alle?q=eric+tsang">Eric Tsang</a>, <a class="person" href="/person/simon-yam">Simon Yam</a>, <a class="person" href="/alle?q=%E4%BD%95%E5%AF%B6%E7%94%9F">何寶生</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=%E8%91%A3%E7%91%8B">董瑋</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 殺手之王</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Jet Li Contract Killer - Im Auftrag des Todes" data-video="SwHsSlM5q0o" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

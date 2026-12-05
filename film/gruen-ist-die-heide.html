@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Walter Rainer ist Förster und neu im Revier. Eigentlich soll er von dem derzeitigen Oberförster  angelernt werden - allerdings hat der im Moment schwerwiegende Probleme: Ein Wilderer treibt in seinem Wald sein Unwesen und den gilt es dingfest zu machen. Inzwischen hat der Amtsrichter angeordnet, dass ihm Gendarme zur Hilfe kommen sollen - der Oberförster lehnt das vehement ab, was dazu führt, dass man bereits über seine vorzeitige Ablösung nachdenkt. Klar, dass Walter die Herausforderung annehmen will und den Wilderer dingfest machen will. Und auch privat wartet neues auf ihn, in Form von Helga Lüdersen . Die junge Frau ist ihm gleich sympathisch - und durch sie kommt er auch darauf, dass ihr Vater offensichtlich ein Geheimnis verbirgt, dass der Zuschauer schon seit den ersten Filmminuten kennt: Er ist der gesuchte Wilddieb. Und nun gerät Helga natürlich in einen großen Konflikt ...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/sonja-ziemann">Sonja Ziemann</a>, <a class="person" href="/person/rudolf-prack">Rudolf Prack</a>, <a class="person" href="/alle?q=maria+holst">Maria Holst</a>, <a class="person" href="/person/willy-fritsch">Willy Fritsch</a>, <a class="person" href="/alle?q=hans+st%C3%BCwe">Hans Stüwe</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/hans-deppe">Hans Deppe</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/heimatfilme">Heimatfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/heimatfilme">Heimatfilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/heimatfilme">Heimatfilme</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/heimatfilme">Heimatfilme</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Grün ist die Heide" data-video="E9WPp9SfruE" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

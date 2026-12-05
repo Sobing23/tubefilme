@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>König Harald verbietet jegliche Magie, da er durch die bösen Taten der Schneekönigin fast seine Familie verloren hat. Dagegen kann nur Gerda etwas ausrichten, die anstelle von Magie auf ihre größte Kraft der Freundlichkeit setzt und sich in ein gefährliches Abenteuer stürzt, das sie mit Trollen, Piraten und der Schneekönigin selbst zusammenführt.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=%D0%BB%D0%B8%D0%BD%D0%B0+%D0%B8%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0">Лина Иванова</a>, <a class="person" href="/alle?q=%D0%BD%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9+%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%BE%D0%B2">Николай Быстров</a>, <a class="person" href="/alle?q=%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80+%D0%B7%D0%B0%D0%B9%D1%86%D0%B5%D0%B2">Владимир Зайцев</a>, <a class="person" href="/alle?q=%D0%BE%D0%BB%D1%8C%D0%B3%D0%B0+%D0%B7%D1%83%D0%B1%D0%BA%D0%BE%D0%B2%D0%B0">Ольга Зубкова</a>, <a class="person" href="/alle?q=%D0%BD%D0%B8%D0%BA%D0%B8%D1%82%D0%B0+%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9">Никита Прозоровский</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=robert+lence">Robert Lence</a>, <a class="person" href="/alle?q=%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9+%D1%86%D0%B8%D1%86%D0%B8%D0%BB%D0%B8%D0%BD">Алексей Цицилин</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/maerchenfilme">Märchenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/maerchenfilme">Märchenfilme</a></p>
     <p><span class="label">Originaltitel:</span> Снежная Королева: Зазеркалье</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/kixi-familienfilme">Kixi - Familienfilme</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/kixi-familienfilme">Kixi - Familienfilme</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Die Schneekönigin 4 - Im Spiegelland" data-video="UORMja8nrss" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

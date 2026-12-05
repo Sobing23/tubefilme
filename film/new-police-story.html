@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Inspektor Wing ist ein höchst dekorierter und angesehener Polizist der Hongkonger Polizei. Eine lebende Legende, der Beste der Besten, der, der die härtesten Fälle knackt. Sein neuester Fall: Eine skrupellose Gangsterbande von Jugendlichen hat es auf alle Cops der Stadt abgesehen. Als Wings Truppe bei einem Einsatz der Gang komplett zum Opfer fällt und nur Wing selbst knapp mit dem Leben davon kommt, verliert er jeden Glauben an sich selbst. Er beantragt bei seinem Vorgesetzten ein Jahr Urlaub, um sich von dem Schock zu erholen. Doch er driftet immer mehr in Melancholie und Alkohol ab. Nach einer durchzechten Nacht wacht er in dem Haus von Frank Zheng auf. Frank hat wie auch Wing bei dem Einsatz einen Verwandten verloren und kann Wing überreden, die Jugendbande ein weiteres Mal ins Kreuzfeuer zu nehmen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/jackie-chan">Jackie Chan</a>, <a class="person" href="/alle?q=%E8%AC%9D%E9%9C%86%E9%8B%92">謝霆鋒</a>, <a class="person" href="/alle?q=charlie+yeung">Charlie Yeung</a>, <a class="person" href="/alle?q=charlene+choi">Charlene Choi</a>, <a class="person" href="/alle?q=daniel+wu">Daniel Wu</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=benny+chan+muk-sing">Benny Chan Muk-sing</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 新警察故事</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/daredo-tv">daredo TV</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/daredo-tv">daredo TV</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="New Police Story" data-video="XLvAXYp9VFs" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

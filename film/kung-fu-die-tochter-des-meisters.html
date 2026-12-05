@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Im 19. Jahrhundert ziehen japanische Samurai-Kämpfer durch China, um in Schaukämpfen ihre Überlegenheit unter Beweis zu stellen. Wudang-Meister Chen widersetzt sich dem Befehl der Regierung, die Japaner gewinnen zu lassen, und wird von den Samurai ermordet. Seine Tochter Xuejiao will ihn rächen und begibt sich zunächst in ein Kloster in den Wudang-Bergen, wo sie in der hohen Kunst des Wudang-Kampfstils ausgebildet wird. Danach zieht sie aus, um die Mörder ihres Vaters zu stellen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=lin+quan">Lin Quan</a>, <a class="person" href="/alle?q=chiu+cheung+gwan">Chiu Cheung Gwan</a>, <a class="person" href="/alle?q=li+yuwen">Li Yuwen</a>, <a class="person" href="/alle?q=ma+zhenbang">Ma Zhenbang</a>, <a class="person" href="/alle?q=chuen+lam">Chuen Lam</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=sun+sha">Sun Sha</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 武当</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Kung Fu - Die Tochter des Meisters" data-video="VtIhQgYJJUQ" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

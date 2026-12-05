@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Sara, der aufgehende Stern einer großen Tierschutzorganisation, schleust sich bei einer Hundeaufzuchtstation ein, in der angeblich nicht alles so läuft, wie es laufen sollte. Schnell erlangt sie das Vertrauen des Besitzers Daniel und seiner Familie und lernt alles darüber, wie man eine erfolgreiche Hundezucht betreibt. Anzeichen von Tiermisshandlungen kann Sara allerdings nicht finden. Sie erkennt immer mehr moralische Widersprüche der Züchterarbeit und der Tierschutzorganisation. Daraufhin schließen sich die Tierschutzorganisation und die lokalen Behörden zusammen und führen völlig grundlos eine Razzia in der Aufzuchtstation durch. Im Anschluss daran wird Daniel wegen Tierquälerei angeklagt.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=allison+paige">Allison Paige</a>, <a class="person" href="/person/james-remar">James Remar</a>, <a class="person" href="/alle?q=lea+thompson">Lea Thompson</a>, <a class="person" href="/alle?q=jayson+blair">Jayson Blair</a>, <a class="person" href="/alle?q=sherry+stringfield">Sherry Stringfield</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=alex+ranarivelo">Alex Ranarivelo</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
     <p><span class="label">Originaltitel:</span> The Dog Lover</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Dog Lover" data-video="Hmlhl3itW6g" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

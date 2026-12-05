@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>In den letzten Szenen von „Sharknado 5: Global Swarming“ ist Fin der einzige Überlebende, nachdem die Erde durch die Sharknados zerstört wurde. Nun muss Fin in Sharknado 6 durch die Zeit reisen, um den Sharknado zu verhindern, mit dem alles begann. Werden Fin und sein Team es schaffen, die Ordnung wiederherzustellen und die Welt ein weiteres Mal zu retten?</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=ian+ziering">Ian Ziering</a>, <a class="person" href="/person/tara-reid">Tara Reid</a>, <a class="person" href="/alle?q=cassie+scerbo">Cassie Scerbo</a>, <a class="person" href="/person/vivica-a-fox">Vivica A. Fox</a>, <a class="person" href="/alle?q=judah+friedlander">Judah Friedlander</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/anthony-c-ferrante">Anthony C. Ferrante</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/haifilme">Haifilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/haifilme">Haifilme</a></p>
     <p><span class="label">Originaltitel:</span> The Last Sharknado: It&#39;s About Time</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/mockbuster">Mockbuster</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/mockbuster">Mockbuster</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Sharknado 6 - The Last One" data-video="K0Jma7aGdug" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

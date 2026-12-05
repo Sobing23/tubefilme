@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Nachdem Zatoichi einige Mitglieder einer Yakuza-Gang im Ringkampf besiegt hat, sind diese gar nicht gut auf ihn zu sprechen. Dann entdeckt er, dass seine alte Liebe Tane sich im selben Ort befindet, daher bleibt er trotz der Anfeindungen hier. Aber es bahnen sich neue Probleme an: Der Kronprinz einer Gang soll seinen Mut beweisen, indem er Zatoichi sie Stirn bietet.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=shintar%C5%8D+katsu">Shintarō Katsu</a>, <a class="person" href="/alle?q=%E9%AB%98%E7%94%B0%E7%BE%8E%E5%92%8C">高田美和</a>, <a class="person" href="/alle?q=%E4%B8%87%E9%87%8C%E6%98%8C%E4%BB%A3">万里昌代</a>, <a class="person" href="/alle?q=%E5%B0%8F%E6%9E%97%E5%8B%9D%E5%BD%A6">小林勝彦</a>, <a class="person" href="/alle?q=%E6%88%90%E7%94%B0%E7%B4%94%E4%B8%80%E9%83%8E">成田純一郎</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=tokuzo+tanaka">Tokuzo Tanaka</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 座頭市兇状旅</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/bulldox">Bulldox</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/bulldox">Bulldox</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Zatoichi  the Fugitive" data-video="VsVLBJpTzuU" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

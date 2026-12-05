@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>HO YU-HUAN ist der Anführer einer Bande, die sich: „DIE GEFURCHTETEN&quot; nennen. Mit einem Papiermesser hat er sich und seine Leute gezeichnet. Seine 18 Männer, die sich als DIE GEFURCHTETEN einen Namen gemacht haben, sind ihm bedingungslos ergeben. Sie berauben die Reichen um die Armen zu schützen - ...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/chan-sing">Chan Sing</a>, <a class="person" href="/alle?q=chia+ling">Chia Ling</a>, <a class="person" href="/alle?q=%E7%8E%8B%E9%81%93">王道</a>, <a class="person" href="/person/lo-lieh">Lo Lieh</a>, <a class="person" href="/alle?q=wen+chiang-lung">Wen Chiang-Lung</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=lin+fu-ti">Lin Fu-Ti</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> Xuan feng shi ba qi</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/retroflix">Retroflix</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/retroflix">Retroflix</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Kung Fu - Die Rache der Gefürchteten" data-video="Nx0do4_yi0A" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

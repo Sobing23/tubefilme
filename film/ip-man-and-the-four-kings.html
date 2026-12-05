@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Im Jahr 1950 strömen zahlreiche Kampfsportmeister nach Hongkong, um dort Kampfsportschulen zu eröffnen. Unter ihnen ist auch der Wing Chun-Meister Ip Man, dessen Kampfkunst einzigartig ist. Er bleibt ungeschlagen und gewinnt schnell an Ruhm, was die Aufmerksamkeit von Zheng Delong, dem Herrscher der berüchtigten Kowloon Walled City, auf sich zieht. In seiner Machtposition bedroht, setzt dieser alles daran, Ip Man loszuwerden, und beschuldigt ihn zu Unrecht eines Verbrechens. Um seine Unschuld zu beweisen, muss sich Meister Ip den Respekt der vier himmlischen Könige erkämpfen - die Herren über Glücksspiel, Prostitution, Alkohol und Gastronomie in Hongkong.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=%E5%94%90%E6%96%87%E9%BE%8D">唐文龍</a>, <a class="person" href="/alle?q=%E6%9E%97%E6%9E%AB%E7%83%A8">林枫烨</a>, <a class="person" href="/alle?q=%E6%A8%93%E5%8D%97%E5%85%89">樓南光</a>, <a class="person" href="/alle?q=zhao+lin">Zhao Lin</a>, <a class="person" href="/alle?q=chen+yuyong">Chen Yuyong</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=fu+liwei">Fu Liwei</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 叶问之九龙城寨</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/free-films-action">Free Films Action</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/free-films-action">Free Films Action</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Ip Man - And The Four Kings" data-video="Y9Au_RcsKYE" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Jack besucht die Schule für Märchenkinder, doch nun ist seine Versetzung gefährdet, weil er in diesem Jahr noch nicht eine vernünftige Heldentat vollbracht hat. Als er hört, dass es zum Beispiel auch heldenhaft ist, wenn man ein persönliches Opfer bringt, tauscht er zum Entsetzen seiner armen Mutter den Computer gegen drei Bohnen. Dann jedoch wächst aus einer der Bohnen eine Ranke in den Himmel und geradewegs zum Schloss eines bösen Riesen. Der hält eine schöne Jungfer gefangen, und Jack wittert die Chance, ein richtiger Held zu werden.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=chevy+chase">Chevy Chase</a>, <a class="person" href="/alle?q=madison+davenport">Madison Davenport</a>, <a class="person" href="/alle?q=emily+rose+everhard">Emily Rose Everhard</a>, <a class="person" href="/alle?q=colin+ford">Colin Ford</a>, <a class="person" href="/alle?q=gilbert+gottfried">Gilbert Gottfried</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=gary+j.+tunnicliffe">Gary J. Tunnicliffe</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/maerchenfilme">Märchenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/maerchenfilme">Märchenfilme</a></p>
     <p><span class="label">Originaltitel:</span> Jack and the Beanstalk</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Jack im Reich der Riesen" data-video="NIkozJcqWm4" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

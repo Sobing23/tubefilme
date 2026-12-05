@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Als einige Freunde der Schauspielerin Liu Jin Shui auf mysteriöse Weise ermordet werden, beginnen Hauptkommissarin Angela und ihre Kollegen Wang Bu’er und Huang Fei Hong in dem Fall zu ermitteln. Eine Hauptverdächtige ist schnell ausgemacht: Liu Jin Shuis betörende Halbschwester Dai Yiyi. Nicht nur, dass sie die Opfer vorher Liu Jin Shui ausgespannt hat, sie hat ihnen auch noch Lebensversicherungen angedreht, bei denen sie die Begünstigte ist. Wang Bu´er spielt den Lockvogel und geht zum Schein eine Verlobung mit Lui Jin Shui ein. Und tatsächlich gerät auch er bald in das tödliche Fadenkreuz des Killers. Doch ist tatsächlich alles so wie es scheint?</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=%E6%96%87%E7%AB%A0">文章</a>, <a class="person" href="/person/jet-li">Jet Li</a>, <a class="person" href="/alle?q=%E5%88%98%E8%AF%97%E8%AF%97">刘诗诗</a>, <a class="person" href="/alle?q=%E9%99%B3%E5%A6%8D%E5%B8%8C">陳妍希</a>, <a class="person" href="/alle?q=%E6%9F%B3%E5%B2%A9">柳岩</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=%E7%8E%8B%E5%AD%90%E9%B8%A3">王子鸣</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 不二神探</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Badges of Fury" data-video="1hxrowIhKRg" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

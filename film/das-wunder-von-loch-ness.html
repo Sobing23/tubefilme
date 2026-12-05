@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der 11-jährige Tim ist den anderen Jungs in seinem Alter weit voraus: Nichts begeistert ihn mehr als Forscher, Mythen, Dinosaurier und Legenden - und die Planung des Lebens seiner Mutter! Eines Tages soll sich Tims Leben jedoch komplett verändern: Im Internet entdeckt er zufällig das Foto eines in Schottland ansässigen Forschers und dieser sieht seinem toten Vater wie aus dem Gesicht geschnitten ähnlich!Der abenteuerlustige Junge macht sich heimlich auf die Reise nach Iverness, dem bekannten schottischen Dorf am Ufer des legendären Loch Ness. Und was ihn dort erwartet, übertrifft Tims kühnste Erwartungen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=lukas+schust">Lukas Schust</a>, <a class="person" href="/alle?q=lisa+martinek">Lisa Martinek</a>, <a class="person" href="/alle?q=thomas+fritsch">Thomas Fritsch</a>, <a class="person" href="/alle?q=hans-werner+meyer">Hans-Werner Meyer</a>, <a class="person" href="/alle?q=karl+merkatz">Karl Merkatz</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=michael+rowitz">Michael Rowitz</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/dinosaurierfilme">Dinosaurierfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/dinosaurierfilme">Dinosaurierfilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinemalegenden">CinemaLegenden</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinemalegenden">CinemaLegenden</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Das Wunder von Loch Ness" data-video="AhrSVyA6tKQ" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

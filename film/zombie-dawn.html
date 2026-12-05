@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Chile, 2006: Ein schrecklicher Unfall in einer Mine löst eine biologische Katastrophe aus. Eine Zombiehorde mit unersättlichem Menschenhunger entsteht dabei und große Teile der chilenischen Bevölkerung fallen den Untoten zum Opfer. Es gibt für die Regierung nur einen Weg: Sie müssen die infizierten Gegenden abschotten und die Zombies von der gesunden Population fernhalten. Das gelingt ihnen auch und sie überlassen das aufgegebene Gebiet den Zombies. Jetzt, 15 Jahre später, sieht sich die Regierung allerdings in der Pflicht, eine Söldnertruppe zu dem Ursprung der Seuche zu schicken, damit festgestellt wird, was die Katastrophe damals ausgelöst hat. Die Gruppe besteht aus Soldaten und Wissenschaftlern, die in der Quarantäne-Zone nach Antworten suchen – und finden: Allerdings entdecken sie mehr als erwartet und laufen am Ende Gefahr, die Seuche auf die gesunde Menschheit loszulassen…</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=sebasti%C3%A1n+accorsi">Sebastián Accorsi</a>, <a class="person" href="/alle?q=guillermo+alfaro">Guillermo Alfaro</a>, <a class="person" href="/alle?q=martin+bohte">Martin Bohte</a>, <a class="person" href="/alle?q=felipe+lobos">Felipe Lobos</a>, <a class="person" href="/alle?q=jorge+magni">Jorge Magni</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=lucio+a.+rojas">Lucio A. Rojas</a>, <a class="person" href="/alle?q=cristian+toledo">Cristian Toledo</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Zombie Dawn" data-video="aDt2fi733dk" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

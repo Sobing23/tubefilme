@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der umtriebige Russe Dimitri Orlowski bestiehlt als Pfaffe verkleidet reiche Bürger. Als er aufgrund seiner Verkleidung einem sterbendem Mann die letzte Ölung erteilen soll, erfährt er aus dessen Munde von einem vergrabenen Goldschatz, dessen Versteck jedoch nur der zum Tode verurteilte mexikanische Bandit Lozoya kennen soll. Kurzerhand sucht er Lozoya im Gefängnis auf und befreit ihn. Er erfährt, dass die Karte zum Schatz auf zwei menschlichen Hinterteilen noch lebender Zeitgenossen eintätowiert wurde. Man bildet also eine Zweckgemeinschaft und begibt sich auf die Suche nach dem Schatz ...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/franco-nero">Franco Nero</a>, <a class="person" href="/person/eli-wallach">Eli Wallach</a>, <a class="person" href="/alle?q=lynn+redgrave">Lynn Redgrave</a>, <a class="person" href="/alle?q=horst+janson">Horst Janson</a>, <a class="person" href="/alle?q=jos%C3%A9+moreno">José Moreno</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=duccio+tessari">Duccio Tessari</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/italowestern">Italowestern</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/italowestern">Italowestern</a></p>
     <p><span class="label">Originaltitel:</span> ¡Viva la muerte... tua!</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Zwei wilde Companeros" data-video="EfxMVJwvi7w" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

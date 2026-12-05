@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Kurz vor Weihnachten plagt ein heftiger Schneesturm das Land und umgestürzte Bäume versperren die Straßen, acht Personen finden keinen Ausweg und suchen Unterschlupf in einer alten Kirche. Es stellt sich heraus, dass jeder von ihnen zurzeit einen schweren Schicksalsschlag verkraften muss. So lassen sich Mary und Joseph Wells (Allison Hossack und Dan Payne) zum Beispiel scheiden und Joseph bringt es nicht übers Herz, seinem Sohn Matt (Valin Shinyei) davon zu erzählen. Währenddessen befindet sich ein frisch verheiratetes Ehepaar zum ersten Mal richtig im Streit. Nach einer Weile bemerken alle acht Menschen, dass sie von den Problemen der anderen lernen und diese mit ihnen gemeinsam bewältigen können. Zusammen könnten sie ein echtes Weihnachtswunder wahr werden lassen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=allison+hossack">Allison Hossack</a>, <a class="person" href="/alle?q=aaron+pearl">Aaron Pearl</a>, <a class="person" href="/alle?q=dan+payne">Dan Payne</a>, <a class="person" href="/alle?q=valin+shinyei">Valin Shinyei</a>, <a class="person" href="/alle?q=jill+morrison">Jill Morrison</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=terry+ingram">Terry Ingram</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a></p>
     <p><span class="label">Originaltitel:</span> Christmas Miracle</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/moviedome">Moviedome</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Das Weihnachtswunder" data-video="zjWUY_CJ4u4" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

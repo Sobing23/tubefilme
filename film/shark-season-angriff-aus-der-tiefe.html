@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Um ein ausgefallenes Fotoshooting zu verwirklichen, planen die drei Freunde Sarah, Jason und Megan einen Kajakausflug zu einer kleinen, neu im Meer entstandenen Felseninsel vor der Küste der Florida Keys. Doch kaum sind sie auf dem abgelegenen Eiland angekommen, wird Jason von einem riesigen weißen Hai attackiert und getötet. Nachdem Sarah noch ihren Dad mit einem letzten Anruf informieren kann, gibt der Akku ihres Handys den Geist auf und die beiden Frauen sind auf sich allein gestellt. Allmählich beginnt die steigende Flut den Felsen zu überspülen und bringt die tödliche Gefahr näher heran. Notgedrungen machen sie sich auf den Weg zurück zum Festland. Doch der Weg ist weit und die kleinen Kajaks bieten keinen Schutz vor den mörderischen Kiefern des riesigen Jägers.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/michael-madsen">Michael Madsen</a>, <a class="person" href="/alle?q=paige+mcgarvin">Paige McGarvin</a>, <a class="person" href="/alle?q=juliana+destefano">Juliana Destefano</a>, <a class="person" href="/alle?q=jack+pearson">Jack Pearson</a>, <a class="person" href="/alle?q=lauren+e.+hubbard">Lauren E. Hubbard</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/jared-cohn">Jared Cohn</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/haifilme">Haifilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/haifilme">Haifilme</a></p>
     <p><span class="label">Originaltitel:</span> Shark Season</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/daredo-tv">daredo TV</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/daredo-tv">daredo TV</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Shark Season - Angriff aus der Tiefe" data-video="8QmaUN3bVQQ" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Leo Cauffield, Chef der britischen Gegenspionage, der versagt hat, zwei befreundete Cambridge-Abgänger zu verhaften – Spione, die gerade zuvor an Moskau verraten haben – tritt zurück und wird Journalist. In Beirut, heimat seines zum Islam konvertierten Vaters, verführt Leo Sally Tyler dazu, sich für ihn von ihrem Ehemann scheiden zu lassen. Ihre glückliche Zeit mit Kindern beider Ehen wird ein paar Jahre später zerstört als Leo plötzlich verschwindet; Sally findet bald heraus, daß er verdächtigt wird, ebenfalls nach Moskau verschwunden zu sein, was sie nicht glauben will. Währenddessen wollen westliche Geheimdienste Leo zurück - tot oder lebendig.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/sharon-stone">Sharon Stone</a>, <a class="person" href="/alle?q=rupert+everett">Rupert Everett</a>, <a class="person" href="/alle?q=julian+wadham">Julian Wadham</a>, <a class="person" href="/alle?q=michael+cochrane">Michael Cochrane</a>, <a class="person" href="/alle?q=anne+lambton">Anne Lambton</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=marek+kanievska">Marek Kanievska</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/agentenfilme">Agentenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/agentenfilme">Agentenfilme</a></p>
     <p><span class="label">Originaltitel:</span> A Different Loyalty</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="The Third Identity - Im Bann der Macht" data-video="ES8weMZpxDA" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

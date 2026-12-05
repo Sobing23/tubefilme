@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Als Kind muss Johnny hilflos bei der Ermordung seines Vaters zusehen, dem von seinen Kameraden Verrat vorgeworfen wurde. Er wächst bei einem Sheriff und dessen Tochter Julie zu einem ernsthaften jungen Mann heran, der das erlebte Trauma mit einem Doppelleben zu verarbeiten sucht. Der sanftmütige Junge wird dann zu einem kaltblütigen Verbrecher, der Soldaten gefangen nimmt und tötet. Die Militärführung beauftragt zur Aufklärung der Verbrechen den klugen und entschlossenen Leutnant Garringo, der nach einigen Kämpfen gegen Banditen ein Freund des Sheriffs und Verehrer von Julie wird. Als er die wahre Geschichte enthüllen kann, wendet sich Garringo an den Sheriff, der zwischen Gefühl und Pflichterfüllung schwankt.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/anthony-steffen">Anthony Steffen</a>, <a class="person" href="/alle?q=solvi+st%C3%BCbing">Solvi Stübing</a>, <a class="person" href="/person/raf-baldassarre">Raf Baldassarre</a>, <a class="person" href="/alle?q=frank+bra%C3%B1a">Frank Braña</a>, <a class="person" href="/alle?q=jos%C3%A9+b%C3%B3dalo">José Bódalo</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=rafael+romero+marchent">Rafael Romero Marchent</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/italowestern">Italowestern</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/italowestern">Italowestern</a></p>
     <p><span class="label">Originaltitel:</span> Garringo</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinemalegenden">CinemaLegenden</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinemalegenden">CinemaLegenden</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Garringo – der Henker" data-video="q2Xb1XSB-QM" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

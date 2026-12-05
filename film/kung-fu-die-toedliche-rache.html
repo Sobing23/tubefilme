@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Lo Cheng will nach zehn Jahren Zuchthaus Rache nehmen. Rache an denen, die inzwischen seine Amüsierlokale übernommen haben. An der Organisation, an Lo Pei. Immer, wenn Cheng Kontakt zu alten Freunden aufnehmen will, geschieht ein Unglück. Tsun Jen, eine ehemalige Freundin, soll ihm helfen, denjenigen zu finden, der ihn ins Zuchthaus gebracht hat. In seiner Gefangenschaft hat Lo Cheng Kung-Fu und Karate in letzter Vollendung gelernt. Hart und unerbittlich kämpft er so lange, bis er schließlich dem Boß der Bande gegenübersteht. Seine Rache ist tödlich...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=paul+chun">Paul Chun</a>, <a class="person" href="/alle?q=betty+ting+pei">Betty Ting Pei</a>, <a class="person" href="/alle?q=bai+ying">Bai Ying</a>, <a class="person" href="/alle?q=cheung+wing-fat">Cheung Wing-Fat</a>, <a class="person" href="/person/phillip-ko-fai">Phillip Ko Fai</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=jimmy+shaw">Jimmy Shaw</a>, <a class="person" href="/alle?q=siu-lung+leung">Siu-Lung Leung</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 偷渡客</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Kung Fu - Die tödliche Rache" data-video="QKzMfQkV3cU" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

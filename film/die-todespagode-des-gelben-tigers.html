@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Der Schwertkämpfer Siang und seine Verlobte Piao Piao sollen den Transport von kaiserlichen Silbertalern sichern! Dabei müssen sie auch an einem berüchtigen Turm vorbeikommen, den Banditen belagern. Sie erhalten unerwartet Hilfe von Yi Lo, einem unschlagbaren Schwertmeister! Piao Piao findet Gefallen an Yi Lo und erweckt dadurch die Eifersucht von Siang. Trotz Siangs Ablehnung gegen ihn, begleitet Yi Lo den Transport. Wie erwartet greifen die Banditen des Turms den Transport an und Siang begreift während der Schlacht, dass er ohne Yi Los Hilfe unterlegen ist. Gemeinsam treten sie gegen den Hauptmann der Banditen an und gegen seine gefährlichsten Kämpfer!</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=david+chiang">David Chiang</a>, <a class="person" href="/alle?q=ti+lung">Ti Lung</a>, <a class="person" href="/alle?q=%E6%9D%8E%E8%8F%81">李菁</a>, <a class="person" href="/alle?q=wong+chung">Wong Chung</a>, <a class="person" href="/alle?q=%E8%B0%B7%E5%B3%B0">谷峰</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/chang-cheh">Chang Cheh</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 保鏢</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Die Todespagode des gelben Tigers" data-video="sTqpwAZQkoQ" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

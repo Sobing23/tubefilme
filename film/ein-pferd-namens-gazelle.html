@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Jean-Francois Pignon ist 12 Jahre alt, als ihm sein Vater ein Fohlen schenkt. Er nennt es Gazelle, und nachdem anfangs alles schiefläuft mit der jungen Stute, findet der kluge Junge heraus, wie er richtig mit ihr umgehen muss. Schließlich werden sie beste Freunde. Jean-Francois zeigt großes Talent und wird ein Pferdetrainer, der im Laufe der Jahre zu einer weltweit anerkannten Koryphäe aufsteigt. Doch da ist immer noch der Stachel des Betruges, den er einst erlebt hat und der ihn zu einem hartherzigen Mann hat werden lassen. Erst als er zu Gott findet und dort Vergebung kennenlernt, kann er zu einem wirklich glücklichen Menschen werden, der Gottes Liebe weitergibt. Der Spielfilm wurde von Jean-Francois Pignon produziert und er spielt sich auch selbst. Mit diesem Film will der berühmte Pferdetrainer seine Glaubensgeschichte erzählen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=jean-fran%C3%A7ois+pignon">Jean-François Pignon</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=jean-fran%C3%A7ois+pignon">Jean-François Pignon</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a>, <a href="/thema/christliche-filme">Christliche Filme</a>, <a href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/kinderfilme-fsk-0">Kinderfilme ohne Altersbeschränkung</a>, <a class="person" href="/thema/christliche-filme">Christliche Filme</a>, <a class="person" href="/thema/hunde-und-pferdefilme">Hunde- und Pferdefilme</a></p>
     <p><span class="label">Originaltitel:</span> Gazelle</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Ein Pferd namens Gazelle" data-video="MWKq5q7yFUY" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

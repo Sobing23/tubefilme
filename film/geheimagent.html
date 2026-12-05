@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>10. Mai 1916. Der britische Spion Edgar Brodie ist tot - so berichtet jedenfalls die Presse. Tatsächlich nimmt er vielmehr eine neue Identität an, da er als Geheimagent in der Schweiz zum Einsatz kommen soll. Als Richard Ashenden soll er dort einen unbekannten Spion töten, bevor dieser sich in feindliches Gebiet absetzt. Die Tat wird ihm als notwendig aufgetragen, um britische Interessen in einer Nahostkrise zu wahren. Ein aus Mexiko stammender Kollege, genannt &quot;der General&quot;, soll Ashenden begleiten. In seinem Hotelzimmer trifft Ashenden mit der als seine Ehefrau getarnte Spionin Elsa zusammen, die gerade Besuch hat von ihrem Verehrer Marvin. Elsa ist zunächst Feuer und Flamme für den Mordauftrag und hält das Ganze für ein großes Abenteuer...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=madeleine+carroll">Madeleine Carroll</a>, <a class="person" href="/alle?q=john+gielgud">John Gielgud</a>, <a class="person" href="/alle?q=peter+lorre">Peter Lorre</a>, <a class="person" href="/alle?q=robert+young">Robert Young</a>, <a class="person" href="/alle?q=percy+marmont">Percy Marmont</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/alfred-hitchcock">Alfred Hitchcock</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/agentenfilme">Agentenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/agentenfilme">Agentenfilme</a></p>
     <p><span class="label">Originaltitel:</span> Secret Agent</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Geheimagent" data-video="vCA1S8Si8Nw" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

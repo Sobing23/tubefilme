@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Kwang Wei und seine Freunde gehen wieder mal ihrer Lieblingsbeschäftigung nach - tauchen nach Korallenbänken. Aber anstatt der Korallen finden sie Kisten mit Gold, die am Meeresboden versteckt wurden. Zuerst wollen sie den Fund der nächsten Polizeidienststelle melden, aber dann beschließen sie, den Fund geheim zu halten, um so einer Goldschmugglerbande auf die Spur zu kommen. Ah Keung kann der Versuchung nicht widerstehen. Er nimmt einen Teil des Goldschatzes an sich, um ihn zu Geld zu machen. Als die Goldschmuggler feststellen, daß ein Teil des Goldschatzes gestohlen wurde und plötzlich auf dem schwarzen Markt in Hong Kong auftaucht, beschließen sie, der Sache nachzugehen. Die Freunde bekommen bald zu spüren, was es heißt, die Unterwelt von Hong Kong zum Gegner zu haben. Gnadenlos ist der Kampf und sie haben keine Chance - einer nach dem anderen muß sterben. Kwang Wei ist der einzige Überlebende. Er kennt nur ein Ziel: Rache für die Freunde - und zwar ohne das Gesetz...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=ho+tsung-tao">Ho Tsung-Tao</a>, <a class="person" href="/alle?q=%E9%9F%A9%E5%9B%BD%E6%9D%90">韩国材</a>, <a class="person" href="/person/phillip-ko-fai">Phillip Ko Fai</a>, <a class="person" href="/alle?q=wai+lit">Wai Lit</a>, <a class="person" href="/alle?q=%E9%87%91%E8%BB%8D">金軍</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=%E6%A1%82%E6%B2%BB%E6%B4%AA">桂治洪</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     <p><span class="label">Originaltitel:</span> 匯峰號黃金大風暴</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/draco-actionfilme">Draco Actionfilme</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/draco-actionfilme">Draco Actionfilme</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Rache ohne Gesetz" data-video="lVon9Id3iE8" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

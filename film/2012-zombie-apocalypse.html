@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,16 +76,29 @@
     <p>Wenn du 2012 Zombie Apocalypse siehst, dann siehst du pure Asylum-DNA in Aktion: kompromisslos, überdreht, mit mutigen Ideen trotz Mini-Budget. Das Studio ist berühmt geworden durch unkonventionelle Horror- und Sci-Fi-Blockbuster („Mockbusters“ &amp; Kultfilme), die sich weit abseits des Mainstreams bewegen. Hier wird bewusst mit Genre-Klischees gespielt, die Effekte sind ausladend, und der Spaßfaktor wird nie vernachlässigt – gerade das macht den Kultstatus vieler Filme möglich. Wer Asylum draufschreibt, bekommt garantiert trashige Spannung, mutierte Kreaturen und Unterhaltung bis zur letzten Minute.</p>
     
     
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/filmalarm">Filmalarm</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/filmalarm">Filmalarm</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="2012 ZOMBIE APOCALYPSE" data-video="aX15UTITAqU" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

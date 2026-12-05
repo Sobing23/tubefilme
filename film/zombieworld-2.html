@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Zombieworld ist eine Horroranthologie von Ruthless Pictures. Der Film setzt sich aus verschiedenen Zombie-Kurzfilmen von Regisseuren wie Peter Horn, Jared Marshall, Luke Guidici, Jesse Badget, Adrian Cardona, Paul Shrimpton und vielen weiteren zusammen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=no%C3%A9+blancafort">Noé Blancafort</a>, <a class="person" href="/alle?q=lauren+brady">Lauren Brady</a>, <a class="person" href="/alle?q=jeff+newman">Jeff Newman</a>, <a class="person" href="/person/bill-oberst-jr">Bill Oberst Jr.</a>, <a class="person" href="/alle?q=zack+price">Zack Price</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=jesse+baget">Jesse Baget</a>, <a class="person" href="/alle?q=adri%C3%A1n+cardona">Adrián Cardona</a>, <a class="person" href="/alle?q=rafa+dengr%C3%A1">Rafa Dengrá</a>, <a class="person" href="/alle?q=luke+guidici">Luke Guidici</a>, <a class="person" href="/alle?q=phil+haine">Phil Haine</a>, <a class="person" href="/alle?q=peter+horn">Peter Horn</a>, <a class="person" href="/alle?q=jared+marshall">Jared Marshall</a>, <a class="person" href="/alle?q=cameron+mcculloch">Cameron McCulloch</a>, <a class="person" href="/alle?q=david+mu%C3%B1oz">David Muñoz</a>, <a class="person" href="/alle?q=adam+o'brien">Adam O&#39;Brien</a>, <a class="person" href="/alle?q=zachary+ramelan">Zachary Ramelan</a>, <a class="person" href="/alle?q=paul+shrimpton">Paul Shrimpton</a>, <a class="person" href="/alle?q=vedran+marjanovi%C4%87+wekster">Vedran Marjanović Wekster</a>, <a class="person" href="/alle?q=tommy+woodard">Tommy Woodard</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/screamtime">Screamtime</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/screamtime">Screamtime</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Zombieworld" data-video="HPotJ9FHgCQ" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

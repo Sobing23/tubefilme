@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>London 1902, der berühmte Meisterdetektiv Sherlock Holmes führt ein einsames Dasein, seit Dr. John Watson mit einer amerikanischen Psychologin verlobt ist. Doch die Lethargie hat ein Ende, als eine Frauenleiche aus der Themse gefischt wird. Der Seidenstrumpf, der in ihrer Kehle gefunden wird, deutet auf ein Opfer aus besseren Kreisen hin. Die High Society ist schockiert. Gerade jetzt, wo die Töchter aus gutem Hause sich für potentielle Ehemänner herausputzen, macht ein verrückter Mörder Jagd auf sie! Bald gibt es ein zweites Opfer, Georgina Massingham. Und der Schurke, der sie auf dem Gewissen hat, scheint nicht zu beabsichtigen, jetzt aufzuhören. Holmes braucht die Hilfe seines alten Freundes Watson und jede Menge Scharfsinn, um diesen verzwickten Fall zu lösen.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=rupert+everett">Rupert Everett</a>, <a class="person" href="/alle?q=ian+hart">Ian Hart</a>, <a class="person" href="/alle?q=nicholas+palliser">Nicholas Palliser</a>, <a class="person" href="/alle?q=neil+dudgeon">Neil Dudgeon</a>, <a class="person" href="/alle?q=anne+carroll">Anne Carroll</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=simon+cellan+jones">Simon Cellan Jones</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/sherlock-holmes-filme">Sherlock-Holmes-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/sherlock-holmes-filme">Sherlock-Holmes-Filme</a></p>
     <p><span class="label">Originaltitel:</span> Sherlock Holmes and the Case of the Silk Stocking</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/planet-movies">Planet Movies</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/planet-movies">Planet Movies</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Sherlock Holmes - Der Seidenstrumpfmörder" data-video="5AJR6fotkRw" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

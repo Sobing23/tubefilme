@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,16 +76,29 @@
     <p>Eine sehr persönliche Dokumentation über die Gründerin der Hilfsorganisation stoffwechsel e.V. mit umfangreichem Originalmaterial und zahlreichen Statements von Zeitzeugen. Sabine Ball (1925-2009) zählt zu den faszinierendsten Frauen der christlichen Zeitgeschichte. Ihr bewegtes Leben liest sich wie ein Roman: Als junge Frau erlebt sie in Königsberg und Dresden die Schrecken des Zweiten Weltkriegs. Später zieht sie nach Amerika, wo sie einen Millionär heiratet und in die High Society aufsteigt. Doch schließlich bricht sie aus all dem aus, lebt zunächst in einer Hippie-Kommune und findet endlich zum Glauben an Jesus Christus. Unter Gottes Führung wird sie zum Segen für viele: Zurück in Deutschland hilft sie Problemkindern und - Jugendlichen von Alkohol, Drogen und Kriminalität wegzukommen und gründet den Hilfsverein stoffwechsel e.V.</p>
     
     
-    <p><span class="label">Themen:</span> <a href="/thema/christliche-filme">Christliche Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/christliche-filme">Christliche Filme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/himmlisches-kino">Himmlisches Kino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/himmlisches-kino">Himmlisches Kino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Sabine Ball - Sehnsucht nach Leben - Portrait" data-video="fVnriGorfJU" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

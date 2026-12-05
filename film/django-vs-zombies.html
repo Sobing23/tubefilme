@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Die Jagd auf einen ausgebrochenen Apachen-Krieger führt den Kopfgeldjäger Django Mortimer 1849 durch eine fast verlassen kalifornische Goldgräbersiedlung. Die noch verbliebenen Minenarbeiter zeigen ihm einen Weg in die Berge, den der flüchtige Apache genommen hat. Kaum ist Django weitergezogen, stoßen die Minenarbeiter auf einen seltsamen Asteroiden, der vor Millionen Jahren im Bergmassiv eingeschlagen sein muss. Doch der Fund ist gefährlich: Beim Versuch den Stein zu bergen, treten toxische Substanzen aus,, die alle, die damit in Berührung kommen. zu blutdurstigen Zombies machen. Als wenig Später Django triumphierend mit dem Apachen zurück in die Siedlung kommt, sieht er sich einer Horde Zombies gegenüber. Wenn sie überleben wollen müssen sie nun zusammen kämpfen ...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=david+a.+lockhart">David A. Lockhart</a>, <a class="person" href="/alle?q=camille+montgomery">Camille Montgomery</a>, <a class="person" href="/alle?q=rick+mora">Rick Mora</a>, <a class="person" href="/alle?q=robert+amstler">Robert Amstler</a>, <a class="person" href="/alle?q=autumn+harrison">Autumn Harrison</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/person/rene-perez">Rene Perez</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/italowestern">Italowestern</a>, <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/italowestern">Italowestern</a>, <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     <p><span class="label">Originaltitel:</span> The Dead and the Damned</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/cinenet-deutschland">CiNENET Deutschland</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Django vs. Zombies" data-video="dNakxlAXqnA" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Jet Li spielt einen Polizist der Undercover gegen einen Schmugglerring ermittelt: Zu allem übel wird er noch von Anita Mui verfolgt, die als Inspektorin der Hongkonger Polizei arbeitet. Als Jet Lis schwerkranke Frau stirbt, beschließt er seinen kleinen Sohn mit sich zu nehmen. Als Anita Mui von seinem Schicksal erfährt, beschließt sie, zusammen mit Jet Li und seinem Sohn zu arbeiten. Jet Li schafft es sogar soweit, dass er in die Organisation eingeschleust wird, doch es kommt zu Problemen, als Mitglieder des Schmugglerrings einen kleinen Spion erwischen, der aber in Wirklichkeit Je Lis Sohn ist. Jet Li soll den kleinen Jungen vor den Augen des Anführers umbringen...</p>
     <p><span class="label">Mit:</span> <a class="person" href="/person/jet-li">Jet Li</a>, <a class="person" href="/alle?q=xie+miao">Xie Miao</a>, <a class="person" href="/alle?q=anita+mui">Anita Mui</a>, <a class="person" href="/alle?q=blackie+ko">Blackie Ko</a>, <a class="person" href="/alle?q=yu+rongguang">Yu Rongguang</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=corey+yuen">Corey Yuen</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a>, <a href="/thema/agentenfilme">Agentenfilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a>, <a class="person" href="/thema/agentenfilme">Agentenfilme</a></p>
     <p><span class="label">Originaltitel:</span> 給爸爸的信</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/weloadtv">weloadtv</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Jet Li is The Hero" data-video="GB7foD_Xlyg" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

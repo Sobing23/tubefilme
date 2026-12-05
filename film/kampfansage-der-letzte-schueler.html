@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>Berlin 2045: Die Stadt versinkt in Angst und Chaos. Deutschland ist am Boden, die Wirtschaft ist zusammengebrochen, und jahrelange Bürgerkriege haben das Land ausgeblutet. Die wenigen Überlebenden leiden unter der Herrschaft von Bosco, einem grausamen Soldatenkönig, der mit seiner Armee aus brutalen Kung-Fu-Kämpfern immer mehr Städte unterwirft. Um unbesiegbar zu werden, will er sich eine geheime Kampftechnik aneignen. Bosco lässt den alten Kampfkunstmeister ermorden und stiehlt das Buch, das die Beschreibung der Kampftechnik enthält. Jonas, der letzte Schüler des alten Meisters, macht sich Monate später auf, um den Tod seines Lehrers zu rächen und das Buch zurückzuholen. Während seiner Reise trifft Jonas auf eine Gruppe Jugendlicher, die mit bescheidenen Mitteln gegen Boscos Armeen kämpfen. Zusammen mit dem Draufgänger Vinzent formt Jonas aus ihnen eine Widerstandsbewegung und nimmt den Kampf gegen die Übermacht von Boscos Soldaten auf.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=mathis+landwehr">Mathis Landwehr</a>, <a class="person" href="/alle?q=esther+schweins">Esther Schweins</a>, <a class="person" href="/alle?q=volkram+zschiesche">Volkram Zschiesche</a>, <a class="person" href="/alle?q=christian+monz">Christian Monz</a>, <a class="person" href="/alle?q=sinta+weisz">Sinta Weisz</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=johannes+jaeger">Johannes Jaeger</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/martial-arts-filme">Martial-Arts-Filme</a></p>
     
-    <p><span class="label">Quelle:</span> <a href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/netzkino">Netzkino</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="Kampfansage - Der letzte Schüler" data-video="Kazmgqek6To" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player

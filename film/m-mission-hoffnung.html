@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
-<link rel="stylesheet" href="/film/style.css?v=7f4eacb9">
+<link rel="stylesheet" href="/film/style.css?v=cf421318">
 </head>
 <body>
 <header class="top">
@@ -76,9 +76,10 @@
     <p>In einer durch einen Virus zerstörten Welt lebt der achtjährige Marko mit seinem verschlossenen Vater tief im abgeschiedenen, dichten Wald. Doch sein Leben ändert sich schlagartig, als er einen unschuldigen, sanftmütigen Jungen mit Down-Syndrom namens Miko kennenlernt. Die beiden werden Freunde, doch nach einem dramatischen Zwischenfall müssen sie ihre Heimat hinter sich lassen und sich auf eine Reise begeben, bei der sie sich den schrecklichen Gefahren der Außenwelt stellen müssen, die im Schatten lauern.  Die zweite Regiearbeit „M - Mission Hoffnung“ des gefeierten Regisseurs Vartan Tozijas lässt sich zweifelsohne als ersten mazedonischen Zombiefilm bezeichnen und ist weit mehr als nur ein Horrorschocker.</p>
     <p><span class="label">Mit:</span> <a class="person" href="/alle?q=matej+sivakov">Matej Sivakov</a>, <a class="person" href="/alle?q=sa%C5%A1ko+kocev">Saško Kocev</a>, <a class="person" href="/alle?q=aleksandar+ni%C4%8Dovski">Aleksandar Ničovski</a>, <a class="person" href="/alle?q=kamka+tocinovski">Kamka Tocinovski</a>, <a class="person" href="/alle?q=bojana+gregori%C4%87+vejzovi%C4%87">Bojana Gregorić Vejzović</a></p>
     <p><span class="label">Regie:</span> <a class="person" href="/alle?q=vardan+tozija">Vardan Tozija</a></p>
-    <p><span class="label">Themen:</span> <a href="/thema/zombiefilme">Zombiefilme</a></p>
+    <p><span class="label">Themen:</span> <a class="person" href="/thema/zombiefilme">Zombiefilme</a></p>
     <p><span class="label">Originaltitel:</span> M</p>
-    <p><span class="label">Quelle:</span> <a href="/kanal/dzango">Dzango</a> auf YouTube</p>
+    <p><span class="label">Quelle:</span> <a class="person" href="/kanal/dzango">Dzango</a> auf YouTube</p>
+    <p class="melden"><button type="button" data-film="M - Mission Hoffnung" data-video="z2Io131k9CU" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   <div class="similar">
@@ -108,7 +109,19 @@
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
-  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"
+Seite: "+location.href+"
+Video: https://www.youtube.com/watch?v="+b.dataset.video+"
+
+Was stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)
+
+";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
+  <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 <script>
 // Das Video wird erst auf Klick geladen. Ein sofort eingebundener Player
