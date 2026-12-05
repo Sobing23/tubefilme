@@ -669,6 +669,14 @@ Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 13
 
 Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
 
+## Neu-Seite, RSS, Bestenlisten, Fehler melden (05.12.2026)
+
+- **/neu** und **/feed.xml** (RSS 2.0, 60 Einträge): Filme, die in den letzten 14 Tagen in die Bibliothek kamen. Grundlage ist `data/aufgenommen.json` (Video → Tag der ersten Veröffentlichung bei uns); build-site.js trägt neue Videos mit dem heutigen Tag (Berlin) ein. Erstbefüllung aus der Git-Geschichte von data/filme.json ab 20.11.2026; ältere Filme tragen ihr YouTube-Uploaddatum. Je TMDB-Film nur ein Upload. Die Startseiten-Reihe „Neu dazugekommen“ sortiert seitdem auch nach diesem Tag und verlinkt /neu.
+- **Bestenlisten /liste/<slug>** und Übersicht /liste aus `config/listen.json`: Auswahl mit denselben Regeln wie die Themen, Mindeststimmen, Sortierung nach gewichteter Note, je TMDB-Film einmal, 25 Plätze. Je Eintrag Poster, Eckdaten, Regie/Besetzung (verlinkt), Note mit Stimmenzahl und die ersten Sätze der Beschreibung. Monat im Seitentitel, Stand-Datum im Text. Die Listen erneuern sich täglich — Einleitungen deshalb ohne einzelne Plätze. Prüfen: `node scripts/listen-pruefen.js [slug]`. Stand: Western, Horror, Weihnachtsfilme für die Familie, Kinderfilme, Filmklassiker.
+- **„Fehler melden“** auf jeder Filmseite: öffnet eine vorausgefüllte E-Mail (Film, Seite, Video). Die Adresse wird erst beim Klick per Skript zusammengesetzt, damit sie nicht als Klartext auf 8.000 Seiten steht.
+- **/quellen** zeigt seit dem 05.12.2026 abends keine Kanaltabelle mehr (Wunsch: die vollständige Quellenliste nicht frei einsehbar machen); Text, Regeln und FAQ bleiben.
+- Fußzeile und Startseite verlinken zusätzlich „Neu“ und „Bestenlisten“.
+
 ## Quellen- und Kanalseiten, Navigation (05.12.2026)
 
 - **/quellen** („Welche YouTube-Kanäle sind legal?“): alle Kanäle mit Filmzahl und Rechteinhaber, unsere Aufnahmeregeln, FAQ (auch als FAQPage-Daten). Die Regeln fassen zusammen, wie unter „Bewusst nicht aufgenommen“ geprüft wird — ändert sich das Vorgehen, `quellenSeite` in build-site.js mitändern. Abgelehnte Kanäle werden dort bewusst **nicht** genannt.
