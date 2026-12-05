@@ -28,6 +28,8 @@ const SATZ_WEG = [
   /ganze[rn]? \S*film|full movie|kostenlos|gratis|in voller länge|auf deutsch\b|in hd\b|\bhd\b/i,
   /schau (dir )?(jetzt )?(den|diesen) film|jetzt ansehen|viel spaß|gute unterhaltung|danke(,| für| dass)/i,
   /dein ansehen|unterstützung/i,
+  // Sie-Form der Aufrufe (CiNENET): "Was denken Sie ...?", "Hat Ihnen der Film gefallen?"
+  /was denken sie|hat ihnen|gefällt ihnen|schreiben sie (uns|es)|der sie bis zum ende|hauptdarsteller\s*:/i,
   /^(genres?|stichworte|tags|kategorie)\s*:/i,
   /amazon|prime video|netflix|instagram|facebook|tiktok|twitter/i,
 ];
@@ -86,7 +88,16 @@ const MAX_ZEICHEN = 600;
 export function inhaltAusBeschreibung(video, filmTitel, kanalZeilen) {
   const titelN = norm(filmTitel);
   const behalten = [];
-  for (const roh of (video.description || "").split(/\n+/)) {
+  // " | " trennt bei CiNENET Abo-Aufruf und Inhalt in EINER Zeile
+  // ("Kanal abonnieren ...: https://... | „A Rebel Born“ zeichnet ...").
+  // Ohne Teilung fiel die ganze Zeile samt Inhaltstext wegen des Links weg
+  // -- 60 CiNENET-Filme blieben so ohne Beschreibung. Geteilt wird nur, wenn
+  // die Zeile einen Link enthält: Bei anderen Kanälen steht vor dem "|" oft
+  // ein Werbesatz, der sonst als Inhalt durchrutschen würde.
+  const zeilen = (video.description || "")
+    .split(/\n+/)
+    .flatMap((z) => (/https?:\/\/|www\./i.test(z) ? z.split(/\s+\|\s+/) : [z]));
+  for (const roh of zeilen) {
     // Emojis am Zeilenanfang sind Deko ("🛑 Als Shanice erfährt ...") -- weg,
     // bevor geprüft wird; sonst fiele der ganze erste Satz als "Aufhänger" weg
     const zeile = ws(roh).replace(/^[\s~\p{Extended_Pictographic}\uFE0F\u200D]+/u, "");

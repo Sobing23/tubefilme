@@ -124,6 +124,7 @@
       "vacation"
     ],
     "ausschluss": [
+      "on the beach",
       "weihnacht",
       "christkind",
       "heiligabend",
@@ -193,7 +194,7 @@
       "schüler",
       "lehrer",
       "klassenfahrt",
-      "internat",
+      "internat(?!ional)",
       "abitur",
       "abschlussball"
     ],
@@ -206,12 +207,12 @@
     ],
     "inhaltWoerter": [
       "klassenfahrt",
-      "internat",
+      "internat(?!ional)",
       "abschlussball",
-      "high ?school",
       "schulklasse"
     ],
     "ausschluss": [
+      "natalee holloway",
       "weihnacht",
       "christkind",
       "heiligabend",

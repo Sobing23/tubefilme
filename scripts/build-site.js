@@ -712,7 +712,25 @@ export function themaDesMonats(filme, datum = berlinDatum()) {
   let kandidaten = geeignet(def.minBewertung ?? 5.8);
   if (kandidaten.length < 4) kandidaten = geeignet(0);
 
-  kandidaten.sort((a, b) => Number(b.perWort) - Number(a.perWort) || (b.m.voteAverage || 0) - (a.m.voteAverage || 0));
+  // Gewichtete Note statt TMDB-Durchschnitt (seit 05.12.2026): Mit der
+  // reinen Note standen Filme mit einer einzigen 10 vorn ("Waldwinter",
+  // "Herzrasen", "Die schwarze Bande") -- bei den Genre-Monaten (Western,
+  // Krimi, Valentinstag) fast der ganze Slider. Mittelwert hier lokal
+  // berechnet, weil die Themenseiten vor notenMittelSetzen gebaut werden.
+  let summe = 0;
+  let stimmen = 0;
+  for (const m of filme) {
+    if (m.voteCount > 0 && m.voteAverage) {
+      summe += m.voteAverage * m.voteCount;
+      stimmen += m.voteCount;
+    }
+  }
+  const mittel = stimmen > 0 ? summe / stimmen : 6;
+  const note = (m) => {
+    const v = m.voteCount || 0;
+    return (v / (v + MINDEST_STIMMEN)) * (m.voteAverage || 0) + (MINDEST_STIMMEN / (v + MINDEST_STIMMEN)) * mittel;
+  };
+  kandidaten.sort((a, b) => Number(b.perWort) - Number(a.perWort) || note(b.m) - note(a.m));
   const gesehen = new Set();
   const pool = [];
   for (const { m } of kandidaten) {
