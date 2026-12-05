@@ -1,34 +1,438 @@
 [
   {
-    "videoId": "b_5mDYhZQkg",
-    "youtubeTitle": "Sie kämpfen gegen Kreaturen, die aus den Tiefen der Erde gekrochen sind | ACTIONFILM",
-    "suchbegriff": "Sie kämpfen gegen Kreaturen, die aus den Tiefen der Erde gekrochen sind",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Die Vögel\" aus der Beschreibung ohne Jahr/Besetzung",
-    "tmdbTopKandidat": {
-      "id": 571,
-      "title": "Die Vögel",
-      "release_date": "1963-03-28"
-    }
-  },
-  {
-    "videoId": "zJelZ6lnL0U",
-    "youtubeTitle": "🔥🤠 Gnadenloser Kampf um ihre Freiheit | Diesen Western darfst du nicht verpassen! | Filme Deutsch",
-    "suchbegriff": "Gnadenloser Kampf um ihre Freiheit",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Morningstar\" aus der Beschreibung ohne Jahr/Besetzung",
-    "tmdbTopKandidat": {
-      "id": 1743062,
-      "title": "Morningstar",
-      "release_date": "2024-07-01"
-    }
-  },
-  {
-    "videoId": "Y-emoe1rjYM",
-    "youtubeTitle": "🔥 Ein packender SCI-FI THRILLER! Sechs Rebellen kämpfen ums Überleben | Ganzer Film auf Deutsch",
-    "suchbegriff": "Ein packender SCI-FI THRILLER! Sechs Rebellen kämpfen ums Überleben",
+    "videoId": "Cm81YuBLwoo",
+    "youtubeTitle": "Der unbesiegbare Reiter | Abenteuer, Action | Der unbesiegbare maskierte Reiter",
+    "suchbegriff": "Der unbesiegbare Reiter",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "yhJuXVFWuk0",
+    "youtubeTitle": "🎬 Das Gesetz des Rio Grande | HD | Western | Ganzer Film auf Deutsch",
+    "suchbegriff": "Das Gesetz des Rio Grande",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "FQT0oF74mKA",
+    "youtubeTitle": "Lightning Bill Carson | Western | Ganzer Film",
+    "suchbegriff": "Lightning Bill Carson",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "1qaKFCy9uvg",
+    "youtubeTitle": "Sehen Sie \"Der letzte Mohikaner\" (1965) - Ganzer Film auf Deutsch.",
+    "suchbegriff": "Sehen Sie \"Der letzte Mohikaner\"",
+    "erwartetesJahr": "1965",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "iovhCNtT6CU",
+    "youtubeTitle": "Showdown an der Grenze | Per una bara piena di dollari 4k",
+    "suchbegriff": "Showdown an der Grenze",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "y075Na3eyfE",
+    "youtubeTitle": "Django und die Bluthunde | Western Komplett I Entführung, Gold & Rache",
+    "suchbegriff": "Django und die Bluthunde",
+    "erwartetesJahr": null,
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 43)",
+    "tmdbTopKandidat": {
+      "id": 92312,
+      "title": "Django und die Bande der Bluthunde",
+      "release_date": "1969-11-08"
+    }
+  },
+  {
+    "videoId": "-R8h7MOQ22M",
+    "youtubeTitle": "Django – Der lautlose Killer | Spaghetti Western Komplett I Rache und Banditen",
+    "suchbegriff": "Django – Der lautlose Killer",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Django\" ohne Jahr/Besetzung -- Rest des Titels (\"lautlose killer\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 10772,
+      "title": "Django",
+      "release_date": "1966-04-06"
+    }
+  },
+  {
+    "videoId": "_KMFqSIfmS0",
+    "youtubeTitle": "The Cold Killer (El Desperado) | Italowestern-Klassiker | Ganzer Film Deutsch",
+    "suchbegriff": "The Cold Killer",
+    "erwartetesJahr": null,
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 43)",
+    "tmdbTopKandidat": {
+      "id": 984715,
+      "title": "Wettlauf durch die weiße Hölle",
+      "release_date": "1996-01-09"
+    }
+  },
+  {
+    "videoId": "BuSRke4VLx8",
+    "youtubeTitle": "Die wilde Meute I Ganzer Film Deutsch | HD | Sozialkritischer Action-Thriller",
+    "suchbegriff": "Il tempo degli assassini, auch bekannt als Youth Killer",
+    "erwartetesJahr": "1975",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "jBdkS3ez70o",
+    "youtubeTitle": "Western Jack Ganzer Film Deutsch - Italowestern Goldrausch & Rache",
+    "suchbegriff": "Lo straniero senza nome Jahr: 1967 Regie: Luigi Vanzi Hauptdarsteller: Tony Anthony, Daniele Vargas, Ettore Manniù.",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "pcwdbHa9Zkw",
+    "youtubeTitle": "Ich will deinen Kopf Ganzer Western-Film Deutsch - Klassischer Italowestern",
+    "suchbegriff": "Quel maledetto giorno d'inferno Jahr: 1969 Regie: Demofilo Fidani Hauptdarsteller: Jack Betts, Gordon Mitchell, Jeff Cameron.",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "pfQY3fYOGRg",
+    "youtubeTitle": "Ganzer Western Film | Der vergessene Pistolero (Il pistolero dell'Ave Maria) 1969",
+    "suchbegriff": "Ganzer Western Film",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "aea1qiVTcUo",
+    "youtubeTitle": "Zwei Colts und ein Feigling | HD | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "Zwei Colts und ein Feigling",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "3DyBPqRzQWI",
+    "youtubeTitle": "Django – Kreuze im blutigen Sand | HD | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "Django – Kreuze im blutigen Sand",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Django\" ohne Jahr/Besetzung -- Rest des Titels (\"kreuze blutigen sand\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 10772,
+      "title": "Django",
+      "release_date": "1966-04-06"
+    }
+  },
+  {
+    "videoId": "QQOpn2v1EAY",
+    "youtubeTitle": "Das Gesetz des Rio Grande | HD | Western | Ganzer Film auf Deutsch",
+    "suchbegriff": "Das Gesetz des Rio Grande",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "iBOKqoZ7OGo",
+    "youtubeTitle": "...und Sartana tötet sie alle | HD | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "und Sartana tötet sie alle",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 69) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 95835,
+      "title": "... und Santana tötet sie alle",
+      "release_date": "1970-09-11"
+    }
+  },
+  {
+    "videoId": "UclwAud0yIc",
+    "youtubeTitle": "Sabata der Killer | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "Sabata der Killer",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 56) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 58868,
+      "title": "Galgenvögel sterben einsam",
+      "release_date": "1970-09-12"
+    }
+  },
+  {
+    "videoId": "sYnJJu6xNRo",
+    "youtubeTitle": "3 Kugeln für ein Ave Maria | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "3 Kugeln für ein Ave Maria",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 70) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 61738,
+      "title": "Seine Kugeln pfeifen das Todeslied",
+      "release_date": "1969-10-17"
+    }
+  },
+  {
+    "videoId": "jf-KCx5QG5M",
+    "youtubeTitle": "Trinity und Sartana, Söhne des Westens | HD | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "Trinity und Sartana, Söhne des Westens",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "B5WfzrFDwLU",
+    "youtubeTitle": "Rache ist ein Gericht, das kalt serviert wird | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "Rache ist ein Gericht, das kalt serviert wird",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "Qe8FbzNoHLo",
+    "youtubeTitle": "Der größte Raubüberfall im Westen  | HD | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "Der größte Raubüberfall im Westen",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "6_lkbquMl0k",
+    "youtubeTitle": "Eine Leiche für Ringo | Italowestern | Ganzer Film auf Deutsch",
+    "suchbegriff": "Eine Leiche für Ringo",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "G27P2n2h9wc",
+    "youtubeTitle": "Fremder... mach das Kreuzzeichen! (1968) | Straniero... fatti il segno della croce! | HD | western",
+    "suchbegriff": "Fremder... mach das Kreuzzeichen!",
+    "erwartetesJahr": "1968",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "ByzO85S4XUg",
+    "youtubeTitle": "Glaube oder Rache? | Der Mönch mit der Todeskralle | Ganzer Film Deutsch",
+    "suchbegriff": "Glaube oder Rache?",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "L8SGcbgxTmI",
+    "youtubeTitle": "Gesucht: Ringo: Wegen des Verbrechens der Rache | Kompletter Italo-Western",
+    "suchbegriff": "Gesucht: Ringo: Wegen des Verbrechens der Rache",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Gesucht\" ohne Jahr/Besetzung -- Rest des Titels (\"ringo wegen des verbrechens rache\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 736732,
+      "title": "Broker - Familie gesucht",
+      "release_date": "2022-06-08"
+    }
+  },
+  {
+    "videoId": "GhFFgGgnbAE",
+    "youtubeTitle": "Aschenputtel – Der verlorene Schuh verändert ihr Schicksal für immer 👠✨ Märchenklassiker",
+    "suchbegriff": "Aschenputtel – Der verlorene Schuh verändert ihr Schicksal für immer 👠✨ Märchenklassiker",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Aschenputtel\" ohne Jahr/Besetzung -- Rest des Titels (\"verlorene schuh verandert ihr schicksal fur immer marchenklassiker\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 1067100,
+      "title": "Aschenputtel",
+      "release_date": "2011-12-25"
+    }
+  },
+  {
+    "videoId": "QMGBYteRVxs",
+    "youtubeTitle": "Rumpelstilzchen ✨ Das liebevolle Grimm-Märchen über Gold, Mut und ein geheimnisvolles Männlein",
+    "suchbegriff": "Rumpelstilzchen ✨ Das liebevolle Grimm-Märchen über Gold, Mut und ein geheimnisvolles Männlein",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "IZVpi8FuMMg",
+    "youtubeTitle": "Falada und die Gänsemagd - Märchenklassiker voller Magie & Moral | Klassischer Märchenfilm ✨",
+    "suchbegriff": "Falada und die Gänsemagd - Märchenklassiker voller Magie & Moral",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "sy9EJQ8aEfY",
+    "youtubeTitle": "Die junge Katharina – Aufstieg zur Kaiserin Russlands (1991) 👑 I Historisches Drama",
+    "suchbegriff": "Young Catherine",
+    "erwartetesJahr": "1991",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "14GqQBcyosM",
+    "youtubeTitle": "Der Kronprinz - Die wahre Geschichte von Sissis einzigem Sohn",
+    "suchbegriff": "Mit:",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Der Kronprinz\" ohne Jahr/Besetzung -- Rest des Titels (\"wahre geschichte sissis einzigem sohn\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 374060,
+      "title": "Der Kronprinz",
+      "release_date": "2015-12-24"
+    }
+  },
+  {
+    "videoId": "wTgbNuaemh8",
+    "youtubeTitle": "Falada und die Gänsemagd (MÄRCHEN AUF DEUTSCH, FILME AUF DEUTSCH ANSCHAUEN)",
+    "suchbegriff": "Falada und die Gänsemagd",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "W6jZ0Du0qHM",
+    "youtubeTitle": "Struwwelpeter (Kinderfilm, Animiertes Kinderbuch vorgelesen, Bilderserie, Deutsch)",
+    "suchbegriff": "Struwwelpeter",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 76) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 250919,
+      "title": "Der Struwwelpeter",
+      "release_date": "1955-01-23"
+    }
+  },
+  {
+    "videoId": "9WaSAnfUuJ0",
+    "youtubeTitle": "Charles Dickens – Ein Weihnachtslied in Prosa oder: Eine Geistergeschichte zum Christfest",
+    "suchbegriff": "Charles Dickens – Ein Weihnachtslied in Prosa oder Eine Geistergeschichte zum Christfest",
+    "erwartetesJahr": "2015",
+    "grund": "Schwache Übereinstimmung (Wert 54) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 47257,
+      "title": "Die Weihnachtsgeschichte nach Charles Dickens",
+      "release_date": "1997-11-04"
+    }
+  },
+  {
+    "videoId": "AfrCmPnMO5I",
+    "youtubeTitle": "The Body Transformer:Jacqueline Hyde (2005) [Horror] [Thriller] | Tödliche Verwandlung | Ganzer Film",
+    "suchbegriff": "The Body Transformer:Jacqueline Hyde",
+    "erwartetesJahr": "2005",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "IYLMu9IAvwk",
+    "youtubeTitle": "Demonic Plastic Surgeon, MD [Horror] [Slasher] [Splatter] | Ein mörderisches Umstyling | ganzer Film",
+    "suchbegriff": "Demonic Plastic Surgeon, MD",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "BUAOyDvI7ck",
+    "youtubeTitle": "Tödliche Party (1997) - Ganzer Film auf Deutsch | Action Thriller | David Carradine, Traci Lords",
+    "suchbegriff": "Tödliche Party",
+    "erwartetesJahr": "1997",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 39)",
+    "tmdbTopKandidat": {
+      "id": 148703,
+      "title": "Full Blast",
+      "release_date": "2000-05-10"
+    }
+  },
+  {
+    "videoId": "P07JKZJ2l7c",
+    "youtubeTitle": "African Poltergeist (1987) [Horror] [Mystery] 🧟‍♂️ Fordert das uralte Böse immer weitere Opfer?",
+    "suchbegriff": "African Poltergeist",
+    "erwartetesJahr": "1987",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "bUVvvydL9DQ",
+    "youtubeTitle": "Die Präsenz (2014) [Horror] | Film (deutsch) ᴴᴰ",
+    "suchbegriff": "Die Präsenz",
+    "erwartetesJahr": "2014",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "qGBLGQt5LF0",
+    "youtubeTitle": "Albtraum im U-Boot - Warship Apocalypse |  Sci-Fi Thriller | Ganzer Film auf Deutsch",
+    "suchbegriff": "Albtraum im U-Boot - Warship Apocalypse",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "IgPaucnz0Kw",
+    "youtubeTitle": "Dragon Jewel (2018) Ganzer Film auf Deutsch | Fantasy Abenteuer | Der Kampf ums Königreich",
+    "suchbegriff": "Dragon Jewel",
+    "erwartetesJahr": "2018",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "vINWcHVQ6kk",
+    "youtubeTitle": "Meteor: First Impact | Wettlauf gegen die Apokalypse [Sci-Fi] [Thriller] | Full Movie Deutsch",
+    "suchbegriff": "Meteor: First Impact",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Meteor\" ohne Jahr/Besetzung -- Rest des Titels (\"first impact\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 40160,
+      "title": "Meteor",
+      "release_date": "1979-10-19"
+    }
+  },
+  {
+    "videoId": "74aPUcxeA4M",
+    "youtubeTitle": "Blade Fighter (2012) [Sci-Fi] [Action] | Jäger zwischen den Welten | Ganzer Film auf deutsch",
+    "suchbegriff": "Blade Fighter",
+    "erwartetesJahr": "2012",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert -77)",
+    "tmdbTopKandidat": {
+      "id": 426646,
+      "title": "飛刀‧又見飛刀",
+      "release_date": "1981-03-02"
+    }
+  },
+  {
+    "videoId": "jhZd8qp635I",
+    "youtubeTitle": "Nuclear War (1999) [Sci-Fi] [Action i]  🚀 Nukleare Erpressung: Eine Welt am Rande des Abgrunds",
+    "suchbegriff": "Nuclear War",
+    "erwartetesJahr": "1999",
+    "grund": "Schwache Übereinstimmung (Wert 74) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 69227,
+      "title": "Warhead",
+      "release_date": "1996-05-22"
+    }
+  },
+  {
+    "videoId": "QT9UeZchnpk",
+    "youtubeTitle": "Warum die UFOs unser Salat klauen | ganzer Film (deutsch) ᴴᴰ",
+    "suchbegriff": "Warum die UFOs unser Salat klauen",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "DQGRPDJp7X0",
+    "youtubeTitle": "Sugar Moutain – Spurlos in Alaska (2016) | Komplett, auf Deutsch und in HD",
+    "suchbegriff": "Sugar Moutain – Spurlos in Alaska",
+    "erwartetesJahr": "2016",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "735LbQwNZMM",
+    "youtubeTitle": "Thunderbird – Schatten der Vergangenheit (2021) | Komplett, auf Deutsch und in HD",
+    "suchbegriff": "Thunderbird – Schatten der Vergangenheit",
+    "erwartetesJahr": "2021",
+    "grund": "Ein-Wort-Suchbegriff \"Thunderbird\" ohne Jahr/Besetzung -- Rest des Titels (\"schatten vergangenheit\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 639357,
+      "title": "Thunderbird",
+      "release_date": "2019-12-04"
+    }
   }
 ]

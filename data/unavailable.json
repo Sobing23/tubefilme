@@ -3140,16 +3140,6 @@
     "totSeit": "2026-10-13"
   },
   {
-    "videoId": "kqaTim9WCBE",
-    "title": "Bernie und der Weihnachtsgeist",
-    "channelName": "Bigtime",
-    "tmdbId": 24046,
-    "grund": "geloescht",
-    "detail": "Video nicht mehr abrufbar",
-    "geprueftAm": "2026-12-05",
-    "totSeit": "2026-10-13"
-  },
-  {
     "videoId": "7JQmdoLaM_Q",
     "title": "A Night at the Roxbury",
     "channelName": "Bigtime",
@@ -6580,16 +6570,6 @@
     "totSeit": "2026-11-25"
   },
   {
-    "videoId": "jLWolLFqZIA",
-    "title": "Wo bleibt der Weihnachtsmann?",
-    "channelName": "Kixi - Familienfilme",
-    "tmdbId": 886365,
-    "grund": "nicht_einbettbar",
-    "detail": "Einbetten vom Kanal untersagt",
-    "geprueftAm": "2026-12-05",
-    "totSeit": "2026-11-25"
-  },
-  {
     "videoId": "kkLP13sSatI",
     "title": "Ein Weihnachtsmann für alle Fälle",
     "channelName": "Kixi - Familienfilme",
@@ -6978,5 +6958,35 @@
     "detail": "Video nicht mehr abrufbar",
     "geprueftAm": "2026-12-05",
     "totSeit": "2026-12-04"
+  },
+  {
+    "videoId": "NQTd0QxUMjc",
+    "title": "Stetson – Drei Halunken erster Klasse",
+    "channelName": "Westernfilme auf Deutsch",
+    "tmdbId": 78408,
+    "grund": "gesperrt_de",
+    "detail": "in Deutschland gesperrt",
+    "geprueftAm": "2026-12-05",
+    "totSeit": "2026-12-05"
+  },
+  {
+    "videoId": "C3xANAaMp80",
+    "title": "Scarlet Diva",
+    "channelName": "Westernfilme auf Deutsch",
+    "tmdbId": 23990,
+    "grund": "gesperrt_de",
+    "detail": "in Deutschland gesperrt",
+    "geprueftAm": "2026-12-05",
+    "totSeit": "2026-12-05"
+  },
+  {
+    "videoId": "jM5gVN-uF80",
+    "title": "Ein Loch im Dollar",
+    "channelName": "Westernfilme auf Deutsch",
+    "tmdbId": 95838,
+    "grund": "gesperrt_de",
+    "detail": "in Deutschland gesperrt",
+    "geprueftAm": "2026-12-05",
+    "totSeit": "2026-12-05"
   }
 ]

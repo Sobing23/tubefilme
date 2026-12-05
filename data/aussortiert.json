@@ -11322,5 +11322,55 @@
     "title": "Spasmo",
     "tmdbId": 94069,
     "channelName": "Deutsch Film Hub"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Jahr widerspricht (TMDB 1979, Video 2002) -- wird neu gesucht",
+    "videoId": "h7l4tbqs6x0",
+    "youtubeTitle": "Julius Caesar | Ganzer Film auf Deutsch HD | Mit Richard Harris & Christopher Walken",
+    "title": "Julius Caesar",
+    "tmdbId": 119838,
+    "channelName": "Westernfilme auf Deutsch"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Jahr widerspricht (TMDB 1986, Video 1954) -- wird neu gesucht",
+    "videoId": "OY9rjNtwo8E",
+    "youtubeTitle": "Der Froschkönig (ganzes MÄRCHEN auf Deutsch, Spielfilme für die ganze Familie in voller Länge)",
+    "title": "Der Froschkönig",
+    "tmdbId": 71747,
+    "channelName": "Weihnachtskino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Jahr widerspricht (TMDB 1955, Video 1962) -- wird neu gesucht",
+    "videoId": "aEnV38hnbXk",
+    "youtubeTitle": "Rumpelstilzchen (MÄRCHENFILM, Filme auf Deutsch, Familienfilm)",
+    "title": "Rumpelstilzchen",
+    "tmdbId": 339487,
+    "channelName": "Weihnachtskino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "jDvPRmErBrw",
+    "youtubeTitle": "The Cage (2021) | ganzer Film (deutsch) ᴴᴰ",
+    "title": "Caged",
+    "tmdbId": 777620,
+    "channelName": "CiNENET SciFi"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 16 min, Video 121 min) -- wird neu gesucht",
+    "videoId": "4YtQ5tkG3iU",
+    "youtubeTitle": "Village of Darkness (2022) | Komplett, auf Deutsch und in HD",
+    "title": "Village of Darkness",
+    "tmdbId": 891253,
+    "channelName": "Adrenalin"
   }
 ]

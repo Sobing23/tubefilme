@@ -3842,5 +3842,25 @@
     "title": "Le favolose",
     "tmdbId": 970229,
     "channelName": "Kino Deutsch"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "pkz1Cqsl7dw",
+    "youtubeTitle": "Walchensee Forever | Ganzer Film (2022)",
+    "title": "Walchensee Forever",
+    "tmdbId": 656299,
+    "channelName": "alleskino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "IOGJIBmcQCU",
+    "youtubeTitle": "Ehre - Kompletter Film auf Deutsch",
+    "title": "Ehre",
+    "tmdbId": 308524,
+    "channelName": "Lighthouse Film"
   }
 ]

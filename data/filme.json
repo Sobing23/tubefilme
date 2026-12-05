@@ -100208,12 +100208,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "kqaTim9WCBE",
-    "youtubeTitle": "Bernie und der Weihnachtsgeist | Weihnachtsfilm mit Rowan Atkinson",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/kqaTim9WCBE/hqdefault.jpg",
+    "videoId": "Ap7JzK7nYQs",
+    "youtubeTitle": "Bernie und der Weihnachtsgeist - Weihnachtsklassiker mit ROWAN ATKINSON & LENNY HENRY!",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Ap7JzK7nYQs/hqdefault.jpg",
     "duration": "PT1H7M5S",
     "publishedAt": "2025-12-21T18:00:53Z",
-    "channelName": "Bigtime",
+    "channelName": "Weihnachtskino",
     "channelId": "UCMo_16a109pQo75cZOtNObg",
     "tmdbId": 24046,
     "title": "Bernie und der Weihnachtsgeist",
@@ -100250,9 +100250,6 @@
     "plausibel": "titel",
     "runtime": 70,
     "plausibelVersion": 4,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13",
     "voteCount": 30,
     "stimmenStand": "2026-12-01"
   },
@@ -356443,12 +356440,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "jLWolLFqZIA",
-    "youtubeTitle": "Wo bleibt der Weihnachtsmann? | ganzer Kinderfilm auf Deutsch | Weihnachtsfilm",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/jLWolLFqZIA/hqdefault.jpg",
+    "videoId": "EgYkNYG6mMs",
+    "youtubeTitle": "Wo bleibt der Weihnachtsmann? - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/EgYkNYG6mMs/hqdefault.jpg",
     "duration": "PT1H26M43S",
     "publishedAt": "2026-11-13T15:00:24Z",
-    "channelName": "Kixi - Familienfilme",
+    "channelName": "Lighthouse Film",
     "channelId": "UC4lbM0AqXtucqPY1ses71Sg",
     "tmdbId": 886365,
     "title": "Wo bleibt der Weihnachtsmann?",
@@ -356481,9 +356478,6 @@
       "Saša Eržen"
     ],
     "fsk": null,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_einbettbar",
-    "nichtVerfuegbarSeit": "2026-11-25",
     "slug": "wo-bleibt-der-weihnachtsmann",
     "voteCount": 3,
     "stimmenStand": "2026-12-01"
@@ -369727,5 +369721,3894 @@
     "voteCount": 77,
     "stimmenStand": "2026-12-05",
     "slug": "das-fotomodell"
+  },
+  {
+    "videoId": "sr5OonmR0Gs",
+    "youtubeTitle": "GUNS IN THE DARK mit JOHNNY MACK BROWN - Gefangen in der Vergangenheit! | Ganzer Western HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/sr5OonmR0Gs/hqdefault.jpg",
+    "duration": "PT56M32S",
+    "publishedAt": "2026-11-19T18:30:08Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 241458,
+    "title": "Guns in the Dark",
+    "originalTitle": "Guns in the Dark",
+    "overview": "Nach einem heftigen Streit mit dem skrupellosen Mendez gerät der erfahrene Schütze Johnny (Johnny Mack Brown) in einen chaotischen nächtlichen Schusswechsel. In der undurchdringlichen Dunkelheit fällt ein verhängnisvoller Schuss – und Johnny muss zu seinem Entsetzen glauben, im Gefecht versehentlich seinen eigenen besten Freund Dick getötet zu haben. Von tiefer Schuld geplagt, legt Johnny seine Waffen nieder, schwört der Gewalt für immer ab und überquert die Grenze, um fernab aller Konflikte ein friedliches neues Leben zu beginnen.",
+    "releaseDate": "1937-05-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9JOWLdk6deHe32LRJVzE6pveUHL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8C9yKkKcTvFX1Sb67QPgq0Thhz7.jpg",
+    "voteAverage": 7,
+    "genreIds": [
+      37
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "runtime": 56,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Johnny Mack Brown",
+      "Claire Rochelle",
+      "Syd Saylor",
+      "Ted Adams",
+      "Dick Curtis"
+    ],
+    "director": [
+      "Sam Newfield"
+    ],
+    "writer": [
+      "E.B. Mann",
+      "Charles F. Royal"
+    ],
+    "fsk": null,
+    "voteCount": 3,
+    "stimmenStand": "2026-12-05",
+    "slug": "guns-in-the-dark"
+  },
+  {
+    "videoId": "Im1mY6hqSqE",
+    "youtubeTitle": "Range War – Der Kampf um das Tal | Western | Klassiker | Komplett auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Im1mY6hqSqE/hqdefault.jpg",
+    "duration": "PT56M43S",
+    "publishedAt": "2026-06-10T16:45:02Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 51673,
+    "title": "Teufelsreiter von Texas",
+    "originalTitle": "Range War",
+    "overview": "Bob Steele, Richard Cramer, Gertrude Messinger Im Herzen des Wilden Westens plant ein skrupelloser Eisenbahnvertreter namens Clyde, die Siedler aus einem strategisch wichtigen Tal zu vertreiben, durch das eine neue Bahnlinie verlaufen soll. Gemeinsam mit seinem Komplizen Dirk stiftet er einen blutigen Konflikt zwischen den beiden größten Ranchbesitzern der Region – Tom Gray und Harvey Allen. Ein klassischer Western mit Bob Steele, Richard Cramer und Gertrude Messinger, voller Verrat, Revierkämpfe und knallharter Cowboys.",
+    "releaseDate": "1939-09-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7i2MyMUZSvLM2p2tEGnNUMxSgIm.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6wANrwtbL7iDtI5cFVW8nFbRGcK.jpg",
+    "voteAverage": 6.5,
+    "genreIds": [
+      37
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 98 (Suchbegriff: \"Range War\")",
+    "runtime": 65,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "William Boyd",
+      "Russell Hayden",
+      "Britt Wood",
+      "Pedro de Cordoba",
+      "Willard Robertson"
+    ],
+    "director": [
+      "Lesley Selander"
+    ],
+    "writer": [
+      "Sam Robins",
+      "Josef Montaigue"
+    ],
+    "fsk": null,
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "teufelsreiter-von-texas"
+  },
+  {
+    "videoId": "NQTd0QxUMjc",
+    "youtubeTitle": "Stetson - Drei Halunken erster Klasse | Ganzer Film | Western-Komödie | Giuliano Gemma | HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/NQTd0QxUMjc/hqdefault.jpg",
+    "duration": "PT1H42M55S",
+    "publishedAt": "2026-03-08T17:00:34Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 78408,
+    "title": "Stetson – Drei Halunken erster Klasse",
+    "originalTitle": "Il bianco, il giallo, il nero",
+    "overview": "Drei Männer, eine Mission: Gauner Steston, Sheriff Gideon und Samurai Sakura suchen ein heiliges japanisches Pony. Auf das edle Tier ist eine hohe Belohnung ausgesetzt. Im Laufe ihrer Reise versuchen die drei Habenichtse, sich gegenseitig auszutricksen...",
+    "releaseDate": "1975-01-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6UXJZdunZr8qnCMaoLHYTvd9lSb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oP31pNSj5HOCDAzdO8JSVHslZY3.jpg",
+    "voteAverage": 5.833,
+    "genreIds": [
+      37,
+      12,
+      35
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 108,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Giuliano Gemma",
+      "Tomas Milian",
+      "Eli Wallach",
+      "Manuel de Blas",
+      "Jacques Berthier"
+    ],
+    "director": [
+      "Sergio Corbucci"
+    ],
+    "writer": [
+      "Marcello Coscia",
+      "Antonio Troiso",
+      "Mario Amendola"
+    ],
+    "fsk": "12",
+    "voteCount": 34,
+    "stimmenStand": "2026-12-05",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-05",
+    "slug": "stetson-drei-halunken-erster-klasse"
+  },
+  {
+    "videoId": "UTfHbMZsUh4",
+    "youtubeTitle": "Knie nieder und friß Staub: Fabio Testi im Rache-Western gegen den Boss | Film Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/UTfHbMZsUh4/hqdefault.jpg",
+    "duration": "PT1H37M57S",
+    "publishedAt": "2025-11-17T19:15:03Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 80631,
+    "title": "Knie nieder und friß Staub",
+    "originalTitle": "Anda muchacho, spara!",
+    "overview": "Dem wortkargen Sträfling Roy Greenford und seinem Freund und Mithäftling Emiliano gelingt die Flucht aus einem Steinbruch, in dem beide zur Zwangsarbeit verdonnert waren. Während der Flucht stirbt Emiliano an Entkräftung, verrät Greenford aber noch Einzelheiten über einen Goldschatz. Greenford schlägt sich anschließend bis zu einer kleinen Goldgräbersiedlung durch und kommt bei dem Goldschürfer Joselito unter. Als er erfährt, dass die Goldgräber von den drei skrupellosen Banditen Redfield, Newman und Lawrens dazu gezwungen werden, all ihre Erträge an sie abzuliefern, verspricht Greenford ihnen zu helfen. Nachdem die drei Ganoven erfolglos versucht haben, den Fremden von ihren Männern beseitigen zu lassen, beschließen sie den Revolverheld für ihre Zwecke einzuspannen und bieten ihm eine Anstellung an. Greenford nimmt das Angebot an und beginnt die drei Männer gegeneinander auszuspielen…",
+    "releaseDate": "1971-08-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zU7O4maiT9Rbscpzez5nPAsaXBb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/884z38RvIjRnHFpwMkmqT2qe2MM.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      37
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Fabio Testi",
+      "Eduardo Fajardo",
+      "Luciano Pigozzi",
+      "Daniel Martín",
+      "Charo López"
+    ],
+    "director": [
+      "Aldo Florio"
+    ],
+    "writer": [
+      "Aldo Florio",
+      "Eduardo Manzanos",
+      "Bruno Di Geronimo"
+    ],
+    "fsk": null,
+    "voteCount": 18,
+    "stimmenStand": "2026-12-05",
+    "slug": "knie-nieder-und-friss-staub"
+  },
+  {
+    "videoId": "x8yq0wOK-bU",
+    "youtubeTitle": "Zeder – Denn Tote kehren wieder: Pupi Avatis gruseliger Horror-Thriller über die K-Zonen | HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/x8yq0wOK-bU/hqdefault.jpg",
+    "duration": "PT1H39M1S",
+    "publishedAt": "2025-11-16T20:00:54Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 38074,
+    "title": "Zeder - Denn Tote kehren wieder",
+    "originalTitle": "Zeder",
+    "overview": "Frankreich 1956. Ein weiterer Mord in einem feinen Haus. Zwei Polizisten bleiben über Nacht da. Als sich dann der Fußboden bewegt, dringen sie mit der Tochter des Hauses in den riesigen Keller des Hauses ein, dort finden sie ein Grab mit einigen Knochen drin. Dann woanders: Ein junger Schriftsteller namens Stefano bekommt von seiner Freundin eine Schreibmaschine geschenkt, die sie im Leihhaus bei einer Versteigerung bekommen hat. Auf dem Farbband entdeckt Stefano seltsame Sachen, die über ein Gebiet erzählen, in dem es keine Zeit gibt und die Toten aus der Erde aufstehen können. Diese These hat ein gewisser Zeder aufgestellt und ließ sich zum Beweis nach seinem Tod auf einem solchen Gebiet verbuddeln, eben in dem Keller jenes Hauses. Stefano ist nun völlig besessen, mehr über diese Sache zu erfahren...",
+    "releaseDate": "1983-08-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iqBUEKh8aivEEMJJ5FcsS1WUI1r.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tdttKDpSebKcktfWUuTDyuVs2k9.jpg",
+    "voteAverage": 6.466,
+    "genreIds": [
+      27,
+      9648
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Gabriele Lavia",
+      "Anne Canovas",
+      "Paola Tanziani",
+      "Cesare Barbetti",
+      "Bob Tonelli"
+    ],
+    "director": [
+      "Pupi Avati"
+    ],
+    "writer": [
+      "Maurizio Costanzo",
+      "Pupi Avati",
+      "Antonio Avati"
+    ],
+    "fsk": "16",
+    "voteCount": 103,
+    "stimmenStand": "2026-12-05",
+    "slug": "zeder-denn-tote-kehren-wieder"
+  },
+  {
+    "videoId": "o6CkZUIIFss",
+    "youtubeTitle": "Jack Londons Wolfsblut: Franco Nero & der Wolfshund im Yukon-Abenteuer (1896) | Film Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/o6CkZUIIFss/hqdefault.jpg",
+    "duration": "PT1H39M40S",
+    "publishedAt": "2025-11-15T19:00:58Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 58061,
+    "title": "Jack London's Wolfblut",
+    "originalTitle": "Zanna Bianca",
+    "overview": "Alaska: 1898: Das ganze Land befindet sich im Goldrausch. In der schneebedeckten Wildnis findet der Indianerjunge Mitsah einen jungen Hund, um den er sich liebevoll kümmert. Mit der Zeit lernt das Tier zwischen Menschen zu unterscheiden und sich auch im Kampf mit Artgenossen zu behaupten. Als der Gauner Beauty Smith das Tier in seine Gewalt bringt, kämpfen Mitsah, Jason und Evangelina um seine Freiheit…",
+    "releaseDate": "1973-12-21",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/utNbLXBT3NUUvUJ0U7Dd1cttqFC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dVC2Pa2irSGHMqgyJL6c47xRqfD.jpg",
+    "voteAverage": 6.5,
+    "genreIds": [
+      37,
+      12,
+      10751
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein · Jahr weicht ab: erwartet 1896, TMDB 1973",
+    "runtime": 102,
+    "plausibel": "besetzung",
+    "plausibelVersion": 4,
+    "cast": [
+      "Franco Nero",
+      "Virna Lisi",
+      "Fernando Rey",
+      "John Steiner",
+      "Raimund Harmstorf"
+    ],
+    "director": [
+      "Lucio Fulci"
+    ],
+    "writer": [
+      "Guillaume Roux",
+      "Guy Elmes",
+      "Thom Keyes"
+    ],
+    "fsk": "16",
+    "voteCount": 72,
+    "stimmenStand": "2026-12-05",
+    "slug": "jack-london-s-wolfblut"
+  },
+  {
+    "videoId": "C3xANAaMp80",
+    "youtubeTitle": "Scarlet Diva (2000) | Intensives, Provokantes Drama | Von und mit Asia Argento",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/C3xANAaMp80/hqdefault.jpg",
+    "duration": "PT56M28S",
+    "publishedAt": "2025-11-08T18:00:10Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 23990,
+    "title": "Scarlet Diva",
+    "originalTitle": "Scarlet Diva",
+    "overview": "Anna Battista, eine berühmte italienische Erotikschauspielerin, die an Depressionen leidet, versucht durch ein eigenes Drehbuch zur Regisseurin zu werden. Auf der Suche nach einem Produzenten wird sie mehrmals beinahe von diesen vergewaltigt und gerät immer tiefer in einen Strudel aus Drogen, Sex, Tagträumen und Depressionen. Dies ändert sich, als sie sich in den australischen Rockstar Kirk Vaines verliebt und eine Liebesnacht mit ihm verbringt. Anschließend muss er nach Australien zurückkehren, gesteht Anna jedoch zuvor seine Liebe. Kurz darauf erfährt Anna, dass sie schwanger ist. Da sie nicht weiß, wie sie mit dieser Situation umgehen soll flüchtet sie sich zunächst wieder in ihre Welt aus Party und Drogen, ehe sie sich für das Kind und eine glückliche Zukunft mit Kirk entschließt ...",
+    "releaseDate": "2000-05-26",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tHc8ghJj36BGmPlusk8xPHsvJ7s.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hsOqtX5G0y27hfsD22D5jgUWhgX.jpg",
+    "voteAverage": 4.8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 91,
+    "plausibel": "besetzung",
+    "plausibelVersion": 4,
+    "cast": [
+      "Asia Argento",
+      "Jean Shepard",
+      "Herbert Fritsch",
+      "Gianluca Arcopinto",
+      "Vera Gemma"
+    ],
+    "director": [
+      "Asia Argento"
+    ],
+    "writer": [
+      "Asia Argento"
+    ],
+    "fsk": "16",
+    "voteCount": 72,
+    "stimmenStand": "2026-12-05",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-05",
+    "slug": "scarlet-diva"
+  },
+  {
+    "videoId": "jM5gVN-uF80",
+    "youtubeTitle": "🎬 Ein Loch im Dollar | HD | Italowestern | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jM5gVN-uF80/hqdefault.jpg",
+    "duration": "PT1H35M45S",
+    "publishedAt": "2025-10-04T16:15:04Z",
+    "channelName": "Westernfilme auf Deutsch",
+    "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
+    "tmdbId": 95838,
+    "title": "Ein Loch im Dollar",
+    "originalTitle": "Un dollaro bucato",
+    "overview": "Der ehemalige Konföderierten-Captain Gary O'Hara und sein Bruder Phil werden nach dem Ende des Krieges nach Hause entlassen. Phil reitet direkt in den Westen, Gary kehrt zu seiner Frau Judy zurück. Nach einiger Zeit beschließen sie, Phil in den Westen zu folgen, um dort ein neues Leben zu beginnen. In Yellowstone erhält Gary ein Angebot von McCoy, der die Abwesenheit des Sheriffs dazu nutzen möchte, mit Garys Hilfe den Banditen Blackie zu schnappen, der mit einer Bande Südstaatler die Stadt terrorisiert. Gary kann den Banditen stellen; er erkennt in diesem Augenblick in ihm seinen Bruder Phil. Phil erschießt Gary und erkennt ihn erst dann wieder. Daraufhin wird er von McCoys Männern erschossen.  Gary ist jedoch nicht tot, sondern nur schwer verletzt: ein Silberdollar hatte die Kugel abgebremst...",
+    "releaseDate": "1965-08-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2qeyZ9f2LtFQDWBpZEKs1ZPxQzH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vGyWPBoSjMfT9mOBM5xvbU9qR9H.jpg",
+    "voteAverage": 6.9,
+    "genreIds": [
+      37,
+      28,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 99,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Giuliano Gemma",
+      "Ida Galli",
+      "Pierre Cressoy",
+      "Giuseppe Addobbati",
+      "Franco Fantasia"
+    ],
+    "director": [
+      "Giorgio Ferroni"
+    ],
+    "writer": [
+      "Giorgio Stegani",
+      "Giorgio Ferroni"
+    ],
+    "fsk": null,
+    "voteCount": 74,
+    "stimmenStand": "2026-12-05",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-05",
+    "slug": "ein-loch-im-dollar"
+  },
+  {
+    "videoId": "ZHDQlD7UnI8",
+    "youtubeTitle": "Gripsholm | Drama, History, Ganzer Film auf deutsch und in HD (2000)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ZHDQlD7UnI8/hqdefault.jpg",
+    "duration": "PT1H37M5S",
+    "publishedAt": "2026-11-22T17:00:22Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 10561,
+    "title": "Gripsholm",
+    "originalTitle": "Gripsholm",
+    "overview": "Berlin 1932: Aufgrund des politischen Drucks zieht Kurt Tucholsky mit Freundin Lydia nach Schweden und versucht dort auf Schloss Gripsholm seine Schreibblockade zu überwinden. Sein Verleger hätte nämlich gern einen kommerziellen, leichten Liebesroman. Als Kurts Freund Karlchen und Varietésängerin Billie auftauchen, entstehen allerlei Beziehungsverflechtungen und somit für Kurts neuen Roman...",
+    "releaseDate": "2000-11-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/elvc8NEXb40CGgfu9YiJr9Ne29j.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9T7hV746gVt5Sd3XXBiGpQkqzS1.jpg",
+    "voteAverage": 5.8,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 100,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ulrich Noethen",
+      "Heike Makatsch",
+      "Jasmin Tabatabai",
+      "Marcus Thomas",
+      "Horst Krause"
+    ],
+    "director": [
+      "Xavier Koller"
+    ],
+    "writer": [
+      "Stefan Kolditz"
+    ],
+    "fsk": "12",
+    "voteCount": 14,
+    "stimmenStand": "2026-12-05",
+    "slug": "gripsholm"
+  },
+  {
+    "videoId": "y1gmfbh8seE",
+    "youtubeTitle": "Die Stille nach dem Schuss | Drama, Histroy, Ganzer Film auf deutsch und in HD (2000)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/y1gmfbh8seE/hqdefault.jpg",
+    "duration": "PT1H37M46S",
+    "publishedAt": "2026-11-15T17:00:30Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 10499,
+    "title": "Die Stille nach dem Schuss",
+    "originalTitle": "Die Stille nach dem Schuss",
+    "overview": "Deutschland in den 70er Jahren. Mit ihrem ausgeprägten Sinn für Gerechtigkeit, einer politischen Ambitioniertheit und dem leichten Hang zur Anarchie kommt Rita Vogt sehr schnell mit linken politischen Gruppierungen in Berührung. Ihr Freund Andi hat sich einer terroristischen Vereinigung angeschlossen, und auch Rita macht aktiv bei dieser Bewegung mit. Doch die Dinge geraten aus dem Gleis, und Rita muss untertauchen. In der DDR baut sie sich mit Unterstützung der Stasi unter einem anderen Namen eine neue Existenz auf. Als im Westfernsehen eine dringende Fahndungsmeldung nach Rita gesendet wird, muss sie jedoch erneut untertauchen und ein weiteres Mal ihre Identität wechseln. Einige Jahre später, nach dem Mauerfall 1989, wird Rita von ihrer Vergangenheit radikal eingeholt.",
+    "releaseDate": "2000-09-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/e5Blwhi4AbQRRAIfNFCa8FLEz9C.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/t8Lw3JKCufuH5bHowfgENHgGiWb.jpg",
+    "voteAverage": 6.043,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 102,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Bibiana Beglau",
+      "Nadja Uhl",
+      "Martin Wuttke",
+      "Harald Schrott",
+      "Alexander Beyer"
+    ],
+    "director": [
+      "Volker Schlöndorff"
+    ],
+    "writer": [
+      "Volker Schlöndorff",
+      "Wolfgang Kohlhaase"
+    ],
+    "fsk": null,
+    "voteCount": 35,
+    "stimmenStand": "2026-12-05",
+    "slug": "die-stille-nach-dem-schuss"
+  },
+  {
+    "videoId": "KRgcF2pNdwY",
+    "youtubeTitle": "Das Meer ist der Himmel | Drama, Ganzer Film auf deutsch und in HD (2024)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/KRgcF2pNdwY/hqdefault.jpg",
+    "duration": "PT1H53M34S",
+    "publishedAt": "2026-11-08T17:00:41Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 1032941,
+    "title": "Das Meer ist der Himmel",
+    "originalTitle": "Das Meer ist der Himmel",
+    "overview": "Der Frankfurter Leon, kehrt nach 20 Jahren in sein Geburtsland Albanien zurück, um die Asche seines verstorbenen Großvaters ins Meer zu verstreuen und muss sich dabei seiner Vergangenheit und seiner Familie stellen, die er nie wieder sehen wollte.",
+    "releaseDate": "2024-11-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/stPXYFpuI7CmAoUWC3PQCF4abM1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9hR0871owCadMxcb0obP5khqLXE.jpg",
+    "voteAverage": 6,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ariunbolor Gansukh",
+      "Blerim Destani",
+      "Murat Seven",
+      "Edon Rizvanolli",
+      "Felicia Binger"
+    ],
+    "director": [
+      "Enkelejd Lluca"
+    ],
+    "writer": [],
+    "fsk": "12",
+    "voteCount": 1,
+    "stimmenStand": "2026-12-05",
+    "slug": "das-meer-ist-der-himmel"
+  },
+  {
+    "videoId": "jD9LKPOq5Ks",
+    "youtubeTitle": "Dream Theatre | SciFi, Drama, Ganzer Film auf deutsch und in HD (2025)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jD9LKPOq5Ks/hqdefault.jpg",
+    "duration": "PT1H26M7S",
+    "publishedAt": "2026-11-01T17:00:25Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 1479668,
+    "title": "Dream Theatre",
+    "originalTitle": "Dream Theatre",
+    "overview": "Eine junge Frau testet eine experimentelle Technologie, mit der sie ihre eigenen Träume bewusst betreten und aufzeichnen kann.",
+    "releaseDate": "2025-09-12",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2uVtPeHmG7OhCRMXjmw8WzTrkcY.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3AyiPCPDYNAPjqcRehrMEBraVbl.jpg",
+    "voteAverage": 0,
+    "genreIds": [
+      27,
+      53,
+      878
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Isabella Händler",
+      "Violetta Zupančič",
+      "Christian Schönleitner",
+      "Stephanie Liebl",
+      "Emily Luber"
+    ],
+    "director": [
+      "Daniel Limmer"
+    ],
+    "writer": [
+      "Daniel Limmer"
+    ],
+    "fsk": null,
+    "voteCount": 0,
+    "stimmenStand": "2026-12-05",
+    "slug": "dream-theatre"
+  },
+  {
+    "videoId": "HCbp9HSIdAI",
+    "youtubeTitle": "Das deutsche Kettensägenmassaker | Komödie, Horror, Ganzer Film auf deutsch und in HD (1990)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HCbp9HSIdAI/hqdefault.jpg",
+    "duration": "PT1H2M54S",
+    "publishedAt": "2026-10-25T18:00:19Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 81611,
+    "title": "Das deutsche Kettensägenmassaker",
+    "originalTitle": "Das deutsche Kettensägenmassaker",
+    "overview": "Clara will die DDR verlassen. Nachdem sie ihren Mann getötet hat, macht sie sich auf in Richtung Westen, um ihren Freund zu treffen. Ihr Stelldichein wird gestört von einer offensichtlich wahnsinnigen Metzgerfamilie, die geflohene 'Ostler' im wahrsten Sinne des Wortes verwurstet und in ihrem Hotel zum Verkauf feilbietet. Claras Freund wird niedergemetzelt, sie selbst gerät in die Hände der lesbischen Margit. Schließlich gelingt Clara, nicht zuletzt dank der Hilfe ihres zwar grausam entstellten, aber dennoch überaus lebendigen Freundes die Flucht. Zuvor richtet sie ein Blutbad unter der Metzgerfamilie an.",
+    "releaseDate": "1990-11-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ftqlCf3d3yGdh1ho5v6l20MRGqa.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3RJIQg3MpD2OIyim5y4luQGkHHf.jpg",
+    "voteAverage": 4,
+    "genreIds": [
+      35,
+      53,
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 63,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Karina Fallenstein",
+      "Susanne Bredehöft",
+      "Artur Albrecht",
+      "Volker Spengler",
+      "Alfred Edel"
+    ],
+    "director": [
+      "Christoph Schlingensief"
+    ],
+    "writer": [
+      "Christoph Schlingensief"
+    ],
+    "fsk": "16",
+    "voteCount": 28,
+    "stimmenStand": "2026-12-05",
+    "slug": "das-deutsche-kettensaegenmassaker"
+  },
+  {
+    "videoId": "uhTfIliqn6M",
+    "youtubeTitle": "Der Scheingemahl | Drama, Romantik, Ganzer Film auf deutsch (1974)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uhTfIliqn6M/hqdefault.jpg",
+    "duration": "PT1H51M58S",
+    "publishedAt": "2026-10-11T17:00:14Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 234875,
+    "title": "Der Scheingemahl",
+    "originalTitle": "Der Scheingemahl",
+    "overview": "Der Tod ihres Ehemanns stürzt die Baronin Oldenau in bittere Armut. Ihr Sohn Horst muss seinen Abschied vom Militär nehmen und arbeitet fortan als Sekretär für den neureichen Unternehmer Hartmann. In Wahrheit besteht die Aufgabe des jungen Barons darin, seinem Dienstherrn gute Umgangsformen beizubringen und ihm so den Eintritt in die Berliner Gesellschaft zu ermöglichen. Hartmanns Tochter Margot fasst eine tiefe Zuneigung zu Horst. Doch ihr Vater will sie um jeden Preis mit dem österreichischen Fürsten Nordheim verkuppeln. Eine Braut aus bürgerlichen Verhältnissen akzeptiert der Fürst jedoch nicht. Da greift Hartmann zu einer List: Er bittet Horst von Oldenau, mit Margot vorübergehend eine Scheinehe einzugehen und ihr so zu einem adligen Namen zu verhelfen. Horst, der Margot heimlich liebt, lässt sich auf den Vorschlag ein. Unterdessen erweist sich Fürst Nordheim als zwielichtiger Zeitgenosse.",
+    "releaseDate": "1974-07-06",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lvXMJcILoFWPEVqArf8hX20sgEQ.jpg",
+    "backdropUrl": null,
+    "voteAverage": 6.8,
+    "genreIds": [
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 111,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Christian Wolff",
+      "Anne-Marie Blanc",
+      "Horst Niendorf",
+      "Herlinde Latzko",
+      "Walter Kohut"
+    ],
+    "director": [
+      "Gert Westphal"
+    ],
+    "writer": [],
+    "fsk": "6",
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "der-scheingemahl"
+  },
+  {
+    "videoId": "Me4fPt9yk0Y",
+    "youtubeTitle": "Moskau Einfach! | Komödie, Ganzer Film auf deutsch und in HD (2020)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Me4fPt9yk0Y/hqdefault.jpg",
+    "duration": "PT1H37M40S",
+    "publishedAt": "2026-09-27T17:00:23Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 662286,
+    "title": "Moskau einfach!",
+    "originalTitle": "Moskau einfach!",
+    "overview": "Vor 30 Jahren wurde die Schweiz von einem längst vergessen scheinenden Skandal erschüttert: Mehr als 900'000 Menschen wurden wegen ihrer politischen Überzeugung überwacht. Vor dem Hintergrund dieses \"Geheimakten-Skandals\" setzt Micha Lewinsky seinen Film an. Der gewissenhafte Polizist Viktor Schuler wird von seinem Vorgesetzten beauftragt, das Schauspielhaus, ein renommiertes Zürcher Theater, zu infiltrieren, um die linke Szene im Auge zu behalten. Doch Viktor ist vom Leben der Künstlerin ganz angetan und verliebt sich in die subversive Schauspielerin Odile Lehmann.",
+    "releaseDate": "2020-02-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2xkvR747p4DtaO2EaVD167WWFsT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lJ4xGL4jMYeeLtvAEWRBIAjCqOm.jpg",
+    "voteAverage": 6.524,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 99,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Philippe Graber",
+      "Miriam Stein",
+      "Michael Maertens",
+      "Mike Müller",
+      "Vera Flück"
+    ],
+    "director": [
+      "Micha Lewinsky"
+    ],
+    "writer": [
+      "Micha Lewinsky",
+      "Plinio Bachmann",
+      "Barbara Sommer"
+    ],
+    "fsk": "12",
+    "voteCount": 21,
+    "stimmenStand": "2026-12-05",
+    "slug": "moskau-einfach"
+  },
+  {
+    "videoId": "t7OpYhEPUwk",
+    "youtubeTitle": "Eierdiebe | Komödie, Drama, Ganzer Film auf deutsch (2003)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/t7OpYhEPUwk/hqdefault.jpg",
+    "duration": "PT1H24M10S",
+    "publishedAt": "2026-09-20T17:00:13Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 72413,
+    "title": "Eierdiebe",
+    "originalTitle": "Eierdiebe",
+    "overview": "Vorzeigestudent Martin verliert bei einer im Eilverfahren durchgeführten Hodenkrebs-Operation ein \"Ei\". Geschockt von den Fließbandmethoden im Krankenhaus und den Reaktionen seiner Familie, braucht Martin einige Zeit, um seinen freien Willen wieder zu entdecken. Daraufhin weigert er sich, auch sein verbliebenes Juwel einer Total-OP zu opfern und macht sich stattdessen zusammen mit seinen vor Sarkasmus triefenden Mitpatienten Harry, Nickel und Susanne an die Wiederbeschaffung seines schmerzlich vermissten \"Eis\".",
+    "releaseDate": "2004-01-22",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tOjkoAMOXOq4hKuPiX10QSU48aw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mrxye1Dn46KChlAbpGJnnQq4WyJ.jpg",
+    "voteAverage": 6.6,
+    "genreIds": [
+      35,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Wotan Wilke Möhring",
+      "Julia Hummer",
+      "Antoine Monot Jr.",
+      "Alexander Beyer",
+      "Janek Rieke"
+    ],
+    "director": [
+      "Robert Schwentke"
+    ],
+    "writer": [
+      "Robert Schwentke"
+    ],
+    "fsk": "12",
+    "voteCount": 22,
+    "stimmenStand": "2026-12-05",
+    "slug": "eierdiebe"
+  },
+  {
+    "videoId": "tptj7wVHzOk",
+    "youtubeTitle": "Me, We | Drama, Komödie, Ganzer Film auf deutsch und in HD (2021)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/tptj7wVHzOk/hqdefault.jpg",
+    "duration": "PT1H53M46S",
+    "publishedAt": "2026-08-30T14:00:14Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 839009,
+    "title": "Me, We",
+    "originalTitle": "Me, We",
+    "overview": "Vier ineinander verwobene Geschichten erzählen in dieser Tragikomödie von Flucht, Migration und unseres und Europas alltäglichen Umgangs damit. Marie, eine junge Freiwillige, fährt ans Mittelmeer, um zu helfen. Der halbstarke Marcel gründet einen Geleitschutz für Frauen aus Angst vor angeblichen übergriffigen Migranten. Die Redakteurin Petra nimmt einen minderjährigen Flüchtling bei sich auf. Und der Asylheimleiter Gerald wird von einem seiner Schützlinge auf eine harte Probe gestellt. ME, WE - das ist das kürzeste Gedicht aller Zeiten und bringt die Realitäten der gegenwärtigen Migrationsgesellschaft auf den Punkt: Wer bin ich, und wer kann ich sein - und sind die anderen wirklich so anders? Von diesen Erfahrungen, die wir mit unserer Begeisterung und Naivität, mit unserer Skepsis und Ohnmacht machen, erzählt der Film und fokussiert dabei auf die feinen Zwischentöne, die dieses vielfältige Zusammenleben für alle bedeutet.",
+    "releaseDate": "2021-06-09",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/s16rpLn5DKQQoOkE9h6TBJoXrFh.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/DQylZYFJektKGxZM87KRzF4vcI.jpg",
+    "voteAverage": 6.2,
+    "genreIds": [],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 115,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Verena Altenberger",
+      "Lukas Miko",
+      "Barbara Romaner",
+      "Mehdi Meskar",
+      "Alexander Srtschin"
+    ],
+    "director": [
+      "David Clay Diaz"
+    ],
+    "writer": [
+      "David Clay Diaz",
+      "Senad Halilbasic"
+    ],
+    "fsk": "12",
+    "voteCount": 5,
+    "stimmenStand": "2026-12-05",
+    "slug": "me-we"
+  },
+  {
+    "videoId": "bkClcYLp0Cc",
+    "youtubeTitle": "Das weisse Rauschen | Ganzer Film (2001)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/bkClcYLp0Cc/hqdefault.jpg",
+    "duration": "PT1H46M17S",
+    "publishedAt": "2026-08-16T14:00:35Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 273,
+    "title": "Das weisse Rauschen",
+    "originalTitle": "Das weisse Rauschen",
+    "overview": "Lukas zieht vom Land zu seiner Schwester Kati nach Köln. Abenteuerhungrig stürzt sich der 21-Jährige in sein neues Leben und nimmt vom Kiffen mit den WG-Bewohnern bis hin zu exzessiven Disconächten alles an Entertainment mit, was die Stadt zu bieten hat. Bis er eines Tages einen Trip einwirft, der sein Leben von Grund auf umkrempelt. Er beginnt, Stimmen in seinem Kopf zu hören und leidet unter Verfolgungswahn. Paranoide Schizophrenie heißt die Krankheit, deren langwierige Bekämpfung Lukas bis an Spaniens Küste führen wird.",
+    "releaseDate": "2001-12-31",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kYJLb69aANQhf6EvewCnKRpiJ5O.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bGpRDAU5b0Ejc64wydAxt2ovx20.jpg",
+    "voteAverage": 6.947,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 107,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Daniel Brühl",
+      "Anabelle Lachatte",
+      "Patrick Joswig",
+      "Katharina Schüttler",
+      "Ilse Strambowski"
+    ],
+    "director": [
+      "Hans Weingartner"
+    ],
+    "writer": [
+      "Hans Weingartner",
+      "Tobias Amann",
+      "Matthias Schellenberg"
+    ],
+    "fsk": "12",
+    "voteCount": 66,
+    "stimmenStand": "2026-12-05",
+    "slug": "das-weisse-rauschen"
+  },
+  {
+    "videoId": "vns9xeP-1eg",
+    "youtubeTitle": "Roxy | Drama, Ganzer Film, auf deutsch und in HD (2022)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/vns9xeP-1eg/hqdefault.jpg",
+    "duration": "PT1H35M36S",
+    "publishedAt": "2026-07-26T14:00:21Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 1053511,
+    "title": "Roxy",
+    "originalTitle": "Roxy",
+    "overview": "Thomas Brenner ist Taxifahrer und erlebt in seinem alltäglichen Leben wenig Überraschungen. Am liebsten wäre er für die Welt um ihn herum unsichtbar. Doch eines Tages trifft er auf Fahrgäste, einschließlich ihres riesigen Kampfhundes Roxy, die sich auf der Flucht vor Leuten, mit denen man sich nicht gerne anlegt, befinden. Levan, der Chef, findet Gefallen an Thomas und bittet ihn in den kommenden Tagen um weitere Fahrten und Gefallen. Anfangs macht Thomas nur wegen des Geldes mit, doch als er Liza, Levans attraktive Frau, und ihren kleinen Sohn Vova kennenlernt, ändern sich seine Motive. Thomas wird in einen Strudel aus Lügen, Freundschaft, Liebe und Loyalität gezogen und entwickelt Fähigkeiten, von denen er nicht wusste, dass er sie besitzt.",
+    "releaseDate": "2024-01-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yMc5XFveHqgZo519gQ9xcRwW5y1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/h3MRLJaIISLpkCZdd2jriPgdsKT.jpg",
+    "voteAverage": 10,
+    "genreIds": [
+      35,
+      53,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein · Jahr weicht ab: erwartet 2022, TMDB 2024",
+    "runtime": 100,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Devid Striesow",
+      "Камилла Боргезани",
+      "ვახო ჩაჩანიძე",
+      "Ivan Shvedoff",
+      "სანდრო კეკელიძე"
+    ],
+    "director": [
+      "Dito Tsintsadze"
+    ],
+    "writer": [
+      "Dito Tsintsadze"
+    ],
+    "fsk": "16",
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "roxy-2"
+  },
+  {
+    "videoId": "mfVi1wZDUOQ",
+    "youtubeTitle": "Die Summe meiner einzelnen Teile | Drama, Ganzer Film, auf deutsch und in HD (2011)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/mfVi1wZDUOQ/hqdefault.jpg",
+    "duration": "PT1H53M45S",
+    "publishedAt": "2026-07-23T14:00:15Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 86377,
+    "title": "Die Summe meiner einzelnen Teile",
+    "originalTitle": "Die Summe meiner einzelnen Teile",
+    "overview": "Früher war Martin ein begabter Mathematiker, der eine rosige Karriere an der Seite einer festen Freundin vor sich hatte. Doch sein Talent für Zahlen wurde eine Manie und es kam anders. Martin wurde durch einen psychischen Zusammenbruch plötzlich an den Rand der Gesellschaft gestoßen. Ohne Job und ohne eine Ahnung, wie er über die Runden kommen soll, trifft er eines Tages auf den ukrainischen Waisenjungen Victor. Gemeinsam beschließen sie, der Stadt den Rücken zu kehren und in die Wälder zu gehen. Sie schaffen es sogar, sich eine robuste Hütte im Wald zu bauen und darin Unterschlupf zu finden. Langsam erholt sich Martin und findet in der Freundschaft und der Fürsorge zu Victor neuen Lebensmut.",
+    "releaseDate": "2011-10-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qay7wuhnBscxtwbAjn8J3RBcUmZ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/19qdjILo2aVj6baJdEW5OMdqAgE.jpg",
+    "voteAverage": 7.1,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 117,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Peter Schneider",
+      "Henrike von Kuick",
+      "Timur Massold",
+      "Andreas Leupold",
+      "Julia Jentsch"
+    ],
+    "director": [
+      "Hans Weingartner"
+    ],
+    "writer": [
+      "Hans Weingartner"
+    ],
+    "fsk": "12",
+    "voteCount": 28,
+    "stimmenStand": "2026-12-05",
+    "slug": "die-summe-meiner-einzelnen-teile"
+  },
+  {
+    "videoId": "c0ATBZc6H8k",
+    "youtubeTitle": "Free Rainer - Dein Fernseher lügt | Komödie, Drama, Ganzer Film, auf deutsch und in HD (2007)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/c0ATBZc6H8k/hqdefault.jpg",
+    "duration": "PT2H4M2S",
+    "publishedAt": "2026-07-19T14:00:12Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 1912,
+    "title": "Free Rainer - Dein Fernseher lügt",
+    "originalTitle": "Free Rainer - Dein Fernseher lügt",
+    "overview": "Rainer ist als Manager eines Fernsehsenders im üblichen Trott gefangen und steht unter dem Diktat der Einschaltquoten. Längst ist er des unsäglichen Programms, das er zu verantworten hat, überdrüssig. Erfolgreich gelingt es ihm, sich in die Settopboxen des Publikums zu hacken und die Quoten zu manipulieren: Mit einem Mal scheinen nur noch intelligente Programme erfolgreich, der übliche Fernsehtrash wird ignoriert. Eine kulturelle Revolution bahnt sich an, doch die Sender haben ihre letzten Trümpfe noch nicht ausgespielt.",
+    "releaseDate": "2007-09-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tGoelL9ZBIiIHisc8G76DIi5SlS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pqVDgmktHuSAGdL7sDzQTd1MjJR.jpg",
+    "voteAverage": 6.7,
+    "genreIds": [
+      35,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 129,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Moritz Bleibtreu",
+      "Elsa Sophie Gambard",
+      "Gregor Bloéb",
+      "Milan Peschel",
+      "Simone Hanselmann"
+    ],
+    "director": [
+      "Hans Weingartner"
+    ],
+    "writer": [
+      "Katharina Held",
+      "Hans Weingartner"
+    ],
+    "fsk": "12",
+    "voteCount": 101,
+    "stimmenStand": "2026-12-05",
+    "slug": "free-rainer-dein-fernseher-luegt"
+  },
+  {
+    "videoId": "SdPIkPFx6AM",
+    "youtubeTitle": "Tür an Tür | Komödie, Drama, Ganzer Film, auf deutsch und in HD (2013)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/SdPIkPFx6AM/hqdefault.jpg",
+    "duration": "PT1H28M37S",
+    "publishedAt": "2026-07-16T14:00:39Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 244118,
+    "title": "Tür an Tür",
+    "originalTitle": "Tür an Tür",
+    "overview": "Die Architektin Sophie hat endlich eine wunderschöne Wohnung gefunden, in der sie mit ihrem Freund Martin zusammenzuziehen möchte. Doch obwohl dessen Ehe längst am Ende ist, zögert er, seine Frau und seine Tochter zu verlassen.",
+    "releaseDate": "2013-12-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AjgYZjrEc7hc3ofcE3U6g2EDPPA.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5,
+    "genreIds": [
+      10749,
+      10770,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Thekla Carola Wied",
+      "Tanja Wedhorn",
+      "Uwe Friedrichsen",
+      "Bernhard Schir",
+      "Christoph Jacobi"
+    ],
+    "director": [
+      "Matthias Steurer"
+    ],
+    "writer": [
+      "Nina Bohlmann"
+    ],
+    "fsk": "0",
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "tuer-an-tuer"
+  },
+  {
+    "videoId": "4Q5PER0etRQ",
+    "youtubeTitle": "Morgen irgendwo am Meer | Abenteuer, Ganzer Film, auf deutsch und in HD (2023)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/4Q5PER0etRQ/hqdefault.jpg",
+    "duration": "PT1H20M17S",
+    "publishedAt": "2026-07-12T14:00:15Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 1032469,
+    "title": "Morgen irgendwo am Meer",
+    "originalTitle": "Morgen irgendwo am Meer",
+    "overview": "Trotz ihrer angeknacksten Freundschaft kann Konrad Romy überreden, in den Sommerferien mit ihm ans Meer zu fahren. Als zu dem Roadtrip auch Romys Freund Julian und die unbekannte Nele dazustoßen, befürchtet Konrad, dass die Reise eine Schnapsidee war. Den anderen aber stellt sich die Frage: Warum will Konrad eigentlich nach Lissabon?",
+    "releaseDate": "2023-04-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i3XRoAqAwPgTqNULpWkWhGJvSEI.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yltMVAdoY6WYG7egal9xZ5nudKN.jpg",
+    "voteAverage": 5.2,
+    "genreIds": [
+      10770,
+      10749,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jonas Kaufmann",
+      "Carlotta Weide",
+      "Sophia Münster",
+      "Louie Betton",
+      "Elias Grünthal"
+    ],
+    "director": [
+      "Patrick Büchting"
+    ],
+    "writer": [
+      "Patrick Büchting"
+    ],
+    "fsk": "12",
+    "voteCount": 2,
+    "stimmenStand": "2026-12-05",
+    "slug": "morgen-irgendwo-am-meer"
+  },
+  {
+    "videoId": "peuRbfXiF6s",
+    "youtubeTitle": "Der Blaue | Polit-Drama, Ganzer Film, auf deutsch und in HD (1994)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/peuRbfXiF6s/hqdefault.jpg",
+    "duration": "PT1H37M48S",
+    "publishedAt": "2026-06-25T14:00:12Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 263241,
+    "title": "Der Blaue",
+    "originalTitle": "Der Blaue",
+    "overview": "Der Abgeordnete Dr. Otto Skrodt will zum Staatssekretär aufsteigen. Niemand weiß bis jetzt, daß er einst ein Mitglied der Stasi war und seinen Freund Karl Kaminski in den Knast brachte. Doch genau dieser steht eines Tages vor Otto's Tür und konfrontiert ihn mit dessen Vergangenheit.",
+    "releaseDate": "1994-02-21",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5QQ81gJbQSgQY4YrggbIe67scGq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/amzkecDZgbsrBqgMGAurLJPzSea.jpg",
+    "voteAverage": 4.1,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 96,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Manfred Krug",
+      "Ulrich Mühe",
+      "Meret Becker",
+      "Klaus Manchen",
+      "Marijam Agischewa"
+    ],
+    "director": [
+      "Lienhard Wawrzyn"
+    ],
+    "writer": [
+      "Lienhard Wawrzyn"
+    ],
+    "fsk": null,
+    "voteCount": 7,
+    "stimmenStand": "2026-12-05",
+    "slug": "der-blaue"
+  },
+  {
+    "videoId": "qYfSoYiJYPQ",
+    "youtubeTitle": "Halbschatten | Ganzer Film Deutsch HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/qYfSoYiJYPQ/hqdefault.jpg",
+    "duration": "PT1H14M3S",
+    "publishedAt": "2025-09-12T17:01:21Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 165148,
+    "title": "Halbschatten",
+    "originalTitle": "Halbschatten",
+    "overview": "Sommertage an der Côte d’Azur: Merle (Anne Ratte-Polle) folgt der Einladung ihres Geliebten Romuald dorthin, doch in dessen Haus trifft sie nur auf seine Kinder Emma (Emma Bading) und Felix (Leonard Proxauf), die von ihrem Verhältnis zum Vater nichts wissen. Ein leiser, aber hartnäckiger Kampf um den Status quo beginnt. Thriller über ereignislose Tage.",
+    "releaseDate": "2013-08-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/orisq8rvIr3B9Xu0Dv0wYyGhxBj.jpg",
+    "backdropUrl": null,
+    "voteAverage": 4.9,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 80,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Anne Ratte-Polle",
+      "Lou Castel",
+      "Leonard Proxauf",
+      "Nathalie Richard",
+      "Maren Kroymann"
+    ],
+    "director": [
+      "Nicolas Wackerbarth"
+    ],
+    "writer": [
+      "Nicolas Wackerbarth"
+    ],
+    "fsk": null,
+    "voteCount": 12,
+    "stimmenStand": "2026-12-05",
+    "slug": "halbschatten"
+  },
+  {
+    "videoId": "BooT8GaI29M",
+    "youtubeTitle": "Cobain | Bewegendes Coming-of-Age-Drama - Ganzer Film Deutsch HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/BooT8GaI29M/hqdefault.jpg",
+    "duration": "PT1H34M15S",
+    "publishedAt": "2025-09-04T18:00:11Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 449858,
+    "title": "Cobain",
+    "originalTitle": "Cobain",
+    "overview": "Cobain hat’s nicht leicht. Nicht nur, dass seine Mutter ihn gedankenlos nach einem Typen benannt hat, der sich eine Kugel in den Kopf geschossen hat. Auch sonst hat Mia als Mutter komplett versagt. Zwar liebt sie ihren „kleinen Mann“, ist auf ihre unvergleichliche Art liebenswert verrückt und cool drauf, aber durch ihre Drogenexzesse gerät sie immer wieder außer Kontrolle. Und jetzt ist sie auch noch erneut schwanger, obwohl sie schon für Cobain nicht sorgt, der mit seinen 15 Jahren im Kinderheim lebt. Doch Cobain will seine Mutter nicht aufgeben und hält trotz allem zu ihr. Sie soll nur endlich Verantwortung für sich und das ungeborene Baby übernehmen. Aber Mia weigert sich, einen Entzug zu machen …",
+    "releaseDate": "2018-04-05",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mXwxTHHoqrOijGJ1OrweWOrl1Gb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8zXxfEMR2L7GY2dWXjASCrURL2P.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Bas Keizer",
+      "Naomi Velissariou",
+      "Wim Opbrouck",
+      "Dana Marineci",
+      "Cosmina Stratan"
+    ],
+    "director": [
+      "Nanouk Leopold"
+    ],
+    "writer": [
+      "Stienette Bosklopper"
+    ],
+    "fsk": "16",
+    "voteCount": 11,
+    "stimmenStand": "2026-12-05",
+    "slug": "cobain"
+  },
+  {
+    "videoId": "yRi8o3VETcQ",
+    "youtubeTitle": "Traumland | Authentisches Drama über das Zürcher Rotlichtmilieu Ganzer Film Deutsch HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/yRi8o3VETcQ/hqdefault.jpg",
+    "duration": "PT1H35M19S",
+    "publishedAt": "2025-08-17T18:00:49Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 224237,
+    "title": "Traumland",
+    "originalTitle": "Traumland",
+    "overview": "Heiligabend in Zürich. Tiefster Winter und eine verschneite Großstadt. Männer und Frauen, die in gut situierten Verhältnissen leben. So zum Beispiel der geschiedene Rolf Er gibt sich alle Mühe, den Kontakt zu seiner Tochter wieder aufzubauen. Und die schwangere Lena, die mit ihrem Mann und dem kleinen Sohn ein scheinbar intaktes Familienleben führt. Während die Sozialarbeiterin Judith wie jeden Tag ihren harten Job zu meistern hat, traut sich die verwitwete Spanierin Maria endlich, ihren Bekannten zu einem romantischen Abendessen einzuladen. Im Laufe dieses einen Tages treffen sie alle auf die im Rotlichtmilieu arbeitende Bulgarin Mia. Die Begegnungen mit der jungen Frau lassen sämtliche Fassaden bröckeln und nach und nach kommen Lügen, Begehren, Schmerz und die Sehnsucht nach Nähe und echter Verbundenheit zum Vorschein...",
+    "releaseDate": "2013-09-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zMGG0X2xX3D7PLfyXq7y5VBaqP6.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5.4,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Luna Mijović",
+      "André Jung",
+      "Bettina Stucky",
+      "Marisa Paredes",
+      "Ursina Lardi"
+    ],
+    "director": [
+      "Petra Biondina Volpe"
+    ],
+    "writer": [
+      "Petra Biondina Volpe"
+    ],
+    "fsk": "12",
+    "voteCount": 15,
+    "stimmenStand": "2026-12-05",
+    "slug": "traumland"
+  },
+  {
+    "videoId": "QtVKf9Mspl4",
+    "youtubeTitle": "Unser letzter Sommer| Bildgewaltige Verfilmung deutscher Geschichte mit Top-Besetzung Ganzer Film HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/QtVKf9Mspl4/hqdefault.jpg",
+    "duration": "PT1H40M18S",
+    "publishedAt": "2025-08-08T17:00:44Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 356531,
+    "title": "Unser letzter Sommer",
+    "originalTitle": "Letnie przesilenie",
+    "overview": "Im Sommer 1943 ist Ostpolen von Deutschland besetzt, die Sicherheitspolizei für die Kontrolle der polnischen Bevölkerung zuständig. Vier Teenager erleben die Grausamkeiten des Krieges – und die Schönheit zwischenmenschlicher Gefühle. Romek (Filip Piotrowicz), Heizer auf einer Rangierlok, möchte Lokomotivführer werden. Und er möchte Franka (Urszula Bogucka) für sich gewinnen, die als Küchenhilfe im deutschen Gendarmerieposten arbeitet. Franka wiederum ist in den jungen Deutschen Guido (Jonas Nay) verliebt. Er wurde wegen des Hörens entarteter Musik in das polnische Dorf strafversetzt und hat nun die Aufgabe, die Bahnstrecke zu sichern sowie Flüchtlinge und Partisanen aufzuspüren. Der Krieg ist weit weg, solange Romek, Franka und Guido zu dritt sind. Doch dann findet Romek die verletzte Bunia (Maria Semotiuk), eine Jüdin. Er beschließt, dem Mädchen zu helfen …",
+    "releaseDate": "2015-10-22",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lzEG8YPu72uDbmobpaSc5WkG5ta.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vt3YBOSgQryDw09UIbfc6iX7ZEO.jpg",
+    "voteAverage": 5.729,
+    "genreIds": [
+      10749,
+      18,
+      10752
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 100,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jonas Nay",
+      "Steffen Scheumann",
+      "Gerdy Zint",
+      "Filip Piotrowicz",
+      "Urszula Bogucka"
+    ],
+    "director": [
+      "Michał Rogalski"
+    ],
+    "writer": [
+      "Michał Rogalski"
+    ],
+    "fsk": "12",
+    "voteCount": 24,
+    "stimmenStand": "2026-12-05",
+    "slug": "unser-letzter-sommer"
+  },
+  {
+    "videoId": "uD0FWZk_lsI",
+    "youtubeTitle": "Nebenwege - Pilgern auf bayrisch | Herzerwärmender Roadtrip mit Tiefgang Ganzer Film Deutsch HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uD0FWZk_lsI/hqdefault.jpg",
+    "duration": "PT1H32M38S",
+    "publishedAt": "2025-07-13T17:01:07Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 280916,
+    "title": "Nebenwege",
+    "originalTitle": "Nebenwege",
+    "overview": "Für Richard Beller waren die letzten Jahre kein Zuckerschlecken. Die Trennung von seiner Frau und die harte Arbeit im Architekturbüro haben ihn viel Kraft gekostet. Darunter hat auch das Verhältnis zu seiner 14-jährigen Tochter Marie enorm gelitten. Sie gibt ihm die Schuld an der Trennung der Eltern. Zu allem Überfluss ist auch seine 78-jährige Mutter Hilde seit einiger Zeit zum „Problem“ geworden, sie zeigt unleugbare Anzeichen von Alzheimer. An diesem Wochenende soll sie ins Altersheim umziehen. Ausgerechnet jetzt droht der wichtigste Auftrag seines Lebens durch ein technisches Problem im Büro weg zu brechen.",
+    "releaseDate": "2014-07-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wToXcPGbrNDDN3TClUBCPAuLYPk.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5.3,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 0,
+    "plausibel": "besetzung",
+    "plausibelVersion": 4,
+    "cast": [
+      "Roeland Wiesnekker",
+      "Christine Ostermayer",
+      "Lola Dockhorn",
+      "Monika Baumgartner",
+      "Tilo Prückner"
+    ],
+    "director": [
+      "Michael Ammann"
+    ],
+    "writer": [],
+    "fsk": "6",
+    "voteCount": 3,
+    "stimmenStand": "2026-12-05",
+    "slug": "nebenwege"
+  },
+  {
+    "videoId": "nNqjGjSDPCY",
+    "youtubeTitle": "Lomo - The Language of Many Others | Preisgekröntes Jugenddrama Ganzer Film Deutsch HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/nNqjGjSDPCY/hqdefault.jpg",
+    "duration": "PT1H41M15S",
+    "publishedAt": "2025-07-09T17:01:09Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 379280,
+    "title": "LOMO: The Language of Many Others",
+    "originalTitle": "LOMO: The Language of Many Others",
+    "overview": "Karl, ein 17-jähriger Junge, der die meiste Zeit damit verbringt, Bilder und Videos für seinen Blog zu sammeln, findet ein neues Ziel, als er sich in seine Mitschülerin Doro verliebt.",
+    "releaseDate": "2018-06-12",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qWgTxFghgi8zIca1tAK24jFdiHU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5QYLASmMcozgTI8y5qp5fEFTLMk.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 101,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jonas Dassler",
+      "Lucie Hollmann",
+      "Eva Nürnberg",
+      "Marie-Lou Sellem",
+      "Peter Jordan"
+    ],
+    "director": [
+      "Julia Langhof"
+    ],
+    "writer": [
+      "Julia Langhof",
+      "Thomas Gerhold"
+    ],
+    "fsk": "12",
+    "voteCount": 16,
+    "stimmenStand": "2026-12-05",
+    "slug": "lomo-the-language-of-many-others"
+  },
+  {
+    "videoId": "rv5ynf7llg0",
+    "youtubeTitle": "Was hat uns bloß so ruiniert | Komödie mit Pheline Roggan Ganzer Film Deutsch HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/rv5ynf7llg0/hqdefault.jpg",
+    "duration": "PT56M30S",
+    "publishedAt": "2025-06-29T17:01:07Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 403903,
+    "title": "Was hat uns bloß so ruiniert",
+    "originalTitle": "Was hat uns bloß so ruiniert",
+    "overview": "Der Film erzählt die Geschichte von drei befreundeten Bobo-Pärchen. Stella und Markus verkünden beim gemeinsamen Essen den anderen beiden Paaren Mignon und Luis sowie Ines und Chris, dass sie ein Kind bekommen. Auch bei den beiden anderen Paaren soll sich bald Nachwuchs einstellen. Sie alle sind der Überzeugung, dass man auch Kinder haben kann, ohne spießig zu werden. Bald werden sie von der Realität und vom Alltag eingeholt.",
+    "releaseDate": "2016-09-23",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mYhVEmr2VfbGrZrvgu7z4WTDfms.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7zu8yvNhj9Ubfy4Ks3ioXAfm894.jpg",
+    "voteAverage": 5.2,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 96,
+    "plausibel": "besetzung",
+    "plausibelVersion": 4,
+    "cast": [
+      "Vicky Krieps",
+      "Pheline Roggan",
+      "Andreas Kiendl",
+      "Pia Hierzegger",
+      "Marcel Mohab"
+    ],
+    "director": [
+      "Marie Kreutzer"
+    ],
+    "writer": [
+      "Marie Kreutzer"
+    ],
+    "fsk": "0",
+    "voteCount": 9,
+    "stimmenStand": "2026-12-05",
+    "slug": "was-hat-uns-bloss-so-ruiniert"
+  },
+  {
+    "videoId": "f5HQ1LEfLLQ",
+    "youtubeTitle": "Schwestern | Drama mit Maria Schrader Ganzer Film Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/f5HQ1LEfLLQ/hqdefault.jpg",
+    "duration": "PT1H21M35S",
+    "publishedAt": "2025-06-21T17:00:52Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 267864,
+    "title": "Schwestern",
+    "originalTitle": "Schwestern",
+    "overview": "Mehrere Generationen der Familie Kerkhoff treffen nach Jahren der Kontaktlosigkeit bei einem großen Fest aufeinander. Es gibt etwas Besonderes zu berichten: Kati, die jüngste Tochter, hat sich entschlossen, die Familie zu verlassen und einem klösterlichen Orden beizutreten. Diese Entscheidung können die Verwandten überhaupt nicht nachvollziehen und auch Kati vermag sie nicht verständlich zu machen. Es ist ein gewaltiger Schock für die sonst weltlich gesinnte Familie, der ihre Mitglieder dazu bringt, ihre eigenen Lebensentwürfe zu überdenken. Schließlich begibt sich der gesamte Clan zum Klostergelände, um Katis Einkleidung beizuwohnen. Dabei eskaliert die Situation allerdings völlig. Die älteste Schwester Saskia, die mit Mitte 30 noch immer nicht ihren Platz in der Welt gefunden hat, sucht die Konfrontation und plötzlich haben alle eine Ahnung davon, was Kati zu ihrem Schritt bewegt haben könnte",
+    "releaseDate": "2013-06-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iaAq5WF0YmGTOmgJTHbXKiizRV2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/droDT7mbYLAhyNupcF4k30Kf1md.jpg",
+    "voteAverage": 4.7,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Maria Schrader",
+      "Ursula Werner",
+      "Jesper Christensen",
+      "Anna Blomeier",
+      "Thomas Fränzel"
+    ],
+    "director": [
+      "Anne Wild"
+    ],
+    "writer": [
+      "Anne Wild"
+    ],
+    "fsk": "0",
+    "voteCount": 3,
+    "stimmenStand": "2026-12-05",
+    "slug": "schwestern"
+  },
+  {
+    "videoId": "ph8mhLdINHw",
+    "youtubeTitle": "Freiland - Der Film zur Lage der Nation | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ph8mhLdINHw/hqdefault.jpg",
+    "duration": "PT1H27M2S",
+    "publishedAt": "2025-06-11T17:01:06Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 288879,
+    "title": "Freiland",
+    "originalTitle": "Freiland",
+    "overview": "Niels Deboos hat die Schnauze voll: Stuttgart 21, Erfassung biometrischer Daten, Atomkraftwerke, Korruption, zügelloser Kapitalismus – das ganze Elend geht Niels gehörig gegen den Strich. Er beschließt, der Bundesrepublik Deutschland den Rücken zu kehren, allerdings ohne das Land zu verlassen. Mit Christian Darré und einer Handvoll Verbündeter gründet er vor den Toren Berlins einen eigenen Staat. Mit eigenen Ministern und eigener Weltanschauung: \"Wir wollen einen Staat, in dem jeder einzelne wieder Verantwortung übernimmt für die Gesellschaft.\"",
+    "releaseDate": "2014-08-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i5h9M9HcXavRv8F2yxEFGSqvIEC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tObiZH1C5JVSwXY6dnz1HUU72Sh.jpg",
+    "voteAverage": 5,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Aljoscha Stadelmann",
+      "Matthias Bundschuh",
+      "Henrike von Kuick",
+      "Stephan Grossmann",
+      "Klaas Heufer-Umlauf"
+    ],
+    "director": [
+      "Moritz Laube"
+    ],
+    "writer": [
+      "Moritz Laube"
+    ],
+    "fsk": "12",
+    "voteCount": 3,
+    "stimmenStand": "2026-12-05",
+    "slug": "freiland"
+  },
+  {
+    "videoId": "7pcrLae-8vk",
+    "youtubeTitle": "Die Besucherin | Drama von Lola Randl | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/7pcrLae-8vk/hqdefault.jpg",
+    "duration": "PT1H43M38S",
+    "publishedAt": "2025-06-08T17:00:08Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 62279,
+    "title": "Die Besucherin",
+    "originalTitle": "Die Besucherin",
+    "overview": "Die Wissenschaftlerin Agnes muss auf eine fremde Wohnung aufpassen. Ohne dass ihre Familie davon weiß, besucht sie diese Wohnung regelmäßig und beginnt ein paralleles Leben. Eines Nachmittags schläft sie dort ein. Als sie aufwacht, liegt ein fremder Mann neben ihr im Bett.",
+    "releaseDate": "2008-02-11",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": 3.5,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 102,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Sylvana Krappatsch",
+      "André Jung",
+      "Samuel Finzi",
+      "Jule Böwe",
+      "Isabell Metz"
+    ],
+    "director": [
+      "Lola Randl"
+    ],
+    "writer": [
+      "Lola Randl"
+    ],
+    "fsk": null,
+    "voteCount": 5,
+    "stimmenStand": "2026-12-05",
+    "posterGeprueft": "2026-12-05",
+    "slug": "die-besucherin"
+  },
+  {
+    "videoId": "4gLMR14xvOw",
+    "youtubeTitle": "Die Kleinen und die Bösen | Komödie mit Christoph Maria Herbst und Peter Kurth (ganzer Film)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/4gLMR14xvOw/hqdefault.jpg",
+    "duration": "PT1H34M15S",
+    "publishedAt": "2025-06-04T17:00:12Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 348067,
+    "title": "Die Kleinen und die Bösen",
+    "originalTitle": "Die Kleinen und die Bösen",
+    "overview": "Hotte ist ein Kleinkrimineller auf Bewährung. Er hat zwei Kinder im Teenager-Alter, von denen er jedoch nichts wissen will. Als deren Oma stirbt, erhält er das Sorgerecht, wovon er zwar nicht sonderlich begeistert ist – aber das Kindergeld kann er schon gebrauchen. Und nach und nach gefällt ihm das Leben als bürgerlicher Familienvater gar nicht schlecht – doch Bewährungshelfer Benno ist überzeugt, dass Hotte nicht das Zeug zum verantwortungsvollen Vater hat und setzt alles daran, um dessen Neuanfang zu sabotieren. Dafür sorgt Hotte aber schon selbst, indem er sich zusammen mit seinem albanischen Kumpel Ivic  auf ein krummes Ding einlässt. Benno plagen im Übrigen auch private Sorgen: Er kann keine Kinder zeugen, seine Freundin Tanja wünscht sich jedoch sehnlichst Nachwuchs…",
+    "releaseDate": "2015-09-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uQwdXCMNQnyMbpe9IFLXbqlzGGo.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ekk2X0tQhKggQwFpXvUPoYs52T6.jpg",
+    "voteAverage": 5.1,
+    "genreIds": [
+      18,
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Christoph Maria Herbst",
+      "Peter Kurth",
+      "Emma Bading",
+      "Ivo Kortlang",
+      "Dorka Gryllus"
+    ],
+    "director": [
+      "Markus Sehr"
+    ],
+    "writer": [
+      "Xaõ Seffcheque",
+      "Martin Ritzenhoff"
+    ],
+    "fsk": "12",
+    "voteCount": 14,
+    "stimmenStand": "2026-12-05",
+    "slug": "die-kleinen-und-die-boesen"
+  },
+  {
+    "videoId": "jsDRXIWXwp0",
+    "youtubeTitle": "Nur ein Augenblick | Fesselndes Drama mit Emily Cox | Ganzer Film Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jsDRXIWXwp0/hqdefault.jpg",
+    "duration": "PT1H48M13S",
+    "publishedAt": "2025-05-28T16:01:19Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 567576,
+    "title": "Nur ein Augenblick",
+    "originalTitle": "Nur ein Augenblick",
+    "overview": "Der junge Syrer Karim und seine schwangere Freundin Lilly leben in Hamburg ein sorgenfreies Studentenleben. Als Karims Bruder Yassir in Syrien in ein Foltergefängnis verschleppt wird, beschließt Karim, ihn zu retten. Ein Teufelskreis der Gewalt beginnt…",
+    "releaseDate": "2019-10-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mMLyzBYeJk05S2bNb3FiI6Hga4Q.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qQUW8X2YqabvWlj1jsGDYhw430P.jpg",
+    "voteAverage": 5.8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 108,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mehdi Meskar",
+      "Emily Cox",
+      "Jonas Nay",
+      "Husam Chadat",
+      "Amira Ghazalla"
+    ],
+    "director": [
+      "Randa Chahoud"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 4,
+    "stimmenStand": "2026-12-05",
+    "slug": "nur-ein-augenblick"
+  },
+  {
+    "videoId": "yW8qu1t-Qjg",
+    "youtubeTitle": "Diesen Albtraum-Horror muss man sehen: The Harbinger - Träume des Grauens (2022) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/yW8qu1t-Qjg/hqdefault.jpg",
+    "duration": "PT1H26M51S",
+    "publishedAt": "2026-12-03T15:00:20Z",
+    "channelName": "CREATURE - Monsterfilme",
+    "channelId": "UCH4I_tzzjILdRTy9ttm49Kg",
+    "tmdbId": 529193,
+    "title": "The Curse of Rosalie",
+    "originalTitle": "The Harbinger",
+    "overview": "In der Hoffnung, ihrer Vergangenheit zu entfliehen, ziehen Daniel (Will Klipstine) und Theresa Snyder (Amanda MacDonald) mit ihrer problembelasteten Tochter Rosalie (Madeleine McGraw) in eine malerische Stadt im Mittleren Westen, doch das Böse, das sie hinter sich lassen wollten, verfolgt sie. Als die Einheimischen zu sterben beginnen, wenden sich die Snyders an einen indianischen Seher und entdecken eine Legende, die den Schlüssel zur Rettung ihrer Familie oder den Weg zu einem grausamen Ende für sie und alles, was ihnen lieb ist, darstellen könnte.",
+    "releaseDate": "2022-09-02",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/e7qlOysRTnpNKi3aWdTrzF2BrbV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kbysHDvFSIYU4hYGX58DF3dOr2h.jpg",
+    "voteAverage": 4.7,
+    "genreIds": [
+      53,
+      9648,
+      18,
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 114,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Madeleine McGraw",
+      "Irene Bedard",
+      "Teal Redmann",
+      "Steve Monroe",
+      "Kate Luyben"
+    ],
+    "director": [
+      "Will Klipstine"
+    ],
+    "writer": [
+      "Amy Mills",
+      "Will Klipstine"
+    ],
+    "fsk": "16",
+    "voteCount": 43,
+    "stimmenStand": "2026-12-05",
+    "slug": "the-curse-of-rosalie"
+  },
+  {
+    "videoId": "vlhpKcoC04g",
+    "youtubeTitle": "SHARKNADO 4 (Killerhaie stürmen Las Vegas! | Ganzer Film Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/vlhpKcoC04g/hqdefault.jpg",
+    "duration": "PT1H21M32S",
+    "publishedAt": "2026-10-08T14:26:12Z",
+    "channelName": "CREATURE - Monsterfilme",
+    "channelId": "UCH4I_tzzjILdRTy9ttm49Kg",
+    "tmdbId": 390989,
+    "title": "Sharknado 4",
+    "originalTitle": "Sharknado 4: The 4th Awakens",
+    "overview": "Seit den Ereignissen in ‘Sharknado 3’  sind fünf Jahre ins Land gegangen und Hai-Tornados scheinen nur noch eine Erinnerung aus der Vergangenheit zu sein. Kein Wunder, schließlich arbeitet Aston Reynolds zusammen mit seiner Firma Astro-X an einem neuen System, das die Atmosphäre energetisch stabilisieren soll. So sollen eventuelle Sharknados in Schach gehalten und verhindert werden. Von einem auf den anderen Tag ändert sich allerdings die Lage. Haie bevölkern plötzlich Orte, an denen sie absolut nichts zu suchen haben – damit hat niemand gerechnet. Fin und seine Frau April  müssen sich den Bestien stellen. Ebenfalls mit von der Partie: Aprils Vater Wilford und Fins Vater Gil",
+    "releaseDate": "2016-07-31",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xUbN2ww2T3y3kaW6lf3c5DabE5O.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5DCdmzO434x7KRy6maH2rdj6GTj.jpg",
+    "voteAverage": 4.482,
+    "genreIds": [
+      35,
+      878
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ian Ziering",
+      "Ryan Whitney",
+      "Tara Reid",
+      "David Hasselhoff",
+      "Gary Busey"
+    ],
+    "director": [
+      "Anthony C. Ferrante"
+    ],
+    "writer": [
+      "Thunder Levin"
+    ],
+    "fsk": "16",
+    "voteCount": 426,
+    "stimmenStand": "2026-12-05",
+    "slug": "sharknado-4"
+  },
+  {
+    "videoId": "FwbuGfA17Zw",
+    "youtubeTitle": "ALIEN PREDATOR – HUNTING SEASON (Alien-Jagd im Wald! | Sci-Fi Horror | Ganzer Film)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/FwbuGfA17Zw/hqdefault.jpg",
+    "duration": "PT1H27M28S",
+    "publishedAt": "2026-08-13T14:00:32Z",
+    "channelName": "CREATURE - Monsterfilme",
+    "channelId": "UCH4I_tzzjILdRTy9ttm49Kg",
+    "tmdbId": 548257,
+    "title": "Alien Predator",
+    "originalTitle": "Alien Predator",
+    "overview": "Ein Aufklärungsteam der Black Ops wird beauftragt, den Absturz eines nicht identifizierten Flugzeugs zu untersuchen. Als sie ankommen, finden sie merkwürdige Markierungen und Rückstände, die nur im Infrarot sichtbar sind. Als das Team tiefer eindringt und versucht, die Quelle der Markierungen herauszufinden, entdecken sie, dass sie von einer außerirdischen Expedition gejagt werden.",
+    "releaseDate": "2018-09-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jxHWPPNXhegzZHCUSgjlPwnuQ2C.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kc20ajqICqsLjvgbfHNnWhDVc85.jpg",
+    "voteAverage": 4.2,
+    "genreIds": [
+      28,
+      878,
+      12,
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Xavi Israel",
+      "Dutch Hofstetter",
+      "Sébastien Charmant",
+      "Jude B. Lanston",
+      "Katy Bentz"
+    ],
+    "director": [
+      "Jared Cohn"
+    ],
+    "writer": [
+      "Bill Hanstock"
+    ],
+    "fsk": "16",
+    "voteCount": 46,
+    "stimmenStand": "2026-12-05",
+    "slug": "alien-predator-2"
+  },
+  {
+    "videoId": "gwFTQsoXtLk",
+    "youtubeTitle": "Eine Familie zu Weihnachten 🎄  | WEIHNACHTSKOMÖDIE ganzer Film auf Deutsch, Familienkomödien",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gwFTQsoXtLk/hqdefault.jpg",
+    "duration": "PT1H34M28S",
+    "publishedAt": "2026-11-27T12:00:21Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 70809,
+    "title": "Eine Familie zu Weihnachten",
+    "originalTitle": "The Family Holiday",
+    "overview": "Ein verschuldeter Gelegenheitsjobber erbt ein großes Vermögen, wenn er eine Famile vorweisen kann.  So organisiert er eine Scheinfamilie und versucht so, an das Erbe zu kommen. Nun nimmt das Durcheinander seinen Lauf.",
+    "releaseDate": "2007-12-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wQFUtlzK866IltsYb8kdIW8Bdtj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p79w0u3CAky83xr28KkIvevQR0y.jpg",
+    "voteAverage": 6.019,
+    "genreIds": [
+      10751,
+      35,
+      10749
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Dave Coulier",
+      "Alexa Fischer",
+      "William Schultz",
+      "Abigail Schornick",
+      "Christina Pickles"
+    ],
+    "director": [
+      "Craig Clyde"
+    ],
+    "writer": [
+      "Craig Clyde",
+      "James Hennessy"
+    ],
+    "fsk": null,
+    "voteCount": 27,
+    "stimmenStand": "2026-12-05",
+    "slug": "eine-familie-zu-weihnachten"
+  },
+  {
+    "videoId": "HVtltXtEXEg",
+    "youtubeTitle": "Mein Opa ist der Weihnachtsmann | NEUER WEIHNACHTSFILM auf Deutsch 🎄 | Komödie ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HVtltXtEXEg/hqdefault.jpg",
+    "duration": "PT1H23M35S",
+    "publishedAt": "2026-10-02T11:00:01Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 781283,
+    "title": "Мій дідусь — Дід Мороз",
+    "originalTitle": "Мій дідусь — Дід Мороз",
+    "overview": "Maxim hat nur einen Weihnachtswunsch: Sein vermisster Vater soll nach Hause kommen. Der neunjährige Maxim hat zu Weihnachten nur einen großen Wunsch: Sein vermisster Vater soll endlich wieder nach Hause kommen. Doch für einen solchen Wunsch braucht es ein echtes Weihnachtswunder. Als Maxim erfährt, dass der Weihnachtsmann angeblich sein eigener Großvater ist, fasst er einen mutigen Entschluss: Er macht sich auf den Weg nach Kiew, um ihn zu finden und ihn um Hilfe zu bitten.",
+    "releaseDate": "2021-12-02",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3WedKPmaVkRVUMQaPgsc6dgP9iT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wr7Lb0VwhJ2ReFatFbjdKq6wBBz.jpg",
+    "voteAverage": 0,
+    "genreIds": [
+      35,
+      10751
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 0,
+    "plausibel": "besetzung",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Lev Pichakhchi",
+      "Nataliia Bader",
+      "Daria Dubrovska",
+      "Микита Вакулюк",
+      "Вадим \"Дядя Жора\" Мичковський"
+    ],
+    "director": [
+      "Сергій Шляхтюк"
+    ],
+    "writer": [
+      "Сергій Шляхтюк",
+      "Eva Eleonora Voermann"
+    ],
+    "fsk": null,
+    "voteCount": 0,
+    "stimmenStand": "2026-12-05",
+    "slug": "film-8"
+  },
+  {
+    "videoId": "csZ0W0bH_AQ",
+    "youtubeTitle": "Wir sehen uns bei Vollmond | WEIHNACHTLICHER LIEBESFILM ganzer Film auf Deutsch, Liebeskomödie",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/csZ0W0bH_AQ/hqdefault.jpg",
+    "duration": "PT1H25M50S",
+    "publishedAt": "2026-09-06T11:00:32Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 7088,
+    "title": "Weihnachten in Boston / Wir sehen uns bei Vollmond",
+    "originalTitle": "Christmas in Boston",
+    "overview": "Seit Schulzeiten sind Gina und Seth Brieffreunde. Jahre später schreiben sich die beiden immer noch. Gina lebt mittlerweile in Boston. Als Seth für eine Konferenz in die Stadt kommt, wollen sie sich endlich treffen. Der Haken an der Sache ist nur, dass sie stets Fotos ihrer Freunde Ellen und Matt verschickt haben. Um nicht aufzufliegen, schicken sie nun auch Ellen und Matt zu ihrer Verabredung.",
+    "releaseDate": "2005-12-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wrNYWbaLyCDSJcWSrPzh7DDXBMp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bPpHu2NmgmqeZDaNk2xFJehL0CB.jpg",
+    "voteAverage": 5.704,
+    "genreIds": [
+      10770,
+      35,
+      18,
+      10749
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Marla Sokoloff",
+      "Patrick J. Adams",
+      "Lindy Booth",
+      "Jonathan Cherry",
+      "Shawn Lawrence"
+    ],
+    "director": [
+      "Neill Fearnley"
+    ],
+    "writer": [
+      "Stephanie T. Baxendale"
+    ],
+    "fsk": "0",
+    "voteCount": 76,
+    "stimmenStand": "2026-12-05",
+    "slug": "weihnachten-in-boston-wir-sehen-uns-bei-vollmond"
+  },
+  {
+    "videoId": "gNYp988j-70",
+    "youtubeTitle": "„Arme Ritter“ (2018) – Ein Schauspieler kämpft um seinen Traum 🎭",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gNYp988j-70/hqdefault.jpg",
+    "duration": "PT1H10M39S",
+    "publishedAt": "2026-04-19T11:01:04Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 855028,
+    "title": "Arme Ritter",
+    "originalTitle": "Arme Ritter",
+    "overview": "Sommer. Erik ist getrieben von Vorstellungen, Grundsätzen und Ansprüchen an sich und sein Leben. Er will nichts verpassen, jede Welle mitnehmen. Immer auf der Suche nach der Kunst und der Liebe. Mit schwermütiger Leichtigkeit sucht Erik nach Geborgenheit, die er bei Chiara zu finden glaubt. Wäre da nicht ihr Freund Peter. Gemeinsam mit den beiden lässt Erik sich treiben, in die niedersächsische Provinz, nach Leipzig und Berlin. Das Lebensgefühl der Generation Y, komprimiert in einer Dreiecksgeschichte, unmittelbar und spontan inszeniert.",
+    "releaseDate": "2018-10-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wKZ93I9AF9syDXoxFhZ8Z2JwT7E.jpg",
+    "backdropUrl": null,
+    "voteAverage": 0,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Christoph Bertram",
+      "Lilli Meinhardt",
+      "Marcus Abdel-Messih",
+      "Mickey Paatzsch",
+      "Edda Lina"
+    ],
+    "director": [
+      "Florian Schmitz"
+    ],
+    "writer": [
+      "Florian Schmitz"
+    ],
+    "fsk": null,
+    "voteCount": 0,
+    "stimmenStand": "2026-12-05",
+    "slug": "arme-ritter"
+  },
+  {
+    "videoId": "r3i-aSORiZ4",
+    "youtubeTitle": "Nachbarn (2021) – Kindheit zwischen Grenzen und Identität 🌍 Bewegendes Drama",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/r3i-aSORiZ4/hqdefault.jpg",
+    "duration": "PT2H4M27S",
+    "publishedAt": "2026-04-09T11:01:22Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 883008,
+    "title": "Neighbours",
+    "originalTitle": "Neighbours",
+    "overview": "Der junge Sero wächst als kurdisches Kind in einem syrischen Grenzdorf auf – zwischen politischem Druck und den kleinen Wundern der Kindheit. Doch wie lange kann Unschuld in einer Welt voller Spannungen bestehen? Anfang der 1980er Jahre wächst der kurdische Junge Sero in einem Dorf nahe der syrisch-türkischen Grenze auf und besucht eine arabische Schule. Während zunehmender Nationalismus und politische Spannungen seinen Alltag immer stärker prägen, erlebt er zugleich die kleinen, berührenden Momente einer ganz normalen Kindheit.",
+    "releaseDate": "2020-01-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eXNwM3pAZMXs0UNaLCUfyIJTYXx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/437P2iQNCVs605KTrz61SNerLfp.jpg",
+    "voteAverage": 7,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 99,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Nonso Diobi",
+      "Destiny Etiko"
+    ],
+    "director": [
+      "Ndaye Chiweike David"
+    ],
+    "writer": [
+      "Simeon Abi"
+    ],
+    "fsk": null,
+    "voteCount": 1,
+    "stimmenStand": "2026-12-05",
+    "slug": "neighbours"
+  },
+  {
+    "videoId": "xTqZncVV6g4",
+    "youtubeTitle": "Ein Opa zu Weihnachten 🎄 – Herzlicher Familienfilm voller Weihnachtswunder (1990)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/xTqZncVV6g4/hqdefault.jpg",
+    "duration": "PT1H36M2S",
+    "publishedAt": "2025-12-05T12:02:09Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 210322,
+    "title": "Ein Opa zu Weihnachten",
+    "originalTitle": "Home for Christmas",
+    "overview": "Der alte Elmer ist ein liebenswerter Dieb ohne festen Wohnsitz. Eines Tages bricht er ein Auto auf und wird dabei von dem Eigentümer überrascht. Reg hat Mitleid mit dem alten Mann und lässt ihn für sich arbeiten, anstatt ihn anzuzeigen. Elmer freundet sich mit Regs kleiner Tochter Amanda an und, deren größter Wunsch es ist, einen Großvater zu haben. So glaubt sie dann auch, dass der Weihnachtsmann ihr einen Großvater geschickt hat. Als Elmer tatsächlich herausfindet, dass Reg sein leiblicher Sohn ist, verschwindet er aus Scham, da er sich nicht um ihn kümmern konnte. Die kleine Amanda ist darüber sehr unglücklich und sucht jede Straße nach ihm ab. Nur ein Weihnachtswunder kann die Familie wieder zusammen bringen...",
+    "releaseDate": "1990-12-02",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2ec2AkGUx0mp6xJOoOJGbwvwUbI.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uvBfiACtERucozgfH6S3VB3YYPz.jpg",
+    "voteAverage": 6.4,
+    "genreIds": [
+      14,
+      10751,
+      18
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 96,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mickey Rooney",
+      "Simon Richards",
+      "Lesley Kelly",
+      "Chantellese Kent",
+      "Noah Plener"
+    ],
+    "director": [
+      "Peter McCubbin"
+    ],
+    "writer": [],
+    "fsk": "6",
+    "voteCount": 9,
+    "stimmenStand": "2026-12-05",
+    "slug": "ein-opa-zu-weihnachten"
+  },
+  {
+    "videoId": "EbtsEB4uiGY",
+    "youtubeTitle": "So schöne Weihnachtsfilme sieht man heutzutage selten  - Weihnachten im Schneesturm (deutsch) ✨🎄",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/EbtsEB4uiGY/hqdefault.jpg",
+    "duration": "PT1H30M51S",
+    "publishedAt": "2025-11-30T12:00:33Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 51592,
+    "title": "Eingeschneit - Weihnachten im Schneesturm",
+    "originalTitle": "A Christmas Romance",
+    "overview": "Einen Tag vor Heiligabend wird dem Banker Brian die unangenehme Aufgabe übertragen, überfällige Zahlungen bei Julia, Witwe und Mutter zweier kleiner Mädchen, einzutreiben. Dazu muss er sich durch den Schnee bis zu ihrer kleinen Farm außerhalb eines Bergstädtchens durchschlagen. Dort angekommen muss er sich von Julia beichten lassen, dass sie das Geld für die ausstehenden Zahlungen nicht aufbringen kann...",
+    "releaseDate": "1994-12-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dBVFdtGYtLq7CV9gbhTR0uOz9UL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sPAwSXB2evOOxF0ItYIPFAZHCk2.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      18,
+      10749,
+      10751,
+      10770
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Olivia Newton-John",
+      "Gregory Harrison",
+      "Chloe Lattanzi",
+      "Stephanie Sawyer",
+      "Tom Heaton"
+    ],
+    "director": [
+      "Sheldon Larry"
+    ],
+    "writer": [
+      "Maggie Davis",
+      "Darrah Cloud"
+    ],
+    "fsk": "12",
+    "voteCount": 23,
+    "stimmenStand": "2026-12-05",
+    "slug": "eingeschneit-weihnachten-im-schneesturm"
+  },
+  {
+    "videoId": "uZv5xzNGXNo",
+    "youtubeTitle": "48 Christmas Wishes (abenteuerlicher WEIHNACHTS FAMILIENFILM aus 2017, ganzer Film auf deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uZv5xzNGXNo/hqdefault.jpg",
+    "duration": "PT1H24M18S",
+    "publishedAt": "2025-01-13T12:01:25Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 490410,
+    "title": "48 Christmas Wishes",
+    "originalTitle": "48 Christmas Wishes",
+    "overview": "Als sich die Wunschlisten einer Kleinstadt aus Versehen in Rauch auflösen, machen sich zwei Elfen vom Nordpol aus auf den Weg, jeden fehlenden Wunsch wieder aufzutreiben.",
+    "releaseDate": "2017-12-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yz3BdtQuWxBvjyXqhwLCdzbTxj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/o016Kp8GCOgamnvVulm3AmFCl5p.jpg",
+    "voteAverage": 5.6,
+    "genreIds": [
+      10751,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Madeline Leon",
+      "Liam MacDonald",
+      "Clara Kushnir",
+      "Elizabeth Ellsworth",
+      "Maya Franzoi"
+    ],
+    "director": [
+      "Marco Deufemia",
+      "Justin G. Dyck"
+    ],
+    "writer": [
+      "Neale Kimmel"
+    ],
+    "fsk": null,
+    "voteCount": 108,
+    "stimmenStand": "2026-12-05",
+    "slug": "48-christmas-wishes"
+  },
+  {
+    "videoId": "m1GEtaPoSls",
+    "youtubeTitle": "Ein Hundewelpe zum Weihnachtsfest (WEIHNACHTSFILM mit süßem HUND, ganzer FAMILIENFILM auf deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/m1GEtaPoSls/hqdefault.jpg",
+    "duration": "PT1H27M34S",
+    "publishedAt": "2024-12-11T12:01:05Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 298539,
+    "title": "A Belle for Christmas",
+    "originalTitle": "A Belle for Christmas",
+    "overview": "Elliot und Phoebe bekommen vor Weihnachten den lieben Hund Belle geschenkt, damit sie besser mit der Trauer um ihre verstorbene Mutter umgehen können. Plötzlich ist der Hund verschwunden. Es stellt sich heraus, dass Belle von der gemeinen und hinterlistigen Freundin ihres Vaters ihnen weggenommen wurde. Daraufhin wollen die Geschwister ihren Hund Belle zusammen mit ihren Freunden unbedingt retten.",
+    "releaseDate": "2014-11-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ufkHcJty0LQ2vbBrf5GEfCFNlFz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wdFiPyn2iH8ZPLPGOCF9lncdcbn.jpg",
+    "voteAverage": 5.463,
+    "genreIds": [
+      10751
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Dean Cain",
+      "Kristy Swanson",
+      "Jet Jurgensmeyer",
+      "Haylie Duff",
+      "Meyrick Murphy"
+    ],
+    "director": [
+      "Jason Dallas"
+    ],
+    "writer": [
+      "Jake Helgren"
+    ],
+    "fsk": "12",
+    "voteCount": 27,
+    "stimmenStand": "2026-12-05",
+    "slug": "a-belle-for-christmas"
+  },
+  {
+    "videoId": "Sm5I0EcWRrA",
+    "youtubeTitle": "Weihnachten in Wien (WEIHNACHTSROMANZE und TANZFILM, ganzer Film auf deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Sm5I0EcWRrA/hqdefault.jpg",
+    "duration": "PT1H30M46S",
+    "publishedAt": "2024-12-07T12:00:36Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 651602,
+    "title": "Weihnachten in Wien",
+    "originalTitle": "Best Christmas Ball Ever",
+    "overview": "Kurz vor Weihnachten geht Amys Beziehung in Chicago in Brüche. Niedergeschmettert beschließt sie Hals über Kopf, ihren Bruder in Wien zu besuchen und die Feiertage dort zu verbringen. Als sie zufällig in eine Tanzschule kommt, findet sie sich plötzlich mitten in den Proben für einen Tanzwettbewerb wieder. Sie nimmt Unterricht bei dem charmanten Wiener Lukas und erhält eine Einladung für den größten Ball der Stadt und damit auch für eine neue Chance auf die Liebe.",
+    "releaseDate": "2019-12-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6vDwavZPZVRwdxM6Iidz8yOlaOh.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Mh36ZbSS4daIf8cZrSPXQQ0qp0.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      35,
+      10749,
+      10770
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Elisabeth Harnois",
+      "Christian Oliver",
+      "Samuel Hunt",
+      "Julia Dietze",
+      "Thomas Kraml"
+    ],
+    "director": [
+      "Nick Lyon"
+    ],
+    "writer": [
+      "Anna Rasmussen",
+      "Sam Jackson"
+    ],
+    "fsk": "0",
+    "voteCount": 21,
+    "stimmenStand": "2026-12-05",
+    "slug": "weihnachten-in-wien"
+  },
+  {
+    "videoId": "ZPQxbuBF4fU",
+    "youtubeTitle": "Ein Weihnachtsgeschenk des Himmels (süße WEIHNACHTSROMANZE, ganzer Film auf deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ZPQxbuBF4fU/hqdefault.jpg",
+    "duration": "PT1H23M6S",
+    "publishedAt": "2024-12-04T12:00:45Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 627478,
+    "title": "Ein Weihnachtsgeschenk des Himmels",
+    "originalTitle": "Grounded for Christmas",
+    "overview": "Als kurz vor den Feiertagen ein heftiger Schneesturm auf die Stadt Cleveland trifft und der gesamte Flugverkehr lahm gelegt wird, muss auch die Maschine der jungen Pilotin Nina auf dem Boden bleiben. Da die Hotels überfüllt sind, bietet sie ihrem arroganten Flugkollegen Brady widerstrebend einen Schlafplatz in ihrem Elternhaus an.",
+    "releaseDate": "2019-12-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2qK42EhYZjtfpz6fqWGCSZRXOhs.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wK4v4t33NW1JBR06Q2bzeZloQXt.jpg",
+    "voteAverage": 6.295,
+    "genreIds": [
+      10749,
+      10770
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Julianna Guill",
+      "Corey Sevier",
+      "Cheryl Ladd",
+      "Ted Atherton",
+      "Paula Brancati"
+    ],
+    "director": [
+      "Amyn Kaderali"
+    ],
+    "writer": [
+      "Amyn Kaderali"
+    ],
+    "fsk": "12",
+    "voteCount": 61,
+    "stimmenStand": "2026-12-05",
+    "slug": "ein-weihnachtsgeschenk-des-himmels"
+  },
+  {
+    "videoId": "qz0XgYqYOE0",
+    "youtubeTitle": "Wir sehen uns an Weihnachten (WEIHNACHTSFILM mit TOM CAVANAGH & ASHLEY WILLIAMS)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/qz0XgYqYOE0/hqdefault.jpg",
+    "duration": "PT1H23M26S",
+    "publishedAt": "2024-11-17T12:00:56Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 51836,
+    "title": "Wer ist hier der Weihnachtsmann?",
+    "originalTitle": "Snow 2: Brain Freeze",
+    "overview": "Für Nachwuchs-Weihnachtsmann Nick Snowden läuft es kurz vor Weihnachten nicht wirklich rund. Die Rentiere sind zu dick und zu bequem geworden und er selbst bekommt in seiner Garage einen kräftigen Schlag auf den Kopf. Danach kann sich Nick nicht mehr daran erinnern, wer er ist und was seine Berufung ist. Die Bescherung ist in ernster Gefahr. Nicks Freundin Sandy muss sich schnellstens etwas einfallen lassen...",
+    "releaseDate": "2008-12-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yVE9L4XsbyL3wRdOYvYjSenHZyQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zmezb1RtB8e0HbWekAV9WsMLfec.jpg",
+    "voteAverage": 5.6,
+    "genreIds": [
+      10751,
+      10770,
+      35
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 86,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Thomas Cavanagh",
+      "Ashley Williams",
+      "Lynley Hall",
+      "Janelle Cooper",
+      "Viv Leacock"
+    ],
+    "director": [
+      "Mark Rosman"
+    ],
+    "writer": [
+      "Rich Burns"
+    ],
+    "fsk": "12",
+    "voteCount": 27,
+    "stimmenStand": "2026-12-05",
+    "slug": "wer-ist-hier-der-weihnachtsmann"
+  },
+  {
+    "videoId": "-RcN3oo_C_Y",
+    "youtubeTitle": "Ein Schlitzohr namens Santa (witzige WEIHNACHTSKOMÖDIE der 2000er, ganzer Film auf deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/-RcN3oo_C_Y/hqdefault.jpg",
+    "duration": "PT1H25M33S",
+    "publishedAt": "2024-11-09T12:00:00Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 40836,
+    "title": "Ein Schlitzohr namens Santa Claus",
+    "originalTitle": "Stealing Christmas",
+    "overview": "Als Weihnachtsmann verkleidet, verschlägt es den Einbrecher Jack auf der Flucht ins Städtchen Evergreen. Dort warten Sarah und ihre Toch­ter auf einen Santa-Claus-Darsteller, der für ihre Christbaumzucht werben soll. Jack nimmt die Rolle an - und die lokale Bank ins Visier…",
+    "releaseDate": "2003-11-30",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zdVUbdfEx6EH8m4OJn7iMbMK3Rx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gIUSMwZD3TXRAmC2LH4sU4Y6gel.jpg",
+    "voteAverage": 5.1,
+    "genreIds": [
+      35,
+      10751,
+      10770
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tony Danza",
+      "Lea Thompson",
+      "Angela Goethals",
+      "Betty White",
+      "David Parker"
+    ],
+    "director": [
+      "Gregg Champion"
+    ],
+    "writer": [
+      "Lloyd Gold"
+    ],
+    "fsk": "6",
+    "voteCount": 30,
+    "stimmenStand": "2026-12-05",
+    "slug": "ein-schlitzohr-namens-santa-claus"
+  },
+  {
+    "videoId": "pWHNbPadwDQ",
+    "youtubeTitle": "Ouija Castle (2024) Das verfluchte Erbe der Prinzessin  [Fantasy] [Horror] | Full Movie deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/pWHNbPadwDQ/hqdefault.jpg",
+    "duration": "PT1H31M35S",
+    "publishedAt": "2026-05-08T18:01:01Z",
+    "channelName": "CiNENET Horror",
+    "channelId": "UCLmv5drwO_65blU_SsqqxWQ",
+    "tmdbId": 1134475,
+    "title": "Ouija Castle",
+    "originalTitle": "Ouija Castle",
+    "overview": "Nach dem Tod ihres Vaters gerät das Leben von Prinzessin Thalia aus den Fugen. Königin Velma versetzt sie in einen nicht enden wollenden Schlaf, um die Herrschaft über das Königreich zu übernehmen, doch ihre Taten ziehen eine Reihe von Konsequenzen nach sich.",
+    "releaseDate": "2024-08-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iAGwcGrJ5b7ksuPsa74ACrmt96l.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p2w5Zn95OQF3z4UJ0YMmzQNwDHy.jpg",
+    "voteAverage": 5.3,
+    "genreIds": [
+      27,
+      14
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Chrissie Wunna",
+      "Danielle Scott",
+      "Sophie Rankin",
+      "Lila Lasso",
+      "Lora Hristova"
+    ],
+    "director": [
+      "Louisa Warren"
+    ],
+    "writer": [
+      "Jasmine Ebony Thomas"
+    ],
+    "fsk": null,
+    "voteCount": 6,
+    "stimmenStand": "2026-12-05",
+    "slug": "ouija-castle"
+  },
+  {
+    "videoId": "J4qCDQtRSI4",
+    "youtubeTitle": "Slithis -  Nuclear Monster (1978) [Horror] | Ganzer Film auf deutsch in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/J4qCDQtRSI4/hqdefault.jpg",
+    "duration": "PT1H23M53S",
+    "publishedAt": "2025-02-07T19:00:06Z",
+    "channelName": "CiNENET Horror",
+    "channelId": "UCLmv5drwO_65blU_SsqqxWQ",
+    "tmdbId": 83172,
+    "title": "Slithis",
+    "originalTitle": "Spawn of the Slithis",
+    "overview": "In der Gegend um Los Angeles kommt es zu einer Reihe von Tiertötungen, bei denen stets seltsamer Schlamm zurückbleibt. Als es erstmals einen Menschen trifft, schaltet sich die Polizei ein, glaubt jedoch an eine Art Ritualmörder. Der Highschool-Lehrer Connors macht sich aus Neugier an den Fall und bringt sich in den Besitz einer Probe dieses Schlamms, der sich als schwach radioaktiv herausstellt.  Ein befreundeter Biologe stellte Parallelen zu einer Substanz an, die man vor einigen Jahren bei der Inbetriebnahme eines Atomkraftwerks fand, ebenfalls ein Schlamm, der allerdings Bakterien und andere kleine Lebensformen absorbierte. Diese Substanz/Lebensform nannte man \"Slithis\".  Da die Polizei an seinen Hinweisen nicht interessiert ist und noch weitere Menschen sterben, folgt Connors mit seiner Frau und seinen Kollegen der Idee, daß der Schlamm hier inzwischen höhere Lebensformen absorbiert hat und in der Nähe des lokalen AKW zu finden ist.  Schon bald brauchen sie ein größeres Boot.",
+    "releaseDate": "1978-07-21",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1iYLUwKXyeh3kyE0njminvuRQbw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1TuV089QOQ46WhA2q4kelBYIvUK.jpg",
+    "voteAverage": 4.5,
+    "genreIds": [
+      27,
+      878
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 86,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Alan Blanchard",
+      "Judy Motulsky",
+      "J.C. Claire",
+      "Dennis Falt",
+      "Mello Alexandria"
+    ],
+    "director": [
+      "Stephen Traxler"
+    ],
+    "writer": [
+      "Stephen Traxler"
+    ],
+    "fsk": "18",
+    "voteCount": 43,
+    "stimmenStand": "2026-12-05",
+    "slug": "slithis"
+  },
+  {
+    "videoId": "JcG8isgCQ-4",
+    "youtubeTitle": "Anonymous Animals | ganzer Film mit Thierry Marcos, Pauline Guilpain, (deutsch) ᴴᴰ",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/JcG8isgCQ-4/hqdefault.jpg",
+    "duration": "PT1H4M9S",
+    "publishedAt": "2024-07-20T15:00:27Z",
+    "channelName": "CiNENET Horror",
+    "channelId": "UCLmv5drwO_65blU_SsqqxWQ",
+    "tmdbId": 734322,
+    "title": "Anonymous Animals",
+    "originalTitle": "Les Animaux Anonymes",
+    "overview": "Die Machtverhältnisse zwischen Mensch und Tier werden umgekehrt, Positionen werden getauscht. In einem abgelegenen Feld oder anderswo kann jede Begegnung mit der dominanten Art lebensgefährlich werden. An der Schnittstelle von Fantasy und Horror hinterfragt Anonymous Animals den Platz von Tieren in unserer Gesellschaft.",
+    "releaseDate": "2021-09-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3s6ImRUlQcw5RZb5wEFhVdrUvC7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ibT5Px72DT0Jm6jgPkzOAYvKLUD.jpg",
+    "voteAverage": 6.2,
+    "genreIds": [
+      14,
+      53,
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 64,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Thierry Marcos",
+      "Aurélien Chilarski",
+      "Pauline Guilpain",
+      "Emilien Lavaut"
+    ],
+    "director": [
+      "Baptiste Rouveure"
+    ],
+    "writer": [
+      "Baptiste Rouveure"
+    ],
+    "fsk": "16",
+    "voteCount": 41,
+    "stimmenStand": "2026-12-05",
+    "slug": "anonymous-animals"
+  },
+  {
+    "videoId": "WGY3pJNZQkw",
+    "youtubeTitle": "Shock Waves | ganzer Film mit Peter Cushing, John Carradine und Brooke Adams (deutsch) ᴴᴰ",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/WGY3pJNZQkw/hqdefault.jpg",
+    "duration": "PT1H24M47S",
+    "publishedAt": "2024-02-22T17:00:09Z",
+    "channelName": "CiNENET Horror",
+    "channelId": "UCLmv5drwO_65blU_SsqqxWQ",
+    "tmdbId": 26680,
+    "title": "Shock Waves - Die aus der Tiefe kamen",
+    "originalTitle": "Shock Waves",
+    "overview": "Nach einer nächtlichen Kollision auf See stranden Passagiere und Besatzung eines Ausflugsschiffes auf einer abgelegenen kleinen Insel. Zu ihrer Überraschung finden sie dort einen alten Mann vor, der ein heruntergekommenes Hotel bewohnt. Der Mann rät ihnen, so schnell wie möglich von der Insel zu flüchten. Und das aus gutem Grund: war er doch seinerzeit Kommandant eines SS-Trupps von unter Wasser lebenden Nazizombies. Und die schicken sich nun an, aus den Fluten zu steigen und Jagd auf die Menschlein zu machen.",
+    "releaseDate": "1977-07-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xEVtpIVAAzSpc88vZP4XSybgrD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dRaoGQbXnb3MGo7CxJgVHwGpZOP.jpg",
+    "voteAverage": 4.834,
+    "genreIds": [
+      27,
+      878,
+      10752
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Peter Cushing",
+      "John Carradine",
+      "Brooke Adams",
+      "Fred Buch",
+      "Jack Davidson"
+    ],
+    "director": [
+      "Ken Wiederhorn"
+    ],
+    "writer": [
+      "Ken Pare",
+      "John Kent Harrison",
+      "Ken Wiederhorn"
+    ],
+    "fsk": "18",
+    "voteCount": 148,
+    "stimmenStand": "2026-12-05",
+    "slug": "shock-waves-die-aus-der-tiefe-kamen"
+  },
+  {
+    "videoId": "M7_xzOGYpP8",
+    "youtubeTitle": "Grump - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/M7_xzOGYpP8/hqdefault.jpg",
+    "duration": "PT1H48M49S",
+    "publishedAt": "2026-11-22T16:00:10Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 803389,
+    "title": "Grump",
+    "originalTitle": "Mielensäpahoittaja Eskorttia etsimässä",
+    "overview": "Der Finne Grump ist Mitte 70 und die Ausgeburt des missmutigen Opas: Wortkarg, notorisch schlecht gelaunt, zu wenig Kompromissen bereit. Kein Wunder, weswegen er darauf besteht, einen weiteren weinroten Ford Excort, Baujahr 1972, zu erhalten, nachdem der ursprüngliche Wagen verschrottet wurde. Dafür reist Grump nach Hamburg, trifft dort auf eine moderne Stadt - und auf seinen Bruder, den er seit 40 Jahren nicht mehr gesehen hat.",
+    "releaseDate": "2022-09-09",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zj9nutsRmOnwd9HMaJtcA51sC5C.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pi1BJxxv37GNRGCr10Tu5Zynhjp.jpg",
+    "voteAverage": 6,
+    "genreIds": [
+      35,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein · Jahr weicht ab: erwartet 1972, TMDB 2022",
+    "runtime": 109,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Heikki Kinnunen",
+      "Kari Väänänen",
+      "Iikka Forss",
+      "Ville Tiihonen",
+      "Tiina Lymi"
+    ],
+    "director": [
+      "Mika Kaurismäki"
+    ],
+    "writer": [
+      "Tuomas Kyrö",
+      "Daniela Hakulinen"
+    ],
+    "fsk": "6",
+    "voteCount": 30,
+    "stimmenStand": "2026-12-05",
+    "slug": "grump"
+  },
+  {
+    "videoId": "nt7Qlb_4M60",
+    "youtubeTitle": "Captives - Gefangen - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/nt7Qlb_4M60/hqdefault.jpg",
+    "duration": "PT1H39M43S",
+    "publishedAt": "2026-11-15T16:00:33Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 37667,
+    "title": "Captives - Gefangen",
+    "originalTitle": "Captives",
+    "overview": "Eine schöne junge Zahnärztin, die in einem harten britischen Gefängnis arbeitet, fühlt sich nach dem Scheitern ihrer Ehe zu einem gewalttätigen Häftling hingezogen und lässt sich auf eine verbotene Affäre mit ihm ein – mit verheerenden Folgen für alle Beteiligten.",
+    "releaseDate": "1994-05-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7rOOxUNrTLZMT6KAdBd8WMnElsd.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lKQRcvbhRFMew82Vj0CtLBS9UWw.jpg",
+    "voteAverage": 5.778,
+    "genreIds": [
+      18,
+      53,
+      9648,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 100,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Julia Ormond",
+      "Tim Roth",
+      "Colin Salmon",
+      "Keith Allen",
+      "Mark Strong"
+    ],
+    "director": [
+      "Angela Pope"
+    ],
+    "writer": [
+      "Frank Deasy"
+    ],
+    "fsk": null,
+    "voteCount": 45,
+    "stimmenStand": "2026-12-05",
+    "slug": "captives-gefangen"
+  },
+  {
+    "videoId": "-vuEfMW8JSs",
+    "youtubeTitle": "Vom Fliegen und anderen Träumen - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/-vuEfMW8JSs/hqdefault.jpg",
+    "duration": "PT1H36M10S",
+    "publishedAt": "2026-11-13T16:00:04Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 76857,
+    "title": "Vom Fliegen und anderen Träumen",
+    "originalTitle": "The Theory of Flight",
+    "overview": "Im besten Alter hat der Maler Richard einen Zusammenbruch. Besessen vom Fliegen trennt er sich von seiner Freundin und springt mittels eines selbstgebastelten Flugapparats von einem öffentlichen Gebäude. Dafür wird er zu 120 Stunden gemeinnütziger Arbeit verurteilt. Er wird der im Rollstuhl sitzenden Jane Hatchard zugeteilt, die an einer Nervenkrankheit leidet, die ihre Motorik und Körperfunktionen lähmt. Widerstrebend kommen die beiden Individualisten sich näher und freunden sich sogar an. Während Richard ein richtiges Flugzeug konstruiert, vertraut ihm Jane ihren innigsten Wunsch an: sie will ihre Unschuld verlieren und Richard soll ihr dabei helfen, wenn er auch den Job nicht selbst übernehmen will. Ein schwieriges Unterfangen fürwahr...",
+    "releaseDate": "1999-01-22",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5baVkvQVkTPifa2UQ2A0lLhpm5B.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r7Ym4rSWfm7HHom9kE3MIODyfhh.jpg",
+    "voteAverage": 6.296,
+    "genreIds": [
+      18,
+      35,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 101,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Helena Bonham Carter",
+      "Kenneth Branagh",
+      "Gemma Jones",
+      "Holly Aird",
+      "Ray Stevenson"
+    ],
+    "director": [
+      "Paul Greengrass"
+    ],
+    "writer": [
+      "Richard Hawkins"
+    ],
+    "fsk": null,
+    "voteCount": 49,
+    "stimmenStand": "2026-12-05",
+    "slug": "vom-fliegen-und-anderen-traeumen"
+  },
+  {
+    "videoId": "d2LLXgi_WyY",
+    "youtubeTitle": "Tanz in die Freiheit - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/d2LLXgi_WyY/hqdefault.jpg",
+    "duration": "PT1H34M31S",
+    "publishedAt": "2026-11-06T16:00:17Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 5332,
+    "title": "Tanz in die Freiheit",
+    "originalTitle": "Dancing at Lughnasa",
+    "overview": "1936: Europa und die Welt brodeln, Krieg liegt in der Luft. Doch davon merkt man nichts in dem kleinen irischen Dorf, in dem der achtjährige, uneheliche Michael mit seiner Mutter und deren vier Schwestern lebt. Alles verläuft in seinen gewohnten Bahnen - doch dann kehrt völlig überraschend Jack zurück, der ältere Bruder der Frauen. Nach 25 Jahren in Afrika findet sich Jack in seiner alten Heimat kaum noch zurecht. Auch die Schwestern fühlen sich von ihrem Bruder entfremdet. Als dann wie aus dem Nichts auch noch Gerry, der Vater vom kleinen Michael, auf seinem Motorrad angeknattert kommt, ist allen klar: Dieser Sommer wird ihr gesamtes Leben verändern...",
+    "releaseDate": "1998-09-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7TIzLIUXxZaLuMxYlGpnFO75sRS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/570taJwYEkUnq6VnlayRewl5eKu.jpg",
+    "voteAverage": 5.991,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 96,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Meryl Streep",
+      "Catherine McCormack",
+      "Brid Brennan",
+      "Kathy Burke",
+      "Sophie Thompson"
+    ],
+    "director": [
+      "Pat O'Connor"
+    ],
+    "writer": [
+      "Frank McGuinness"
+    ],
+    "fsk": "6",
+    "voteCount": 56,
+    "stimmenStand": "2026-12-05",
+    "slug": "tanz-in-die-freiheit"
+  },
+  {
+    "videoId": "bzuJ0R6XCis",
+    "youtubeTitle": "Ménage à trois - Drei sind (k)einer zu viel - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/bzuJ0R6XCis/hqdefault.jpg",
+    "duration": "PT1H31M7S",
+    "publishedAt": "2026-10-11T16:00:25Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 465260,
+    "title": "Ménage à trois – Drei sind (k)einer zu viel",
+    "originalTitle": "Le trip à trois",
+    "overview": "Das Leben von Estelle ist langweilig, sowohl privat als auch im Job fühlt sie sich im tristen und vorhersehbaren Alltagstrott gefangen. Als ihre jüngere Kollegin dann auch noch ihre Chefin wird, beschließt die 34-Jährige, endgültig etwas gegen ihre bedeutungsloses Dasein zu unternehmen. Und da sie die Ursache für ihre existenzielle Lebenskrise hinter ihrem Sexleben vermutet, beschließt sie mit ihrem ebenso biederen Ehemann, ihre Komfortzone zu verlassen. Gemeinsam gehen sie auf die Suche nach dem perfekten Partner für einen Dreier, der wieder Schwung in ihr Leben bringen soll...",
+    "releaseDate": "2017-12-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iRQAxPek4uPIiYwDeU011IjmvZD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gMi1aaXSgdhjx5wInwCvgUntSiS.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mélissa Désormeaux-Poulin",
+      "Martin Matte",
+      "Bénédicte Décary",
+      "Geneviève Schmidt",
+      "Anne-Élisabeth Bossé"
+    ],
+    "director": [
+      "Nicolas Monette"
+    ],
+    "writer": [
+      "Benoît Pelletier"
+    ],
+    "fsk": "12",
+    "voteCount": 43,
+    "stimmenStand": "2026-12-05",
+    "slug": "menage-a-trois-drei-sind-k-einer-zu-viel"
+  },
+  {
+    "videoId": "nJ_Bs5Rincc",
+    "youtubeTitle": "Heavysaurus – Ein rockiges Steinzeit-Abenteuer - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/nJ_Bs5Rincc/hqdefault.jpg",
+    "duration": "PT1H20M28S",
+    "publishedAt": "2026-09-25T16:00:01Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 423239,
+    "title": "Heavysaurus - Ein rockiges Steinzeit Abenteuer",
+    "originalTitle": "Hevisaurus-elokuva",
+    "overview": "Während er mit seiner Klasse in einem Freizeitpark unterwegs ist, entdeckt der 10-jährige Toni zusammen mit seiner Schulfreundin Suvi Heavysaurus: Eine Dino-Band, die an nichts anderes denkt als an Essen und Hard Rock. Die Heavysaurier sind rundum liebenswert und wissen außerdem, wie man die Bühne rockt. Aber sie werden von Maxim, einem rücksichtslosen Geschäftsmann, in Gefangenschaft gehalten. Toni und Suvi müssen gemeinsam kämpfen, um ihre rockenden Dino-Freunde zu retten",
+    "releaseDate": "2015-11-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6dmLzc0o6lxbWwSd0XxgORWwqkf.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eg8vzupj02QS0l41SUSOYCotUuw.jpg",
+    "voteAverage": 5.5,
+    "genreIds": [
+      14,
+      10751,
+      10402
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Milo Snellman",
+      "Salli Siivonen",
+      "Olavi Tikka",
+      "Jonas Saari",
+      "Janne Mirala"
+    ],
+    "director": [
+      "Pekka Karjalainen"
+    ],
+    "writer": [
+      "Pekka Karjalainen",
+      "Veli-Pekka Hänninen",
+      "Antero Arjatsalo"
+    ],
+    "fsk": "0",
+    "voteCount": 4,
+    "stimmenStand": "2026-12-05",
+    "slug": "heavysaurus-ein-rockiges-steinzeit-abenteuer"
+  },
+  {
+    "videoId": "rB3uWYb7Vew",
+    "youtubeTitle": "City of Angels – Verliebt in L.A. - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/rB3uWYb7Vew/hqdefault.jpg",
+    "duration": "PT1H21M18S",
+    "publishedAt": "2026-08-22T12:00:26Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 469115,
+    "title": "City of Angels",
+    "originalTitle": "Любовь в городе ангелов",
+    "overview": "Los Angeles: Zwei absolut unromantische Menschen, deren Namen wir nicht erfahren, haben ein Date. Die Blumen, die er mitbringt, zeigen keine Wirkung. Sie kann damit nichts anfangen und schmeißt das gut gemeinte Geschenk sofort weg. Als er sie danach in ein Café ausführt, serviert das den wohl miesesten Kaffee der ganzen Stadt. Kein guter Start für ihn, doch sie ist auch nicht ohne Fehler. Beim zweiten Date erscheint sie nur in Unterwäsche und bittet ihn, für sie Klamotten zu stehlen. Das ist erst der Anfang diverser Missgeschicke und Verwirrungen.",
+    "releaseDate": "2017-09-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dStwRt7Z1iaMFWtgDWh7O8k9Fig.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hurolYmWE6xLjhcVIiHXPjZ9M1k.jpg",
+    "voteAverage": 4.5,
+    "genreIds": [
+      10749,
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Наталья Рудова",
+      "Микаэль Арамян",
+      "Konstantin Lavysh",
+      "Karra Mane",
+      "Eduard Osipov"
+    ],
+    "director": [
+      "Sarik Andreassjan",
+      "Евгений Вихарев"
+    ],
+    "writer": [
+      "Борис Жумыртков",
+      "Sarik Andreassjan"
+    ],
+    "fsk": "6",
+    "voteCount": 6,
+    "stimmenStand": "2026-12-05",
+    "slug": "city-of-angels"
+  },
+  {
+    "videoId": "AnwcbKP8_sY",
+    "youtubeTitle": "Die Hannas - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/AnwcbKP8_sY/hqdefault.jpg",
+    "duration": "PT1H42M20S",
+    "publishedAt": "2026-08-22T12:00:22Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 402890,
+    "title": "Die Hannas",
+    "originalTitle": "Die Hannas",
+    "overview": "Anna und Hans sind zusammen die Hannas: ein gemütliches Langzeitpaar in den eingeschlafenen Dreißigern. Was sie vereint sind Vertrautheit und die gemeinsame Obsession fürs Kochen. Doch dann treffen die beiden auf die Schwestern Kim und Nicola – beide so gestört wie aufregend! Also beginnen die Hannas jeweils eine Affäre, ohne vom Betrug des anderen zu ahnen und werden dabei emotional durch den Fleischwolf gedreht.",
+    "releaseDate": "2016-06-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6jL6wvxapNZeYU8s40hBo06MGUJ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oQWE7cNMiNSI8rfQ0Lhn6Me4P9k.jpg",
+    "voteAverage": 3.5,
+    "genreIds": [
+      18,
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 100,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Anna König",
+      "Till Butterbach",
+      "Ines Marie Westernströer",
+      "Julia Becker",
+      "Anne Ratte-Polle"
+    ],
+    "director": [
+      "Julia C. Kaiser"
+    ],
+    "writer": [
+      "Julia C. Kaiser"
+    ],
+    "fsk": "12",
+    "voteCount": 10,
+    "stimmenStand": "2026-12-05",
+    "slug": "die-hannas"
+  },
+  {
+    "videoId": "KfkMVIwPG24",
+    "youtubeTitle": "Die Wahrheit über Lügen - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/KfkMVIwPG24/hqdefault.jpg",
+    "duration": "PT1H38M13S",
+    "publishedAt": "2026-08-16T11:00:01Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 321558,
+    "title": "Die Wahrheit über Lügen",
+    "originalTitle": "The Truth About Lies",
+    "overview": "Gilby Smalls hat einen Nervenzusammenbruch: Er wurde gefeuert, seine Wohnung ist abgebrannt und seine Freundin hat ihn sitzenlassen. Nun muss der Mittdreißiger bei seiner nymphomanen Mutter einziehen, womit er nach dem letzten Strohhalm greift. Doch Gilby erspäht einen Hoffnungsschimmer am Horizont, als er Rachel die verheiratete Schwester seines besten Freundes Kevin kennenlernt – ihm scheint, als sei sie diejenige, die all seine Probleme auf einen Schlag lösen kann. Um die hübsche Brünette zu beeindrucken, spinnt Gilby ein dichtes Netz voller Lügen, eine größer als die andere. Und wird dabei am Ende doch mit der Wahrheit über sich selbst konfrontiert ...",
+    "releaseDate": "2018-01-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/b0SsoNU5V9s0Med4mXmXNTMl6bj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dHWHrkkQXaQgEUiwv3i5fAU9RqU.jpg",
+    "voteAverage": 4.8,
+    "genreIds": [
+      35,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Fran Kranz",
+      "Odette Annable",
+      "Colleen Camp",
+      "Mary Elizabeth Ellis",
+      "Chris Diamantopoulos"
+    ],
+    "director": [
+      "Phil Allocco"
+    ],
+    "writer": [
+      "Phil Allocco"
+    ],
+    "fsk": null,
+    "voteCount": 19,
+    "stimmenStand": "2026-12-05",
+    "slug": "die-wahrheit-ueber-luegen"
+  },
+  {
+    "videoId": "qciLWW9JgVs",
+    "youtubeTitle": "Fühlen Sie sich manchmal ausgebrannt und leer? - Kompletter Film auf Deutsch und HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/qciLWW9JgVs/hqdefault.jpg",
+    "duration": "PT1H30M27S",
+    "publishedAt": "2024-11-26T15:09:38Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 432680,
+    "title": "Fühlen Sie sich manchmal ausgebrannt und leer?",
+    "originalTitle": "Fühlen Sie sich manchmal ausgebrannt und leer?",
+    "overview": "Luisa arbeitet als Paartherapeutin und führt eine lieblose Beziehung mit ihrem Ehemann Richard, gleichzeitig hat sie jedoch eine Affäre mit Richards Chef Leopold. Als ihr langsam alles über den Kopf zu wachsen droht, wacht sie eines Morgens auf und findet neben sich eine zweite Luisa, die zwar genauso aussieht wie sie, im Gegensatz zum Original aber etwas naiv und völlig tiefenentspannt ist. Luisa tauft ihre Doppelgängerin Ann. Zuerst scheint damit alles perfekt zu sein, denn während Ann ihre Bedürfnisse auslebt und bei Richard bleibt, kann Luisa endlich mehr Zeit mit Leopold verbringen. Doch als Richard langsam Gefallen an Ann findet, merkt Luisa, dass sie mit der neuen Situation auch nicht glücklich ist. Ein handfester Konflikt zwischen den beiden Hälften ihrer Persönlichkeit bahnt sich an...",
+    "releaseDate": "2017-06-24",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eHDDsT2ATAVzkhMmDW0WwJXZeS5.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/y8AS8PHlzT9oZ5L5osLJPPWUXO6.jpg",
+    "voteAverage": 4.8,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Benno Fürmann",
+      "Charly Hübner",
+      "Inga Busch",
+      "Traute Hoess",
+      "Lina Beckmann"
+    ],
+    "director": [
+      "Lola Randl"
+    ],
+    "writer": [
+      "Lola Randl"
+    ],
+    "fsk": "12",
+    "voteCount": 9,
+    "stimmenStand": "2026-12-05",
+    "slug": "fuehlen-sie-sich-manchmal-ausgebrannt-und-leer"
+  },
+  {
+    "videoId": "Zs6Hv1119xc",
+    "youtubeTitle": "Die Anfängerin - Kompletter Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Zs6Hv1119xc/hqdefault.jpg",
+    "duration": "PT1H35M30S",
+    "publishedAt": "2024-11-26T15:07:11Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 436316,
+    "title": "Die Anfängerin",
+    "originalTitle": "Die Anfängerin",
+    "overview": "Mit 58 Jahren ist Annebärbel in ihrem Leben erstarrt wie ein Eisblock. In Annebärbels Welt zählt nur eins: Die Meinung ihrer perfektionistischen Mutter Irene, die mit Kritik an Annebärbels Fähigkeiten als Ärztin, Tochter und Ehefrau nicht hinter dem Berg hält. Nichts was Annebärbel tut, ist gut genug für Irene. Als Annebärbel auch noch kurz vor Weihnachten von ihrem Mann Rolf verlassen wird, bricht ihr sorgsam errichtetes Kartenhaus zusammen. Annebärbel flüchtet sich während der Weihnachtsfeiertage in die Arbeit. Beim nächtlichen Bereitschaftsdienst an der Eishalle offenbart sich der Ärztin eine Welt voller Eleganz, Leichtigkeit und Freiheit, die sie bereits als Kind begeisterte und von der sie nun aufs Neue magisch angezogen wird. Auf den Spuren ihres Kindheitstraums zieht Annebärbel nach 50 Jahren erneut die Schlittschuhe an. Sie will ihr altes Leben hinter sich lassen und nochmal ganz von vorne anfangen.",
+    "releaseDate": "2018-01-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z7Aw2N5Vv3yDeoaMh7qbaCVSl1w.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3JYyboWW6CcXhMQ4NxiFfxq1hwA.jpg",
+    "voteAverage": 6.5,
+    "genreIds": [
+      18,
+      10751
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 99,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ulrike Krumbiegel",
+      "Annekathrin Bürger",
+      "Maria Rogozina",
+      "Christine Errath",
+      "Rainer Bock"
+    ],
+    "director": [
+      "Alexandra Sell"
+    ],
+    "writer": [
+      "Alexandra Sell"
+    ],
+    "fsk": "0",
+    "voteCount": 11,
+    "stimmenStand": "2026-12-05",
+    "slug": "die-anfaengerin"
+  },
+  {
+    "videoId": "W2tVm8xCGgI",
+    "youtubeTitle": "Der Junge Siyar - Kompletter Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/W2tVm8xCGgI/hqdefault.jpg",
+    "duration": "PT1H40M43S",
+    "publishedAt": "2024-11-26T15:05:41Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 159088,
+    "title": "Der Junge Siyar",
+    "originalTitle": "Før snøen faller",
+    "overview": "Siyar lebt in einem kleinen kurdischen Dorf im Nordirak. Er ist zwar noch ein Teenager, aber seit dem Tod seines Vaters muss er als Familienoberhaupt die Entscheidungen treffen. Als seine ältere Schwester kurz vor ihrer arrangierten Hochzeit verschwindet, wird Siyar auf eine abenteuerliche Reise durch Europa geschickt, um mit einem Ehrenmord sein Ansehen zu retten. In Istanbul lernt er das Straßenmädchen Evin kennen. Als er sie auf seine illegale Reise mitnimmt, verschieben sich mehr und mehr seine Wertvorstellungen...",
+    "releaseDate": "2013-01-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wY8lsslZ3tpaLKcZq4QeFrT8PT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/c7eWnZP97yiOkHAgZU5kASa2Cas.jpg",
+    "voteAverage": 6.4,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Abdullah Taher",
+      "Bahar Ozen",
+      "Suzan Ilir",
+      "Ava Abdulsattar",
+      "Cabbar Baris"
+    ],
+    "director": [
+      "Hisham Zaman"
+    ],
+    "writer": [
+      "Hisham Zaman",
+      "Kjell Ola Dahl"
+    ],
+    "fsk": "12",
+    "voteCount": 10,
+    "stimmenStand": "2026-12-05",
+    "slug": "der-junge-siyar"
+  },
+  {
+    "videoId": "0clQpxy4uAY",
+    "youtubeTitle": "Einer wie Bruno - Kompletter Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/0clQpxy4uAY/hqdefault.jpg",
+    "duration": "PT1H44M23S",
+    "publishedAt": "2024-11-26T15:05:34Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 85469,
+    "title": "Einer wie Bruno",
+    "originalTitle": "Einer wie Bruno",
+    "overview": "Die 13-jährige Radost lebt allein mit ihrem Papa Bruno zusammen. Der ist aber nicht wie andere Väter, sondern leidet an Oligophrenie: Er hat in etwa das geistige Niveau eines Zehnjährigen. Diese Intelligenzminderung hat Bruno jedoch nicht daran gehindert, all die Jahre ein toller Vater für seine Tochter zu sein. Mit Radosts erwachender Pubertät offenbaren sich nun aber die ersten gravierenden Probleme. Radost wird immer mehr bewusst, wie sehr sie ihrem Vater geistig überlegen ist. Ihre Verantwortung, die bisher eine Spielart ihrer Beziehung war, wird zur großen Belastung für das junge Mädchen, das eigentlich das ganz normale Leben einer 13-Jährigen führen möchte.",
+    "releaseDate": "2012-04-12",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/alG46BarWIKmlnWVzEpeD0abyWP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5r47bIUuhRty8wqzpXguVr1Nmsg.jpg",
+    "voteAverage": 6.9,
+    "genreIds": [],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 104,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Christian Ulmen",
+      "Lola Dockhorn",
+      "Peter Kurth",
+      "Teresa Harder",
+      "Hans Löw"
+    ],
+    "director": [
+      "Anja Jacobs"
+    ],
+    "writer": [
+      "Marc O. Seng"
+    ],
+    "fsk": "6",
+    "voteCount": 5,
+    "stimmenStand": "2026-12-05",
+    "slug": "einer-wie-bruno"
+  },
+  {
+    "videoId": "EJS_eV1Y61E",
+    "youtubeTitle": "Eiszeit (2011) [Science Fiction] [Horror] | Der Tod liegt in der Luft | Ganzer Film auf deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/EJS_eV1Y61E/hqdefault.jpg",
+    "duration": "PT1H19M28S",
+    "publishedAt": "2026-04-24T18:00:06Z",
+    "channelName": "CiNENET SciFi",
+    "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ",
+    "tmdbId": 59722,
+    "title": "Eiszeit - New York 2012",
+    "originalTitle": "2012: Ice Age",
+    "overview": "Ein Vulkanausbruch auf Island löst einen riesigen Gletscher, der in einem unaufhaltsamen Kollisionskurs auf die Ost-Küste der USA zutreibt. Klimatologe Bill Hart (Patrick Labyorteaux) sieht den Beginn einer neuen Eiszeit voraus, doch niemand will ihm glauben. Da Bills Frau Teri und Tochter Julia sich mitten in der Gefahrenzone New York befindet, beginnt Bill einen gefahrvollen Wettlauf gegen den größten Feind des Menschen: Die Natur.",
+    "releaseDate": "2011-06-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yzbqGfYDxE6biVDGs6G9GEcLNbD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hpRHQ8ku4l1Aw6M2XOKBf5OyyYD.jpg",
+    "voteAverage": 4.426,
+    "genreIds": [
+      28,
+      12,
+      878
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "niedrig",
+    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Zuordnungswert 71 (Suchbegriff: \"Eiszeit\")",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Patrick Labyorteaux",
+      "Julie McCullough",
+      "Nick Afanasiev",
+      "Katie Wilson",
+      "Kyle Morris"
+    ],
+    "director": [
+      "Travis Fort",
+      "Trey Stokes"
+    ],
+    "writer": [
+      "Paul Sinor",
+      "Victoria Dadi"
+    ],
+    "fsk": "12",
+    "voteCount": 292,
+    "stimmenStand": "2026-12-05",
+    "slug": "eiszeit-new-york-2012"
+  },
+  {
+    "videoId": "HsPc9-QDEEI",
+    "youtubeTitle": "Alien  - Das Saat des Grauens kehrt zurück (1980) [Sci-Fi] | ganzer Film mit (deutsch) ᴴᴰ",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HsPc9-QDEEI/hqdefault.jpg",
+    "duration": "PT1H24M46S",
+    "publishedAt": "2024-08-18T16:00:06Z",
+    "channelName": "CiNENET SciFi",
+    "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ",
+    "tmdbId": 348,
+    "title": "Alien - Das unheimliche Wesen aus einer fremden Welt",
+    "originalTitle": "Alien",
+    "overview": "Die Besatzung des Weltraumfrachters Nostromo - darunter der dritte Offizier Ellen Ripley - befindet sich im künstlichen Tiefschlaf. Plötzlich empfängt ihr Schiff ein SOS-Signal. Der Bordcomputer weckt daraufhin die Mannschaft, die der Hilferuf wenig später auf einen unwirtlichen Planten führt. Dabei entdeckt die Crew das Wrack eines außerirdischen Raumschiffs. Ein Crewmitglied wird dabei von einem Alien angegriffen, das sich auf seinem Gesicht festsaugt. Dem Schiffsarzt Ash gelingt zwar die Entfernung des fremden Organismus, doch das außerirdische Wesen ist damit längst nicht besiegt. In der Enge des Raumfrachters beginnt ein Kampf ums Überleben, bei der Feind nahezu unsichtbar, heimtückisch und äußerst tödlich ist...",
+    "releaseDate": "1979-05-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v7Xe3j8QmG1PN4K6MPRlB6munoj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+    "voteAverage": 8.176,
+    "genreIds": [
+      27,
+      878
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 117,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tom Skerritt",
+      "Sigourney Weaver",
+      "Veronica Cartwright",
+      "Harry Dean Stanton",
+      "John Hurt"
+    ],
+    "director": [
+      "Ridley Scott"
+    ],
+    "writer": [
+      "Ronald Shusett",
+      "Dan O'Bannon"
+    ],
+    "fsk": "16",
+    "voteCount": 17250,
+    "stimmenStand": "2026-12-05",
+    "slug": "alien-das-unheimliche-wesen-aus-einer-fremden-welt"
+  },
+  {
+    "videoId": "T63_dbwpgkY",
+    "youtubeTitle": "Die Mächte des Lichts (1986) [Fantasy] | ganzer Film mit Leigh & Lynette Harris (deutsch) ᴴᴰ",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/T63_dbwpgkY/hqdefault.jpg",
+    "duration": "PT1H16M25S",
+    "publishedAt": "2024-08-11T16:00:07Z",
+    "channelName": "CiNENET SciFi",
+    "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ",
+    "tmdbId": 41889,
+    "title": "Die Mächte des Lichts",
+    "originalTitle": "Sorceress",
+    "overview": "Der rücksichtslose Herrscher Traigon schließt einen Pakt mit den Mächten der Finsternis. Aber die finsteren Mächte verlangen von ihm ein Blutopfer - die eigenen Kinder. Seine beiden Töchter entgehen den Häschern nur knapp und reifen in der Einsamkeit zu zwei tapferen Kriegerinnen heran. Doch eines Tages spürt der Vater mit seinen Horden seine beiden Töchter auf und will nun endlich das Blutopfer vollziehen. Es beginnt der dramatische Kampf des Vaters und der Mächte der Finsternis gegen die Töchter, die die Mächte des Lichts auf ihrer Seite haben",
+    "releaseDate": "1982-03-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uvOvGH1fJP48Xdjr2EnCrcJzx60.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hpzTcxp069H12AlLJVotz06evj4.jpg",
+    "voteAverage": 4.378,
+    "genreIds": [
+      28,
+      12,
+      14
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein · Jahr weicht ab: erwartet 1986, TMDB 1982",
+    "runtime": 83,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Leigh Harris",
+      "Lynette Harris",
+      "Roberto Nelson",
+      "David Millbern",
+      "Bruno Rey"
+    ],
+    "director": [
+      "Jack Hill"
+    ],
+    "writer": [
+      "Jim Wynorski"
+    ],
+    "fsk": "16",
+    "voteCount": 86,
+    "stimmenStand": "2026-12-05",
+    "slug": "die-maechte-des-lichts"
+  },
+  {
+    "videoId": "H3AN5vSHQO8",
+    "youtubeTitle": "Snowbound – Gefesselt & Gequält  (2017) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/H3AN5vSHQO8/hqdefault.jpg",
+    "duration": "PT1H23M13S",
+    "publishedAt": "2026-11-29T17:00:06Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 523307,
+    "title": "Snowbound - Gefesselt und Gequält",
+    "originalTitle": "Snowbound",
+    "overview": "Ein heiße Sexparty wird zum eiskalten Überlebenskampf: Nach einer erotischen Feierei wachen die dort anwesenden Gäste plötzlich splitterfasernackt im Schnee auf. Um nicht zu erfrieren, suchen sie einen warmen Unterschlupf und finden zum Glück schon bald eine Hütte. Doch wer auch immer für die Bewusstlosigkeit der Partybesucher verantwortlich war: Er wollte, dass sie das kleine Häuschen im Schnee finden. Denn neben ihrer Unterwäsche machen die unterkühlten Fetischisten einen weiteren Fund. In der Hütte befindet sich die Leiche eines Mädchens zusammen mit einer schriftlichen Aufforderung. Laut dem anonymen Verfasser des Briefs ist einer der im Schnee erwachten Partygäste der Mörder. Nun sollen sie herausfinden, wer die grauenvolle Tat begangen hat, und ihn dementsprechend zur Strecke bringen. Ansonsten werden sie in den eingeschneiten Bergen zurückgelassen und früher oder später alle erfrieren...",
+    "releaseDate": "2017-05-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ihdVBKEgSLOjoAYQcFwYeMDcIma.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nvDy9lICUsJ4dvPlYR3fqRSfRHv.jpg",
+    "voteAverage": 3.909,
+    "genreIds": [
+      53,
+      9648,
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Anya Bay",
+      "Drew Hale",
+      "Theodore Bouloukos",
+      "Laura Aleman",
+      "Cerris Morgan-Moyer"
+    ],
+    "director": [
+      "Olia Oparina"
+    ],
+    "writer": [
+      "Drew Hale",
+      "Olia Oparina",
+      "Anya Bay"
+    ],
+    "fsk": "18",
+    "voteCount": 22,
+    "stimmenStand": "2026-12-05",
+    "slug": "snowbound-gefesselt-und-gequaelt"
+  },
+  {
+    "videoId": "gql-S9hyHVg",
+    "youtubeTitle": "Sleep No More – Wach bis in den Tod (2017) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gql-S9hyHVg/hqdefault.jpg",
+    "duration": "PT1H31M2S",
+    "publishedAt": "2026-11-15T17:00:34Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 455304,
+    "title": "Sleep No More - Wach bis in den Tod",
+    "originalTitle": "Sleep No More",
+    "overview": "Eine Gruppe Studenten führt im Jahr 1986 eine Studie zum Thema Schlafentzug durch. Sie wollen erforschen, ob der Mensch auch ohne Schlaf existieren kann und lassen sich auf einen gewagten Test ein, den es vorher noch nicht gegeben hat: Die Probanden sollen 200 Stunden ohne Schlaf ausgesetzt werden, wobei nicht jeder Teilnehmer die Extrembelastung aushält. Als es zu einem Zwischenfall kommt, muss der gesamte Versuch abgebrochen werden. Für die vier leitenden Psychologen ein herber Rückschlag. Doch sie wollen ihren Traum vom permanenten Wachsein nicht aufgeben und beginnen ihre Forschungen fortzuführen. Mit jeder weiteren Stunde geraten die eigenen Gedanken zum schrecklichen Horrortrip, aus dem es kein Entkommen zu geben scheint.",
+    "releaseDate": "2018-08-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mRXuj0eELMSRi5LVml7DGF2lE90.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9vkYYz8iU51qLElO5VwBD4cNuzZ.jpg",
+    "voteAverage": 4.5,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Keli Price",
+      "Brea Grant",
+      "Stephen Ellis",
+      "Christine Dwyer",
+      "Yasmine Aker"
+    ],
+    "director": [
+      "Phillip Guzman"
+    ],
+    "writer": [
+      "Jason Murphy"
+    ],
+    "fsk": "16",
+    "voteCount": 44,
+    "stimmenStand": "2026-12-05",
+    "slug": "sleep-no-more-wach-bis-in-den-tod"
+  },
+  {
+    "videoId": "iv3DP6_ZEHA",
+    "youtubeTitle": "The Creeping - Die Heimsuchung (2022) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/iv3DP6_ZEHA/hqdefault.jpg",
+    "duration": "PT1H34M33S",
+    "publishedAt": "2026-10-30T18:00:22Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 969725,
+    "title": "The Creeping - Die Heimsuchung",
+    "originalTitle": "The Creeping",
+    "overview": "Als die junge Anna nach Jahren in ihren Heimatort zurückkehrt um ihrer dementen Großmutter beizustehen erlebt sie unheimliche Dinge. Eine unsichtbare Gestalt scheint sich mit den Beiden im Haus aufzuhalten. Während sich die verstörenden Ereignisse häufen versucht Anna dem Ganzen auf den Grund zu gehen.",
+    "releaseDate": "2022-05-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rBM9pC5GFyw5BFwKtVjjM8aepGx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hL9WT6hIPI2BJkimcffejGpj915.jpg",
+    "voteAverage": 4.3,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 93,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Riann Steele",
+      "Sophie Thompson",
+      "Jane Lowe",
+      "Taliyah Blair",
+      "Jonathan Nyati"
+    ],
+    "director": [
+      "Jamie Hooper"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 26,
+    "stimmenStand": "2026-12-05",
+    "slug": "the-creeping-die-heimsuchung"
+  },
+  {
+    "videoId": "OfnHVP-rtfg",
+    "youtubeTitle": "Demonic Activity - Haus der Dämonen (2022) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/OfnHVP-rtfg/hqdefault.jpg",
+    "duration": "PT1H35M37S",
+    "publishedAt": "2026-10-29T20:00:22Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 1022128,
+    "title": "Demonic Activity",
+    "originalTitle": "Don't Look at the Demon",
+    "overview": "Unter der Leitung des mit einigen persönlichen Problemen belasteten Mediums Jules reist ein US-amerikanisches Fernsehteam, bestehend aus paranormalen Ermittlern, ins malaysische Hochland. Ziel der Gruppe ist das Haus eines Paares, das behauptet, dort übernatürliche und ziemlich bedrohlich anmutende Ereignisse erlebt zu haben. Als sie dem Geheimnis auf den Grund geht, stößt die Crew auf Erscheinungen, die schrecklicher sind als alles, dem sie in ihrer bewegten Karriere bisher begegnet sind. Während die Kameras laufen, werden einige von ihnen offensichtlich sogar von grauenhaften Kräften besessen und gesteuert. Jules, die sich noch immer weigert zu akzeptieren, was wirklich passierte, als ihre erste übernatürliche Begegnung vor Jahren das Leben ihrer geliebten Schwester forderte, ist wild entschlossen, den dahintersteckenden Dämon aufzuhalten und ihre Freunde zu retten …",
+    "releaseDate": "2022-09-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ijruA3AKVfDCv8WXFtjnvLh40DK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ou8DQx4F0JBrgYglAucYJyE6PZZ.jpg",
+    "voteAverage": 6.906,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Fiona Dourif",
+      "Jordan Belfi",
+      "Malin Crépin",
+      "Harris Dickinson",
+      "Randy Wayne"
+    ],
+    "director": [
+      "Brando Lee"
+    ],
+    "writer": [
+      "Alfie Palermo",
+      "Brando Lee"
+    ],
+    "fsk": "16",
+    "voteCount": 117,
+    "stimmenStand": "2026-12-05",
+    "slug": "demonic-activity"
+  },
+  {
+    "videoId": "rk09mGZ7bkQ",
+    "youtubeTitle": "Perpetrator – Ein Teil von ihr (2023) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/rk09mGZ7bkQ/hqdefault.jpg",
+    "duration": "PT1H41M7S",
+    "publishedAt": "2026-10-29T18:00:06Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 1061656,
+    "title": "Perpetrator - Ein Teil von ihr",
+    "originalTitle": "Perpetrator",
+    "overview": "Während die rebellische Jonny (Kiah McKirnan) versucht, sich bei ihrer Tante Hildie (Alicia Silverstone) einzuleben, verschwinden in ihrer Schule plötzlich einige Mädchen. Ein Psychopath treibt sein Unwesen und bedroht bald auch Jonny. Doch sie ist keine normale Teenagerin, sondern entdeckt gerade ein blutiges Familiengeheimnis, das ihr ganz neue Wege ermöglicht, sich selbst zu schützen.",
+    "releaseDate": "2023-09-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gQGcxA03IOhhTivbxf4Fj6PO2iN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3VjhZz7CrNSdKUIMYg4dVcyrRbb.jpg",
+    "voteAverage": 4.342,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 101,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kiah McKirnan",
+      "Alicia Silverstone",
+      "Chris Lowell",
+      "Melanie Liburd",
+      "Ireon Roach"
+    ],
+    "director": [
+      "Jennifer Reeder"
+    ],
+    "writer": [
+      "Jennifer Reeder"
+    ],
+    "fsk": "16",
+    "voteCount": 57,
+    "stimmenStand": "2026-12-05",
+    "slug": "perpetrator-ein-teil-von-ihr"
+  },
+  {
+    "videoId": "M3z1DdttcEE",
+    "youtubeTitle": "House of Manson – Once Upon a Time in L.A. (2014) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/M3z1DdttcEE/hqdefault.jpg",
+    "duration": "PT1H44M55S",
+    "publishedAt": "2026-09-13T15:00:11Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 372174,
+    "title": "House of Manson",
+    "originalTitle": "House of Manson",
+    "overview": "Charles Manson, kürzlich entlassener Häftling, träumt davon, es als Rockstar mit seiner Musik im sonnigen Kalifornien bis ganz nach oben zu schaffen. Um L.A. herum trifft er immer wieder auf junge Frauen wie etwa Susan Atkins oder Linda Kasabian und gleichgesinnte Männer wie Tex Watson, die von Mansons Charme angezogen werden und sich mit ihm als Anführer zu einer Gemeinschaft zusammenschließen. Von ihrem Unterschlupf aus plant Manson nicht nur seine Karriere, sondern schmiedet die Menschen um sich herum auch mit einer kruden Weltuntergangsideologie zusammen, die letztlich mit dem brutalen Mord an mehreren Menschen, unter anderem der Schauspielerin Sharon Tate, ihre blutige Konsequenz findet.",
+    "releaseDate": "2014-10-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4qJXXiJ6d5J9uFs4mjIyncUdQed.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/psI57FEB10aMshBVaNO0f5OUkRw.jpg",
+    "voteAverage": 4.5,
+    "genreIds": [
+      80,
+      18,
+      53,
+      27,
+      9648
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Devanny Pinn",
+      "Tristan Risk",
+      "Erin Marie Hogan",
+      "Suzi Lorraine",
+      "Tawny Amber Young"
+    ],
+    "director": [
+      "Brandon Slagle"
+    ],
+    "writer": [
+      "Brandon Slagle"
+    ],
+    "fsk": "16",
+    "voteCount": 19,
+    "stimmenStand": "2026-12-05",
+    "slug": "house-of-manson"
+  },
+  {
+    "videoId": "r1mjYVvWBaM",
+    "youtubeTitle": "Field of Blood – Labyrinth des Schreckens (2020) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/r1mjYVvWBaM/hqdefault.jpg",
+    "duration": "PT1H19M37S",
+    "publishedAt": "2026-09-09T16:00:34Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 743022,
+    "title": "Field Of Blood",
+    "originalTitle": "Fear PHarm",
+    "overview": "Wendy (Emily Sweet) und ihre Freunde erwartet in diesem Jahr eine ganz und gar außergewöhnliche Halloween-Attraktion: Ein gigantisches Labyrinth mitten in einem Maisfeld. Der vermeintlich harmlos anmutende Horror-Spaß entpuppt sich jedoch schnell als blutiger Ernst. Denn eine Handvoll maskierter Killer macht in dem Irrgarten erbarmungslose Jagd auf die Teenager und tötet einem nach dem anderen. Der Grund dafür? Die DNA der Jugendlichen...",
+    "releaseDate": "2020-09-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/MSGWLWM8m41SqbA5jJRvoJybK1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/78ycoJaCgjtB0YbDIHaObFwJkvG.jpg",
+    "voteAverage": 5.277,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 79,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "John Littlefield",
+      "Tiana Tuttle",
+      "Houston Stevenson",
+      "Aimee Stolte",
+      "Chris Leary"
+    ],
+    "director": [
+      "Dante Yore"
+    ],
+    "writer": [
+      "Dante Yore",
+      "Howard Burd",
+      "Mark S. Allen"
+    ],
+    "fsk": "18",
+    "voteCount": 47,
+    "stimmenStand": "2026-12-05",
+    "slug": "field-of-blood"
+  },
+  {
+    "videoId": "jKvAWx4loFQ",
+    "youtubeTitle": "Against the Night – Nur einer überlebt! (2017) | Mystrey, Thriller, Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jKvAWx4loFQ/hqdefault.jpg",
+    "duration": "PT1H22M2S",
+    "publishedAt": "2026-06-30T17:00:32Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 512926,
+    "title": "Against the Night",
+    "originalTitle": "Against the Night",
+    "overview": "Der angehende Filmemacher Hank hat für sein neuestes Projekt den idealen Schauplatz gefunden. In einem verlassenen Gefängnis in Philadelphia will er sich mit Freunden auf „Geisterjagd“ begeben und die Erlebnisse per Kamera festhalten. In der Vergangenheit wurden dort grausame Experimente an den Insassen durchgeführt  – der perfekte Ort also für einen Found-Footage-Horrorfilm. Um die Haftanstalt auszukundschaften, teilt sich die Gruppe auf, und ehe sich die Filmleute versehen, ist auch schon der erste von ihnen verschwunden. Hank und die anderen glauben zunächst an einen schlechten Scherz und verdächtigen sich gegenseitig, etwas damit zu tun zu haben. Nach und nach wird die Clique dezimiert und ihr wird klar, dass da vielleicht noch jemand anderes in der gruseligen Ruine ist. Nach Jahrzehnten des Stillstands fließt wieder frisches Blut durch die finsteren Gänge der Haftanstalt und aus dem Filmdreh wird ein erbitterter Kampf ums Überleben.",
+    "releaseDate": "2017-09-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9gL7WHOWNMd06nWz5ci3pYDlX8m.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mdLx5pwsePo5pifIPu9XNBlUq3o.jpg",
+    "voteAverage": 4.162,
+    "genreIds": [
+      27,
+      53,
+      9648
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Frank Whaley",
+      "Hannah Kleeman",
+      "Tim Torre",
+      "Luke Persiani",
+      "Josh Cahn"
+    ],
+    "director": [
+      "Brian Cavallaro"
+    ],
+    "writer": [
+      "Brian Cavallaro"
+    ],
+    "fsk": "16",
+    "voteCount": 34,
+    "stimmenStand": "2026-12-05",
+    "slug": "against-the-night"
+  },
+  {
+    "videoId": "hBNEFUJSyYM",
+    "youtubeTitle": "Blood Fest (2018) | Horror, Comedy, Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/hBNEFUJSyYM/hqdefault.jpg",
+    "duration": "PT1H32M42S",
+    "publishedAt": "2026-06-18T16:00:06Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 472226,
+    "title": "Blood Fest",
+    "originalTitle": "Blood Fest",
+    "overview": "Die Freunde Dax, Sam und Krill haben seit Langem nur einen Wunsch: Die Horror-Convention \"Blood Fest\" live erleben. Dank der aufstrebenden Schauspielerin Ashley wird dieser Traum endlich wahr. Doch die Freude währt nur kurz: Denn Horror-Regisseur Anthony Walsh verkündet, dass dieses Mal während des Festivals ein realer Horrorfilm gedreht wird – mit den Teilnehmern der Convention als Opfer. Aus irrealem Horrorspaß  wird blutiger Ernst, den die Teenager am eigenen Leib zu spüren bekommen.",
+    "releaseDate": "2018-08-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ayfyOCkCBHccGpbUuIq3QpjFQCV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/e4eeJjON17Cv7Cio3QEyC4xv5uZ.jpg",
+    "voteAverage": 5.343,
+    "genreIds": [
+      35,
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 93,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Robbie Kay",
+      "Seychelle Gabriel",
+      "Jacob Batalon",
+      "Barbara Dunkelman",
+      "Chris Doubek"
+    ],
+    "director": [
+      "Owen Egerton"
+    ],
+    "writer": [
+      "Owen Egerton"
+    ],
+    "fsk": "18",
+    "voteCount": 287,
+    "stimmenStand": "2026-12-05",
+    "slug": "blood-fest"
+  },
+  {
+    "videoId": "_M2BUtJ4XZ0",
+    "youtubeTitle": "Vampire Dinner – You are what you eat (2020) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/_M2BUtJ4XZ0/hqdefault.jpg",
+    "duration": "PT1H30M4S",
+    "publishedAt": "2026-06-13T16:00:22Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 669770,
+    "title": "Vampire Dinner: You are what you eat",
+    "originalTitle": "Broil",
+    "overview": "Während alle anderen Mitglieder ihres Clans um den Besitz des mystischen Sinclair-Anwesens konkurrieren, versucht Enkelin Chance, das schwarze Schaf der Vampir-Sippe, dem Familienkrieg zu entkommen. Ihre intrigante Mutter June engagiert derweil den gestörten Koch Sydney, um ihren drakonischen Vater August zu vergiften. Als während des gemeinsamen Essens gut gehütete Familiengeheimnisse und viel Blut auf den Tisch kommen, beginnen plötzlich alle zu begreifen, dass die gefährlichste Person der Familie diejenige sein könnte, von der man es am wenigsten erwarten würde …",
+    "releaseDate": "2020-10-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/62UWyeyfKfo6ypjOExF9nmF8afw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qK6xEaXhawKlVmQwtMO7wtdiU6Z.jpg",
+    "voteAverage": 5.214,
+    "genreIds": [
+      14,
+      27,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 99,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Avery Konrad",
+      "Jonathan Lipnicki",
+      "Timothy V. Murphy",
+      "Corey Large",
+      "Lochlyn Munro"
+    ],
+    "director": [
+      "Edward Drake"
+    ],
+    "writer": [
+      "Piper Mars",
+      "Edward Drake"
+    ],
+    "fsk": "16",
+    "voteCount": 35,
+    "stimmenStand": "2026-12-05",
+    "slug": "vampire-dinner-you-are-what-you-eat"
+  },
+  {
+    "videoId": "SB__-nPZJQA",
+    "youtubeTitle": "Bad Hombres - Böse Jungs (2025) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/SB__-nPZJQA/hqdefault.jpg",
+    "duration": "PT1H32M54S",
+    "publishedAt": "2026-04-11T16:00:44Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 1054866,
+    "title": "Bad Hombres - Böse Jungs",
+    "originalTitle": "Bad Hombres",
+    "overview": "Cesar, ein Einwanderer ohne Papiere, der gerade in den USA angekommen ist, möchte seiner Familie ein besseres Leben ermöglichen. Durch Zufall trifft er auf den brutalen und psychopathischen Kriminellen Donnie, der ihn und den LKW-Fahrer Alfonso anheuert. Nach einem verpfuschten Auftrag müssen die beiden jedoch um ihr Leben fürchten. Auf der Flucht vor Donnie stoßen sie auf 500.000 Dollar und geraten mitten in den blutigen Krieg eines Drogenkartells.",
+    "releaseDate": "2025-05-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d7MWIbkgIrZ1VcHJV7oEE4SS2QQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xdLL82DUXwgM2aKJCpQSuXJTF6x.jpg",
+    "voteAverage": 6.4,
+    "genreIds": [
+      80,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 92,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Diego Tinoco",
+      "Hemky Madera",
+      "Luke Hemsworth",
+      "Paul Johansson",
+      "Nick Cassavetes"
+    ],
+    "director": [
+      "John Stalberg Jr."
+    ],
+    "writer": [
+      "John Stalberg Jr.",
+      "Rex New",
+      "Nick Turner"
+    ],
+    "fsk": null,
+    "voteCount": 14,
+    "stimmenStand": "2026-12-05",
+    "slug": "bad-hombres-boese-jungs"
+  },
+  {
+    "videoId": "aHzysuJM2_c",
+    "youtubeTitle": "Assassin´s Guild (2025) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/aHzysuJM2_c/hqdefault.jpg",
+    "duration": "PT1H43M43S",
+    "publishedAt": "2026-03-21T16:00:00Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 1173019,
+    "title": "Assassin's Guild",
+    "originalTitle": "Assassin's Guild",
+    "overview": "Nach Ende der Meerjungfrauenkriege stehen der Stadt Iliad unruhige Zeiten bevor. Gouverneur Bludhorn teilt Burrell , dem Kommandanten der Wachen, mit, dass er eine Miliz aus ausländischen Söldnern einstellen wird, um die während der Schlachten gefallenen Soldaten zu ersetzen. Außerdem soll diese notfalls für Ordnung sorgen, wenn er in Kürze die Steuern drastisch zu erhöhen plant. Das müsse er tun, behauptet er, um die dezimierte Armee schnell wieder aufzubauen. Denn in den umliegenden Wäldern wimmelt es angeblich von Orks, während erste Goblins schon in die Stadt eingedrungen sind. Letztere sind ein so großes Problem, dass eine Jägerin engagiert wird. Als sie nach getaner Arbeit den Blumenjäger trifft, warnt dieser sie erstaunlicherweise, ihren Job bloß nicht zu gut zu machen. An anderer Stelle findet sich der Ritter Atticus in einer Zwischenwelt zwischen dem Dies- und dem Jenseits gefangen.",
+    "releaseDate": "2024-10-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/a3PHWE9iUe7FvcBR6PuQrgNYtcs.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/o5gaeGmlpcAOPVi2EoB9kDobvl6.jpg",
+    "voteAverage": 4.152,
+    "genreIds": [
+      14,
+      28,
+      12
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 103,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Laura Masters",
+      "Rosanna Miles",
+      "Cellan Scott",
+      "Brooke McCloy",
+      "Scott Wright"
+    ],
+    "director": [
+      "Stuart Brennan"
+    ],
+    "writer": [
+      "Stuart Brennan"
+    ],
+    "fsk": null,
+    "voteCount": 33,
+    "stimmenStand": "2026-12-05",
+    "slug": "assassin-s-guild"
+  },
+  {
+    "videoId": "Fx_7kCgPG78",
+    "youtubeTitle": "Bus Party to Hell - Kompletter Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Fx_7kCgPG78/hqdefault.jpg",
+    "duration": "PT1H21M22S",
+    "publishedAt": "2025-03-19T16:09:49Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 508404,
+    "title": "Party Bus To Hell",
+    "originalTitle": "Party Bus To Hell",
+    "overview": "Darby ist mitten in der Wüste gestrandet, wo sie gegen einen mysteriösen Typen mit scheinbar übermenschlichen Kräften um ihr Leben kämpft. Sie schafft es irgendwie und macht sich daran, andere vor den Gefahren in diesem Landstrich zu warnen. Doch das stößt auf taube Ohren: Eine Gruppe Festival-Gänger fährt mit ihrem alten Party-Bus nämlich genau dortlang zum Burning Man. Aber natürlich bleibt das Gefährt mitten in der Wüste liegen. Schnell werden die jungen Männer und Frauen von brutalen Freaks angegriffen – und nur sieben von ihnen überleben das Massaker. Sie sind nun auf dem Dach des Busses gefangen, denn am Boden lauert das Böse. Die Lage scheint aussichtslos ...",
+    "releaseDate": "2017-10-30",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sFTfYUE7lSK7rwTvrM9DGu3utU6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4M1sacd63AoDUob1S7q3T81OUDr.jpg",
+    "voteAverage": 4.5,
+    "genreIds": [
+      35,
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 81,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tara Reid",
+      "Sadie Katz",
+      "Jillian Newton",
+      "Shelby McCullough",
+      "ViDonna Michaels"
+    ],
+    "director": [
+      "Rolfe Kanefsky"
+    ],
+    "writer": [
+      "Rolfe Kanefsky",
+      "Michael Mahal",
+      "Sonny Mahal"
+    ],
+    "fsk": "18",
+    "voteCount": 49,
+    "stimmenStand": "2026-12-05",
+    "slug": "party-bus-to-hell"
+  },
+  {
+    "videoId": "no_epFJpMqI",
+    "youtubeTitle": "Arbor Men - Eine dämonische Legende - Kompletter Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/no_epFJpMqI/hqdefault.jpg",
+    "duration": "PT1H32M53S",
+    "publishedAt": "2025-01-29T14:23:03Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 405551,
+    "title": "Arbor Men - Eine dämonische Legende",
+    "originalTitle": "Arbor Demon",
+    "overview": "Eigentlich wollen Dana (Fiona Dourif) und Charles (Kevin Ryan) lediglich einen Campingausflug machen, um als Paar wieder näher zueinander finden. Doch eine geheimnisvolle, übernatürliche Bedrohung macht den Ausflug in kürzester Zeit zu einem absoluten Höllentrip. Nachdem eine Gruppe Jäger in der Nähe angegriffen wurde, suchen das Ehepaar und ein Überlebender der Attacke (Jake Busey) Zuflucht in einem Zelt, das auf unerklärliche Weise den einzigen Schutz vor der Gefahr bietet. Was hat es mit den rätselhaften Vorkommnissen auf sich und wer steckt dahinter? Dana, Charles und Co. sollen es schon bald herausfinden...",
+    "releaseDate": "2016-08-26",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/A9py8j3J5uKXxQWxlZtA3HmLilu.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5wD99V5JOTIEeZnqj4CvkeBCqu9.jpg",
+    "voteAverage": 4.9,
+    "genreIds": [
+      18,
+      27,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 92,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Fiona Dourif",
+      "Jake Busey",
+      "Rob Bouton",
+      "Michelle Mills",
+      "Bruce Williamson"
+    ],
+    "director": [
+      "Patrick Rea"
+    ],
+    "writer": [
+      "Michelle Davidson",
+      "Patrick Rea"
+    ],
+    "fsk": "16",
+    "voteCount": 68,
+    "stimmenStand": "2026-12-05",
+    "slug": "arbor-men-eine-daemonische-legende"
+  },
+  {
+    "videoId": "4NDx_YPsLQ4",
+    "youtubeTitle": "Another Soul – Sie kommen, dich zu holen - Kompletter Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/4NDx_YPsLQ4/hqdefault.jpg",
+    "duration": "PT1H17M9S",
+    "publishedAt": "2025-01-29T12:45:11Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 526295,
+    "title": "Another Soul - Sie kommen, dich zu holen",
+    "originalTitle": "Another Soul",
+    "overview": "Rob und Susan kämpfen verzweifelt gegen die immer wiederkehrenden Albträume ihrer Tochter Megan an. Das Mädchen scheint von einem Dämon besessen zu sein und träumt davon, dass eine unsichtbare, geisterhafte Gestalt kommen und sie an ihrem 18. Geburtstag holen wird. Als Megans nächtliche Visionen immer bedrohlicher werden und sie in einen tranceartigen Zustand fällt, nehmen Rob und Susan gemeinsam mit zwei Hellsehern den Kampf um die Seele ihrer Tochter auf.",
+    "releaseDate": "2018-05-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ufD472AdBjuEGRkhAVNpDbQxpnE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/djJkjEJmtFWzBY284L6GLgfi2oQ.jpg",
+    "voteAverage": 4.7,
+    "genreIds": [
+      27,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 78,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Anthony Misiano",
+      "Tia Link",
+      "Rebecca Lovett",
+      "Wyatt Kuether",
+      "Maura Grady"
+    ],
+    "director": [
+      "Paul Chau"
+    ],
+    "writer": [
+      "Paul Chau"
+    ],
+    "fsk": "16",
+    "voteCount": 18,
+    "stimmenStand": "2026-12-05",
+    "slug": "another-soul-sie-kommen-dich-zu-holen"
+  },
+  {
+    "videoId": "b_5mDYhZQkg",
+    "youtubeTitle": "Sie kämpfen gegen Kreaturen, die aus den Tiefen der Erde gekrochen sind | ACTIONFILM",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/b_5mDYhZQkg/hqdefault.jpg",
+    "duration": "PT1H25M17S",
+    "publishedAt": "2026-12-04T16:00:13Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": null,
+    "title": "Die Vögel - Death from the Hell",
+    "originalTitle": null,
+    "overview": "Wer jenen Tag erlebt hat, erkennt die Vorzeichen sofort. Vor fünfzehn Jahren kamen seltsame Kreaturen aus der Tiefe. Jetzt suchen die Menschen wieder Schutz. Doch wo soll man sich verstecken, wenn die Gefahr direkt unter den eigenen Füßen lauert?",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "slug": "die-voegel-death-from-the-hell"
+  },
+  {
+    "videoId": "Y-emoe1rjYM",
+    "youtubeTitle": "🔥 Ein packender SCI-FI THRILLER! Sechs Rebellen kämpfen ums Überleben | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Y-emoe1rjYM/hqdefault.jpg",
+    "duration": "PT2H12M33S",
+    "publishedAt": "2026-12-04T15:00:01Z",
+    "channelName": "KinoWelt Deutsch",
+    "channelId": "UCy5ahYyXTmSoetwtNXibbCQ",
+    "tmdbId": null,
+    "title": "Ein packender SCI-FI THRILLER! Sechs Rebellen kämpfen ums Überleben",
+    "originalTitle": null,
+    "overview": "Sechs Rebellen suchen Zuflucht in einem verlassenen Sektor, um sich vor einer genetisch verbesserten Menschenrasse zu schützen. In einer dystopischen Welt, in der übermächtige Gegner die Menschheit bedrohen, beginnt für die Widerstandskämpfer ein gefährlicher Kampf ums Überleben. Ihre einzige Chance besteht darin, zusammenzuhalten und sich einer scheinbar unbesiegbaren Bedrohung entgegenzustellen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Wes Hester",
+      "Toochukwu T.C. Anyachonkeya",
+      "Aaron Griswold",
+      "Memi West"
+    ],
+    "director": [
+      "Ebony Wilson"
+    ],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
   }
 ]
