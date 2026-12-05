@@ -1,6 +1,6 @@
 # tubefilme
 
-> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.540 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 05.12.2026, täglich aktualisiert.
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.546 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 05.12.2026, täglich aktualisiert.
 
 Wichtige Fakten:
 
@@ -18,24 +18,24 @@ Wichtige Fakten:
 
 ## Genres
 
-- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.838 Filme
+- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.840 Filme
 - [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.761 Filme
-- [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.657 Filme
+- [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.659 Filme
 - [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.511 Filme
-- [Horrorfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/horrorfilme): 1.329 Filme
+- [Horrorfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/horrorfilme): 1.331 Filme
 - [Liebesfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/liebesfilme): 1.019 Filme
-- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 790 Filme
-- [Abenteuerfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/abenteuerfilme): 783 Filme
+- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 791 Filme
+- [Abenteuerfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/abenteuerfilme): 784 Filme
 - [Krimis kostenlos auf YouTube](https://www.tubefilme.de/genre/krimis): 780 Filme
-- [Science-Fiction-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/science-fiction-filme): 616 Filme
+- [Science-Fiction-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/science-fiction-filme): 617 Filme
 - [Western kostenlos auf YouTube](https://www.tubefilme.de/genre/western): 611 Filme
-- [Familienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/familienfilme): 599 Filme
+- [Familienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/familienfilme): 600 Filme
 - [Fantasyfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/fantasyfilme): 461 Filme
-- [Mysteryfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/mysteryfilme): 436 Filme
+- [Mysteryfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/mysteryfilme): 437 Filme
 - [Kriegsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/kriegsfilme): 312 Filme
 - [Historienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/historienfilme): 262 Filme
 - [Animationsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/animationsfilme): 140 Filme
-- [Musikfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/musikfilme): 136 Filme
+- [Musikfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/musikfilme): 137 Filme
 
 ## Jahrzehnte
 
@@ -43,19 +43,35 @@ Wichtige Fakten:
 - [Filme der 1920er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1920er): 55 Filme
 - [Filme der 1930er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1930er): 176 Filme
 - [Filme der 1940er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1940er): 135 Filme
-- [Filme der 1950er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1950er): 456 Filme
+- [Filme der 1950er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1950er): 457 Filme
 - [Filme der 1960er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1960er): 570 Filme
 - [Filme der 1970er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1970er): 621 Filme
-- [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 526 Filme
-- [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 637 Filme
-- [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.228 Filme
+- [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 527 Filme
+- [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 638 Filme
+- [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.229 Filme
 - [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.359 Filme
 - [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 830 Filme
 
 ## Themen
 
 - [Halloween- und Gruselfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/halloween-filme): 199 Filme
-- [Weihnachtsfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weihnachtsfilme): 257 Filme
+- [Weihnachtsfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weihnachtsfilme): 258 Filme
+- [Italowestern kostenlos auf YouTube](https://www.tubefilme.de/thema/italowestern): 173 Filme
+- [Märchenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/maerchenfilme): 51 Filme
+- [DEFA-Filme kostenlos auf YouTube](https://www.tubefilme.de/thema/defa-filme): 198 Filme
+- [Kinderfilme ohne Altersbeschränkung kostenlos auf YouTube](https://www.tubefilme.de/thema/kinderfilme-fsk-0): 134 Filme
+- [Martial-Arts-Filme kostenlos auf YouTube](https://www.tubefilme.de/thema/martial-arts-filme): 248 Filme
+- [Stummfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/stummfilme): 73 Filme
+- [Zombiefilme kostenlos auf YouTube](https://www.tubefilme.de/thema/zombiefilme): 112 Filme
+- [Haifilme kostenlos auf YouTube](https://www.tubefilme.de/thema/haifilme): 47 Filme
+- [Agentenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/agentenfilme): 55 Filme
+- [Heimatfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/heimatfilme): 35 Filme
+- [Christliche Filme kostenlos auf YouTube](https://www.tubefilme.de/thema/christliche-filme): 59 Filme
+- [Hunde- und Pferdefilme kostenlos auf YouTube](https://www.tubefilme.de/thema/hunde-und-pferdefilme): 44 Filme
+- [Piratenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/piratenfilme): 30 Filme
+- [Sandalenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/sandalenfilme): 19 Filme
+- [Dinosaurierfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/dinosaurierfilme): 35 Filme
+- [Sherlock-Holmes-Filme kostenlos auf YouTube](https://www.tubefilme.de/thema/sherlock-holmes-filme): 18 Filme
 
 ## Schauspieler und Regie
 
@@ -310,6 +326,7 @@ Wichtige Fakten:
 - [Anthony Hopkins](https://www.tubefilme.de/person/anthony-hopkins): 8 Filme
 - [Bill Paxton](https://www.tubefilme.de/person/bill-paxton): 8 Filme
 - [Brad Dourif](https://www.tubefilme.de/person/brad-dourif): 8 Filme
+- [Brian Cox](https://www.tubefilme.de/person/brian-cox): 8 Filme
 - [Brian Keith](https://www.tubefilme.de/person/brian-keith): 8 Filme
 - [Brian Krause](https://www.tubefilme.de/person/brian-krause): 8 Filme
 - [Carl Wery](https://www.tubefilme.de/person/carl-wery): 8 Filme

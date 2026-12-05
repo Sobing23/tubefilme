@@ -11472,5 +11472,15 @@
     "title": "From The Heart - Eine zweite Chance für die erste Liebe",
     "tmdbId": 569840,
     "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 94 min, Video 65 min) -- wird neu gesucht",
+    "videoId": "YOafWR_jA1A",
+    "youtubeTitle": "Spasmo | GANZER FILM | 4K | Lenzi macht Angst",
+    "title": "Spasmo",
+    "tmdbId": 94069,
+    "channelName": "Alle Filme Auf Deutsch"
   }
 ]

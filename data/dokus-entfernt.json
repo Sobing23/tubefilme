@@ -3902,5 +3902,15 @@
     "title": "Serengeti darf nicht sterben",
     "tmdbId": 12552,
     "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "vVAKZJKleO8",
+    "youtubeTitle": "POWER OF ROME | GANZER FILM | 4K | Zwischen Stein und Erinnerung",
+    "title": "Power of Rome",
+    "tmdbId": 799299,
+    "channelName": "Deutsch Film Hub"
   }
 ]
