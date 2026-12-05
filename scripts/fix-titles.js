@@ -323,6 +323,31 @@ async function main() {
     delete film.titelUnsicher;
   }
 
+  // Stufe 0b (seit 05.12.2026): Fremdschrift-Titel von TMDB OHNE
+  // Handkorrektur automatisch durch den Titel aus dem Video ersetzen
+  // ("Мій дідусь — Дід Мороз" -> "Mein Opa ist der Weihnachtsmann").
+  // Quelle: Kopfzeile der Beschreibung (Kopfzeilen-Kanäle), sonst der
+  // bereinigte Videotitel. Nur wenn das Ergebnis lateinische Buchstaben hat
+  // und kein Werbesatz ist; sonst bleibt der TMDB-Titel (dann hilft nur ein
+  // Eintrag in titel-korrekturen.json). Der TMDB-Titel bleibt in tmdbTitel.
+  let fremdAuto = 0;
+  for (const film of filme) {
+    if (film.matchSource === "youtube" || korrekturen[film.videoId]) continue;
+    const istFremd = (t) => /\p{L}/u.test(t || "") && !/[A-Za-zÀ-ž]/.test(t || "");
+    if (!istFremd(film.tmdbTitel || film.title)) continue;
+    const roh = rohTitel.get(film.videoId);
+    if (!roh) continue;
+    const kopf = KOPFZEILEN_KANAELE.has(film.channelName) ? kopfzeileAusBeschreibung(beschreibungen.get(film.videoId), roh) : null;
+    const neu = (kopf || cleanTitle(roh, film.channelName) || "").trim();
+    if (!/[A-Za-zÀ-ž]{2}/.test(neu) || istFremd(neu) || istWerbetitel(neu) || istErkennbarMuell(neu)) continue;
+    if (!film.tmdbTitel) film.tmdbTitel = film.title;
+    if (film.title !== neu) {
+      film.title = neu;
+      fremdAuto++;
+    }
+  }
+  if (fremdAuto) console.log(`Fremdschrift-Titel durch Videotitel ersetzt: ${fremdAuto}`);
+
   let geaendert = 0;
   const beispiele = [];
 
