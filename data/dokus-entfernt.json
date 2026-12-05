@@ -3862,5 +3862,45 @@
     "title": "Ehre",
     "tmdbId": 308524,
     "channelName": "Lighthouse Film"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Spielfilm mit falscher Doku-Zuordnung -- wird neu gesucht",
+    "videoId": "TGU_yLtI5k4",
+    "youtubeTitle": "Run The Race - Das Rennen des Lebens - Drama / Sport | US - 2018",
+    "title": "Sport",
+    "tmdbId": 476309,
+    "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "BFWLbIADxVo",
+    "youtubeTitle": "Patricia St. John – Autorin von „Spuren im Schnee“ (Portrait)",
+    "title": "Patricia St. John",
+    "tmdbId": 925372,
+    "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "VqHl2m-FROg",
+    "youtubeTitle": "Billy Graham - Ein Mann und sein Auftrag - Glaubensfilm / Biopic (2018)",
+    "title": "Billy Graham",
+    "tmdbId": 829403,
+    "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "XgkzIWeoM_U",
+    "youtubeTitle": "Serengeti darf nicht sterben | Ganzer Film",
+    "title": "Serengeti darf nicht sterben",
+    "tmdbId": 12552,
+    "channelName": "Retrospective Deutschland"
   }
 ]

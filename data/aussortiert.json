@@ -11392,5 +11392,75 @@
     "title": "The Cage",
     "tmdbId": 1165034,
     "channelName": "CiNENET SciFi"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 129 min, Video 89 min) -- wird neu gesucht",
+    "videoId": "sz9q16Gxy4U",
+    "youtubeTitle": "Verzauberte Emma | DE (2002) | Kinderfilm, Fantasy",
+    "title": "City of God",
+    "tmdbId": 598,
+    "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 125 min, Video 43 min) -- wird neu gesucht",
+    "videoId": "MK2_v-znsAY",
+    "youtubeTitle": "Jan Hus - Alles für die Wahrheit - Portrait",
+    "title": "Jan Hus",
+    "tmdbId": 143824,
+    "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 147 min, Video 80 min) -- wird neu gesucht",
+    "videoId": "l-ImcfqF0Zs",
+    "youtubeTitle": "Vergebung - Forgiven | GANZER Film Kostenlos",
+    "title": "Vergebung",
+    "tmdbId": 33613,
+    "channelName": "myMOVIE"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 110 min, Video 60 min) -- wird neu gesucht",
+    "videoId": "M1bgVER9sgA",
+    "youtubeTitle": "Mermaids - Meerjungfrauen in Gefahr | FAMILIENFILM 🧜‍♀️",
+    "title": "Meerjungfrauen küssen besser",
+    "tmdbId": 4587,
+    "channelName": "myMOVIE"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 9 min, Video 90 min) -- wird neu gesucht",
+    "videoId": "OgOn6OsRU5c",
+    "youtubeTitle": "From The Heart - Eine zweite Chance für die erste Liebe (US-ROMANCE - ganzer Film kostenlos)",
+    "title": "From The Heart - Eine zweite Chance für die erste Liebe",
+    "tmdbId": 569840,
+    "channelName": "myMOVIE"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 106 min, Video 170 min) -- wird neu gesucht",
+    "videoId": "h7l4tbqs6x0",
+    "youtubeTitle": "Julius Caesar | Ganzer Film auf Deutsch HD | Mit Richard Harris & Christopher Walken",
+    "title": "Julius Caesar",
+    "tmdbId": 241483,
+    "channelName": "Westernfilme auf Deutsch"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 184 min, Video 82 min) -- wird neu gesucht",
+    "videoId": "bRhjF8kedk4",
+    "youtubeTitle": "Berlin Alexanderplatz - Die Strafe beginnt",
+    "title": "Berlin Alexanderplatz",
+    "tmdbId": 575659,
+    "channelName": "Retrospective Deutschland"
   }
 ]
