@@ -22,6 +22,7 @@ import fsSync from "fs";
 import path from "path";
 import crypto from "crypto";
 import { themenZuordnen } from "./lib/themen.js";
+import { listenAuswaehlen } from "./lib/listen.js";
 
 const FILME_PATH = "data/filme.json";
 const WEITERLEITUNGEN_PATH = "data/weiterleitungen.json";
@@ -126,6 +127,9 @@ main.kategorie{max-width:1400px}
 .meta .label{color:var(--text-dim);font-size:13px}
 .meta a.person{color:inherit;text-decoration:underline;text-decoration-color:#555;text-underline-offset:3px}
 .meta a.person:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.meta .melden{font-size:13px;color:var(--text-dim)}
+.meta .melden button{background:none;border:1px solid #3a3a3a;border-radius:6px;color:var(--text);padding:4px 10px;font:inherit;cursor:pointer}
+.meta .melden button:hover{border-color:var(--accent)}
 .similar{margin-top:34px}
 .similar h2{font-size:15px;color:var(--text-dim);font-weight:normal;margin:0 0 10px}
 .similar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
@@ -138,20 +142,25 @@ footer .recht{margin-left:auto;white-space:nowrap}
 footer .fuss-nav a,footer .recht a{color:inherit}
 .quellen .regeln{margin:0 0 10px;padding-left:20px;line-height:1.55;color:#d4d4d4;font-size:15px}
 .quellen .regeln li{margin:6px 0}
-.tabelle-rahmen{overflow-x:auto}
-.quellen-tabelle{width:100%;border-collapse:collapse;font-size:14px}
-.quellen-tabelle th,.quellen-tabelle td{text-align:left;padding:8px 10px;border-bottom:1px solid #2a2a2a;vertical-align:top}
-.quellen-tabelle th{color:var(--text-dim);font-weight:600;font-size:12px}
-.quellen-tabelle .zahl{text-align:right;white-space:nowrap}
-.quellen-tabelle a{color:var(--text)}
-.quellen-tabelle .leise{color:var(--text-dim)}
-@media (max-width:640px){.quellen-tabelle th:nth-child(4),.quellen-tabelle td:nth-child(4){display:none}.quellen-tabelle th,.quellen-tabelle td{padding:8px 6px}}
 .quellen .faq details{border-bottom:1px solid #2a2a2a;padding:10px 0}
 .quellen .faq summary{cursor:pointer;font-weight:600}
 .quellen .faq p{color:#d4d4d4;line-height:1.55;font-size:15px}
 .sprung{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:14px}
 .sprung a{color:var(--text-dim)}
 .kategorie-text a{color:var(--text)}
+.leise{color:var(--text-dim);font-weight:normal}
+.liste{list-style:none;margin:20px 0 0;padding:0}
+.eintrag{display:grid;grid-template-columns:34px 110px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid #2a2a2a;align-items:start}
+.eintrag .platz{font-size:22px;font-weight:700;color:var(--text-dim);text-align:right}
+.eintrag-bild{display:block;border-radius:6px;overflow:hidden;aspect-ratio:2/3;background:#1c1c1c}
+.eintrag-bild img{width:100%;height:100%;object-fit:cover;display:block}
+.eintrag-text h2{font-size:18px;margin:0 0 6px}
+.eintrag-text h2 a{color:var(--text);text-decoration:none}
+.eintrag-text p{margin:0 0 8px;color:#d4d4d4;line-height:1.5;font-size:15px}
+.eintrag-text .eckdaten{font-size:13px;color:var(--text-dim)}
+.eintrag-text .eckdaten a.person{color:inherit}
+.eintrag-text .ansehen{color:var(--accent);font-weight:600;text-decoration:none;font-size:14px}
+@media (max-width:640px){.eintrag{grid-template-columns:26px 84px 1fr;gap:10px}.eintrag .platz{font-size:18px}.eintrag-text h2{font-size:16px}.eintrag-text p{font-size:14px}}
 .abschnitt{font-size:18px;margin:24px 0 12px}
 .rechtstext{max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.6}
 .rechtstext h1{font-size:26px;margin:0 0 18px}
@@ -420,6 +429,285 @@ function kanalText(k) {
   return saetze.join(" ");
 }
 
+// NEU AUF TUBEFILME (seit 05.12.2026): data/aufgenommen.json merkt sich je
+// Video den Tag, an dem es zum ersten Mal veröffentlicht (abspielbar, Titel
+// sicher) in der Bibliothek stand. Daraus entstehen /neu (die letzten
+// NEU_TAGE Tage) und der RSS-Feed /feed.xml. Erstbefüllung am 05.12.2026 aus
+// der Git-Geschichte von data/filme.json (ein Stand je Tag ab 20.11.);
+// was damals schon da war, trägt sein YouTube-Uploaddatum.
+const NEU_TAGE = 14;
+const NEU_PFAD = "data/aufgenommen.json";
+let AUFGENOMMEN = {};
+
+function aufgenommenFortschreiben(filme) {
+  try {
+    AUFGENOMMEN = JSON.parse(fsSync.readFileSync(NEU_PFAD, "utf-8"));
+  } catch {
+    AUFGENOMMEN = {};
+  }
+  const heute = berlinDatum();
+  let neu = 0;
+  for (const m of filme) {
+    if (m.verfuegbar === false || m.titelUnsicher || !m.slug || AUFGENOMMEN[m.videoId]) continue;
+    AUFGENOMMEN[m.videoId] = heute;
+    neu++;
+  }
+  return neu;
+}
+
+// Je TMDB-Film nur ein Upload (der zuerst aufgenommene)
+function neueFilme(filme) {
+  const grenze = new Date(Date.parse(berlinDatum()) - (NEU_TAGE - 1) * 86400000).toISOString().slice(0, 10);
+  const gesehen = new Set();
+  return filme
+    .filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug && (AUFGENOMMEN[m.videoId] || "") >= grenze)
+    .sort((a, b) => AUFGENOMMEN[b.videoId].localeCompare(AUFGENOMMEN[a.videoId]) || gewichteteNote(b) - gewichteteNote(a))
+    .filter((m) => {
+      const k = m.tmdbId || m.videoId;
+      if (gesehen.has(k)) return false;
+      gesehen.add(k);
+      return true;
+    });
+}
+
+const datumLang = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+function neuSeite(filme) {
+  const url = `${BASE_URL}/neu`;
+  const liste = neueFilme(filme);
+  const jeTag = new Map();
+  for (const m of liste) (jeTag.get(AUFGENOMMEN[m.videoId]) || jeTag.set(AUFGENOMMEN[m.videoId], []).get(AUFGENOMMEN[m.videoId])).push(m);
+  const z = (n) => n.toLocaleString("de-DE");
+  const daten = [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "Neu auf YouTube: kostenlose Filme der letzten 14 Tage",
+      url,
+      inLanguage: "de",
+      dateModified: berlinDatum(),
+      isPartOf: { "@type": "WebSite", name: "tubefilme", url: `${BASE_URL}/` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Startseite", item: `${BASE_URL}/` },
+        { "@type": "ListItem", position: 2, name: "Neu", item: url },
+      ],
+    },
+  ];
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neu auf YouTube: ${z(liste.length)} kostenlose Filme der letzten ${NEU_TAGE} Tage | tubefilme</title>
+<meta name="description" content="Diese ganzen Filme auf Deutsch sind in den letzten ${NEU_TAGE} Tagen kostenlos auf YouTube dazugekommen – täglich aktualisiert, auch als RSS-Feed.">
+<link rel="canonical" href="${url}">
+<link rel="alternate" type="application/rss+xml" title="tubefilme: neue Filme" href="${BASE_URL}/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Neu auf YouTube: kostenlose Filme der letzten ${NEU_TAGE} Tage">
+<meta property="og:url" content="${url}">
+<link rel="preconnect" href="https://image.tmdb.org">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
+<script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie">
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Neu</span></nav>
+  <h1>Neu auf YouTube</h1>
+  <p class="kategorie-text">In den letzten ${NEU_TAGE} Tagen sind <strong>${z(liste.length)} ganze Filme auf Deutsch</strong> kostenlos auf YouTube dazugekommen – neu hochgeladen oder aus einem Kanal, den wir neu aufgenommen haben. Die Liste wird täglich aktualisiert. Du kannst sie auch als <a href="/feed.xml">RSS-Feed</a> abonnieren.</p>
+  ${[...jeTag]
+    .map(
+      ([tag, l]) => `<section class="verwandt"><h2>${escapeHtml(datumLang(tag))} <span class="leise">· ${z(l.length)} Film${l.length === 1 ? "" : "e"}</span></h2>
+  <div class="raster">
+    ${l.slice(0, 60).map((m, i) => kachel(m, i < 6)).join("\n    ")}
+  </div>${l.length > 60 ? `<p class="kategorie-text">… und ${z(l.length - 60)} weitere an diesem Tag – <a href="/alle?sort=neu-aufgenommen">alle neuen Filme durchsuchen</a>.</p>` : ""}</section>`
+    )
+    .join("\n  ")}
+</main>
+<footer>
+  <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
+</footer>
+</body>
+</html>
+`;
+}
+
+// RSS 2.0: die 60 zuletzt aufgenommenen Filme
+function rssFeed(filme) {
+  const x = (t) => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const liste = neueFilme(filme).slice(0, 60);
+  const rfc = (iso) => new Date(`${iso}T06:00:00Z`).toUTCString();
+  const eintraege = liste
+    .map((m) => {
+      const jahr = jahrVon(m);
+      const genres = (m.genreIds || []).map((g) => GENRES[g]).filter(Boolean).slice(0, 3).join(", ");
+      const text = [genres, kurzText(m.overview, 400)].filter(Boolean).join(" – ");
+      return `  <item>
+    <title>${x(m.title)}${jahr ? ` (${jahr})` : ""}</title>
+    <link>${BASE_URL}/${FILM_DIR}/${m.slug}</link>
+    <guid isPermaLink="false">tubefilme-${x(m.videoId)}</guid>
+    <pubDate>${rfc(AUFGENOMMEN[m.videoId])}</pubDate>
+    <description>${x(text)}</description>
+  </item>`;
+    })
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>tubefilme: neue kostenlose Filme auf YouTube</title>
+  <link>${BASE_URL}/neu</link>
+  <atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Ganze Filme auf Deutsch, die neu kostenlos auf YouTube laufen – täglich aktualisiert.</description>
+  <language>de-de</language>
+${eintraege}
+</channel>
+</rss>
+`;
+}
+
+// BESTENLISTEN (seit 05.12.2026): /liste/<slug> aus config/listen.json
+// (Auswahl in scripts/lib/listen.js, prüfen mit node scripts/listen-pruefen.js)
+// und die Übersicht /liste. Jeder Eintrag: Platz, Poster, Eckdaten, Note,
+// die ersten Sätze der Beschreibung. Stand-Monat im Titel, weil sich die
+// Listen täglich erneuern.
+let LISTEN = [];
+
+function listenErmitteln(filme) {
+  try {
+    return listenAuswaehlen(filme, JSON.parse(fsSync.readFileSync("config/listen.json", "utf-8"))).filter((l) => l.filme.length >= 10);
+  } catch (e) {
+    console.warn("Bestenlisten nicht gebaut:", e.message);
+    return [];
+  }
+}
+
+const standMonat = () => new Date(`${berlinDatum()}T12:00:00Z`).toLocaleDateString("de-DE", { month: "long", year: "numeric", timeZone: "UTC" });
+
+function kurzText(t, max = 240) {
+  const s = (t || "").replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const schnitt = s.slice(0, max);
+  const ende = Math.max(schnitt.lastIndexOf(". "), schnitt.lastIndexOf("! "), schnitt.lastIndexOf("? "));
+  return ende > 80 ? schnitt.slice(0, ende + 1) : schnitt.replace(/\s+\S*$/, "") + " …";
+}
+
+function listenSeite(l) {
+  const url = `${BASE_URL}/liste/${l.slug}`;
+  const stand = standMonat();
+  const titel = l.titel.replace(/^Die besten /, `Die ${l.filme.length} besten `);
+  const daten = [
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: l.titel,
+      url,
+      numberOfItems: l.filme.length,
+      itemListElement: l.filme.map((m, i) => ({ "@type": "ListItem", position: i + 1, url: `${BASE_URL}/${FILM_DIR}/${m.slug}`, name: m.title })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Startseite", item: `${BASE_URL}/` },
+        { "@type": "ListItem", position: 2, name: "Bestenlisten", item: `${BASE_URL}/liste` },
+        { "@type": "ListItem", position: 3, name: l.kurz, item: url },
+      ],
+    },
+  ];
+  const eintrag = (m, i) => {
+    const jahr = jahrVon(m);
+    const genres = (m.genreIds || []).map((g) => GENRES[g]).filter(Boolean).slice(0, 2).join(", ");
+    const fsk = m.fsk != null && m.fsk !== "" ? `FSK ${m.fsk}` : "";
+    const laufzeit = m.runtime ? `${m.runtime} Min.` : "";
+    const regie = (m.director || []).slice(0, 1);
+    const mit = (m.cast || []).slice(0, 3);
+    return `<li class="eintrag">
+    <span class="platz">${i + 1}</span>
+    <a class="eintrag-bild" href="/${FILM_DIR}/${m.slug}">${kachelBild(m, i < 3)}</a>
+    <div class="eintrag-text">
+      <h2><a href="/${FILM_DIR}/${m.slug}">${escapeHtml(m.title)}</a>${jahr ? ` <span class="leise">(${jahr})</span>` : ""}</h2>
+      <p class="eckdaten">${[genres, fsk, laufzeit].filter(Boolean).map(escapeHtml).join(" · ")}${m.voteAverage ? ` · ★ ${m.voteAverage.toFixed(1).replace(".", ",")} <span class="leise">(${(m.voteCount || 0).toLocaleString("de-DE")} Stimmen bei TMDB)</span>` : ""}</p>
+      ${regie.length || mit.length ? `<p class="eckdaten">${regie.length ? `Regie: ${personenLinks(regie)}` : ""}${regie.length && mit.length ? " · " : ""}${mit.length ? `Mit: ${personenLinks(mit)}` : ""}</p>` : ""}
+      ${m.overview ? `<p>${escapeHtml(kurzText(m.overview))}</p>` : ""}
+      <p><a class="ansehen" href="/${FILM_DIR}/${m.slug}">&#9654; Jetzt kostenlos ansehen</a></p>
+    </div>
+  </li>`;
+  };
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${escapeHtml(titel)} (${stand}) | tubefilme</title>
+<meta name="description" content="${escapeHtml(kurzText(l.einleitung, 150))} Täglich geprüft, alle sofort abspielbar.">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="${escapeHtml(titel)} (${stand})">
+<meta property="og:url" content="${url}">
+<link rel="preconnect" href="https://image.tmdb.org">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
+<script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie bestenliste">
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <a href="/liste">Bestenlisten</a> › <span>${escapeHtml(l.kurz)}</span></nav>
+  <h1>${escapeHtml(titel)}</h1>
+  <p class="kategorie-text">${escapeHtml(l.einleitung)}</p>
+  <p class="kategorie-text leise">Stand: ${escapeHtml(berlinDatum().split("-").reverse().join("."))}. Wir prüfen täglich, ob alle Filme noch laufen – verschwindet einer von YouTube, rückt der nächste nach. Bewertung: TMDB, gewichtet nach Zahl der Stimmen.</p>
+  <ol class="liste">
+  ${l.filme.map(eintrag).join("\n  ")}
+  </ol>
+  <section class="verwandt"><h2>Weitere Bestenlisten</h2><div class="jahrzehnte">${LISTEN.filter((x) => x.slug !== l.slug)
+    .map((x) => `<a href="/liste/${x.slug}">${escapeHtml(x.kurz)}</a>`)
+    .join("")}</div></section>
+</main>
+<footer>
+  <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
+</footer>
+</body>
+</html>
+`;
+}
+
+function listenUebersicht() {
+  const url = `${BASE_URL}/liste`;
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bestenlisten: die besten kostenlosen Filme auf YouTube (${standMonat()}) | tubefilme</title>
+<meta name="description" content="Die besten kostenlosen Filme auf YouTube nach Genre: ${escapeHtml(LISTEN.map((l) => l.kurz).join(", "))} – täglich geprüft, alle auf Deutsch.">
+<link rel="canonical" href="${url}">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie">
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Bestenlisten</span></nav>
+  <h1>Bestenlisten</h1>
+  <p class="kategorie-text">Die bestbewerteten kostenlosen Filme auf YouTube, nach Genre und Anlass – täglich geprüft, alle auf Deutsch und sofort abspielbar.</p>
+  <div class="jahrzehnte">${LISTEN.map((l) => `<a href="/liste/${l.slug}">${escapeHtml(l.titel)}</a>`).join("")}</div>
+</main>
+<footer>
+  <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
+</footer>
+</body>
+</html>
+`;
+}
+
 // THEMENSEITEN (seit 05.12.2026): /thema/italowestern, /thema/maerchenfilme
 // usw. aus config/themen.json (Regeln: scripts/lib/themen.js, prüfen mit
 // node scripts/themen-pruefen.js). Anders als die Monats-Specials ganzjährig.
@@ -596,9 +884,10 @@ ${kopfbereich()}
     <p>${escapeHtml(m.overview || "Für diesen Film liegt keine Beschreibung vor.")}</p>
     ${m.cast && m.cast.length ? `<p><span class="label">Mit:</span> ${personenLinks(m.cast)}</p>` : ""}
     ${m.director && m.director.length ? `<p><span class="label">Regie:</span> ${personenLinks(m.director)}</p>` : ""}
-    ${THEMEN_JE_FILM.has(m.videoId) ? `<p><span class="label">Themen:</span> ${THEMEN_JE_FILM.get(m.videoId).map((t) => `<a href="/thema/${t.slug}">${escapeHtml(t.name)}</a>`).join(", ")}</p>` : ""}
+    ${THEMEN_JE_FILM.has(m.videoId) ? `<p><span class="label">Themen:</span> ${THEMEN_JE_FILM.get(m.videoId).map((t) => `<a class="person" href="/thema/${t.slug}">${escapeHtml(t.name)}</a>`).join(", ")}</p>` : ""}
     ${m.originalTitle && m.originalTitle !== m.title ? `<p><span class="label">Originaltitel:</span> ${escapeHtml(m.originalTitle)}</p>` : ""}
-    <p><span class="label">Quelle:</span> ${KANAELE.has(m.channelName) ? `<a href="${kanalUrl(KANAELE.get(m.channelName))}">${escapeHtml(m.channelName)}</a>` : escapeHtml(m.channelName)} auf YouTube</p>
+    <p><span class="label">Quelle:</span> ${KANAELE.has(m.channelName) ? `<a class="person" href="${kanalUrl(KANAELE.get(m.channelName))}">${escapeHtml(m.channelName)}</a>` : escapeHtml(m.channelName)} auf YouTube</p>
+    <p class="melden"><button type="button" data-film="${escapeHtml(m.title)}" data-video="${escapeHtml(m.videoId)}" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
   ${aehnliche.length ? `<div class="similar">
@@ -613,6 +902,12 @@ ${kopfbereich()}
 </main>
 <footer>
   <span><a href="/">Alle Filme auf tubefilme.de</a> · Wiedergabe über YouTube</span>
+  <script>
+  // "Fehler melden" (seit 05.12.2026): öffnet eine vorausgefüllte E-Mail.
+  // Die Adresse wird erst beim Klick zusammengesetzt -- als Klartext auf
+  // 8.000 Seiten würde sie von Spam-Sammlern eingelesen.
+  function fehlerMelden(b){var a=["admin","andreassobing.de"].join("@");var t="Fehler bei tubefilme: "+b.dataset.film;var x="Film: "+b.dataset.film+"\nSeite: "+location.href+"\nVideo: https://www.youtube.com/watch?v="+b.dataset.video+"\n\nWas stimmt nicht? (z. B. falscher Film, falsches Poster, keine deutsche Tonspur, Video gesperrt)\n\n";location.href="mailto:"+a+"?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(x)}
+  </script>
   ${FUSS_RECHT}
 </footer>
 <script>
@@ -786,6 +1081,13 @@ function kachel(m) {
     <span class="kachel-titel">${escapeHtml(m.title)}</span>
     <span class="kachel-jahr">${jahr}</span>
   </a>`;
+}
+
+// Poster für die Bestenlisten (110 px breit, am Handy 84 px)
+function kachelBild(m, sofort = false) {
+  const laden = sofort ? 'fetchpriority="high"' : 'loading="lazy"';
+  if (m.posterUrl) return `<img src="${escapeHtml(tmdbGroesse(m.posterUrl, 185))}" srcset="${escapeHtml(tmdbGroesse(m.posterUrl, 185))} 185w, ${escapeHtml(tmdbGroesse(m.posterUrl, 342))} 342w" sizes="110px" width="110" height="165" ${laden} decoding="async" alt="${escapeHtml(m.title)}">`;
+  return `<img src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/mqdefault.jpg" width="110" height="165" ${laden} decoding="async" alt="${escapeHtml(m.title)}">`;
 }
 
 function reihe(titel, filme, mehrLink) {
@@ -1136,7 +1438,7 @@ ${kopfbereich()}
 // Name und Anschrift nicht als Suchtreffer erscheinen; nicht in der Sitemap.
 // Seit 05.12.2026 steht davor ein Block mit den Übersichtsseiten (Genres,
 // Themen, Personen, Quellen) -- auch fest in alle.html nachgezogen.
-const FUSS_NAV = `<span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span>`;
+const FUSS_NAV = `<span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span>`;
 const FUSS_RECHT = `${FUSS_NAV}<span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>`;
 
 const BETREIBER = {
@@ -1427,6 +1729,11 @@ ${abschnitt("/jahrzehnt/")}
 
 ${abschnitt("/thema/")}
 
+## Neu und Bestenlisten
+
+- [Neu auf YouTube: Filme der letzten ${NEU_TAGE} Tage](${BASE_URL}/neu) (täglich aktualisiert, RSS: ${BASE_URL}/feed.xml)
+${LISTEN.map((l) => `- [${l.titel}](${BASE_URL}/liste/${l.slug})`).join("\n")}
+
 ## Kanäle und Quellen
 
 - [Welche YouTube-Kanäle sind legal? Alle Quellen mit Rechteinhaber](${BASE_URL}/quellen)
@@ -1593,8 +1900,10 @@ function baueKategorieseiten(filme) {
   return seiten.map((s) => [s.pfad, kategorieSeite(s), s.filme.length]);
 }
 
-// Quellenseite /quellen (quellen.html, seit 05.12.2026): alle Kanäle mit
-// Filmzahl und Rechteinhaber, dazu unsere Aufnahmeregeln. Die Regeln geben
+// Quellenseite /quellen (quellen.html, seit 05.12.2026): unsere
+// Aufnahmeregeln und Zahlen. Die Tabelle aller Kanäle mit Rechteinhaber und
+// YouTube-Link wurde am 05.12.2026 auf Wunsch wieder entfernt -- die
+// vollständige Quellenliste soll nicht frei einsehbar sein. Die Regeln geben
 // wieder, wie im README unter "Bewusst nicht aufgenommen" geprüft wurde --
 // ändert sich das Vorgehen, hier mitändern. Keine abgelehnten Kanäle nennen.
 function quellenSeite() {
@@ -1607,11 +1916,7 @@ function quellenSeite() {
     abgelehnt = JSON.parse(fsSync.readFileSync("config/abgelehnte-kanaele.json", "utf-8")).kanaele.length;
   } catch {}
   const z = (n) => n.toLocaleString("de-DE");
-  const zeilen = alle
-    .map(
-      (k) => `<tr><td><a href="${kanalUrl(k)}">${escapeHtml(k.name)}</a></td><td class="zahl">${z(k.filme.length)}</td><td>${k.rechte ? escapeHtml(k.rechte) : '<span class="leise">keine Angabe</span>'}</td><td>${k.channelId ? `<a href="https://www.youtube.com/channel/${escapeHtml(k.channelId)}" rel="noopener" aria-label="${escapeHtml(k.name)} auf YouTube">YouTube</a>` : ""}</td></tr>`
-    )
-    .join("\n      ");
+
   const fragen = [
     [
       "Ist das Anschauen legal?",
@@ -1656,7 +1961,7 @@ function quellenSeite() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Welche YouTube-Kanäle sind legal? Unsere ${alle.length} Quellen für kostenlose Filme | tubefilme</title>
-<meta name="description" content="Alle ${alle.length} YouTube-Kanäle, aus denen tubefilme ${z(gesamt)} kostenlose Filme auf Deutsch verzeichnet – mit Rechteinhaber, Filmzahl und unseren Regeln für die Aufnahme.">
+<meta name="description" content="Aus welchen YouTube-Kanälen tubefilme ${z(gesamt)} kostenlose Filme auf Deutsch verzeichnet, wer die Rechte hält und nach welchen Regeln wir Kanäle aufnehmen.">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Welche YouTube-Kanäle sind legal? Unsere Quellen">
@@ -1681,15 +1986,6 @@ ${kopfbereich()}
     <li><b>Ganze Spielfilme auf Deutsch:</b> Keine Serienfolgen, Ausschnitte oder Dokumentationen, keine Fassungen nur mit Untertiteln.</li>
   </ul>
   <p class="kategorie-text">${abgelehnt ? `Bisher haben wir ${abgelehnt} Kanäle geprüft und bewusst nicht aufgenommen. ` : ""}Jeden Tag prüfen wir automatisch, ob alle Filme noch abspielbar sind.</p>
-  </section>
-
-  <section class="verwandt" id="kanaele"><h2>Alle ${alle.length} Kanäle</h2>
-  <div class="tabelle-rahmen"><table class="quellen-tabelle">
-    <thead><tr><th>Kanal</th><th class="zahl">Filme</th><th>Rechteinhaber</th><th></th></tr></thead>
-    <tbody>
-      ${zeilen}
-    </tbody>
-  </table></div>
   </section>
 
   <section class="verwandt faq"><h2>Häufige Fragen</h2>
@@ -1762,8 +2058,10 @@ function baueStartseite(filme, thema = null) {
   const zahl = (n) => n.toLocaleString("de-DE");
   notenMittelSetzen(verfuegbar);
 
+  // Seit 05.12.2026 nach dem Tag der Aufnahme bei uns (data/aufgenommen.json),
+  // innerhalb eines Tages nach YouTube-Upload -- wie /neu
   const neu = [...verfuegbar]
-    .sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")))
+    .sort((a, b) => String(AUFGENOMMEN[b.videoId] || "").localeCompare(String(AUFGENOMMEN[a.videoId] || "")) || String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")))
     .slice(0, FILME_JE_REIHE);
 
   // Top 10: nur Filme mit genug Stimmen, nach gewichteter Note. Sind noch
@@ -1861,6 +2159,7 @@ function baueStartseite(filme, thema = null) {
 <title>YouTube-Filme kostenlos: ${anzahl} ganze Filme auf Deutsch | tubefilme</title>
 <meta name="description" content="${escapeHtml(beschreibung)}">
 <link rel="canonical" href="${BASE_URL}/">
+<link rel="alternate" type="application/rss+xml" title="tubefilme: neue Filme" href="${BASE_URL}/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kostenlose YouTube-Filme: ${anzahl} ganze Filme auf Deutsch">
 <meta property="og:image" content="${BASE_URL}/icon-512.png">
@@ -2005,7 +2304,7 @@ ${specialBlock(thema)}
   <p>Du brauchst <strong>kein Konto und kein Abo</strong>. Such nach Titel, Schauspieler oder Regie, filtere nach Genre, FSK und Jahrzehnt, setz Filme auf deine Merkliste oder lass dir per Würfel etwas vorschlagen. Jeden Tag kommen neue Filme dazu; Filme, die bei YouTube verschwinden, ersetzen wir nach Möglichkeit automatisch durch einen anderen Upload.</p>
 </section>
 
-${reihe("Neu dazugekommen", neu, "/alle?sort=neu-aufgenommen")}
+${reihe("Neu dazugekommen", neu, "/neu")}
 
 <section class="block">
   <h2>Nach Genre stöbern</h2>
@@ -2032,6 +2331,10 @@ ${
 </section>
 
 <section class="block entdecken">
+  ${LISTEN.length ? `<h2>Bestenlisten <a class="mehr" href="/liste" aria-label="Alle Bestenlisten ansehen">alle ansehen</a></h2>
+  <div class="jahrzehnte">
+    ${LISTEN.map((l) => `<a href="/liste/${l.slug}">${escapeHtml(l.kurz)}</a>`).join("\n    ")}
+  </div>` : ""}
   <h2>Themen <a class="mehr" href="/genre#themen" aria-label="Alle Themen ansehen">alle ansehen</a></h2>
   <div class="jahrzehnte">
     ${THEMEN.map((t) => `<a href="/thema/${t.slug}">${escapeHtml(t.name)}<span>${zahl(t.filme.length)}</span></a>`).join("\n    ")}
@@ -2180,6 +2483,11 @@ async function main() {
 
   kopfAuswahlErmitteln(filme);
   KANAELE = kanaeleErmitteln(filme);
+  {
+    const neuHeute = aufgenommenFortschreiben(filme);
+    await schreibeWennGeaendert(NEU_PFAD, JSON.stringify(Object.fromEntries(Object.entries(AUFGENOMMEN).sort())) + "\n");
+    console.log(`Neu aufgenommen heute:  ${neuHeute}`);
+  }
 
   try {
     SPECIALS = JSON.parse(await fs.readFile("config/specials.json", "utf-8"));
@@ -2238,6 +2546,7 @@ async function main() {
   notenMittelSetzen(filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher));
   PERSONEN = personenErmitteln(filme);
   THEMEN = themenErmitteln(filme);
+  LISTEN = listenErmitteln(filme);
   console.log(`Themenseiten:           ${THEMEN.length} (${THEMEN.map((t) => `${t.slug} ${t.filme.length}`).join(", ")})`);
 
   // 2. Eine Seite je Film
@@ -2289,7 +2598,17 @@ async function main() {
   await schreibeWennGeaendert(`${PERSON_DIR}/index.html`, personenUebersicht());
   katErwartet.add(`${PERSON_DIR}/index.html`);
   await schreibeWennGeaendert("quellen.html", quellenSeite());
-  for (const ordner of ["genre", "jahrzehnt", "thema", PERSON_DIR, KANAL_DIR]) {
+  await schreibeWennGeaendert("neu.html", neuSeite(filme));
+  await schreibeWennGeaendert("feed.xml", rssFeed(filme));
+  await fs.mkdir("liste", { recursive: true });
+  await schreibeWennGeaendert("liste/index.html", listenUebersicht());
+  katErwartet.add("liste/index.html");
+  for (const l of LISTEN) {
+    await schreibeWennGeaendert(`liste/${l.slug}.html`, listenSeite(l));
+    katErwartet.add(`liste/${l.slug}.html`);
+  }
+  console.log(`Neu (${NEU_TAGE} Tage):          ${neueFilme(filme).length} Filme; Bestenlisten: ${LISTEN.map((l) => `${l.slug} ${l.filme.length}`).join(", ")}`);
+  for (const ordner of ["genre", "jahrzehnt", "thema", PERSON_DIR, KANAL_DIR, "liste"]) {
     let dateien = [];
     try {
       dateien = await fs.readdir(ordner);
@@ -2320,6 +2639,9 @@ async function main() {
     `  <url><loc>${BASE_URL}/genre</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
     `  <url><loc>${BASE_URL}/${PERSON_DIR}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n` +
     `  <url><loc>${BASE_URL}/quellen</loc><lastmod>${heute}</lastmod><priority>0.7</priority></url>\n` +
+    `  <url><loc>${BASE_URL}/neu</loc><lastmod>${heute}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n` +
+    `  <url><loc>${BASE_URL}/liste</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n` +
+    LISTEN.map((l) => `  <url><loc>${BASE_URL}/liste/${l.slug}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n`).join("") +
     kategorien.map(([pfad]) => `  <url><loc>${BASE_URL}${pfad}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n`).join("") +
     filme
       .filter((m) => m.verfuegbar !== false)

@@ -1,0 +1,94 @@
+{
+  "_hinweis": "Bestenlisten /liste/<slug> (seit 05.12.2026). Auswahl wie bei den Themen (regeln/ausschluss, siehe config/themen.json), dann nur Filme mit mindestens minStimmen TMDB-Stimmen, sortiert nach gewichteter Note, die ersten 'anzahl'. Die Listen erneuern sich bei jedem Lauf: Verschwindet ein Film, rückt der nächste nach. Die Einleitung darf deshalb keine einzelnen Plätze nennen. Prüfen: node scripts/listen-pruefen.js",
+  "listen": [
+    {
+      "slug": "beste-western",
+      "titel": "Die besten kostenlosen Western auf YouTube",
+      "kurz": "Western",
+      "einleitung": "Von John-Ford-Klassikern bis zum Italowestern: Das sind die bestbewerteten Western, die gerade kostenlos und auf Deutsch auf YouTube laufen. Ein Film mit wenigen Stimmen landet nicht durch eine einzelne Höchstnote oben.",
+      "minStimmen": 50,
+      "anzahl": 25,
+      "regeln": [
+        {
+          "genres": [
+            37
+          ]
+        }
+      ],
+      "ausschluss": "el infierno"
+    },
+    {
+      "slug": "beste-horrorfilme",
+      "titel": "Die besten kostenlosen Horrorfilme auf YouTube",
+      "kurz": "Horrorfilme",
+      "einleitung": "Geister, Monster und Psychoterror: die bestbewerteten Horrorfilme, die gerade kostenlos und auf Deutsch auf YouTube laufen. Die meisten sind erst ab 16 oder 18 Jahren freigegeben – die Altersfreigabe steht bei jedem Film.",
+      "minStimmen": 100,
+      "anzahl": 25,
+      "regeln": [
+        {
+          "genres": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "weihnachtsfilme-fuer-die-familie",
+      "titel": "Kostenlose Weihnachtsfilme für die ganze Familie auf YouTube",
+      "kurz": "Weihnachtsfilme für die Familie",
+      "einleitung": "Weihnachtsfilme ab 0 oder 6 Jahren, die Kinder und Erwachsene zusammen schauen können: Zeichentrick, Familienkomödien und Abenteuer rund um Weihnachtsmann, Elfen und Schnee – alle kostenlos und auf Deutsch auf YouTube. Liebesfilme sind bewusst nicht dabei.",
+      "minStimmen": 3,
+      "anzahl": 25,
+      "regeln": [
+        {
+          "fsk": [
+            "0",
+            "6"
+          ],
+          "genres": [
+            10751,
+            16
+          ],
+          "ohneGenres": [
+            10749
+          ],
+          "titel": "weihnacht|christmas|nikolaus|santa|grinch|xmas|\\badvent\\b|rentier|wichtel|christkind|nussknacker|schneemann|\\belf\\b|elfen"
+        }
+      ],
+      "ausschluss": "liebe|love|romanze|hochzeit"
+    },
+    {
+      "slug": "beste-kinderfilme",
+      "titel": "Die besten kostenlosen Kinderfilme auf YouTube",
+      "kurz": "Kinderfilme",
+      "einleitung": "Familien-, Tier- und Zeichentrickfilme mit FSK 0 oder 6, sortiert nach der Bewertung bei TMDB – alle kostenlos, auf Deutsch und ohne Anmeldung auf YouTube. Die Altersfreigabe steht bei jedem Film.",
+      "minStimmen": 50,
+      "anzahl": 25,
+      "regeln": [
+        {
+          "fsk": [
+            "0",
+            "6"
+          ],
+          "genres": [
+            10751,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "beste-filmklassiker",
+      "titel": "Die besten kostenlosen Filmklassiker auf YouTube",
+      "kurz": "Filmklassiker",
+      "einleitung": "Filmgeschichte zum Nachholen: die bestbewerteten Filme bis 1969, die kostenlos und auf Deutsch auf YouTube laufen – Stummfilme, Hollywood-Klassiker und europäisches Kino.",
+      "minStimmen": 100,
+      "anzahl": 25,
+      "regeln": [
+        {
+          "jahrBis": 1969
+        }
+      ]
+    }
+  ]
+}

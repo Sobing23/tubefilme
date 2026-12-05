@@ -35,7 +35,8 @@ export function adresseFuer(pfad) {
   if (pfad === "index.html") return `${BASE_URL}/`;
   if (pfad === "alle.html") return `${BASE_URL}/alle`;
   if (pfad === "quellen.html") return `${BASE_URL}/quellen`;
-  const m = pfad.match(/^(film|genre|jahrzehnt|thema|person|kanal)\/(.+)\.html$/);
+  if (pfad === "neu.html") return `${BASE_URL}/neu`;
+  const m = pfad.match(/^(film|genre|jahrzehnt|thema|person|kanal|liste)\/(.+)\.html$/);
   if (!m) return null;
   if (m[2] === "index") return `${BASE_URL}/${m[1]}`;
   return `${BASE_URL}/${m[1]}/${m[2]}`;
