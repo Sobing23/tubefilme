@@ -57,9 +57,22 @@ function woerter(s) {
     .filter(Boolean);
 }
 
+// Länderkürzel ("US", "AE / IT", "CR"): Himmlisches Kino schreibt
+// "Wish for Christmas – Glaube an Weihnachten | US (2016) | Weihnachtsfilm".
+// Ohne diese Prüfung galt "US" als Filmtitel hinter einem Vorsatz und die
+// TMDB-Suche fand "Wir" (Us, 2019) -- 31 Filme blieben so am 05.12. hängen.
+// "ES" und "IT" allein bleiben Titel (Stephen Kings "Es", "It").
+const LAENDER = new Set("US UK GB DE AT CH FR IT ES CA AU NZ IE AE CR MX BR AR ZA IN CN JP KR HK TW PH NL BE DK SE NO FI PL CZ HU RO BG RU UA TR IL EG NG CO CL PE IS LU PT GR HR RS SI SK LV LT EE TH ID MY SG VN".split(" "));
+function istLaenderKuerzel(s) {
+  const t = (s || "").split(/[\s\/,&-]+/).filter(Boolean);
+  if (!t.length || !t.every((x) => LAENDER.has(x))) return false;
+  return !(t.length === 1 && (t[0] === "ES" || t[0] === "IT"));
+}
+
 // Ist das Segment nur Genre, Jahr oder Werbung -- also kein Filmtitel?
 function istKeinTitel(s) {
   if (!s || s.length < 2 || !/\p{L}/u.test(s)) return true;
+  if (istLaenderKuerzel(s)) return true;
   if (WERBUNG.test(s)) return true;
   const w = woerter(s);
   return w.every((x) => GENRE_WORT.test(x) || GATTUNG_ENDE.test(x) || /^(19|20)\d{2}$/.test(x));

@@ -1,41 +1,5 @@
 [
   {
-    "videoId": "rggDfXSxkIM",
-    "youtubeTitle": "Wish for Christmas – Glaube an Weihnachten | US (2016) | Weihnachtsfilm",
-    "suchbegriff": "Wish for Christmas – Glaube an Weihnachten",
-    "erwartetesJahr": "2016",
-    "grund": "Ein-Wort-Suchbegriff \"US\" ohne Jahr/Besetzung -- Rest des Titels (\"wish for christmas glaube weihnachten\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 458723,
-      "title": "Wir",
-      "release_date": "2019-03-14"
-    }
-  },
-  {
-    "videoId": "uGMDeZAIDLw",
-    "youtubeTitle": "In Love for Christmas - Ein Weihnachten zum Verlieben | US (2025) | Weihnachtsfilm",
-    "suchbegriff": "In Love for Christmas - Ein Weihnachten zum Verlieben",
-    "erwartetesJahr": "2025",
-    "grund": "Ein-Wort-Suchbegriff \"US\" ohne Jahr/Besetzung -- Rest des Titels (\"love for christmas weihnachten zum verlieben\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 458723,
-      "title": "Wir",
-      "release_date": "2019-03-14"
-    }
-  },
-  {
-    "videoId": "vhEEdRzY52s",
-    "youtubeTitle": "Bilal - Keine Ketten können ihn aufhalten | AE / IT (2015) | Adventure, Animation, Family",
-    "suchbegriff": "Bilal - Keine Ketten können ihn aufhalten",
-    "erwartetesJahr": "2015",
-    "grund": "Ein-Wort-Suchbegriff \"Bilal\" ohne Jahr/Besetzung -- Rest des Titels (\"keine ketten konnen ihn aufhalten\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 1843301,
-      "title": "Bilal",
-      "release_date": "2018-10-01"
-    }
-  },
-  {
     "videoId": "ZkDEJnHqW9w",
     "youtubeTitle": "Die Zeitreise - Ein Blick in die Zukunft ändert alles - Science Fiction | US - 2002",
     "suchbegriff": "Die Zeitreise - Ein Blick in die Zukunft ändert alles - Science Fiction",
@@ -69,42 +33,6 @@
       "id": 100212,
       "title": "Life Surf - One Life. One Decision. Cutback",
       "release_date": "2010-01-01"
-    }
-  },
-  {
-    "videoId": "9zgqIwyWij4",
-    "youtubeTitle": "Junikäfer, flieg | US (2014) | Drama",
-    "suchbegriff": "Junikäfer, flieg",
-    "erwartetesJahr": "2014",
-    "grund": "Ein-Wort-Suchbegriff \"US\" ohne Jahr/Besetzung -- Rest des Titels (\"junikafer flieg\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 458723,
-      "title": "Wir",
-      "release_date": "2019-03-14"
-    }
-  },
-  {
-    "videoId": "PML24aX9o-Q",
-    "youtubeTitle": "Izzies Weg nach Hause | US (2016) - Animation",
-    "suchbegriff": "Izzies Weg nach Hause",
-    "erwartetesJahr": "2016",
-    "grund": "Ein-Wort-Suchbegriff \"US\" ohne Jahr/Besetzung -- Rest des Titels (\"izzies weg nach hause\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 458723,
-      "title": "Wir",
-      "release_date": "2019-03-14"
-    }
-  },
-  {
-    "videoId": "WFaVYYTzmLU",
-    "youtubeTitle": "Roe V. Wade – Die Wahrheit kommt immer ans Licht… | US (2021) - Drama / Historienfilm",
-    "suchbegriff": "Roe V. Wade – Die Wahrheit kommt immer ans Licht…",
-    "erwartetesJahr": "2021",
-    "grund": "Ein-Wort-Suchbegriff \"US\" ohne Jahr/Besetzung -- Rest des Titels (\"roe wade wahrheit kommt immer ans licht\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 458723,
-      "title": "Wir",
-      "release_date": "2019-03-14"
     }
   },
   {
