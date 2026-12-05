@@ -45,6 +45,13 @@ const GENRES = {
 const SEITEN_CSS = `:root{--bg:#121212;--bg-card:#1e1e1e;--text:#f2f2f2;--text-dim:#9a9a9a;--accent:#e5533c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5}
+/* Fußzeile immer am unteren Rand (seit 06.12.2026): Auf kurzen Seiten wie
+   /liste saß sie sonst mitten im Bild. width:100% hält Blöcke mit
+   max-width + margin:auto auf voller Breite (in einer Flex-Spalte würden
+   sie sonst auf Inhaltsbreite schrumpfen). */
+body{min-height:100vh;display:flex;flex-direction:column}
+body>*{width:100%;box-sizing:border-box;flex-shrink:0}
+body>footer{margin-top:auto}
 header.top{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid #2a2a2a}
 header.top .marke{font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;white-space:nowrap}
 header.top .marke span{color:var(--accent)}
@@ -582,7 +589,8 @@ let LISTEN = [];
 
 function listenErmitteln(filme) {
   try {
-    return listenAuswaehlen(filme, JSON.parse(fsSync.readFileSync("config/listen.json", "utf-8"))).filter((l) => l.filme.length >= 10);
+    const themen = JSON.parse(fsSync.readFileSync("config/themen.json", "utf-8"));
+    return listenAuswaehlen(filme, JSON.parse(fsSync.readFileSync("config/listen.json", "utf-8")), themen).filter((l) => l.filme.length >= 10);
   } catch (e) {
     console.warn("Bestenlisten nicht gebaut:", e.message);
     return [];
@@ -699,7 +707,7 @@ ${kopfbereich()}
   <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Bestenlisten</span></nav>
   <h1>Bestenlisten</h1>
   <p class="kategorie-text">Die bestbewerteten kostenlosen Filme auf YouTube, nach Genre und Anlass – täglich geprüft, alle auf Deutsch und sofort abspielbar.</p>
-  <div class="jahrzehnte">${LISTEN.map((l) => `<a href="/liste/${l.slug}">${escapeHtml(l.titel)}</a>`).join("")}</div>
+  <div class="jahrzehnte">${LISTEN.map((l) => `<a href="/liste/${l.slug}" aria-label="${escapeHtml(l.titel)}">${escapeHtml(l.kurz)}</a>`).join("")}</div>
 </main>
 <footer>
   <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>

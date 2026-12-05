@@ -32,6 +32,12 @@
     color: var(--text);
     font-family: -apple-system, Segoe UI, Roboto, sans-serif;
   }
+  /* Fußzeile immer am unteren Rand, auch solange die Liste noch lädt
+     (seit 06.12.2026, wie in build-site.js) */
+  body { min-height: 100vh; display: flex; flex-direction: column; }
+  body > * { width: 100%; box-sizing: border-box; flex-shrink: 0; }
+  body > .fuss { margin-top: auto; }
+  body > .seiten-titel { width: auto; }
   header {
     position: sticky;
     top: 0;

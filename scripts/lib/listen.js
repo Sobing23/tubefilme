@@ -17,10 +17,17 @@ export function gewichtet(filme) {
 }
 
 // Liefert [{ ...liste, filme: [...], kandidaten: Zahl }]
-export function listenAuswaehlen(alleFilme, config) {
+// themen: config/themen.json -- eine Liste mit "thema": "<slug>" übernimmt
+// Regeln und Ausschluss dieses Themas (z. B. Italowestern, Martial Arts)
+export function listenAuswaehlen(alleFilme, config, themen = { themen: [] }) {
   const filme = alleFilme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug);
   const note = gewichtet(filme);
-  const listen = config.listen || [];
+  const listen = (config.listen || []).map((l) => {
+    if (!l.thema) return l;
+    const t = (themen.themen || []).find((x) => x.slug === l.thema);
+    if (!t) throw new Error(`Bestenliste ${l.slug}: Thema ${l.thema} fehlt in config/themen.json`);
+    return { ...l, regeln: t.regeln, ausschluss: [t.ausschluss, l.ausschluss].filter(Boolean).join("|") || undefined };
+  });
   return themenZuordnen(filme, { themen: listen }).map(({ thema: l, filme: t }) => {
     const kandidaten = t.map((x) => x.m);
     // Ein Film kann über mehrere Uploads doppelt da sein -- je TMDB-Film nur einmal

@@ -15,6 +15,10 @@ function regelPasst(r, m, re) {
   if (r.personen && ![...(m.cast || []), ...(m.director || [])].some((n) => re.personen.test(n))) return false;
   if (r.genres && !(m.genreIds || []).some((g) => r.genres.includes(g))) return false;
   if (r.ohneGenres && (m.genreIds || []).some((g) => r.ohneGenres.includes(g))) return false;
+  // hauptgenre: das erste TMDB-Genre (bei TMDB das prägende) muss passen --
+  // für Bestenlisten, sonst steht z. B. Buster Keatons "Sherlock Jr." oben
+  // bei den Actionfilmen
+  if (r.hauptgenre && !r.hauptgenre.includes((m.genreIds || [])[0])) return false;
   if (r.fsk && !r.fsk.includes(fskWert(m))) return false;
   if (r.jahrVon || r.jahrBis) {
     const j = jahr(m);

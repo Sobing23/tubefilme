@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Themenseiten /thema/<slug> (seit 05.12.2026). Ein Film gehört zum Thema, wenn mindestens EINE Regel unter 'regeln' passt und kein 'ausschluss' greift. Innerhalb einer Regel müssen ALLE genannten Bedingungen passen: titel (Regex auf Titel + Originaltitel), inhalt (Regex auf die Beschreibung), kanal (Kanalnamen), personen (Regex auf Besetzung + Regie), genres (TMDB-Genre-IDs, eine reicht), ohneGenres (keine davon), fsk (Liste), jahrVon/jahrBis. Regex ohne Groß-/Kleinschreibung. Seiten mit weniger als 10 Filmen entfallen. Prüfen: node scripts/themen-pruefen.js",
+  "_hinweis": "Themenseiten /thema/<slug> (seit 05.12.2026). Ein Film gehört zum Thema, wenn mindestens EINE Regel unter 'regeln' passt und kein 'ausschluss' greift. Innerhalb einer Regel müssen ALLE genannten Bedingungen passen: titel (Regex auf Titel + Originaltitel), inhalt (Regex auf die Beschreibung), kanal (Kanalnamen), personen (Regex auf Besetzung + Regie), genres (TMDB-Genre-IDs, eine reicht), ohneGenres (keine davon), hauptgenre (erstes Genre muss passen), fsk (Liste), jahrVon/jahrBis. Regex ohne Groß-/Kleinschreibung. Seiten mit weniger als 10 Filmen entfallen. Prüfen: node scripts/themen-pruefen.js",
   "themen": [
     {
       "slug": "italowestern",
