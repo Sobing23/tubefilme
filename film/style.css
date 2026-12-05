@@ -1,6 +1,13 @@
 :root{--bg:#121212;--bg-card:#1e1e1e;--text:#f2f2f2;--text-dim:#9a9a9a;--accent:#e5533c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5}
+/* Fußzeile immer am unteren Rand (seit 06.12.2026): Auf kurzen Seiten wie
+   /liste saß sie sonst mitten im Bild. width:100% hält Blöcke mit
+   max-width + margin:auto auf voller Breite (in einer Flex-Spalte würden
+   sie sonst auf Inhaltsbreite schrumpfen). */
+body{min-height:100vh;display:flex;flex-direction:column}
+body>*{width:100%;box-sizing:border-box;flex-shrink:0}
+body>footer{margin-top:auto}
 header.top{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid #2a2a2a}
 header.top .marke{font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;white-space:nowrap}
 header.top .marke span{color:var(--accent)}

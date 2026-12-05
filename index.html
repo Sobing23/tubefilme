@@ -25,6 +25,13 @@
 <style>:root{--bg:#121212;--bg-card:#1e1e1e;--text:#f2f2f2;--text-dim:#9a9a9a;--accent:#e5533c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5}
+/* Fußzeile immer am unteren Rand (seit 06.12.2026): Auf kurzen Seiten wie
+   /liste saß sie sonst mitten im Bild. width:100% hält Blöcke mit
+   max-width + margin:auto auf voller Breite (in einer Flex-Spalte würden
+   sie sonst auf Inhaltsbreite schrumpfen). */
+body{min-height:100vh;display:flex;flex-direction:column}
+body>*{width:100%;box-sizing:border-box;flex-shrink:0}
+body>footer{margin-top:auto}
 header.top{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid #2a2a2a}
 header.top .marke{font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;white-space:nowrap}
 header.top .marke span{color:var(--accent)}
@@ -149,7 +156,7 @@ footer .fuss-nav a,footer .recht a{color:inherit}
 .rechtstext a{color:var(--text)}
 .rechtstext .stand{color:var(--text-dim);font-size:13px;margin-top:36px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.tubefilme.de/#organisation","name":"tubefilme","url":"https://www.tubefilme.de/","logo":"https://www.tubefilme.de/icon-512.png","description":"Verzeichnis kostenloser YouTube-Filme auf Deutsch: ganze Spielfilme, die von den anbietenden Kanälen frei auf YouTube gezeigt werden."},{"@type":"WebSite","name":"tubefilme","url":"https://www.tubefilme.de/","inLanguage":"de","dateModified":"2026-12-05","publisher":{"@id":"https://www.tubefilme.de/#organisation"},"potentialAction":{"@type":"SearchAction","target":"https://www.tubefilme.de/alle?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist das legal?","acceptedAnswer":{"@type":"Answer","text":"tubefilme stellt selbst keine Filmdateien bereit. Jeder Film wird direkt von YouTube eingebettet und dort von dem jeweiligen Kanal selbst kostenlos angeboten, häufig von Filmverleihern und Rechteinhabern. Kanäle, bei denen wir Zweifel an den Rechten haben, nehmen wir nicht auf."}},{"@type":"Question","name":"Kostet das etwas? Brauche ich ein Konto?","acceptedAnswer":{"@type":"Answer","text":"Nein. Alle Filme sind kostenlos und ohne Anmeldung abspielbar. Die Wiedergabe läuft über YouTube; dort kann Werbung erscheinen. Deine Merkliste wird nur in deinem Browser gespeichert."}},{"@type":"Question","name":"Warum ist ein Film plötzlich weg?","acceptedAnswer":{"@type":"Answer","text":"Kanäle löschen oder sperren Videos gelegentlich, etwa wenn eine Lizenz ausläuft. Wir prüfen täglich, ob alle Filme noch abspielbar sind, und ersetzen einen verschwundenen Film nach Möglichkeit automatisch durch einen anderen Upload desselben Films."}},{"@type":"Question","name":"Woher kommen die Filme?","acceptedAnswer":{"@type":"Answer","text":"Aus derzeit 80 YouTube-Kanälen und Playlists, die ganze Spielfilme auf Deutsch kostenlos zeigen. Poster, Inhaltsangabe, Besetzung und Bewertung stammen aus der Filmdatenbank TMDB, die Altersfreigabe von der FSK. Jeden Tag kommen neue Filme dazu."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.tubefilme.de/#organisation","name":"tubefilme","url":"https://www.tubefilme.de/","logo":"https://www.tubefilme.de/icon-512.png","description":"Verzeichnis kostenloser YouTube-Filme auf Deutsch: ganze Spielfilme, die von den anbietenden Kanälen frei auf YouTube gezeigt werden."},{"@type":"WebSite","name":"tubefilme","url":"https://www.tubefilme.de/","inLanguage":"de","dateModified":"2026-12-06","publisher":{"@id":"https://www.tubefilme.de/#organisation"},"potentialAction":{"@type":"SearchAction","target":"https://www.tubefilme.de/alle?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist das legal?","acceptedAnswer":{"@type":"Answer","text":"tubefilme stellt selbst keine Filmdateien bereit. Jeder Film wird direkt von YouTube eingebettet und dort von dem jeweiligen Kanal selbst kostenlos angeboten, häufig von Filmverleihern und Rechteinhabern. Kanäle, bei denen wir Zweifel an den Rechten haben, nehmen wir nicht auf."}},{"@type":"Question","name":"Kostet das etwas? Brauche ich ein Konto?","acceptedAnswer":{"@type":"Answer","text":"Nein. Alle Filme sind kostenlos und ohne Anmeldung abspielbar. Die Wiedergabe läuft über YouTube; dort kann Werbung erscheinen. Deine Merkliste wird nur in deinem Browser gespeichert."}},{"@type":"Question","name":"Warum ist ein Film plötzlich weg?","acceptedAnswer":{"@type":"Answer","text":"Kanäle löschen oder sperren Videos gelegentlich, etwa wenn eine Lizenz ausläuft. Wir prüfen täglich, ob alle Filme noch abspielbar sind, und ersetzen einen verschwundenen Film nach Möglichkeit automatisch durch einen anderen Upload desselben Films."}},{"@type":"Question","name":"Woher kommen die Filme?","acceptedAnswer":{"@type":"Answer","text":"Aus derzeit 80 YouTube-Kanälen und Playlists, die ganze Spielfilme auf Deutsch kostenlos zeigen. Poster, Inhaltsangabe, Besetzung und Bewertung stammen aus der Filmdatenbank TMDB, die Altersfreigabe von der FSK. Jeden Tag kommen neue Filme dazu."}}]}]}</script>
 <style>
 main#inhalt{max-width:none;margin:0;padding:0}
 .special{max-width:1400px;margin:0 auto;padding:18px 20px 4px}
@@ -321,35 +328,35 @@ main#inhalt{max-width:none;margin:0;padding:0}
   </div>
   <div class="special-buehne">
     <div class="slides" id="specialSlides">
+    <a class="slide" href="/film/eine-samtige-bescherung" aria-label="Eine samtige Bescherung ansehen">
+      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F5dutPpjtI5sX8vJAwrVBVdR8bCC.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F5dutPpjtI5sX8vJAwrVBVdR8bCC.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F5dutPpjtI5sX8vJAwrVBVdR8bCC.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F5dutPpjtI5sX8vJAwrVBVdR8bCC.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" fetchpriority="high" decoding="sync" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/5dutPpjtI5sX8vJAwrVBVdR8bCC.jpg'">
+      <span class="slide-text">
+        <span class="slide-titel">Eine samtige Bescherung</span>
+        <span class="slide-meta">2014 · TV-Film, Romantik · FSK 0</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>
+    <a class="slide" href="/film/die-unvergessliche-weihnachtsnacht" aria-label="Die unvergessliche Weihnachtsnacht ansehen">
+      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FmyCAFAWAugRGorbrqOIUvUtmZzx.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FmyCAFAWAugRGorbrqOIUvUtmZzx.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FmyCAFAWAugRGorbrqOIUvUtmZzx.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FmyCAFAWAugRGorbrqOIUvUtmZzx.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/myCAFAWAugRGorbrqOIUvUtmZzx.jpg'">
+      <span class="slide-text">
+        <span class="slide-titel">Die unvergessliche Weihnachtsnacht</span>
+        <span class="slide-meta">1940 · Komödie, Romantik</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>
+    <a class="slide" href="/film/a-model-christmas-weihnachtsglueck-auf-umwegen" aria-label="A Model Christmas - Weihnachtsglück auf Umwegen ansehen">
+      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F9OFqXInG7KF3a7x5r702KCsRePc.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F9OFqXInG7KF3a7x5r702KCsRePc.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F9OFqXInG7KF3a7x5r702KCsRePc.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F9OFqXInG7KF3a7x5r702KCsRePc.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/9OFqXInG7KF3a7x5r702KCsRePc.jpg'">
+      <span class="slide-text">
+        <span class="slide-titel">A Model Christmas - Weihnachtsglück auf Umwegen</span>
+        <span class="slide-meta">2023 · TV-Film, Komödie</span>
+        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
+      </span>
+    </a>
     <a class="slide" href="/film/scrooge-die-nacht-vor-weihnachten" aria-label="Scrooge - Die Nacht vor Weihnachten ansehen">
-      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" fetchpriority="high" decoding="sync" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/qPnfO9qxv7ba4uI9FnaOvl95rhA.jpg'">
+      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FqPnfO9qxv7ba4uI9FnaOvl95rhA.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/qPnfO9qxv7ba4uI9FnaOvl95rhA.jpg'">
       <span class="slide-text">
         <span class="slide-titel">Scrooge - Die Nacht vor Weihnachten</span>
         <span class="slide-meta">1954 · TV-Film, Familie</span>
-        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
-      </span>
-    </a>
-    <a class="slide" href="/film/liebe-im-weihnachtspark" aria-label="Liebe im Weihnachtspark ansehen">
-      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FrjzkLxLm4RDVGHIzhZWXJr3rUeG.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FrjzkLxLm4RDVGHIzhZWXJr3rUeG.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FrjzkLxLm4RDVGHIzhZWXJr3rUeG.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2FrjzkLxLm4RDVGHIzhZWXJr3rUeG.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/rjzkLxLm4RDVGHIzhZWXJr3rUeG.jpg'">
-      <span class="slide-text">
-        <span class="slide-titel">Liebe im Weihnachtspark</span>
-        <span class="slide-meta">2019 · TV-Film, Romantik · FSK 12</span>
-        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
-      </span>
-    </a>
-    <a class="slide" href="/film/und-endlich-ist-es-weihnachten" aria-label="Und endlich ist es Weihnachten! ansehen">
-      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2Fl1V2BwmVpnM2kCs6LucbDuoURH9.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2Fl1V2BwmVpnM2kCs6LucbDuoURH9.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2Fl1V2BwmVpnM2kCs6LucbDuoURH9.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2Fl1V2BwmVpnM2kCs6LucbDuoURH9.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/l1V2BwmVpnM2kCs6LucbDuoURH9.jpg'">
-      <span class="slide-text">
-        <span class="slide-titel">Und endlich ist es Weihnachten!</span>
-        <span class="slide-meta">2013 · Drama, Romantik</span>
-        <span class="slide-knopf">&#9654; Jetzt ansehen</span>
-      </span>
-    </a>
-    <a class="slide" href="/film/orangen-zu-weihnachten" aria-label="Orangen zu Weihnachten ansehen">
-      <img src="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F7ooQTiBE4DESGSArhkQs77cB5zP.jpg&amp;w=960&amp;q=70" srcset="/_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F7ooQTiBE4DESGSArhkQs77cB5zP.jpg&amp;w=640&amp;q=70 640w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F7ooQTiBE4DESGSArhkQs77cB5zP.jpg&amp;w=960&amp;q=70 960w, /_vercel/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw1280%2F7ooQTiBE4DESGSArhkQs77cB5zP.jpg&amp;w=1280&amp;q=70 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" loading="lazy" decoding="async" alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://image.tmdb.org/t/p/w780/7ooQTiBE4DESGSArhkQs77cB5zP.jpg'">
-      <span class="slide-text">
-        <span class="slide-titel">Orangen zu Weihnachten</span>
-        <span class="slide-meta">2012 · Familie, Drama · FSK 6</span>
         <span class="slide-knopf">&#9654; Jetzt ansehen</span>
       </span>
     </a>
@@ -535,6 +542,21 @@ main#inhalt{max-width:none;margin:0;padding:0}
     <a href="/liste/weihnachtsfilme-fuer-die-familie">Weihnachtsfilme für die Familie</a>
     <a href="/liste/beste-kinderfilme">Kinderfilme</a>
     <a href="/liste/beste-filmklassiker">Filmklassiker</a>
+    <a href="/liste/beste-komoedien">Komödien</a>
+    <a href="/liste/beste-thriller">Thriller</a>
+    <a href="/liste/beste-krimis">Krimis</a>
+    <a href="/liste/beste-science-fiction-filme">Science-Fiction</a>
+    <a href="/liste/beste-actionfilme">Actionfilme</a>
+    <a href="/liste/beste-kriegsfilme">Kriegsfilme</a>
+    <a href="/liste/beste-abenteuerfilme">Abenteuerfilme</a>
+    <a href="/liste/beste-animationsfilme">Animationsfilme</a>
+    <a href="/liste/beste-liebesfilme">Liebesfilme</a>
+    <a href="/liste/beste-dramen">Dramen</a>
+    <a href="/liste/beste-fantasyfilme">Fantasyfilme</a>
+    <a href="/liste/beste-filme-der-80er">Filme der 80er</a>
+    <a href="/liste/beste-filme-der-90er">Filme der 90er</a>
+    <a href="/liste/beste-italowestern">Italowestern</a>
+    <a href="/liste/beste-martial-arts-filme">Martial Arts</a>
   </div>
   <h2>Themen <a class="mehr" href="/genre#themen" aria-label="Alle Themen ansehen">alle ansehen</a></h2>
   <div class="jahrzehnte">
@@ -642,7 +664,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 </main>
 
 <footer>
-  <span><a href="/alle">Alle 8.556 Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: 05.12.2026, täglich aktualisiert</span>
+  <span><a href="/alle">Alle 8.556 Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: 06.12.2026, täglich aktualisiert</span>
   <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 </body>
