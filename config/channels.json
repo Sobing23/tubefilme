@@ -1,14 +1,14 @@
 {
   "channels": [
     { "name": "Absolute Action", "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw" },
-    { "name": "Adrenalin", "channelId": "UCzuSOYg9qWTHHEx2slmvbcA", "profil": { "inPruefung": true } },
+    { "name": "Adrenalin", "channelId": "UCzuSOYg9qWTHHEx2slmvbcA", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40 } },
     {
       "name": "All Time Classic Movies",
       "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
       "profil": { "nurMitDeutschHinweis": true, "ausschlussMuster": "interview|erinnert sich|spricht über|glücksrad|heimfilme|tv-unterhaltung|cartoon|kleine morde|\\bteil\\W{0,3}\\d|\\d\\. teil" }
     },
     { "name": "Alle Filme Auf Deutsch", "channelId": "UCBRuxT7iCv9fcEo9s2jR_RA" },
-    { "name": "alleskino", "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg", "profil": { "inPruefung": true } },
+    { "name": "alleskino", "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "\\bdoku\\b|dokumentation" } },
     {
       "name": "Artflix",
       "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
@@ -29,15 +29,15 @@
       "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
       "profil": { "pipeAlsTitelvariante": false }
     },
-    { "name": "CiNENET Horror", "channelId": "UCLmv5drwO_65blU_SsqqxWQ", "profil": { "inPruefung": true } },
-    { "name": "CiNENET SciFi", "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ", "profil": { "inPruefung": true } },
+    { "name": "CiNENET Horror", "channelId": "UCLmv5drwO_65blU_SsqqxWQ", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "trailer|behind the scenes|making of" } },
+    { "name": "CiNENET SciFi", "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40 } },
     { "name": "COMEDYPIE", "channelId": "UCSxzhmROaWxdX5h_1WRppuA" },
     {
       "name": "Comfy Movies",
       "channelId": "UCMJcQ2tSjxO9ea5h0GWSTVw",
       "profil": { "pipeIstOriginaltitel": true }
     },
-    { "name": "CREATURE - Monsterfilme", "channelId": "UCH4I_tzzjILdRTy9ttm49Kg", "profil": { "inPruefung": true } },
+    { "name": "CREATURE - Monsterfilme", "channelId": "UCH4I_tzzjILdRTy9ttm49Kg" },
     {
       "name": "daredo TV",
       "channelId": "UCxXbH7GLYnpfwcmDxoKIN-g",
@@ -49,12 +49,12 @@
     { "name": "CiNENET Klassiker", "channelId": "UCxqE8Wd3H4KaS6kxkBytIiA", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "\\bteil\\W{0,3}\\d" } },
     { "name": "CrimeStar", "channelId": "UCpKNAQ9LDVVx39Vx1iO1XEw", "profil": { "ausschlussMuster": "\\bteil\\W{0,3}\\d" } },
     { "name": "Glaubensfilme", "channelId": "UCQ-CTVMUyNArCK3OqozlKCQ", "profil": { "ausschlussMuster": "\\bteil\\W{0,3}\\d|doku-serie" } },
-    { "name": "Lighthouse Film", "channelId": "UCSxze39-rNgu7v-qjLSBs4g", "profil": { "inPruefung": true } },
+    { "name": "Lighthouse Film", "channelId": "UCSxze39-rNgu7v-qjLSBs4g", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "\\bclip\\b|trailer" } },
     { "name": "Making Legends", "channelId": "UCVebThBZkwkV6EKRae-Noqg" },
     { "name": "Nanoki", "channelId": "UCF2IFFQyO5gbhvOCObh1WTQ", "profil": { "mindestMinuten": 40, "ausschlussMuster": "schulfilm|lehrfilm|lernfilm|lernvideo|zeichentrickserie|kinderserie|vorgelesen|bilderserie|\\bep ?\\d|\\bteil\\W{0,3}\\d|\\[teil" } },
     { "name": "NEORA", "channelId": "UC2MtVsxZ4v7mnC7W_WHeR4w" },
-    { "name": "Weihnachtskino", "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA", "profil": { "inPruefung": true } },
-    { "name": "Westernfilme auf Deutsch", "channelId": "UCEw3zMw55NIXE6z3mZecHfA", "profil": { "inPruefung": true } },
+    { "name": "Weihnachtskino", "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA", "profil": { "mindestMinuten": 40, "ausschlussMuster": "\\bfolge\\b|\\bteil\\W{0,3}\\d" } },
+    { "name": "Westernfilme auf Deutsch", "channelId": "UCEw3zMw55NIXE6z3mZecHfA", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "englisch|english|#shorts" } },
     { "name": "wocomoMOVIES", "channelId": "UClVQAVNmaAZeEOXpOOe0OKw", "profil": { "nurMitDeutscherBeschreibung": true, "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "\\(\\d ?/ ?\\d\\)|\\bteil\\W{0,3}(\\d|[IV]+\\b)|kurzfilme|privataufnahmen" } },
     { "name": "STUDIOCANAL Germany", "channelId": "UC8mnCoCi6eTQN0t8zapHYrA", "profil": { "ausschlussMuster": "komplette serie" }, "playlistIds": ["PLwmzCUfjU8CYALIACpzxlo2kgX6n-Z12U"] },
     { "name": "Movie360", "channelId": "UCsMdJzPiTH_TGpWSLg9fPrA", "profil": { "ausschlussMuster": "full movie|multi-sub|pel[ií]cula|film englisch|\\bteil\\W{0,3}\\d" }, "playlistIds": ["PLADbnF9yO3Ah3NdT79KMMibO0V2DrW6C2"] },

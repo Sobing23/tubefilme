@@ -5,7 +5,7 @@ Serverless betriebenes Archiv deutschsprachiger Filme, die auf YouTube legal in 
 - **Repository:** `Sobing23/tubefilme`
 - **Hosting:** Vercel, verbunden mit `main` — jeder Commit löst eine Auslieferung aus
 - **Domain:** `tubefilme.de` (bei Strato, per A-Record und CNAME auf Vercel gezeigt)
-- **Bestand (13.11.2026):** rund 8.600 Filme aus 68 Quellen (63 Kanäle, 5 Playlist-Anbieter), davon rund 7.900 abspielbar; rund 6.700 mit TMDB-Treffer
+- **Bestand (13.11.2026):** rund 8.600 Filme aus 68 Quellen (63 Kanäle, 5 Playlist-Anbieter); seit 05.12.2026 76 Quellen, davon rund 7.900 abspielbar; rund 6.700 mit TMDB-Treffer
 
 ---
 
@@ -465,13 +465,15 @@ Die Kanäle unterscheiden sich systematisch im Aufbau von Titel und Beschreibung
 
 Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also ohne Eintrag.
 
-### Die 68 Quellen
+### Die 76 Quellen
 
 | Kanal | Rechteinhaber | Profil |
 |---|---|---|
 | Absolute Action | keine Angabe | |
+| Adrenalin | Lighthouse Home Entertainment (Impressum) | `mindestMinuten` 40, Pipe kein Titel (neu 05.12.2026, Kanalsuche) |
 | All Time Classic Movies | keine Angabe | `nurMitDeutschHinweis` |
 | Alle Filme Auf Deutsch | keine Angabe | |
+| alleskino | alleskino (Online-Videothek für den deutschen Film) | `mindestMinuten` 40, Dokus per `ausschlussMuster` (neu 05.12.2026, Kanalsuche) |
 | Artflix | Amogo Networx | ✓ |
 | Bigtime | Amogo Networx | ✓ |
 | Boxoffice | keine Angabe | |
@@ -480,9 +482,12 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 | CineCult Reloaded | keine Angabe | |
 | CinemaLegenden | keine Angabe | |
 | CiNENET Deutschland | UCM.ONE GmbH | ✓ |
+| CiNENET Horror | CiNENET („offiziell von den Rechteinhabern lizenziert“) | `mindestMinuten` 40, Trailer/Making-of raus (neu 05.12.2026, Kanalsuche) |
 | CiNENET Klassiker | UCM.ONE (laut Beschreibung lizenziert) | `pipeAlsTitelvariante: false`, `mindestMinuten: 40`, `ausschlussMuster` (Mehrteiler) |
+| CiNENET SciFi | CiNENET | `mindestMinuten` 40 (neu 05.12.2026, Kanalsuche) |
 | COMEDYPIE | PLAION PICTURES | |
 | Comfy Movies | keine Angabe | `pipeIstOriginaltitel` |
+| CREATURE - Monsterfilme | PLAION PICTURES (in jeder Videobeschreibung) |  (neu 05.12.2026, Kanalsuche) |
 | CrimeStar | PLAION PICTURES | `ausschlussMuster` (Mehrteiler) |
 | daredo TV | daredo (Filmvertrieb; Kanalbeschreibung ohne Impressum) | `ausschlussMuster` ([Sport], [Dokumentation]) |
 | daredo TV Action & Thriller | daredo (Filmvertrieb) | |
@@ -511,6 +516,7 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 | KinoWucht | keine Angabe | |
 | Kixi - Familienfilme | Kixi Entertainment GmbH (Kanal des Rechteinhabers) | `mindestMinuten: 40`, `titelTrenner` (einzelnes „l“/„I“ statt „\|“), `pipeAlsTitelvariante: false` |
 | Lichtprojektor | keine Angabe | |
+| Lighthouse Film | Lighthouse Home Entertainment | `mindestMinuten` 40, Clips/Trailer raus (neu 05.12.2026, Kanalsuche) |
 | Making Legends | keine Angabe; gleiches Netzwerk wie CineCult Reloaded, Comfy Movies, Absolute Action | |
 | Mockbuster | PLAION PICTURES | |
 | Movie360 | keine Angabe; Schwesterkanal von Alle Filme Auf Deutsch | Playlist „Movie360 auf Deutsch“; `ausschlussMuster` (Mehrteiler, Full Movie, Película, Film Englisch) |
@@ -533,7 +539,9 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 | TV-Klassiker | Lizenz über WDR mediagroup (laut Beschreibung) | 2 Playlists (DEFA Filme, TV-Filme); `mindestMinuten: 40`, `ausschlussMuster` (Mehrteiler) |
 | Unfassbare Filme | keine Angabe | |
 | Utopja | PLAION PICTURES | |
+| Weihnachtskino | PLAION PICTURES | `mindestMinuten` 40 (kurze Märchen), Serienfolgen/Mehrteiler raus (neu 05.12.2026, Kanalsuche) |
 | weloadtv | Bridge Capital Partners (laut Beschreibung lizenziert) | `nurMitTmdb`, `ausschlussMuster` (Hörspiel, Hörbuch, Reiseführer, Making of, Yoga, „aus der Box“, Ratgeber, Tipps, Workout, Best of) |
+| Westernfilme auf Deutsch | Minerva Pictures | `mindestMinuten` 40, englische Fassungen raus (neu 05.12.2026, Kanalsuche) |
 | wocomoMOVIES | NIKITA VENTURES | `nurMitDeutscherBeschreibung`, `pipeAlsTitelvariante: false`, `mindestMinuten: 40`, `ausschlussMuster` (Mehrteiler, Kurzfilm-Sammlungen) |
 | Wolkesieben | PLAION PICTURES | |
 | ZOMBIEWORLD | PLAION PICTURES | |
