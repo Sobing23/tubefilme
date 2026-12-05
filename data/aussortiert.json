@@ -11462,5 +11462,15 @@
     "title": "Berlin Alexanderplatz",
     "tmdbId": 575659,
     "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 9 min, Video 90 min) -- wird neu gesucht",
+    "videoId": "A64syoH_a58",
+    "youtubeTitle": "From the Heart | US (2020) | Amish, Romance",
+    "title": "From The Heart - Eine zweite Chance für die erste Liebe",
+    "tmdbId": 569840,
+    "channelName": "Himmlisches Kino"
   }
 ]
