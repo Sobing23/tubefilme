@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "videoId": "lCetddIq56s",
+    "youtubeTitle": "Sie riskierte ihr eigenes Leben und rettete viele Menschen | DRAMAFILM",
+    "suchbegriff": "Sie riskierte ihr eigenes Leben und rettete viele Menschen",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"Adeline\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 998999,
+      "title": "Adeline",
+      "release_date": "2022-07-11"
+    }
+  },
+  {
+    "videoId": "g3P-gc9sPLM",
+    "youtubeTitle": "Sammy und Alice | Patricia Arquette (Boyhood) | DRAMA | Ganzer Film | Film Komplett auf Deutsch",
+    "suchbegriff": "Sammy und Alice",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "fR0EkoAU0H4",
+    "youtubeTitle": "Die Räuber | Moderne Schiller-Adaption mit Maximilian Schell | GANZER FILM KOSTENLOS DEUTSCH",
+    "suchbegriff": "Die Räuber",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 73) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 31444,
+      "title": "Die drei Räuber",
+      "release_date": "2007-10-18"
+    }
+  },
+  {
+    "videoId": "xcGoOkbBIck",
+    "youtubeTitle": "Du bist, wer du vorgibst zu sein - Complete Unknown (2016) | Ganzer Film auf Deutsch",
+    "suchbegriff": "Du bist, wer du vorgibst zu sein - Complete Unknown",
+    "erwartetesJahr": "2016",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "oo44MmzXR5A",
+    "youtubeTitle": "Flashman (1985) [Sci-Fi] [Abenteuer] | 80s Dschungel-Survival mit Michael Sopkiw | Filme Deutsch",
+    "suchbegriff": "Flashman",
+    "erwartetesJahr": "1985",
+    "grund": "Schwache Übereinstimmung (Wert 53) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 106925,
+      "title": "Der Unsichtbare schlägt zu",
+      "release_date": "1967-04-08"
+    }
+  }
+]
