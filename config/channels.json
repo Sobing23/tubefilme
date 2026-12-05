@@ -1,428 +1,124 @@
 {
   "channels": [
-    {
-      "name": "Absolute Action",
-      "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw"
-    },
-    {
-      "name": "Adrenalin",
-      "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
-      "profil": {
-        "inPruefung": true
-      }
-    },
+    { "name": "Absolute Action", "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw" },
+    { "name": "Adrenalin", "channelId": "UCzuSOYg9qWTHHEx2slmvbcA", "profil": { "inPruefung": true } },
     {
       "name": "All Time Classic Movies",
       "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
-      "profil": {
-        "nurMitDeutschHinweis": true,
-        "ausschlussMuster": "interview|erinnert sich|spricht über|glücksrad|heimfilme|tv-unterhaltung|cartoon|kleine morde|\\bteil\\W{0,3}\\d|\\d\\. teil"
-      }
+      "profil": { "nurMitDeutschHinweis": true, "ausschlussMuster": "interview|erinnert sich|spricht über|glücksrad|heimfilme|tv-unterhaltung|cartoon|kleine morde|\\bteil\\W{0,3}\\d|\\d\\. teil" }
     },
-    {
-      "name": "Alle Filme Auf Deutsch",
-      "channelId": "UCBRuxT7iCv9fcEo9s2jR_RA"
-    },
-    {
-      "name": "alleskino",
-      "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
-      "profil": {
-        "inPruefung": true
-      }
-    },
+    { "name": "Alle Filme Auf Deutsch", "channelId": "UCBRuxT7iCv9fcEo9s2jR_RA" },
+    { "name": "alleskino", "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg", "profil": { "inPruefung": true } },
     {
       "name": "Artflix",
       "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
-      "profil": {
-        "pipeAlsTitelvariante": false
-      }
+      "profil": { "pipeAlsTitelvariante": false }
     },
     {
       "name": "Bigtime",
       "channelId": "UCMo_16a109pQo75cZOtNObg",
-      "profil": {
-        "pipeAlsTitelvariante": false
-      }
+      "profil": { "pipeAlsTitelvariante": false }
     },
-    {
-      "name": "Boxoffice",
-      "channelId": "UCTV_D_lkt6ZfPZgAuFO8ZcQ"
-    },
-    {
-      "name": "Bronco",
-      "channelId": "UCpypMfxKgMf8uxYjlxKwumA"
-    },
-    {
-      "name": "Bulldox",
-      "channelId": "UCgsih0dGYPncJxONFcz3-UA"
-    },
-    {
-      "name": "CineCult Reloaded",
-      "channelId": "UCwwiMLsk1AHfPU0n88BEzHg"
-    },
-    {
-      "name": "CinemaLegenden",
-      "channelId": "UC0zy7qZplGz1sX_xeXdhd_g"
-    },
+    { "name": "Boxoffice", "channelId": "UCTV_D_lkt6ZfPZgAuFO8ZcQ" },
+    { "name": "Bronco", "channelId": "UCpypMfxKgMf8uxYjlxKwumA" },
+    { "name": "Bulldox", "channelId": "UCgsih0dGYPncJxONFcz3-UA" },
+    { "name": "CineCult Reloaded", "channelId": "UCwwiMLsk1AHfPU0n88BEzHg" },
+    { "name": "CinemaLegenden", "channelId": "UC0zy7qZplGz1sX_xeXdhd_g" },
     {
       "name": "CiNENET Deutschland",
       "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-      "profil": {
-        "pipeAlsTitelvariante": false
-      }
+      "profil": { "pipeAlsTitelvariante": false }
     },
-    {
-      "name": "CiNENET Horror",
-      "channelId": "UCLmv5drwO_65blU_SsqqxWQ",
-      "profil": {
-        "inPruefung": true
-      }
-    },
-    {
-      "name": "CiNENET Klassiker",
-      "channelId": "UCxqE8Wd3H4KaS6kxkBytIiA",
-      "profil": {
-        "pipeAlsTitelvariante": false,
-        "mindestMinuten": 40,
-        "ausschlussMuster": "\\bteil\\W{0,3}\\d"
-      }
-    },
-    {
-      "name": "CiNENET SciFi",
-      "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ",
-      "profil": {
-        "inPruefung": true
-      }
-    },
-    {
-      "name": "COMEDYPIE",
-      "channelId": "UCSxzhmROaWxdX5h_1WRppuA"
-    },
+    { "name": "CiNENET Horror", "channelId": "UCLmv5drwO_65blU_SsqqxWQ", "profil": { "inPruefung": true } },
+    { "name": "CiNENET SciFi", "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ", "profil": { "inPruefung": true } },
+    { "name": "COMEDYPIE", "channelId": "UCSxzhmROaWxdX5h_1WRppuA" },
     {
       "name": "Comfy Movies",
       "channelId": "UCMJcQ2tSjxO9ea5h0GWSTVw",
-      "profil": {
-        "pipeIstOriginaltitel": true
-      }
+      "profil": { "pipeIstOriginaltitel": true }
     },
-    {
-      "name": "CREATURE - Monsterfilme",
-      "channelId": "UCH4I_tzzjILdRTy9ttm49Kg",
-      "profil": {
-        "inPruefung": true
-      }
-    },
-    {
-      "name": "CrimeStar",
-      "channelId": "UCpKNAQ9LDVVx39Vx1iO1XEw",
-      "profil": {
-        "ausschlussMuster": "\\bteil\\W{0,3}\\d"
-      }
-    },
+    { "name": "CREATURE - Monsterfilme", "channelId": "UCH4I_tzzjILdRTy9ttm49Kg", "profil": { "inPruefung": true } },
     {
       "name": "daredo TV",
       "channelId": "UCxXbH7GLYnpfwcmDxoKIN-g",
-      "profil": {
-        "ausschlussMuster": "\\[(sport|dokumentation|doku|musik)\\]|\\|\\s*dokumentation"
-      }
+      "profil": { "ausschlussMuster": "\\[(sport|dokumentation|doku|musik)\\]|\\|\\s*dokumentation" }
     },
-    {
-      "name": "daredo TV Action & Thriller",
-      "channelId": "UCuu_wfeuik_xEelY9SNR7eQ"
-    },
-    {
-      "name": "DEFA Filmwelt",
-      "channelId": "UCSKbHQcEk-42lL--03lbbIw"
-    },
-    {
-      "name": "Deutsch Film Hub",
-      "channelId": "UCMdvU2xCSxMUJKbwq5zEC4Q"
-    },
-    {
-      "name": "Draco Actionfilme",
-      "channelId": "UCHAE4BV0_nvubIyNuCrtg3A"
-    },
-    {
-      "name": "Dzango",
-      "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ"
-    },
-    {
-      "name": "FABELLA",
-      "channelId": "UCww-ReMpc2FgiGb6vIQddWg"
-    },
-    {
-      "name": "Fantasja",
-      "channelId": "UCn8xSBNGvaaU20JCJBuVPlQ"
-    },
+    { "name": "daredo TV Action & Thriller", "channelId": "UCuu_wfeuik_xEelY9SNR7eQ" },
+    { "name": "DEFA Filmwelt", "channelId": "UCSKbHQcEk-42lL--03lbbIw" },
+    { "name": "Deutsch Film Hub", "channelId": "UCMdvU2xCSxMUJKbwq5zEC4Q" },
+    { "name": "CiNENET Klassiker", "channelId": "UCxqE8Wd3H4KaS6kxkBytIiA", "profil": { "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "\\bteil\\W{0,3}\\d" } },
+    { "name": "CrimeStar", "channelId": "UCpKNAQ9LDVVx39Vx1iO1XEw", "profil": { "ausschlussMuster": "\\bteil\\W{0,3}\\d" } },
+    { "name": "Glaubensfilme", "channelId": "UCQ-CTVMUyNArCK3OqozlKCQ", "profil": { "ausschlussMuster": "\\bteil\\W{0,3}\\d|doku-serie" } },
+    { "name": "Lighthouse Film", "channelId": "UCSxze39-rNgu7v-qjLSBs4g", "profil": { "inPruefung": true } },
+    { "name": "Making Legends", "channelId": "UCVebThBZkwkV6EKRae-Noqg" },
+    { "name": "Nanoki", "channelId": "UCF2IFFQyO5gbhvOCObh1WTQ", "profil": { "mindestMinuten": 40, "ausschlussMuster": "schulfilm|lehrfilm|lernfilm|lernvideo|zeichentrickserie|kinderserie|vorgelesen|bilderserie|\\bep ?\\d|\\bteil\\W{0,3}\\d|\\[teil" } },
+    { "name": "NEORA", "channelId": "UC2MtVsxZ4v7mnC7W_WHeR4w" },
+    { "name": "Weihnachtskino", "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA", "profil": { "inPruefung": true } },
+    { "name": "Westernfilme auf Deutsch", "channelId": "UCEw3zMw55NIXE6z3mZecHfA", "profil": { "inPruefung": true } },
+    { "name": "wocomoMOVIES", "channelId": "UClVQAVNmaAZeEOXpOOe0OKw", "profil": { "nurMitDeutscherBeschreibung": true, "pipeAlsTitelvariante": false, "mindestMinuten": 40, "ausschlussMuster": "\\(\\d ?/ ?\\d\\)|\\bteil\\W{0,3}(\\d|[IV]+\\b)|kurzfilme|privataufnahmen" } },
+    { "name": "STUDIOCANAL Germany", "channelId": "UC8mnCoCi6eTQN0t8zapHYrA", "profil": { "ausschlussMuster": "komplette serie" }, "playlistIds": ["PLwmzCUfjU8CYALIACpzxlo2kgX6n-Z12U"] },
+    { "name": "Movie360", "channelId": "UCsMdJzPiTH_TGpWSLg9fPrA", "profil": { "ausschlussMuster": "full movie|multi-sub|pel[ií]cula|film englisch|\\bteil\\W{0,3}\\d" }, "playlistIds": ["PLADbnF9yO3Ah3NdT79KMMibO0V2DrW6C2"] },
+    { "name": "Pandastorm Pictures", "channelId": "UCg4OrITaT-hkDpv4mwko20w", "profil": { "pipeAlsTitelvariante": false }, "playlistIds": ["PLuF065-Gva8XDgimGIqeTJxC9vD7JlN3J"] },
+    { "name": "Free Movie Central - Deutsch", "channelId": "UC2uQo5jV5MWGanI-j2vFRlA", "profil": { "ausschlussMuster": "\\bteil\\W{0,3}\\d" }, "playlistIds": ["PLVZnG91zLHM_48IrpJWFc_SlGKcBidHRc", "PLVZnG91zLHM_-PMd45KHCMfgpCl93WY82", "PLVZnG91zLHM_G33dSUAott5I3icHz0tMO", "PLVZnG91zLHM9fJtCpMuc9JGX5SF0z-3b9"] },
+    { "name": "TV-Klassiker", "channelId": "UCuoVU32d3aQGL39GSyBaPLA", "profil": { "mindestMinuten": 40, "ausschlussMuster": "\\bteil\\W{0,3}\\d" }, "playlistIds": ["PLx7XyMBfhgoq3xGSagHL4boGfvlydz5oz", "PLx7XyMBfhgoqzKDveNxikJ7-aaLC_fL5u"] },
+    { "name": "Kixi - Familienfilme", "channelId": "UC4lbM0AqXtucqPY1ses71Sg", "profil": { "mindestMinuten": 40, "titelTrenner": "\\s+[lI]\\s+", "pipeAlsTitelvariante": false } },
+    { "name": "Draco Actionfilme", "channelId": "UCHAE4BV0_nvubIyNuCrtg3A" },
+    { "name": "Dzango", "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ" },
+    { "name": "FABELLA", "channelId": "UCww-ReMpc2FgiGb6vIQddWg" },
+    { "name": "Fantasja", "channelId": "UCn8xSBNGvaaU20JCJBuVPlQ" },
     {
       "name": "FFF Kino",
       "channelId": "UCZJ6YfaiyPINSInT6i7VzaQ",
-      "profil": {
-        "pipeAlsTitelvariante": false
-      }
+      "profil": { "pipeAlsTitelvariante": false }
     },
-    {
-      "name": "Filmalarm",
-      "channelId": "UCFOSAYaXLPMdruA2oUpo0yg"
-    },
-    {
-      "name": "Filmhof Welt",
-      "channelId": "UCiovhvaqFD8vLmE4tTte9og"
-    },
-    {
-      "name": "Free Films Action",
-      "channelId": "UC40R8fSroyRd52QDEBf4Mqw"
-    },
-    {
-      "name": "Free Films Emotion",
-      "channelId": "UC6DTsN_DKPGsPVckgfzYznw"
-    },
-    {
-      "name": "Free Movie Central - Deutsch",
-      "channelId": "UC2uQo5jV5MWGanI-j2vFRlA",
-      "profil": {
-        "ausschlussMuster": "\\bteil\\W{0,3}\\d"
-      },
-      "playlistIds": [
-        "PLVZnG91zLHM_48IrpJWFc_SlGKcBidHRc",
-        "PLVZnG91zLHM_-PMd45KHCMfgpCl93WY82",
-        "PLVZnG91zLHM_G33dSUAott5I3icHz0tMO",
-        "PLVZnG91zLHM9fJtCpMuc9JGX5SF0z-3b9"
-      ]
-    },
-    {
-      "name": "Free Movies Deutschland",
-      "channelId": "UCzEM7lABab3RcmVAZXbYhig"
-    },
-    {
-      "name": "Glaubensfilme",
-      "channelId": "UCQ-CTVMUyNArCK3OqozlKCQ",
-      "profil": {
-        "ausschlussMuster": "\\bteil\\W{0,3}\\d|doku-serie"
-      }
-    },
-    {
-      "name": "Grjngo Westernfilme",
-      "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw"
-    },
-    {
-      "name": "Hakunan",
-      "channelId": "UCXrDDm2V6MA-Ia2ICUD9qjw"
-    },
-    {
-      "name": "Heimatfilme",
-      "channelId": "UCV8yejshmlsns86C-ZeO16Q"
-    },
-    {
-      "name": "Heimatkino",
-      "channelId": "UChJySzurS1PVmE_gvVQX_ng"
-    },
-    {
-      "name": "Highresworld Deutsch",
-      "channelId": "UCJ1l7ArIR1jhnF2qLSJ-TZQ"
-    },
-    {
-      "name": "Kino Deutsch",
-      "channelId": "UCBHYbV2w8dE__bS6fNdCbpw"
-    },
-    {
-      "name": "Kinohof",
-      "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ"
-    },
-    {
-      "name": "KinoWelt Deutsch",
-      "channelId": "UCy5ahYyXTmSoetwtNXibbCQ"
-    },
-    {
-      "name": "KinoWucht",
-      "channelId": "UCCYMsl9VC3BR6M-iv5feZkg"
-    },
-    {
-      "name": "Kixi - Familienfilme",
-      "channelId": "UC4lbM0AqXtucqPY1ses71Sg",
-      "profil": {
-        "mindestMinuten": 40,
-        "titelTrenner": "\\s+[lI]\\s+",
-        "pipeAlsTitelvariante": false
-      }
-    },
-    {
-      "name": "Lichtprojektor",
-      "channelId": "UCmxqkfX9mlB9g8e0aGg94wA"
-    },
-    {
-      "name": "Lighthouse Film",
-      "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
-      "profil": {
-        "inPruefung": true
-      }
-    },
-    {
-      "name": "Making Legends",
-      "channelId": "UCVebThBZkwkV6EKRae-Noqg"
-    },
-    {
-      "name": "Mockbuster",
-      "channelId": "UCXxH-t5DOtijabDffEEdMOQ"
-    },
-    {
-      "name": "Movie360",
-      "channelId": "UCsMdJzPiTH_TGpWSLg9fPrA",
-      "profil": {
-        "ausschlussMuster": "full movie|multi-sub|pel[ií]cula|film englisch|\\bteil\\W{0,3}\\d"
-      },
-      "playlistIds": [
-        "PLADbnF9yO3Ah3NdT79KMMibO0V2DrW6C2"
-      ]
-    },
-    {
-      "name": "Moviedome",
-      "channelId": "UCh4JH8axA_jUjB8YoRnm0cg"
-    },
-    {
-      "name": "Movies Select",
-      "channelId": "UCVb56_lmBRZDZaA8KmXL9Ug"
-    },
-    {
-      "name": "Nanoki",
-      "channelId": "UCF2IFFQyO5gbhvOCObh1WTQ",
-      "profil": {
-        "mindestMinuten": 40,
-        "ausschlussMuster": "schulfilm|lehrfilm|lernfilm|lernvideo|zeichentrickserie|kinderserie|vorgelesen|bilderserie|\\bep ?\\d|\\bteil\\W{0,3}\\d|\\[teil"
-      }
-    },
-    {
-      "name": "NEORA",
-      "channelId": "UC2MtVsxZ4v7mnC7W_WHeR4w"
-    },
-    {
-      "name": "Netzkino",
-      "channelId": "UCGkHFrwE8KEuOHPVsIOskAg"
-    },
-    {
-      "name": "Pandastorm Pictures",
-      "channelId": "UCg4OrITaT-hkDpv4mwko20w",
-      "profil": {
-        "pipeAlsTitelvariante": false
-      },
-      "playlistIds": [
-        "PLuF065-Gva8XDgimGIqeTJxC9vD7JlN3J"
-      ]
-    },
-    {
-      "name": "Planet Movies",
-      "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw"
-    },
+    { "name": "Filmalarm", "channelId": "UCFOSAYaXLPMdruA2oUpo0yg" },
+    { "name": "Filmhof Welt", "channelId": "UCiovhvaqFD8vLmE4tTte9og" },
+    { "name": "Free Films Action", "channelId": "UC40R8fSroyRd52QDEBf4Mqw" },
+    { "name": "Free Films Emotion", "channelId": "UC6DTsN_DKPGsPVckgfzYznw" },
+    { "name": "Free Movies Deutschland", "channelId": "UCzEM7lABab3RcmVAZXbYhig" },
+    { "name": "Grjngo Westernfilme", "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw" },
+    { "name": "Hakunan", "channelId": "UCXrDDm2V6MA-Ia2ICUD9qjw" },
+    { "name": "Heimatfilme", "channelId": "UCV8yejshmlsns86C-ZeO16Q" },
+    { "name": "Heimatkino", "channelId": "UChJySzurS1PVmE_gvVQX_ng" },
+    { "name": "Highresworld Deutsch", "channelId": "UCJ1l7ArIR1jhnF2qLSJ-TZQ" },
+    { "name": "Kino Deutsch", "channelId": "UCBHYbV2w8dE__bS6fNdCbpw" },
+    { "name": "Kinohof", "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ" },
+    { "name": "KinoWelt Deutsch", "channelId": "UCy5ahYyXTmSoetwtNXibbCQ" },
+    { "name": "KinoWucht", "channelId": "UCCYMsl9VC3BR6M-iv5feZkg" },
+    { "name": "Lichtprojektor", "channelId": "UCmxqkfX9mlB9g8e0aGg94wA" },
+    { "name": "Mockbuster", "channelId": "UCXxH-t5DOtijabDffEEdMOQ" },
+    { "name": "Moviedome", "channelId": "UCh4JH8axA_jUjB8YoRnm0cg" },
+    { "name": "Movies Select", "channelId": "UCVb56_lmBRZDZaA8KmXL9Ug" },
+    { "name": "Netzkino", "channelId": "UCGkHFrwE8KEuOHPVsIOskAg" },
+    { "name": "Planet Movies", "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw" },
     {
       "name": "Rashland",
       "channelId": "UCo-WzNHl4AOFBdOUfoj3WSA",
-      "profil": {
-        "ausschlussMuster": "\\bteil\\W{0,3}\\d+\\s?/\\s?\\d+|\\b\\d\\s?/\\s?\\d\\b|\\bpt\\.? ?\\d|dokumente des"
-      }
+      "profil": { "ausschlussMuster": "\\bteil\\W{0,3}\\d+\\s?/\\s?\\d+|\\b\\d\\s?/\\s?\\d\\b|\\bpt\\.? ?\\d|dokumente des" }
     },
     {
       "name": "Retroflix",
       "channelId": "UCAqOXDI_Yo1-iwVgi25MsRQ",
-      "profil": {
-        "ausschlussMuster": "interview|erinnert sich|spricht über|cartoon|bilderserie|vorgelesen|champions der klamotte|festival|hommage an|kleine morde|dokumente des"
-      }
+      "profil": { "ausschlussMuster": "interview|erinnert sich|spricht über|cartoon|bilderserie|vorgelesen|champions der klamotte|festival|hommage an|kleine morde|dokumente des" }
     },
-    {
-      "name": "Screamtime",
-      "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA"
-    },
-    {
-      "name": "Sony Pics at Home DE",
-      "channelId": "UCXsB2iMamYqS_t-Kpo61tOw"
-    },
-    {
-      "name": "Starkino",
-      "channelId": "UC7Hs00gZvManlHy0rXw1UMw"
-    },
-    {
-      "name": "Stash auf Deutsch",
-      "channelId": "UCxouNAvM6cFw3xNftPP_4eQ"
-    },
+    { "name": "Screamtime", "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA" },
+    { "name": "Sony Pics at Home DE", "channelId": "UCXsB2iMamYqS_t-Kpo61tOw" },
+    { "name": "Starkino", "channelId": "UC7Hs00gZvManlHy0rXw1UMw" },
+    { "name": "Stash auf Deutsch", "channelId": "UCxouNAvM6cFw3xNftPP_4eQ" },
     {
       "name": "Stream Hier",
       "channelId": "UCE-Fubwk8KPisNuFzkroT9Q",
-      "profil": {
-        "pipeAlsTitelvariante": false
-      }
+      "profil": { "pipeAlsTitelvariante": false }
     },
-    {
-      "name": "STUDIOCANAL Germany",
-      "channelId": "UC8mnCoCi6eTQN0t8zapHYrA",
-      "profil": {
-        "ausschlussMuster": "komplette serie"
-      },
-      "playlistIds": [
-        "PLwmzCUfjU8CYALIACpzxlo2kgX6n-Z12U"
-      ]
-    },
-    {
-      "name": "TitanumX",
-      "channelId": "UCnlIBYHTpD2R3BQuE6nsSKw"
-    },
-    {
-      "name": "TV-Klassiker",
-      "channelId": "UCuoVU32d3aQGL39GSyBaPLA",
-      "profil": {
-        "mindestMinuten": 40,
-        "ausschlussMuster": "\\bteil\\W{0,3}\\d"
-      },
-      "playlistIds": [
-        "PLx7XyMBfhgoq3xGSagHL4boGfvlydz5oz",
-        "PLx7XyMBfhgoqzKDveNxikJ7-aaLC_fL5u"
-      ]
-    },
-    {
-      "name": "Unfassbare Filme",
-      "channelId": "UCxjFB79ChibMp-hr1vlK7sg"
-    },
-    {
-      "name": "Utopja",
-      "channelId": "UC5FelnKqltzYS3H1LPlC-Xg"
-    },
-    {
-      "name": "Weihnachtskino",
-      "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
-      "profil": {
-        "inPruefung": true
-      }
-    },
+    { "name": "TitanumX", "channelId": "UCnlIBYHTpD2R3BQuE6nsSKw" },
+    { "name": "Unfassbare Filme", "channelId": "UCxjFB79ChibMp-hr1vlK7sg" },
+    { "name": "Utopja", "channelId": "UC5FelnKqltzYS3H1LPlC-Xg" },
     {
       "name": "weloadtv",
       "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
-      "profil": {
-        "nurMitTmdb": true,
-        "ausschlussMuster": "h[öo]rspiel|h[öo]rbuch|reisef[üu]hrer|making.?of|\\byoga\\b|aus der box|ratgeber|\\btipps\\b|workout|best of"
-      }
+      "profil": { "nurMitTmdb": true, "ausschlussMuster": "h[öo]rspiel|h[öo]rbuch|reisef[üu]hrer|making.?of|\\byoga\\b|aus der box|ratgeber|\\btipps\\b|workout|best of" }
     },
-    {
-      "name": "Westernfilme auf Deutsch",
-      "channelId": "UCEw3zMw55NIXE6z3mZecHfA",
-      "profil": {
-        "inPruefung": true
-      }
-    },
-    {
-      "name": "wocomoMOVIES",
-      "channelId": "UClVQAVNmaAZeEOXpOOe0OKw",
-      "profil": {
-        "nurMitDeutscherBeschreibung": true,
-        "pipeAlsTitelvariante": false,
-        "mindestMinuten": 40,
-        "ausschlussMuster": "\\(\\d ?/ ?\\d\\)|\\bteil\\W{0,3}(\\d|[IV]+\\b)|kurzfilme|privataufnahmen"
-      }
-    },
-    {
-      "name": "Wolkesieben",
-      "channelId": "UCP2mfMKvmD0lkSThh9CuU7g"
-    },
-    {
-      "name": "ZOMBIEWORLD",
-      "channelId": "UCDD1U4CEvLz6kKuIQwGivdg"
-    }
+    { "name": "Wolkesieben", "channelId": "UCP2mfMKvmD0lkSThh9CuU7g" },
+    { "name": "ZOMBIEWORLD", "channelId": "UCDD1U4CEvLz6kKuIQwGivdg" }
   ]
 }
