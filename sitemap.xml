@@ -4,6 +4,7 @@
   <url><loc>https://www.tubefilme.de/alle</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.tubefilme.de/genre</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.tubefilme.de/person</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/quellen</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/genre/dramen</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/genre/komoedien</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/genre/thriller</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -52,6 +53,81 @@
   <url><loc>https://www.tubefilme.de/thema/sandalenfilme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/thema/dinosaurierfilme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/thema/sherlock-holmes-filme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/netzkino</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/cinenet-deutschland</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/weloadtv</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/grjngo-westernfilme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/dzango</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/cinemalegenden</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/all-time-classic-movies</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/daredo-tv</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/artflix</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/defa-filmwelt</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/moviedome</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/planet-movies</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/mymovie</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/bigtime</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/free-films-emotion</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/free-films-action</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/alle-filme-auf-deutsch</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/heimatfilme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/fabella</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/boxoffice</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/kinowelt-deutsch</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/movies-select</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/retroflix</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/wocomomovies</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/free-movies-deutschland</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/cinecult-reloaded</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/comfy-movies</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/screamtime</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/absolute-action</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/making-legends</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/bulldox</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/fff-kino</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/heimatkino</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/draco-actionfilme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/kino-deutsch</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/filmalarm</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/sony-pics-at-home-de</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/studiocanal-germany</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/fantasja</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/neora</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/himmlisches-kino</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/tv-klassiker</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/utopja</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/highresworld-deutsch</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/hakunan</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/kinowucht</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/lichtprojektor</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/nanoki</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/deutsch-film-hub</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/retrospective-deutschland</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/alleskino</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/cinenet-klassiker</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/unfassbare-filme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/movie360</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/mymovie-action</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/free-movie-central-deutsch</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/kixi-familienfilme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/westernfilme-auf-deutsch</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/wolkesieben</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/kinohof</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/comedypie</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/titanumx</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/adrenalin</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/bronco</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/pandastorm-pictures</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/rashland</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/stash-auf-deutsch</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/stream-hier</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/lighthouse-film</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/starkino</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/weihnachtskino</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/crimestar</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/filmhof-welt</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/glaubensfilme</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/mockbuster</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/john-wayne</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/eric-roberts</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/heinz-ruehmann</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -8930,4 +9006,5 @@
   <url><loc>https://www.tubefilme.de/film/sammy-und-alice</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/die-raeuber</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/flashman</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.tubefilme.de/film/ju-on-the-curse</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
 </urlset>

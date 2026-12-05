@@ -111164,4 +111164,17 @@ Gemeinsam machen sich Petros, sein Hund Uzo und Opa auf die abenteuerliche Reise
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/ju-on-the-curse</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/nVriVUmj7Gc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ju-on: The Curse (2000) – ganzer Film auf Deutsch</video:title>
+      <video:description>Um herauszufinden, weswegen der Schüler Toshio (Ryôta Koyama) seit einiger Zeit nicht mehr in der Schule war, macht sein Lehrer Kobayashi (Yûrei Yanagi) einen Hausbesuch bei ihm. In dem verwahrlosten Gebäude angekommen und auf die Eltern des Jungen wartend, macht Kobayashi eine schreckliche Entdeckung: Einst geschah hier ein grausamer Doppelmord und nun scheint ein Fluch auf dem Haus zu liegen. Auch eine Familie, die einige Zeit später dort wohnt, wird von dem Fluch heimgesucht, genau wie jeder andere, der mit dem Haus auf die eine oder andere Weise zu tun hat.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/nVriVUmj7Gc</video:player_loc>
+      <video:duration>4218</video:duration>
+      <video:publication_date>2026-12-05T19:15:09Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>

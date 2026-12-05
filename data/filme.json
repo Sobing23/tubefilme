@@ -384778,5 +384778,74 @@
     "writer": [],
     "fsk": null,
     "slug": "flashman"
+  },
+  {
+    "videoId": "nVriVUmj7Gc",
+    "youtubeTitle": "Diesen J-Horror-Albtraum muss man gesehen haben: Ju-On The Curse (2000) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/nVriVUmj7Gc/hqdefault.jpg",
+    "duration": "PT1H10M18S",
+    "publishedAt": "2026-12-05T19:15:09Z",
+    "channelName": "Screamtime",
+    "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA",
+    "tmdbId": 32250,
+    "title": "Ju-on: The Curse",
+    "originalTitle": "呪怨",
+    "overview": "Um herauszufinden, weswegen der Schüler Toshio (Ryôta Koyama) seit einiger Zeit nicht mehr in der Schule war, macht sein Lehrer Kobayashi (Yûrei Yanagi) einen Hausbesuch bei ihm. In dem verwahrlosten Gebäude angekommen und auf die Eltern des Jungen wartend, macht Kobayashi eine schreckliche Entdeckung: Einst geschah hier ein grausamer Doppelmord und nun scheint ein Fluch auf dem Haus zu liegen. Auch eine Familie, die einige Zeit später dort wohnt, wird von dem Fluch heimgesucht, genau wie jeder andere, der mit dem Haus auf die eine oder andere Weise zu tun hat.",
+    "releaseDate": "2000-02-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nKFYEzSQZ5evn5kJpp0dLYUSRN8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zXHHqBsGhDP00BY0XBlXVj2EGKU.jpg",
+    "voteAverage": 6.817,
+    "genreIds": [
+      27,
+      9648
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 70,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Yurei Yanagi",
+      "Ryôta Koyama",
+      "藤貴子",
+      "三輪ひとみ",
+      "三輪明日美"
+    ],
+    "director": [
+      "Takashi Shimizu"
+    ],
+    "writer": [
+      "Takashi Shimizu"
+    ],
+    "fsk": "16",
+    "voteCount": 333,
+    "stimmenStand": "2026-12-05",
+    "slug": "ju-on-the-curse"
+  },
+  {
+    "videoId": "TidOq0ZIpTI",
+    "youtubeTitle": "Wenn Verlobung zur Todesfalle wird: Überleben sie die Nacht? | Ein mitreißender Thriller",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/TidOq0ZIpTI/hqdefault.jpg",
+    "duration": "PT1H18M37S",
+    "publishedAt": "2026-12-05T18:00:30Z",
+    "channelName": "Free Movies Deutschland",
+    "channelId": "UCzEM7lABab3RcmVAZXbYhig",
+    "tmdbId": null,
+    "title": "Wenn Verlobung zur Todesfalle wird: Überleben sie die Nacht?",
+    "originalTitle": null,
+    "overview": "Ein scheinbar harmloser Besuch beim Juwelier verwandelt sich für das junge Paar Nate und Kate in einen wahren Albtraum, als bewaffnete Gangster das Geschäft stürmen und sie als Geiseln nehmen. Gleichzeitig geraten zwei rivalisierende Brüder auf ihrer Flucht durch die kalte Wüste in ein geheimes Söldnerlager und kämpfen ums nackte Überleben. Während im Juwelierladen die kriminellen Intrigen eskalieren, kreuzen sich die Schicksale der beiden Paare auf spektakuläre Weise. Dieser turbulente Film kombiniert temporeiche Action mit schwarzem Humor, gefährlichen Auftragskillern und einer Liebesgeschichte auf Messers Schneide. Schließlich spitzt sich die Lage in einem explosiven Showdown zu, bei dem nur der Zusammenhalt aller Beteiligten die tödliche Gefahr abwenden kann.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
   }
 ]

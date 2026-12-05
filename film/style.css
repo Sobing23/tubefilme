@@ -92,6 +92,24 @@ main.kategorie{max-width:1400px}
 footer{border-top:1px solid #2a2a2a;padding:18px 20px;color:var(--text-dim);font-size:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
 footer a{color:var(--text-dim)}
 footer .recht{margin-left:auto;white-space:nowrap}
+footer .fuss-nav a,footer .recht a{color:inherit}
+.quellen .regeln{margin:0 0 10px;padding-left:20px;line-height:1.55;color:#d4d4d4;font-size:15px}
+.quellen .regeln li{margin:6px 0}
+.tabelle-rahmen{overflow-x:auto}
+.quellen-tabelle{width:100%;border-collapse:collapse;font-size:14px}
+.quellen-tabelle th,.quellen-tabelle td{text-align:left;padding:8px 10px;border-bottom:1px solid #2a2a2a;vertical-align:top}
+.quellen-tabelle th{color:var(--text-dim);font-weight:600;font-size:12px}
+.quellen-tabelle .zahl{text-align:right;white-space:nowrap}
+.quellen-tabelle a{color:var(--text)}
+.quellen-tabelle .leise{color:var(--text-dim)}
+@media (max-width:640px){.quellen-tabelle th:nth-child(4),.quellen-tabelle td:nth-child(4){display:none}.quellen-tabelle th,.quellen-tabelle td{padding:8px 6px}}
+.quellen .faq details{border-bottom:1px solid #2a2a2a;padding:10px 0}
+.quellen .faq summary{cursor:pointer;font-weight:600}
+.quellen .faq p{color:#d4d4d4;line-height:1.55;font-size:15px}
+.sprung{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:14px}
+.sprung a{color:var(--text-dim)}
+.kategorie-text a{color:var(--text)}
+.abschnitt{font-size:18px;margin:24px 0 12px}
 .rechtstext{max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.6}
 .rechtstext h1{font-size:26px;margin:0 0 18px}
 .rechtstext h2{font-size:18px;margin:30px 0 8px}
