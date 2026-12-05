@@ -97,7 +97,7 @@ main.kategorie{max-width:1400px}
 .raster .kachel-titel{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;margin-top:6px;line-height:1.3}
 .raster .kachel-jahr{display:block;font-size:12px;color:var(--text-dim)}
 .kategorie-alle{margin:28px 0 8px;text-align:center}
-.knopf-gross{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.knopf-gross{display:inline-block;padding:12px 22px;border-radius:10px;background:#c43c27;color:#fff;text-decoration:none;font-weight:600}
 .verwandt{margin-top:34px}
 .verwandt h2{font-size:18px;margin:0 0 12px}
 .genre-karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:18px}
@@ -381,7 +381,9 @@ let PERSONEN = new Map(); // Name -> { name, slug, filme, spielt, regie }
 // data/kanaele.json ([{ s: slug, n: name }]) -- damit filtert /alle?kanal=.
 const KANAL_DIR = "kanal";
 const KANAL_MIN = 10;
-const KANAL_MAX = 400; // Filme auf einer Kanalseite; der Rest über /alle?kanal=
+// 120 statt 400 (05.12.2026): Mit 400 Kacheln hatte /kanal/netzkino rund
+// 1.800 DOM-Elemente und im Lighthouse-Test nur 74 Punkte Leistung.
+const KANAL_MAX = 120; // Filme auf einer Kanalseite; der Rest über /alle?kanal=
 let KANAELE = new Map(); // Name -> { name, slug, nr, channelId, filme, rechte }
 
 function kanaeleErmitteln(filme) {
@@ -874,8 +876,8 @@ ${kopfbereich()}
     <strong>Derzeit nicht abspielbar</strong>
     <p>${escapeHtml(grundText)} Vielleicht ist einer der Filme unten etwas für dich.</p>
   </div>` : `<div class="player" id="player" data-video="${escapeHtml(m.videoId)}">
-    ${poster ? `<img src="${escapeHtml(poster)}" alt="${escapeHtml(m.title)}" ${m.posterUrl ? "" : ytRueckfall(m.videoId)}>` : ""}
-    <div class="play" aria-label="Film abspielen">
+    ${poster ? `<img src="${escapeHtml(poster)}" alt="" ${m.posterUrl ? "" : ytRueckfall(m.videoId)}>` : ""}
+    <div class="play" role="button" tabindex="0" aria-label="Film abspielen">
       <svg viewBox="0 0 68 48"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .7 34 .7 34 .7s-22 0-26.9 1.3A8 8 0 0 0 1.5 7.7C0 12.6 0 24 0 24s0 11.4 1.5 16.3a8 8 0 0 0 5.6 5.7C12 47.3 34 47.3 34 47.3s22 0 26.9-1.3a8 8 0 0 0 5.6-5.7C68 35.4 68 24 68 24s0-11.4-1.5-16.3z"/><path fill="#fff" d="M45 24 27 14v20z"/></svg>
     </div>
   </div>`}
@@ -921,6 +923,11 @@ if (playerEl) playerEl.addEventListener("click", function () {
   this.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
     '?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
 }, { once: true });
+// Tastatur: Enter oder Leertaste auf dem Abspielknopf (seit 05.12.2026)
+var playKnopf = document.querySelector(".player .play");
+if (playKnopf) playKnopf.addEventListener("keydown", function (e) {
+  if (e.key === "Enter" || e.key === " ") { e.preventDefault(); playerEl.click(); }
+});
 </script>
 </body>
 </html>`;
@@ -1069,12 +1076,12 @@ function kachel(m) {
   // Ohne TMDB-Poster: Vorschaubild im Querformat vollständig einpassen und den
   // Rand mit einer unscharfen Fassung füllen -- wie in der Trefferliste /alle.
   const bild = m.posterUrl
-    ? `<img src="${escapeHtml(tmdbGroesse(m.posterUrl, 185))}" srcset="${escapeHtml(tmdbGroesse(m.posterUrl, 185))} 185w, ${escapeHtml(tmdbGroesse(m.posterUrl, 342))} 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="${escapeHtml(m.title)}">`
+    ? `<img src="${escapeHtml(tmdbGroesse(m.posterUrl, 185))}" srcset="${escapeHtml(tmdbGroesse(m.posterUrl, 185))} 185w, ${escapeHtml(tmdbGroesse(m.posterUrl, 342))} 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="">`
     : // "mqdefault" (320x180) ist 16:9 ohne schwarze Balken und rund ein
       // Zehntel so groß wie "maxresdefault" -- für eine 132-px-Kachel genug.
       `<span class="kachel-yt">
       <img class="bg" src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/mqdefault.jpg" loading="lazy" decoding="async" alt="" aria-hidden="true">
-      <img class="fg" src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/mqdefault.jpg" loading="lazy" decoding="async" alt="${escapeHtml(m.title)}">
+      <img class="fg" src="https://i.ytimg.com/vi/${escapeHtml(m.videoId)}/mqdefault.jpg" loading="lazy" decoding="async" alt="">
     </span>`;
   return `<a class="kachel" href="/${FILM_DIR}/${m.slug}">
     ${bild}
