@@ -669,6 +669,14 @@ Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 13
 
 Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
 
+## Ladezeit und Barrierefreiheit der Startseite (05.12.2026)
+
+PageSpeed vorher: Handy 92 (LCP 3,3 s), Desktop 99; Barrierefreiheit 98. Umgesetzt:
+
+- **Karussell-Bilder über Vercel Image Optimization** (`/_vercel/image`, Einstellungen in `vercel.json` unter `images`): TMDB-Szenenbild w1280 als AVIF/WebP in 640/960/1280 px, Qualität 70, 31 Tage im Cache. Nur die 4 Karussell-Bilder — Hobby-Kontingent 5.000 Umwandlungen im Monat, Bedarf etwa 4 Bilder × 3 Breiten × 2 Formate am Tag. Schlägt die Umwandlung fehl (402 bei erschöpftem Kontingent), lädt `onerror` das Original von TMDB. Breite und Qualität im Code müssen in `sizes`/`qualities` stehen, sonst Fehler 400.
+- **Stylesheet auf der Startseite eingebettet** statt verlinkt (blockierte 160 ms). Alle anderen Seiten verlinken `style.css?v=<Kennung>`; die Kennung ist ein Hash des CSS, die Datei darf deshalb ein Jahr im Cache bleiben.
+- **`<main>`** auf der Startseite, keine `role="group"` mehr auf den Karussell-Links, „alle ansehen“-Links mit eindeutigem Namen (`aria-label`).
+
 ## Monats-Special auf der Startseite
 
 Seit 01.12.2026 steht oben auf der Startseite ein Karussell mit 4 Filmen zum Thema des Monats, darüber „Alle … Filme →“. Die Regeln je Monat stehen in `config/specials.json`, die Auswahl trifft `themaDesMonats()` in `build-site.js`.

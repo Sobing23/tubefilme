@@ -141,6 +141,10 @@ footer .recht{margin-left:auto;white-space:nowrap}
 .rechtstext a{color:var(--text)}
 .rechtstext .stand{color:var(--text-dim);font-size:13px;margin-top:36px}
 `;
+// Versionskennung für den Link auf style.css (seit 05.12.2026): Die Datei
+// darf so ein Jahr im Browser-Cache bleiben (vercel.json) -- ändert sich das
+// CSS, ändert sich die Kennung und damit die Adresse.
+const CSS_VERSION = crypto.createHash("sha1").update(SEITEN_CSS).digest("hex").slice(0, 8);
 
 function escapeHtml(s) {
   return String(s || "").replace(/[&<>"']/g, (c) =>
@@ -396,7 +400,7 @@ ${poster ? `<meta property="og:image" content="${escapeHtml(poster)}">` : ""}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify(strukturiert)}</script>
 ${ICON_KOPF}
-<link rel="stylesheet" href="/film/style.css">
+<link rel="stylesheet" href="/film/style.css?v=${CSS_VERSION}">
 </head>
 <body>
 ${kopfbereich()}
@@ -613,7 +617,7 @@ function kachel(m) {
 function reihe(titel, filme, mehrLink) {
   if (filme.length === 0) return "";
   return `<section class="reihe">
-    <h2>${escapeHtml(titel)}${mehrLink ? ` <a class="mehr" href="${mehrLink}">alle ansehen</a>` : ""}</h2>
+    <h2>${escapeHtml(titel)}${mehrLink ? ` <a class="mehr" href="${mehrLink}" aria-label="${escapeHtml(titel)}: alle ansehen">alle ansehen</a>` : ""}</h2>
     <div class="reihe-strip">${filme.map(kachel).join("")}</div>
   </section>`;
 }
@@ -760,6 +764,16 @@ function specialBlock(thema) {
   if (!thema || thema.slider.length === 0) return "";
   const MONATE = ["", "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
   const bild = (url, w) => url.replace(/\/t\/p\/(w\d+|original)\//, `/t/p/w${w}/`);
+  // Bildverkleinerung über Vercel (seit 05.12.2026): Das TMDB-Szenenbild
+  // (w780, ~120 KB JPEG) war am Handy das LCP-Element und brauchte 3,3 s
+  // (PageSpeed mobil). /_vercel/image liefert dasselbe Bild als AVIF/WebP in
+  // der passenden Breite, ~40 KB. Erlaubte Breiten/Qualität und TMDB als
+  // Quelle stehen in vercel.json unter "images" -- beides muss passen.
+  // Nur für die 4 Karussell-Bilder (Hobby-Kontingent 5.000 Umwandlungen im
+  // Monat, hier ~4 Bilder x 3 Breiten x 2 Formate am Tag). Schlägt die
+  // Umwandlung fehl (z. B. 402 bei erschöpftem Kontingent), lädt onerror
+  // das Original von TMDB.
+  const optimiert = (url, w) => `/_vercel/image?url=${encodeURIComponent(bild(url, 1280))}&w=${w}&q=70`;
   const slides = thema.slider
     .map((m, i) => {
       const meta = [jahrVon(m), genreNamen(m.genreIds).slice(0, 2).join(", "), m.fsk ? `FSK ${String(m.fsk).replace(/\D/g, "")}` : ""]
@@ -768,8 +782,8 @@ function specialBlock(thema) {
       // Erstes Bild: sofort laden und synchron dekodieren -- mit
       // decoding="async" wartete das Zeichnen im Test bis zu 2 s länger.
       const laden = i === 0 ? `fetchpriority="high" decoding="sync"` : `loading="lazy" decoding="async"`;
-      return `<a class="slide" href="/${FILM_DIR}/${m.slug}" aria-label="${escapeHtml(m.title)} ansehen" role="group" aria-roledescription="Folie">
-      <img src="${escapeHtml(bild(m.backdropUrl, 780))}" srcset="${escapeHtml(bild(m.backdropUrl, 780))} 780w, ${escapeHtml(bild(m.backdropUrl, 1280))} 1280w" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" ${laden} alt="">
+      return `<a class="slide" href="/${FILM_DIR}/${m.slug}" aria-label="${escapeHtml(m.title)} ansehen">
+      <img src="${escapeHtml(optimiert(m.backdropUrl, 960))}" srcset="${[640, 960, 1280].map((w) => `${escapeHtml(optimiert(m.backdropUrl, w))} ${w}w`).join(", ")}" sizes="(max-width:640px) 100vw, 1400px" width="1280" height="720" ${laden} alt="" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='${escapeHtml(bild(m.backdropUrl, 780))}'">
       <span class="slide-text">
         <span class="slide-titel">${escapeHtml(m.title)}</span>
         <span class="slide-meta">${escapeHtml(meta)}</span>
@@ -919,7 +933,7 @@ function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verw
 ${gezeigt[0] && gezeigt[0].posterUrl ? `<meta property="og:image" content="${escapeHtml(gezeigt[0].posterUrl)}">` : ""}
 <link rel="preconnect" href="https://image.tmdb.org">
 ${ICON_KOPF}
-<link rel="stylesheet" href="/film/style.css">
+<link rel="stylesheet" href="/film/style.css?v=${CSS_VERSION}">
 <script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
 </head>
 <body>
@@ -964,7 +978,7 @@ function rechtsSeite(titel, pfad, inhalt) {
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="${BASE_URL}${pfad}">
 ${ICON_KOPF}
-<link rel="stylesheet" href="/${FILM_DIR}/style.css">
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
 </head>
 <body>
 ${kopfbereich()}
@@ -1089,7 +1103,7 @@ function genreUebersicht(filme, kategorien) {
 <meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://image.tmdb.org">
 ${ICON_KOPF}
-<link rel="stylesheet" href="/${FILM_DIR}/style.css">
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
 <script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
 </head>
 <body>
@@ -1414,9 +1428,12 @@ function baueStartseite(filme, thema = null) {
 <!-- Google Search Console: Bestätigung der Property https://www.tubefilme.de/ (01.12.2026) -- nicht entfernen -->
 <meta name="google-site-verification" content="T1UN8VfURmQHs0M82x0DUnbzso7C1t6k5wYw2CfvTVQ">
 ${ICON_KOPF}
-<link rel="stylesheet" href="/film/style.css">
+<!-- Stylesheet eingebettet statt verlinkt (seit 05.12.2026): Die 3 KB
+     style.css hielten den ersten Bildaufbau am Handy um 160 ms auf. -->
+<style>${SEITEN_CSS}</style>
 <script type="application/ld+json">${JSON.stringify(strukturDaten).replace(/</g, "\\u003c")}</script>
 <style>
+main#inhalt{max-width:none;margin:0;padding:0}
 .special{max-width:1400px;margin:0 auto;padding:18px 20px 4px}
 .special-kopf{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
 .special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
@@ -1532,6 +1549,7 @@ ${ICON_KOPF}
 <body>
 ${kopfbereich()}
 
+<main id="inhalt">
 ${specialBlock(thema)}
 
 <section class="text">
@@ -1553,7 +1571,7 @@ ${reihe("Neu dazugekommen", neu, "/alle?sort=neu-aufgenommen")}
 ${
   top10.length === 10
     ? `<section class="reihe">
-  <h2>Top 10 nach Bewertung <a class="mehr" href="/alle?sort=bewertung">alle ansehen</a></h2>
+  <h2>Top 10 nach Bewertung <a class="mehr" href="/alle?sort=bewertung" aria-label="Top 10 nach Bewertung: alle ansehen">alle ansehen</a></h2>
   <div class="top-strip">${top10.map((m, i) => topKachel(m, i + 1)).join("")}</div>
 </section>`
     : ""
@@ -1574,6 +1592,7 @@ ${reihe("Klassiker vor 1980", klassiker, "/alle?sort=alt")}
 </section>
 
 <p class="tmdb-hinweis">Filmdaten und Poster: <a href="https://www.themoviedb.org/" rel="noopener" style="color:inherit">TMDB</a>. Dieses Angebot nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder zertifiziert.</p>
+</main>
 
 <footer>
   <span><a href="/alle">Alle ${anzahl} Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: ${berlinDatum().split("-").reverse().join(".")}, täglich aktualisiert</span>

@@ -1,6 +1,28 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "images": {
+    "sizes": [
+      640,
+      960,
+      1280
+    ],
+    "qualities": [
+      70
+    ],
+    "formats": [
+      "image/avif",
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2678400,
+    "remotePatterns": [
+      {
+        "protocol": "https",
+        "hostname": "image.tmdb.org",
+        "pathname": "^/t/p/w1280/.*$"
+      }
+    ]
+  },
   "headers": [
     {
       "source": "/(.*).html",
@@ -25,7 +47,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400"
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },
