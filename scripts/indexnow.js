@@ -7,7 +7,7 @@
 //   node scripts/indexnow.js --trocken <commit>  -> Liste für einen anderen Commit
 //
 // Welche Seiten: alle in diesem Commit neu angelegten, geänderten oder
-// gelöschten Seiten unter film/, genre/, jahrzehnt/, thema/ sowie Startseite
+// gelöschten Seiten unter film/, genre/, jahrzehnt/, thema/, person/ sowie Startseite
 // und /alle. Gelöschte werden mitgemeldet, damit sie schneller aus dem Index
 // fallen. Impressum/Datenschutz (noindex) und review.html bleiben außen vor.
 //
@@ -34,7 +34,7 @@ const commit = argumente.find((a) => !a.startsWith("--")) || "HEAD";
 export function adresseFuer(pfad) {
   if (pfad === "index.html") return `${BASE_URL}/`;
   if (pfad === "alle.html") return `${BASE_URL}/alle`;
-  const m = pfad.match(/^(film|genre|jahrzehnt|thema)\/(.+)\.html$/);
+  const m = pfad.match(/^(film|genre|jahrzehnt|thema|person)\/(.+)\.html$/);
   if (!m) return null;
   if (m[2] === "index") return `${BASE_URL}/${m[1]}`;
   return `${BASE_URL}/${m[1]}/${m[2]}`;

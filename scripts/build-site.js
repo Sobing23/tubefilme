@@ -317,13 +317,84 @@ ${eintraege}
 // "Leslie Nielsen" -> /alle?q=leslie+nielsen, im selben Fenster. Die Suche
 // in alle.html vergleicht ohne Groß-/Kleinschreibung mit Besetzung und
 // Regie, findet also alle Filme mit dieser Person.
+//
+// Seit 05.12.2026 führen Namen mit eigener Personenseite (siehe
+// personenErmitteln) auf /person/<name>, alle anderen weiter zur Suche.
 function personenLinks(namen) {
   return namen
     .map((n) => {
+      const p = PERSONEN.get(n);
+      if (p) return `<a class="person" href="/${PERSON_DIR}/${p.slug}">${escapeHtml(n)}</a>`;
       const q = encodeURIComponent(n.toLowerCase().trim()).replace(/%20/g, "+");
       return `<a class="person" href="/alle?q=${q}">${escapeHtml(n)}</a>`;
     })
     .join(", ");
+}
+
+// PERSONENSEITEN (seit 05.12.2026): /person/john-wayne usw. für jeden
+// Schauspieler und jede Regie mit mindestens PERSON_MIN veröffentlichten
+// Filmen. Gesucht wird "John Wayne Filme kostenlos", "Heinz Rühmann ganze
+// Filme deutsch" -- dafür gab es bisher nur die Suche in /alle, die Google
+// nicht sieht. Gezählt werden die ersten 5 der Besetzung (mehr speichert
+// match-tmdb.js nicht) und die Regie; wer beides war, zählt einmal.
+// Ausgelassen: Platzhalter ("K.A.") und Namen ohne lateinische Buchstaben
+// (der Slug wäre leer).
+const PERSON_MIN = 8;
+const PERSON_DIR = "person";
+const PERSON_PLATZHALTER = /^(k\.?\s?a\.?|n\/?a|unbekannt|unknown|various|diverse)$/i;
+let PERSONEN = new Map(); // Name -> { name, slug, filme, spielt, regie }
+
+function personenErmitteln(filme) {
+  const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug);
+  const roh = new Map();
+  for (const m of verfuegbar) {
+    const regie = new Set(m.director || []);
+    for (const n of new Set([...(m.cast || []), ...regie])) {
+      const name = String(n || "").trim();
+      if (!name || PERSON_PLATZHALTER.test(name) || !/[a-z]/i.test(name)) continue;
+      if (!roh.has(name)) roh.set(name, { name, filme: [], spielt: 0, regie: 0 });
+      const p = roh.get(name);
+      p.filme.push(m);
+      if ((m.cast || []).includes(n)) p.spielt++;
+      if (regie.has(n)) p.regie++;
+    }
+  }
+  const aus = new Map();
+  const vergeben = new Set();
+  // Meiste Filme zuerst: Teilen sich zwei Namen einen Slug, behält ihn der
+  // mit mehr Filmen, der andere bekommt -2
+  for (const p of [...roh.values()].filter((p) => p.filme.length >= PERSON_MIN).sort((a, b) => b.filme.length - a.filme.length || a.name.localeCompare(b.name))) {
+    let slug = makeSlug(p.name);
+    for (let i = 2; vergeben.has(slug); i++) slug = `${makeSlug(p.name)}-${i}`;
+    vergeben.add(slug);
+    aus.set(p.name, { ...p, slug });
+  }
+  return aus;
+}
+
+// Einleitung einer Personenseite: Zahl, Zeitraum, häufigste Genres, Rolle
+// und bekannteste Titel -- alles aus den Daten, je Person verschieden.
+function personText(p) {
+  const zahl = p.filme.length.toLocaleString("de-DE");
+  const jahre = p.filme.map((m) => parseInt(jahrVon(m), 10)).filter((j) => j > 1880 && j < 2100);
+  const von = jahre.length ? Math.min(...jahre) : null;
+  const bis = jahre.length ? Math.max(...jahre) : null;
+  const zeitraum = von ? (von === bis ? ` aus dem Jahr ${von}` : ` aus den Jahren ${von} bis ${bis}`) : "";
+  const nurRegie = p.spielt === 0;
+  const saetze = [`${zahl} Filme ${nurRegie ? "von" : "mit"} ${p.name}${zeitraum} laufen kostenlos und auf Deutsch auf YouTube.`];
+  const genreZahl = new Map();
+  for (const m of p.filme) for (const id of m.genreIds || []) if (GENRES[id] && GENRE_SEITEN[GENRES[id]]) genreZahl.set(GENRES[id], (genreZahl.get(GENRES[id]) || 0) + 1);
+  const haeufig = [...genreZahl].filter(([, n]) => n >= p.filme.length / 4).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([g]) => GENRE_SEITEN[g][1]);
+  if (haeufig.length) saetze.push(`Die meisten davon sind ${haeufig.join(" und ")}.`);
+  if (nurRegie) saetze.push(`${p.name} führte bei allen Regie.`);
+  else if (p.regie > 0) {
+    const spielt = p.spielt === p.filme.length ? "spielt in allen mit" : `spielt in ${p.spielt} davon mit`;
+    const regie = p.regie === 1 ? "führte bei einem davon selbst Regie" : `führte bei ${p.regie} davon selbst Regie`;
+    saetze.push(`${p.name} ${spielt} und ${regie}.`);
+  }
+  const beste = [...p.filme].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, 3).map((m) => `„${m.title}“`);
+  if (beste.length >= 2) saetze.push(`Am besten bewertet: ${beste.join(", ")}.`);
+  return saetze.join(" ");
 }
 
 function filmSeite(m, aehnliche) {
@@ -890,7 +961,7 @@ function rasterKachel(m) {
   return kachel(m).replace('class="kachel"', 'class="kachel raster-kachel"');
 }
 
-function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verwandt, brotkrumen }) {
+function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verwandt, brotkrumen, einleitung = null, ueber = null, verwandtTitel = "Weiter stöbern" }) {
   const zahl = filme.length.toLocaleString("de-DE");
   const url = `${BASE_URL}${pfad}`;
   const gezeigt = [...filme].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, KATEGORIE_MAX);
@@ -906,6 +977,7 @@ function kategorieSeite({ pfad, titel, h1, text, filme, alleLink, alleText, verw
         inLanguage: "de",
         dateModified: berlinDatum(),
         isPartOf: { "@type": "WebSite", name: "tubefilme", url: `${BASE_URL}/` },
+        ...(ueber ? { about: ueber } : {}),
         mainEntity: {
           "@type": "ItemList",
           numberOfItems: filme.length,
@@ -941,12 +1013,12 @@ ${kopfbereich()}
 <main class="kategorie">
   <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a>${brotkrumen.map((b) => ` › <a href="${b.url.replace(BASE_URL, "")}">${escapeHtml(b.name)}</a>`).join("")} › <span>${escapeHtml(h1)}</span></nav>
   <h1>${escapeHtml(h1)}</h1>
-  <p class="kategorie-text"><strong>${zahl} ganze Filme</strong>, die auf YouTube kostenlos und auf Deutsch laufen. ${escapeHtml(text)} Hier stehen die ${Math.min(KATEGORIE_MAX, filme.length)} bestbewerteten; alle findest du in der vollständigen Liste.</p>
+  <p class="kategorie-text">${einleitung ?? `<strong>${zahl} ganze Filme</strong>, die auf YouTube kostenlos und auf Deutsch laufen. ${escapeHtml(text)} Hier stehen die ${Math.min(KATEGORIE_MAX, filme.length)} bestbewerteten; alle findest du in der vollständigen Liste.`}</p>
   <div class="raster">
     ${gezeigt.map(rasterKachel).join("\n    ")}
   </div>
   ${filme.length > gezeigt.length ? `<p class="kategorie-alle"><a class="knopf-gross" href="${alleLink}">${escapeHtml(alleText)} &rarr;</a></p>` : ""}
-  ${verwandt.length ? `<section class="verwandt"><h2>Weiter stöbern</h2><div class="jahrzehnte">${verwandt.map((v) => `<a href="${v.url}">${escapeHtml(v.name)}${v.zahl ? `<span>${v.zahl.toLocaleString("de-DE")}</span>` : ""}</a>`).join("")}</div></section>` : ""}
+  ${verwandt.length ? `<section class="verwandt"><h2>${escapeHtml(verwandtTitel)}</h2><div class="jahrzehnte">${verwandt.map((v) => `<a href="${v.url}">${escapeHtml(v.name)}${v.zahl ? `<span>${v.zahl.toLocaleString("de-DE")}</span>` : ""}</a>`).join("")}</div></section>` : ""}
 </main>
 <footer>
   <span><a href="/alle">Alle kostenlosen YouTube-Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
@@ -1125,6 +1197,15 @@ ${kopfbereich()}
     .map(([p, , n]) => `<a href="${p}">${p.split("/").pop()}<span>${zahl(n)}</span></a>`)
     .join("")}</div></section>
   ${
+    PERSONEN.size
+      ? `<section class="verwandt" id="personen"><h2>Schauspieler und Regie</h2><div class="jahrzehnte">${[...PERSONEN.values()]
+          .sort((a, b) => b.filme.length - a.filme.length)
+          .slice(0, 24)
+          .map((p) => `<a href="/${PERSON_DIR}/${p.slug}">${escapeHtml(p.name)}<span>${zahl(p.filme.length)}</span></a>`)
+          .join("")}<a href="/${PERSON_DIR}">Alle ${zahl(PERSONEN.size)} Personen &rarr;</a></div></section>`
+      : ""
+  }
+  ${
     liste("/thema/").length
       ? `<section class="verwandt" id="themen"><h2>Themen</h2><div class="jahrzehnte">${liste("/thema/")
           .map(([p, html, n]) => `<a href="${p}">${escapeHtml(h1Text(html))}<span>${zahl(n)}</span></a>`)
@@ -1218,6 +1299,7 @@ Wichtige Fakten:
 
 - [Startseite](${BASE_URL}/): Monats-Special, neue Filme, Top 10, Genres, Jahrzehnte, häufige Fragen
 - [Alle Filme](${BASE_URL}/alle): durchsuchbar nach Titel, Schauspieler und Regie; filterbar nach Genre, FSK und Jahrzehnt
+- [Schauspieler und Regie](${BASE_URL}/${PERSON_DIR}): eine Seite je Person mit mindestens ${PERSON_MIN} Filmen
 - Filmseiten: ${BASE_URL}/film/<titel>, z. B. ${BASE_URL}/film/die-zwoelf-geschworenen
 
 ## Genres
@@ -1231,6 +1313,11 @@ ${abschnitt("/jahrzehnt/")}
 ## Themen
 
 ${abschnitt("/thema/")}
+
+## Schauspieler und Regie
+
+- [Übersicht aller Personen](${BASE_URL}/${PERSON_DIR})
+${abschnitt(`/${PERSON_DIR}/`).replace(/: Filme kostenlos auf YouTube\]/g, "]")}
 `;
 }
 
@@ -1310,7 +1397,86 @@ function baueKategorieseiten(filme) {
     });
   }
 
+  // Personen (siehe personenErmitteln). "Oft gemeinsam mit": andere
+  // Personen mit eigener Seite, die in mindestens 2 derselben Filme stehen.
+  for (const p of PERSONEN.values()) {
+    const partner = new Map();
+    for (const m of p.filme) for (const n of new Set([...(m.cast || []), ...(m.director || [])])) if (n !== p.name && PERSONEN.has(n)) partner.set(n, (partner.get(n) || 0) + 1);
+    const verwandt = [...partner]
+      .filter(([, n]) => n >= 2)
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, 12)
+      .map(([n, z]) => ({ name: n, url: `/${PERSON_DIR}/${PERSONEN.get(n).slug}`, zahl: z }));
+    const zahl = p.filme.length.toLocaleString("de-DE");
+    const text = personText(p);
+    const zeigt = Math.min(KATEGORIE_MAX, p.filme.length);
+    seiten.push({
+      pfad: `/${PERSON_DIR}/${p.slug}`,
+      titel: `${p.name} Filme kostenlos auf YouTube: ${zahl} ganze Filme auf Deutsch`,
+      h1: `${p.name}: Filme kostenlos auf YouTube`,
+      text,
+      einleitung: `${escapeHtml(text)} ${zeigt < p.filme.length ? `Hier stehen die ${zeigt} bestbewerteten; alle findest du in der vollständigen Liste.` : "Die bestbewerteten stehen zuerst."}`,
+      ueber: { "@type": "Person", name: p.name },
+      filme: p.filme,
+      alleLink: `/alle?q=${encodeURIComponent(p.name.toLowerCase()).replace(/%20/g, "+")}`,
+      alleText: `Alle ${zahl} Filme ${p.spielt ? "mit" : "von"} ${p.name} durchsuchen`,
+      verwandt: [...verwandt, { name: "Alle Schauspieler und Regie", url: `/${PERSON_DIR}` }],
+      verwandtTitel: verwandt.length ? "Oft gemeinsam mit" : "Weiter stöbern",
+      brotkrumen: [{ name: "Schauspieler und Regie", url: `${BASE_URL}/${PERSON_DIR}` }],
+    });
+  }
+
   return seiten.map((s) => [s.pfad, kategorieSeite(s), s.filme.length]);
+}
+
+// Übersicht /person (person/index.html): alle Personen mit eigener Seite,
+// nach Zahl der Filme, getrennt nach Schauspiel und reiner Regie.
+function personenUebersicht() {
+  const url = `${BASE_URL}/${PERSON_DIR}`;
+  const alle = [...PERSONEN.values()].sort((a, b) => b.filme.length - a.filme.length || a.name.localeCompare(b.name, "de"));
+  const spielen = alle.filter((p) => p.spielt > 0);
+  const regie = alle.filter((p) => p.spielt === 0);
+  const knoepfe = (liste) => liste.map((p) => `<a href="/${PERSON_DIR}/${p.slug}">${escapeHtml(p.name)}<span>${p.filme.length.toLocaleString("de-DE")}</span></a>`).join("");
+  const daten = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Schauspieler und Regie",
+    url,
+    inLanguage: "de",
+    hasPart: alle.slice(0, 50).map((p) => ({ "@type": "CollectionPage", name: `${p.name}: Filme kostenlos auf YouTube`, url: `${BASE_URL}/${PERSON_DIR}/${p.slug}` })),
+  };
+  const beispiele = spielen.slice(0, 6).map((p) => p.name).join(", ");
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schauspieler und Regie: kostenlose YouTube-Filme auf Deutsch | tubefilme</title>
+<meta name="description" content="Kostenlose YouTube-Filme auf Deutsch nach Schauspieler und Regie: ${escapeHtml(beispiele)} und ${(alle.length - 6).toLocaleString("de-DE")} weitere – ganze Filme, legal und ohne Abo.">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Schauspieler und Regie: kostenlose YouTube-Filme auf Deutsch">
+<meta property="og:url" content="${url}">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
+<script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie">
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Schauspieler und Regie</span></nav>
+  <h1>Schauspieler und Regie</h1>
+  <p class="kategorie-text">Kostenlose YouTube-Filme auf Deutsch, nach Person geordnet: alle ${alle.length.toLocaleString("de-DE")} Schauspielerinnen, Schauspieler und Regisseure mit mindestens ${PERSON_MIN} Filmen bei uns. Die Zahl nennt die Filme. Alle anderen findest du über das Suchfeld oben.</p>
+  <section class="verwandt" id="schauspiel"><h2>Schauspiel</h2><div class="jahrzehnte">${knoepfe(spielen)}</div></section>
+  ${regie.length ? `<section class="verwandt" id="regie"><h2>Regie</h2><div class="jahrzehnte">${knoepfe(regie)}</div></section>` : ""}
+</main>
+<footer>
+  <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
+</footer>
+</body>
+</html>
+`;
 }
 
 function baueStartseite(filme, thema = null) {
@@ -1759,6 +1925,11 @@ async function main() {
   const suche = imIndex.map((m) => [m.originalTitle && m.originalTitle !== m.title ? m.originalTitle : 0, m.cast || [], m.director || []]);
   await fs.writeFile(SUCH_PATH, JSON.stringify(suche), "utf-8");
 
+  // Personenseiten festlegen, bevor die Filmseiten gebaut werden -- die
+  // Namen auf den Filmseiten verlinken auf sie (personenLinks)
+  notenMittelSetzen(filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher));
+  PERSONEN = personenErmitteln(filme);
+
   // 2. Eine Seite je Film
   let neu = 0;
   let geaendert = 0;
@@ -1804,7 +1975,10 @@ async function main() {
   await schreibeWennGeaendert("impressum.html", impressumSeite());
   await schreibeWennGeaendert("datenschutz.html", datenschutzSeite());
   katErwartet.add("genre/index.html");
-  for (const ordner of ["genre", "jahrzehnt", "thema"]) {
+  await fs.mkdir(PERSON_DIR, { recursive: true });
+  await schreibeWennGeaendert(`${PERSON_DIR}/index.html`, personenUebersicht());
+  katErwartet.add(`${PERSON_DIR}/index.html`);
+  for (const ordner of ["genre", "jahrzehnt", "thema", PERSON_DIR]) {
     let dateien = [];
     try {
       dateien = await fs.readdir(ordner);
@@ -1822,7 +1996,9 @@ async function main() {
       .replace(/<!--anzahl-->[\s\S]*?<!--\/anzahl-->/, () => `<!--anzahl-->${v.anzahl.toLocaleString("de-DE")} Filme<!--/anzahl-->`);
     await schreibeWennGeaendert("alle.html", neu);
   }
-  console.log(`Kategorieseiten:        ${kategorien.length} (${kategorien.map(([p, , n]) => `${p} ${n}`).join(", ")})`);
+  const ohnePersonen = kategorien.filter(([p]) => !p.startsWith(`/${PERSON_DIR}/`));
+  console.log(`Kategorieseiten:        ${ohnePersonen.length} (${ohnePersonen.map(([p, , n]) => `${p} ${n}`).join(", ")})`);
+  console.log(`Personenseiten:         ${PERSONEN.size} (ab ${PERSON_MIN} Filmen)`);
 
   // 4. Sitemap und robots.txt
   const heute = new Date().toISOString().slice(0, 10);
@@ -1831,6 +2007,7 @@ async function main() {
     `  <url><loc>${BASE_URL}/</loc><lastmod>${heute}</lastmod><priority>1.0</priority></url>\n` +
     `  <url><loc>${BASE_URL}/alle</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
     `  <url><loc>${BASE_URL}/genre</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
+    `  <url><loc>${BASE_URL}/${PERSON_DIR}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n` +
     kategorien.map(([pfad]) => `  <url><loc>${BASE_URL}${pfad}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n`).join("") +
     filme
       .filter((m) => m.verfuegbar !== false)
