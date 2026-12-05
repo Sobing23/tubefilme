@@ -669,6 +669,14 @@ Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 13
 
 Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
 
+## Quellen- und Kanalseiten, Navigation (05.12.2026)
+
+- **/quellen** („Welche YouTube-Kanäle sind legal?“): alle Kanäle mit Filmzahl und Rechteinhaber, unsere Aufnahmeregeln, FAQ (auch als FAQPage-Daten). Die Regeln fassen zusammen, wie unter „Bewusst nicht aufgenommen“ geprüft wird — ändert sich das Vorgehen, `quellenSeite` in build-site.js mitändern. Abgelehnte Kanäle werden dort bewusst **nicht** genannt.
+- **Rechteinhaber** stehen in `config/quellen.json` (öffentlich formuliert; `null` = „keine Angabe“). Neue Kanäle dort und in der Tabelle „Die 80 Quellen“ ergänzen.
+- **/kanal/<name>** für jeden Kanal ab 10 Filmen (Stand: 75): Text aus den Daten (Zahl, Zeitraum, Genres, Rechteinhaber, bestbewertete Titel), die 400 bestbewerteten Filme, Link zum YouTube-Kanal. Der Rest über **/alle?kanal=<name>**: Jeder Kanal hat eine Nummer (`k` in data/index.json, Zuordnung in data/kanaele.json).
+- Filmseiten verlinken „Quelle: Netzkino“ auf die Kanalseite.
+- **Navigation:** Kopf „Entdecken“ (statt „Genres“) → /genre, jetzt Übersicht mit Sprungmarken: Genres, Themen, Schauspieler & Regie, Jahrzehnte, Kanäle. Jede Fußzeile (auch alle.html, dort fest eingetragen) verlinkt Genres · Themen · Schauspieler & Regie · Quellen. Die Startseite hat den Block „Themen“ (alle), „Schauspieler mit den meisten Filmen“ (16) und den Hinweis auf /quellen.
+
 ## Themenseiten (05.12.2026)
 
 Ganzjährige Themen unter `/thema/<slug>`, zusätzlich zu den Monats-Specials (Weihnachten, Halloween): Italowestern, Märchenfilme, DEFA-Filme, Kinderfilme ohne Altersbeschränkung (FSK 0), Martial-Arts-Filme, Stummfilme, Zombiefilme, Haifilme, Agentenfilme, Heimatfilme, Christliche Filme, Hunde- und Pferdefilme, Piratenfilme, Sandalenfilme, Dinosaurierfilme, Sherlock-Holmes-Filme (Stand: 16 Seiten, 18 bis 248 Filme).

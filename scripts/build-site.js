@@ -135,6 +135,24 @@ main.kategorie{max-width:1400px}
 footer{border-top:1px solid #2a2a2a;padding:18px 20px;color:var(--text-dim);font-size:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
 footer a{color:var(--text-dim)}
 footer .recht{margin-left:auto;white-space:nowrap}
+footer .fuss-nav a,footer .recht a{color:inherit}
+.quellen .regeln{margin:0 0 10px;padding-left:20px;line-height:1.55;color:#d4d4d4;font-size:15px}
+.quellen .regeln li{margin:6px 0}
+.tabelle-rahmen{overflow-x:auto}
+.quellen-tabelle{width:100%;border-collapse:collapse;font-size:14px}
+.quellen-tabelle th,.quellen-tabelle td{text-align:left;padding:8px 10px;border-bottom:1px solid #2a2a2a;vertical-align:top}
+.quellen-tabelle th{color:var(--text-dim);font-weight:600;font-size:12px}
+.quellen-tabelle .zahl{text-align:right;white-space:nowrap}
+.quellen-tabelle a{color:var(--text)}
+.quellen-tabelle .leise{color:var(--text-dim)}
+@media (max-width:640px){.quellen-tabelle th:nth-child(4),.quellen-tabelle td:nth-child(4){display:none}.quellen-tabelle th,.quellen-tabelle td{padding:8px 6px}}
+.quellen .faq details{border-bottom:1px solid #2a2a2a;padding:10px 0}
+.quellen .faq summary{cursor:pointer;font-weight:600}
+.quellen .faq p{color:#d4d4d4;line-height:1.55;font-size:15px}
+.sprung{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:14px}
+.sprung a{color:var(--text-dim)}
+.kategorie-text a{color:var(--text)}
+.abschnitt{font-size:18px;margin:24px 0 12px}
 .rechtstext{max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.6}
 .rechtstext h1{font-size:26px;margin:0 0 18px}
 .rechtstext h2{font-size:18px;margin:30px 0 8px}
@@ -345,6 +363,63 @@ const PERSON_DIR = "person";
 const PERSON_PLATZHALTER = /^(k\.?\s?a\.?|n\/?a|unbekannt|unknown|various|diverse)$/i;
 let PERSONEN = new Map(); // Name -> { name, slug, filme, spielt, regie }
 
+// KANALSEITEN UND QUELLEN (seit 05.12.2026): /kanal/netzkino usw. für jeden
+// Kanal mit mindestens KANAL_MIN veröffentlichten Filmen, dazu /quellen
+// ("Welche YouTube-Kanäle sind legal?") mit allen Kanälen, Rechteinhabern
+// (config/quellen.json) und unseren Aufnahmeregeln. Gesucht wird
+// "Netzkino Filme Liste"; die Quellenseite stärkt das Vertrauen.
+// Jeder Kanal bekommt eine Nummer: im Index (data/index.json, Feld k) und in
+// data/kanaele.json ([{ s: slug, n: name }]) -- damit filtert /alle?kanal=.
+const KANAL_DIR = "kanal";
+const KANAL_MIN = 10;
+const KANAL_MAX = 400; // Filme auf einer Kanalseite; der Rest über /alle?kanal=
+let KANAELE = new Map(); // Name -> { name, slug, nr, channelId, filme, rechte }
+
+function kanaeleErmitteln(filme) {
+  let rechte = {};
+  try {
+    rechte = JSON.parse(fsSync.readFileSync("config/quellen.json", "utf-8")).kanaele || {};
+  } catch {}
+  const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug);
+  const roh = new Map();
+  for (const m of verfuegbar) {
+    if (!m.channelName) continue;
+    if (!roh.has(m.channelName)) roh.set(m.channelName, { name: m.channelName, channelId: m.channelId || null, filme: [] });
+    const k = roh.get(m.channelName);
+    k.filme.push(m);
+    if (!k.channelId && m.channelId) k.channelId = m.channelId;
+  }
+  const aus = new Map();
+  const vergeben = new Set();
+  [...roh.values()]
+    .sort((a, b) => b.filme.length - a.filme.length || a.name.localeCompare(b.name, "de"))
+    .forEach((k, nr) => {
+      let slug = makeSlug(k.name);
+      for (let i = 2; vergeben.has(slug); i++) slug = `${makeSlug(k.name)}-${i}`;
+      vergeben.add(slug);
+      aus.set(k.name, { ...k, slug, nr, rechte: rechte[k.name] || null, seite: k.filme.length >= KANAL_MIN });
+    });
+  return aus;
+}
+
+// Verweis auf einen Kanal: eigene Seite, sonst gefilterte Liste
+const kanalUrl = (k) => (k.seite ? `/${KANAL_DIR}/${k.slug}` : `/alle?kanal=${k.slug}`);
+
+function kanalText(k) {
+  const zahl = k.filme.length.toLocaleString("de-DE");
+  const jahre = k.filme.map((m) => parseInt(jahrVon(m), 10)).filter((j) => j > 1880 && j < 2100);
+  const zeitraum = jahre.length ? ` aus den Jahren ${Math.min(...jahre)} bis ${Math.max(...jahre)}` : "";
+  const saetze = [`${k.name} zeigt auf YouTube ${zahl} ganze Filme auf Deutsch${zeitraum}, die bei tubefilme verzeichnet sind – kostenlos und ohne Anmeldung.`];
+  const genreZahl = new Map();
+  for (const m of k.filme) for (const id of m.genreIds || []) if (GENRES[id] && GENRE_SEITEN[GENRES[id]]) genreZahl.set(GENRES[id], (genreZahl.get(GENRES[id]) || 0) + 1);
+  const haeufig = [...genreZahl].filter(([, n]) => n >= k.filme.length / 5).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([g]) => GENRE_SEITEN[g][1]);
+  if (haeufig.length) saetze.push(`Die meisten davon sind ${haeufig.length > 1 ? `${haeufig.slice(0, -1).join(", ")} und ${haeufig.at(-1)}` : haeufig[0]}.`);
+  saetze.push(k.rechte ? `Rechteinhaber: ${k.rechte}.` : "Der Kanal nennt keinen Rechteinhaber; wir haben ihn nach unseren Aufnahmeregeln geprüft.");
+  const beste = [...k.filme].sort((a, b) => gewichteteNote(b) - gewichteteNote(a)).slice(0, 3).map((m) => `„${m.title}“`);
+  if (beste.length >= 2) saetze.push(`Am besten bewertet: ${beste.join(", ")}.`);
+  return saetze.join(" ");
+}
+
 // THEMENSEITEN (seit 05.12.2026): /thema/italowestern, /thema/maerchenfilme
 // usw. aus config/themen.json (Regeln: scripts/lib/themen.js, prüfen mit
 // node scripts/themen-pruefen.js). Anders als die Monats-Specials ganzjährig.
@@ -523,7 +598,7 @@ ${kopfbereich()}
     ${m.director && m.director.length ? `<p><span class="label">Regie:</span> ${personenLinks(m.director)}</p>` : ""}
     ${THEMEN_JE_FILM.has(m.videoId) ? `<p><span class="label">Themen:</span> ${THEMEN_JE_FILM.get(m.videoId).map((t) => `<a href="/thema/${t.slug}">${escapeHtml(t.name)}</a>`).join(", ")}</p>` : ""}
     ${m.originalTitle && m.originalTitle !== m.title ? `<p><span class="label">Originaltitel:</span> ${escapeHtml(m.originalTitle)}</p>` : ""}
-    <p><span class="label">Quelle:</span> ${escapeHtml(m.channelName)} auf YouTube</p>
+    <p><span class="label">Quelle:</span> ${KANAELE.has(m.channelName) ? `<a href="${kanalUrl(KANAELE.get(m.channelName))}">${escapeHtml(m.channelName)}</a>` : escapeHtml(m.channelName)} auf YouTube</p>
   </div>
 
   ${aehnliche.length ? `<div class="similar">
@@ -678,7 +753,7 @@ function kopfbereich() {
     <a class="knopf zufall" href="/alle?zufall=1" aria-label="Zufällige Filme">&#127922;<span class="knopf-text"> Zufall</span></a>
   </form>
   <nav>
-    <a href="/genre">Genres</a>
+    <a href="/genre">Entdecken</a>
     <a class="knopf" href="/alle?merkliste=1">&#9829; Merkliste</a>
   </nav>
 </header>
@@ -1059,7 +1134,10 @@ ${kopfbereich()}
 // Impressum und Datenschutz (seit 01.12.2026). Verlinkt unten rechts in
 // jeder Fußzeile (FUSS_RECHT, auch fest in alle.html). Mit noindex, damit
 // Name und Anschrift nicht als Suchtreffer erscheinen; nicht in der Sitemap.
-const FUSS_RECHT = `<span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>`;
+// Seit 05.12.2026 steht davor ein Block mit den Übersichtsseiten (Genres,
+// Themen, Personen, Quellen) -- auch fest in alle.html nachgezogen.
+const FUSS_NAV = `<span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span>`;
+const FUSS_RECHT = `${FUSS_NAV}<span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>`;
 
 const BETREIBER = {
   name: "Andreas Sobing",
@@ -1195,11 +1273,11 @@ function genreUebersicht(filme, kategorien) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Filme nach Genre: kostenlose YouTube-Filme auf Deutsch | tubefilme</title>
+<title>Filme nach Genre, Thema und Schauspieler: kostenlose YouTube-Filme auf Deutsch | tubefilme</title>
 <meta name="description" content="Kostenlose YouTube-Filme auf Deutsch nach Genre: ${escapeHtml(genreKarten.slice(0, 6).map((g) => g.plural).join(", "))} und mehr, dazu Filme nach Jahrzehnt und Thema.">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Filme nach Genre: kostenlose YouTube-Filme auf Deutsch">
+<meta property="og:title" content="Filme nach Genre, Thema und Schauspieler: kostenlose YouTube-Filme auf Deutsch">
 <meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://image.tmdb.org">
 ${ICON_KOPF}
@@ -1209,9 +1287,11 @@ ${ICON_KOPF}
 <body>
 ${kopfbereich()}
 <main class="kategorie">
-  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Genres</span></nav>
-  <h1>Filme nach Genre</h1>
-  <p class="kategorie-text">Alle kostenlosen YouTube-Filme auf Deutsch, nach Genre geordnet. Jede Seite zeigt die bestbewerteten Filme zuerst. Einen bestimmten Film, Schauspieler oder Regisseur findest du über das Suchfeld oben.</p>
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Entdecken</span></nav>
+  <h1>Filme entdecken</h1>
+  <p class="kategorie-text">Alle kostenlosen YouTube-Filme auf Deutsch, nach Genre, Thema, Person und Jahrzehnt geordnet. Jede Seite zeigt die bestbewerteten Filme zuerst. Einen bestimmten Film findest du über das Suchfeld oben.</p>
+  <nav class="sprung" aria-label="Auf dieser Seite"><a href="#genres">Genres</a><a href="#themen">Themen</a><a href="#personen">Schauspieler &amp; Regie</a><a href="#jahrzehnte">Jahrzehnte</a><a href="#kanaele">Kanäle</a></nav>
+  <h2 id="genres" class="abschnitt">Genres</h2>
   <div class="genre-karten">
     ${genreKarten
       .map(
@@ -1221,9 +1301,13 @@ ${kopfbereich()}
       )
       .join("\n    ")}
   </div>
-  <section class="verwandt" id="jahrzehnte"><h2>Filme nach Jahrzehnt</h2><div class="jahrzehnte">${liste("/jahrzehnt/")
-    .map(([p, , n]) => `<a href="${p}">${p.split("/").pop()}<span>${zahl(n)}</span></a>`)
-    .join("")}</div></section>
+  ${
+    liste("/thema/").length
+      ? `<section class="verwandt" id="themen"><h2>Themen</h2><div class="jahrzehnte">${liste("/thema/")
+          .map(([p, html, n]) => `<a href="${p}">${escapeHtml(h1Text(html))}<span>${zahl(n)}</span></a>`)
+          .join("")}</div></section>`
+      : ""
+  }
   ${
     PERSONEN.size
       ? `<section class="verwandt" id="personen"><h2>Schauspieler und Regie</h2><div class="jahrzehnte">${[...PERSONEN.values()]
@@ -1233,13 +1317,14 @@ ${kopfbereich()}
           .join("")}<a href="/${PERSON_DIR}">Alle ${zahl(PERSONEN.size)} Personen &rarr;</a></div></section>`
       : ""
   }
-  ${
-    liste("/thema/").length
-      ? `<section class="verwandt" id="themen"><h2>Themen</h2><div class="jahrzehnte">${liste("/thema/")
-          .map(([p, html, n]) => `<a href="${p}">${escapeHtml(h1Text(html))}<span>${zahl(n)}</span></a>`)
-          .join("")}</div></section>`
-      : ""
-  }
+  <section class="verwandt" id="jahrzehnte"><h2>Filme nach Jahrzehnt</h2><div class="jahrzehnte">${liste("/jahrzehnt/")
+    .map(([p, , n]) => `<a href="${p}">${p.split("/").pop()}<span>${zahl(n)}</span></a>`)
+    .join("")}</div></section>
+  <section class="verwandt" id="kanaele"><h2>Kanäle</h2><div class="jahrzehnte">${[...KANAELE.values()]
+    .filter((k) => k.seite)
+    .slice(0, 20)
+    .map((k) => `<a href="/${KANAL_DIR}/${k.slug}">${escapeHtml(k.name)}<span>${zahl(k.filme.length)}</span></a>`)
+    .join("")}<a href="/quellen">Alle ${zahl(KANAELE.size)} Quellen &rarr;</a></div></section>
 </main>
 <footer>
   <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
@@ -1341,6 +1426,11 @@ ${abschnitt("/jahrzehnt/")}
 ## Themen
 
 ${abschnitt("/thema/")}
+
+## Kanäle und Quellen
+
+- [Welche YouTube-Kanäle sind legal? Alle Quellen mit Rechteinhaber](${BASE_URL}/quellen)
+${abschnitt(`/${KANAL_DIR}/`).replace(/: alle Filme kostenlos auf YouTube\]/g, "]")}
 
 ## Schauspieler und Regie
 
@@ -1446,6 +1536,31 @@ function baueKategorieseiten(filme) {
     });
   }
 
+  // Kanäle (siehe kanaeleErmitteln)
+  const kanalVerweise = [...KANAELE.values()].filter((k) => k.seite).map((k) => ({ name: k.name, url: `/${KANAL_DIR}/${k.slug}`, zahl: k.filme.length }));
+  for (const k of KANAELE.values()) {
+    if (!k.seite) continue;
+    const zahl = k.filme.length.toLocaleString("de-DE");
+    const text = kanalText(k);
+    const zeigt = Math.min(KANAL_MAX, k.filme.length);
+    const yt = k.channelId ? ` <a href="https://www.youtube.com/channel/${escapeHtml(k.channelId)}" rel="noopener">Zum YouTube-Kanal</a>.` : "";
+    seiten.push({
+      pfad: `/${KANAL_DIR}/${k.slug}`,
+      titel: `${k.name} Filme: Liste aller ${zahl} kostenlosen Filme auf YouTube`,
+      h1: `${k.name}: alle Filme kostenlos auf YouTube`,
+      text,
+      einleitung: `${escapeHtml(text)} ${zeigt < k.filme.length ? `Hier stehen die ${zeigt} bestbewerteten; alle findest du in der vollständigen Liste.` : "Die bestbewerteten stehen zuerst."}${yt} <a href="/quellen">Wie wir Kanäle auswählen</a>.`,
+      ueber: { "@type": "Organization", name: k.name, ...(k.channelId ? { url: `https://www.youtube.com/channel/${k.channelId}` } : {}) },
+      filme: k.filme,
+      max: KANAL_MAX,
+      alleLink: `/alle?kanal=${k.slug}`,
+      alleText: `Alle ${zahl} Filme von ${k.name} durchsuchen`,
+      verwandt: [...kanalVerweise.filter((v) => v.url !== `/${KANAL_DIR}/${k.slug}`).slice(0, 15), { name: "Alle Quellen", url: "/quellen" }],
+      verwandtTitel: "Weitere Kanäle",
+      brotkrumen: [{ name: "Quellen", url: `${BASE_URL}/quellen` }],
+    });
+  }
+
   // Personen (siehe personenErmitteln). "Oft gemeinsam mit": andere
   // Personen mit eigener Seite, die in mindestens 2 derselben Filme stehen.
   for (const p of PERSONEN.values()) {
@@ -1476,6 +1591,118 @@ function baueKategorieseiten(filme) {
   }
 
   return seiten.map((s) => [s.pfad, kategorieSeite(s), s.filme.length]);
+}
+
+// Quellenseite /quellen (quellen.html, seit 05.12.2026): alle Kanäle mit
+// Filmzahl und Rechteinhaber, dazu unsere Aufnahmeregeln. Die Regeln geben
+// wieder, wie im README unter "Bewusst nicht aufgenommen" geprüft wurde --
+// ändert sich das Vorgehen, hier mitändern. Keine abgelehnten Kanäle nennen.
+function quellenSeite() {
+  const url = `${BASE_URL}/quellen`;
+  const alle = [...KANAELE.values()].sort((a, b) => b.filme.length - a.filme.length || a.name.localeCompare(b.name, "de"));
+  const gesamt = alle.reduce((n, k) => n + k.filme.length, 0);
+  const mitRechten = alle.filter((k) => k.rechte).length;
+  let abgelehnt = 0;
+  try {
+    abgelehnt = JSON.parse(fsSync.readFileSync("config/abgelehnte-kanaele.json", "utf-8")).kanaele.length;
+  } catch {}
+  const z = (n) => n.toLocaleString("de-DE");
+  const zeilen = alle
+    .map(
+      (k) => `<tr><td><a href="${kanalUrl(k)}">${escapeHtml(k.name)}</a></td><td class="zahl">${z(k.filme.length)}</td><td>${k.rechte ? escapeHtml(k.rechte) : '<span class="leise">keine Angabe</span>'}</td><td>${k.channelId ? `<a href="https://www.youtube.com/channel/${escapeHtml(k.channelId)}" rel="noopener" aria-label="${escapeHtml(k.name)} auf YouTube">YouTube</a>` : ""}</td></tr>`
+    )
+    .join("\n      ");
+  const fragen = [
+    [
+      "Ist das Anschauen legal?",
+      `tubefilme stellt keine Filmdateien bereit. Jeder Film läuft im eingebetteten YouTube-Player und wird dort vom jeweiligen Kanal selbst angeboten. Bei ${mitRechten} der ${alle.length} Kanäle nennt der Kanal selbst einen Rechteinhaber oder Lizenzgeber, meist einen Filmverleih. Die übrigen nennen keinen; sie haben wir nach den Regeln unten geprüft. Eine rechtliche Garantie können wir nicht geben – wir sind keine Anwälte.`,
+    ],
+    [
+      "Warum verschwinden manchmal Filme?",
+      "Lizenzen laufen aus, Kanäle löschen Videos oder YouTube sperrt sie auf Wunsch eines Rechteinhabers. Wir prüfen täglich alle Filme und ersetzen einen verschwundenen nach Möglichkeit durch einen anderen Upload desselben Films.",
+    ],
+    [
+      "Ich habe einen Kanal oder Film, der hier nicht hingehört.",
+      `Schreib uns an ${BETREIBER.mail} – mit Link zum Film oder Kanal. Wir prüfen jeden Hinweis und nehmen Filme mit zweifelhaften Rechten heraus.`,
+    ],
+  ];
+  const daten = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: "Welche YouTube-Kanäle sind legal? Unsere Quellen",
+      url,
+      inLanguage: "de",
+      dateModified: berlinDatum(),
+      isPartOf: { "@type": "WebSite", name: "tubefilme", url: `${BASE_URL}/` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: fragen.map(([f, a]) => ({ "@type": "Question", name: f, acceptedAnswer: { "@type": "Answer", text: a } })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Startseite", item: `${BASE_URL}/` },
+        { "@type": "ListItem", position: 2, name: "Quellen", item: url },
+      ],
+    },
+  ];
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welche YouTube-Kanäle sind legal? Unsere ${alle.length} Quellen für kostenlose Filme | tubefilme</title>
+<meta name="description" content="Alle ${alle.length} YouTube-Kanäle, aus denen tubefilme ${z(gesamt)} kostenlose Filme auf Deutsch verzeichnet – mit Rechteinhaber, Filmzahl und unseren Regeln für die Aufnahme.">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Welche YouTube-Kanäle sind legal? Unsere Quellen">
+<meta property="og:url" content="${url}">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
+<script type="application/ld+json">${JSON.stringify(daten).replace(/</g, "\\u003c")}</script>
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie quellen">
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a> › <span>Quellen</span></nav>
+  <h1>Welche YouTube-Kanäle sind legal? Unsere Quellen</h1>
+  <p class="kategorie-text">Alle <strong>${z(gesamt)} Filme</strong> bei tubefilme stammen aus <strong>${alle.length} YouTube-Kanälen</strong>, die wir einzeln geprüft haben – die meisten gehören Filmverleihern und Rechteinhabern wie PLAION PICTURES, LEONINE, STUDIOCANAL oder der DEFA-Stiftung. Wir verzeichnen nur Filme auf Deutsch und betten sie über YouTube ein; selbst stellen wir keine Dateien bereit.</p>
+
+  <section class="verwandt"><h2>So wählen wir Kanäle aus</h2>
+  <ul class="regeln">
+    <li><b>Rechteinhaber erkennbar:</b> Am liebsten Kanäle von Verleihern und Rechteinhabern selbst oder mit Lizenzhinweis in Kanal- oder Videobeschreibung.</li>
+    <li><b>Keine Kinohits großer Studios ohne Lizenz:</b> Lädt ein Kanal ohne Rechtehinweis aktuelle Studiofilme hoch, nehmen wir ihn nicht auf.</li>
+    <li><b>Keine Mitschnitte:</b> Keine Fernseh- oder VHS-Aufnahmen von Sammlern.</li>
+    <li><b>Filmname muss erkennbar sein:</b> Kanäle, die den Filmtitel systematisch hinter Werbesätzen verstecken, fallen raus – das ist oft ein Zeichen für fehlende Rechte. Drei solcher Kanäle haben wir wieder entfernt, nachdem YouTube dort auffällig viele Videos gesperrt hatte.</li>
+    <li><b>Ganze Spielfilme auf Deutsch:</b> Keine Serienfolgen, Ausschnitte oder Dokumentationen, keine Fassungen nur mit Untertiteln.</li>
+  </ul>
+  <p class="kategorie-text">${abgelehnt ? `Bisher haben wir ${abgelehnt} Kanäle geprüft und bewusst nicht aufgenommen. ` : ""}Jeden Tag prüfen wir automatisch, ob alle Filme noch abspielbar sind.</p>
+  </section>
+
+  <section class="verwandt" id="kanaele"><h2>Alle ${alle.length} Kanäle</h2>
+  <div class="tabelle-rahmen"><table class="quellen-tabelle">
+    <thead><tr><th>Kanal</th><th class="zahl">Filme</th><th>Rechteinhaber</th><th></th></tr></thead>
+    <tbody>
+      ${zeilen}
+    </tbody>
+  </table></div>
+  </section>
+
+  <section class="verwandt faq"><h2>Häufige Fragen</h2>
+  ${fragen.map(([f, a]) => `<details><summary>${escapeHtml(f)}</summary><p>${escapeHtml(a)}</p></details>`).join("\n  ")}
+  </section>
+</main>
+<footer>
+  <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
+</footer>
+</body>
+</html>
+`;
 }
 
 // Übersicht /person (person/index.html): alle Personen mit eigener Seite,
@@ -1745,6 +1972,11 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .faq details[open] summary::after{content:"\\2212"}
 .faq details p{margin:0 0 14px;color:#cfcfcf;font-size:14px;line-height:1.65}
 .tmdb-hinweis{max-width:1400px;margin:18px auto 0;padding:0 20px;font-size:12px;color:var(--text-dim)}
+.entdecken h2{display:flex;align-items:baseline;gap:12px;margin-top:22px}
+.entdecken h2:first-child{margin-top:0}
+.entdecken .mehr{font-size:13px;font-weight:normal;color:var(--text-dim)}
+.quellen-hinweis{margin:18px 0 0;color:var(--text-dim);font-size:14px;line-height:1.5}
+.quellen-hinweis a{color:var(--text)}
 @media(max-width:640px){
   .text,.block{padding:20px 14px 4px}
   .text h1{font-size:21px}
@@ -1797,6 +2029,26 @@ ${
   <div class="jahrzehnte">
     ${jahrzehnte.map(([d, n]) => `<a href="/jahrzehnt/${d}er">${d}er<span>${zahl(n)}</span></a>`).join("\n    ")}
   </div>
+</section>
+
+<section class="block entdecken">
+  <h2>Themen <a class="mehr" href="/genre#themen" aria-label="Alle Themen ansehen">alle ansehen</a></h2>
+  <div class="jahrzehnte">
+    ${THEMEN.map((t) => `<a href="/thema/${t.slug}">${escapeHtml(t.name)}<span>${zahl(t.filme.length)}</span></a>`).join("\n    ")}
+  </div>
+  <h2>Schauspieler mit den meisten Filmen <a class="mehr" href="/${PERSON_DIR}" aria-label="Alle Schauspieler und Regie ansehen">alle ansehen</a></h2>
+  <div class="jahrzehnte">
+    ${[...PERSONEN.values()]
+      .filter((p) => p.spielt > 0)
+      .sort((a, b) => b.filme.length - a.filme.length)
+      .slice(0, 16)
+      .map((p) => `<a href="/${PERSON_DIR}/${p.slug}">${escapeHtml(p.name)}<span>${zahl(p.filme.length)}</span></a>`)
+      .join("\n    ")}
+  </div>
+  <p class="quellen-hinweis">Alle Filme stammen aus ${KANAELE.size} geprüften YouTube-Kanälen – die größten sind ${(() => {
+    const k = [...KANAELE.values()].filter((x) => x.seite).slice(0, 4).map((x) => `<a href="/${KANAL_DIR}/${x.slug}">${escapeHtml(x.name)}</a>`);
+    return k.length > 1 ? `${k.slice(0, -1).join(", ")} und ${k.at(-1)}` : k.join("");
+  })()}. <a href="/quellen">Welche Kanäle sind legal?</a></p>
 </section>
 
 ${reihe("Klassiker vor 1980", klassiker, "/alle?sort=alt")}
@@ -1927,6 +2179,7 @@ async function main() {
   console.log(`Warteliste (Titel unklar, nicht veröffentlicht): ${alleFilme.length - filme.length}`);
 
   kopfAuswahlErmitteln(filme);
+  KANAELE = kanaeleErmitteln(filme);
 
   try {
     SPECIALS = JSON.parse(await fs.readFile("config/specials.json", "utf-8"));
@@ -1964,6 +2217,7 @@ async function main() {
     r: m.voteAverage || null,
     ...(m.voteCount ? { n: m.voteCount } : {}),
     c: m.matchConfidence,
+    ...(KANAELE.has(m.channelName) ? { k: KANAELE.get(m.channelName).nr } : {}),
     // Zeitpunkt des YouTube-Uploads (Minuten seit 1970) für die Sortierung
     // "Neu aufgenommen" -- dieselbe Reihenfolge wie die Startseiten-Reihe
     // "Neu dazugekommen". Minuten statt Tage, weil viele Filme am selben Tag
@@ -1971,6 +2225,11 @@ async function main() {
     ...(m.publishedAt ? { a: Math.floor(Date.parse(m.publishedAt) / 60000) } : {}),
   }));
   await fs.writeFile(INDEX_PATH, JSON.stringify(index), "utf-8");
+  // Kanalnummern für /alle?kanal=<slug> (Feld k im Index)
+  await schreibeWennGeaendert(
+    "data/kanaele.json",
+    JSON.stringify([...KANAELE.values()].sort((a, b) => a.nr - b.nr).map((k) => ({ s: k.slug, n: k.name })))
+  );
   const suche = imIndex.map((m) => [m.originalTitle && m.originalTitle !== m.title ? m.originalTitle : 0, m.cast || [], m.director || []]);
   await fs.writeFile(SUCH_PATH, JSON.stringify(suche), "utf-8");
 
@@ -2029,7 +2288,8 @@ async function main() {
   await fs.mkdir(PERSON_DIR, { recursive: true });
   await schreibeWennGeaendert(`${PERSON_DIR}/index.html`, personenUebersicht());
   katErwartet.add(`${PERSON_DIR}/index.html`);
-  for (const ordner of ["genre", "jahrzehnt", "thema", PERSON_DIR]) {
+  await schreibeWennGeaendert("quellen.html", quellenSeite());
+  for (const ordner of ["genre", "jahrzehnt", "thema", PERSON_DIR, KANAL_DIR]) {
     let dateien = [];
     try {
       dateien = await fs.readdir(ordner);
@@ -2059,6 +2319,7 @@ async function main() {
     `  <url><loc>${BASE_URL}/alle</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
     `  <url><loc>${BASE_URL}/genre</loc><lastmod>${heute}</lastmod><priority>0.9</priority></url>\n` +
     `  <url><loc>${BASE_URL}/${PERSON_DIR}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n` +
+    `  <url><loc>${BASE_URL}/quellen</loc><lastmod>${heute}</lastmod><priority>0.7</priority></url>\n` +
     kategorien.map(([pfad]) => `  <url><loc>${BASE_URL}${pfad}</loc><lastmod>${heute}</lastmod><priority>0.8</priority></url>\n`).join("") +
     filme
       .filter((m) => m.verfuegbar !== false)

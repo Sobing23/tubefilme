@@ -380,6 +380,7 @@
   .fuss{border-top:1px solid #2a2a2a;padding:18px 20px;color:var(--text-dim);font-size:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
   .fuss a{color:var(--text-dim)}
   .fuss .recht{margin-left:auto;white-space:nowrap}
+  .fuss .fuss-nav a,.fuss .recht a{color:inherit}
 </style>
 </head>
 <body>
@@ -418,7 +419,7 @@
   </select>
   <button id="randomBtn" aria-label="Zufällige Filme">🎲<span class="knopf-text"> Zufall</span></button>
   <nav>
-    <a href="/genre">Genres</a>
+    <a href="/genre">Entdecken</a>
     <button id="watchlistBtn">♥ Merkliste</button>
   </nav>
 </header>
@@ -441,8 +442,8 @@
 </script>
 <div id="nachlademarke" style="padding:24px 20px 60px;text-align:center;color:var(--text-dim);font-size:13px;"></div>
 <footer class="fuss">
-  <span><a href="/genre">Filme nach Genre</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
-  <span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
+  <span><a href="/genre">Filme entdecken</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  <span class="fuss-nav"><a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 
 <div id="randomOverlay">
@@ -580,6 +581,14 @@ function renderGrid(movies) {
   const wl = getWatchlist();
   const zaehler = document.getElementById("count");
   zaehler.textContent = `${movies.length.toLocaleString("de-DE")} Film${movies.length === 1 ? "" : "e"}`;
+  if (kanalFilter) {
+    zaehler.textContent += ` · Kanal: ${kanalFilter.name} `;
+    const weg = document.createElement("a");
+    weg.href = "/alle";
+    weg.textContent = "(Kanal aufheben)";
+    weg.style.color = "var(--text-dim)";
+    zaehler.appendChild(weg);
+  }
   if (themaName) {
     zaehler.textContent += ` · Thema: ${themaName} `;
     const weg = document.createElement("a");
@@ -734,6 +743,12 @@ function applyFilters() {
   if (themaName) {
     result = result.filter(m => m.thema);
   }
+  // Kanalseiten ("Alle 1.684 Filme von Netzkino"): /alle?kanal=netzkino.
+  // Die Nummer steht im Index als k, die Zuordnung Slug -> Nummer in
+  // /data/kanaele.json (build-site.js, kanaeleErmitteln).
+  if (kanalFilter) {
+    result = result.filter(m => m.kanal === kanalFilter.nr);
+  }
   let sortModus = document.getElementById("sortierung").value;
   if (!query && sortModus === "relevanz") sortModus = "bewertung";
   result = sortiere(result, sortModus);
@@ -885,6 +900,7 @@ filmlisteStart
       cast: [], director: [],
       titelUnsicher: !!d.u,
       thema: !!d.x,
+      kanal: d.k ?? null,
     }));
     // Genre-Namen und Cast pro Film vorberechnen -- einmal hier statt bei
     // jeder Suche neu, und als eigene Suchfelder nutzbar
@@ -946,9 +962,19 @@ function starteNachladen() {
 // Erlaubt Verweise von der Startseite wie /alle?genre=Western oder
 // /alle?sort=bewertung -- die Auswahl wird direkt übernommen.
 let themaName = null;
+let kanalFilter = null; // { nr, name }
 
-function ausAdresseUebernehmen() {
+async function ausAdresseUebernehmen() {
   const p = new URLSearchParams(location.search);
+  if (p.get("kanal")) {
+    try {
+      const liste = await fetch("/data/kanaele.json").then(r => r.json());
+      const nr = liste.findIndex(k => k.s === p.get("kanal"));
+      if (nr >= 0) kanalFilter = { nr, name: liste[nr].n };
+    } catch (e) {
+      console.warn("Kanalliste nicht geladen:", e);
+    }
+  }
   // Verweis "Alle ... Filme" aus dem Monats-Special der Startseite
   if (p.get("thema")) themaName = p.get("thema");
   const setze = (id, wert) => {
