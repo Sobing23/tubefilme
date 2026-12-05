@@ -11482,5 +11482,125 @@
     "title": "Spasmo",
     "tmdbId": 94069,
     "channelName": "Alle Filme Auf Deutsch"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: Ausschlussmuster im Titel",
+    "videoId": "7OyAMYQWxsA",
+    "youtubeTitle": "Horror im Doppelpack: Stinger und Centipede",
+    "title": "Stinger",
+    "tmdbId": null,
+    "channelName": "Free Movies Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Zwei Filme in einem Video (Lilly Schönauer im Doppelpack)",
+    "videoId": "x0KAQW67IDc",
+    "youtubeTitle": "Wenn Lügen die Liebe gefährden: Gibt es Rettung? | Lilly Schönauer im Doppelpack",
+    "title": "Wenn Lügen die Liebe gefährden: Gibt es Rettung?",
+    "tmdbId": null,
+    "channelName": "Free Movies Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Zwei Filme in einem Video (Lilly Schönauer XXL)",
+    "videoId": "SBeAEDLxdgc",
+    "youtubeTitle": "Wenn Träume zerbrechen: Findet sie neues Glück am See? | Lilly Schönauer XXL",
+    "title": "Wenn Träume zerbrechen: Findet sie neues Glück am See?",
+    "tmdbId": null,
+    "channelName": "Free Movies Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: Ausschlussmuster im Titel",
+    "videoId": "s_fww4Ctqvw",
+    "youtubeTitle": "Die Stimme des Herzens | Lilly Schönauer Romanzen XXL",
+    "title": "Die Stimme des Herzens",
+    "tmdbId": 517752,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Dokumentation (Porträt Theo Lehmann)",
+    "videoId": "V7VWzjMbNS0",
+    "youtubeTitle": "Theo Lehmann - Wer Gott folgt, riskiert seine Träume - Portrait",
+    "title": "Theo Lehmann - Wer Gott folgt, riskiert seine Träume - Portrait",
+    "tmdbId": null,
+    "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Dokumentation (Schön ohne aber)",
+    "videoId": "xmrx35dfqxU",
+    "youtubeTitle": "Schön ohne aber - So schließen Sie Freundschaft mit ihrem Körper",
+    "title": "Schön ohne aber - So schließen Sie Freundschaft mit ihrem Körper",
+    "tmdbId": null,
+    "channelName": "Himmlisches Kino"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Filmpaket (drei Filme in einem Video)",
+    "videoId": "khtakDit8L8",
+    "youtubeTitle": "Drama in den Alpen: 3 fesselnde Drama-Klassiker aus den Bergen!",
+    "title": "Drama in den Alpen: 3 fesselnde Drama-Klassiker aus den Bergen!",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Filmpaket (mehrere Filme am Stück)",
+    "videoId": "HIT--cKy3KQ",
+    "youtubeTitle": "Lachen ohne Sorgen: Die besten Retro Film-Klassiker am Stück sehen",
+    "title": "Lachen ohne Sorgen: Die besten Retro Film-Klassiker am Stück sehen",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Zwei Filme in einem Video (Compilation)",
+    "videoId": "jRnsrWe7Ri0",
+    "youtubeTitle": "Best of Bayerische Heimatfilme: Das sündige Dorf & Die fröhliche Wallfahrt 🏠",
+    "title": "Best of Bayerische Heimatfilme: Das sündige Dorf & Die fröhliche Wallfahrt",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Serienfolgen-Zusammenschnitt (Wanninger)",
+    "videoId": "9_h6mAhSnjE",
+    "youtubeTitle": "BEST OF 2025: Die unsterblichen Methoden des Franz Josef Wanninger",
+    "title": "BEST OF 2025: Die unsterblichen Methoden des Franz Josef Wanninger",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: Ausschlussmuster im Titel",
+    "videoId": "mWx26kerU00",
+    "youtubeTitle": "Drei Mal zum Verlieben | XXL Lilly Schönauer Romanzen",
+    "title": "Drei Mal zum Verlieben",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-05",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: Ausschlussmuster im Titel",
+    "videoId": "ZiAE8ohY3qg",
+    "youtubeTitle": "Drei Mal Liebe | Liebesfilm Lilly Schönauer im XXL- Dreierpack",
+    "title": "Drei Mal Liebe",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
   }
 ]
