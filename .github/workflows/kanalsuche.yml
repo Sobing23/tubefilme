@@ -1,0 +1,37 @@
+name: Kanalsuche (nur Bericht)
+
+# Läuft NUR auf Knopfdruck. Sucht auf YouTube nach Kanälen mit ganzen
+# deutschsprachigen Filmen, die noch nicht aufgenommen oder bewusst
+# abgelehnt sind, und schreibt je Kanal einen Steckbrief. Ändert keine
+# Daten, committet nichts. Verbraucht rund 4.000 von 10.000 YouTube-
+# Einheiten des Tages.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  suche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Kanäle suchen
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/kanalsuche.js
+
+      - name: Sicherstellen, dass keine Daten geändert wurden
+        run: git diff --exit-code -- data/ config/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kanalsuche
+          path: kanalsuche.json
+          retention-days: 30

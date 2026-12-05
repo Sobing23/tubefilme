@@ -692,6 +692,10 @@ Erster Durchgang am 25.11.2026: 148 → 27. Drei Kanäle, die den Filmnamen syst
 
 **Kein Cover.** `refresh-posters.js` fragt für Filme mit TMDB-Treffer ohne Poster alle Poster in allen Sprachen ab (deutsch vor englisch vor sprachlos) und trägt das beste ein. Findet sich keins, setzt es `posterGeprueft` (Datum) und fragt nach 30 Tagen erneut. Der Reiter zeigt nur Filme ohne dieses Feld; die Seite zeigt in diesen Fällen ohnehin das Videovorschaubild.
 
+### Neue Kanäle finden: Kanalsuche
+
+Workflow „Kanalsuche“ (`scripts/kanalsuche.js`, nur auf Knopfdruck, ändert nichts): rund 30 YouTube-Suchen nach langen deutschsprachigen Videos („ganzer Film deutsch“ je Genre) und 3 Kanalsuchen („PLAION PICTURES“ u. a.). Kanäle aus `config/channels.json` und `config/abgelehnte-kanaele.json` (die geprüften, bewusst nicht aufgenommenen aus der Liste oben) fallen heraus. Je neuem Kanal ein Steckbrief im Protokoll (`KANAL | …`): Alter, Abonnenten, Videos, Anteil über 60 Minuten in den letzten 50 Uploads, Beispieltitel, Lizenzhinweise in Kanal- und Videobeschreibung. Verbraucht rund 4.000 von 10.000 YouTube-Einheiten. Wird ein Kanal geprüft und abgelehnt, gehört er in beide Listen (README und `abgelehnte-kanaele.json`).
+
 ### Neuen Kanal hinzufügen
 
 0. **PLAION-Kanäle finden:** YouTube-Suche nach `"PLAION PICTURES"`, Filter „Kanäle“. Alle PLAION-Kanäle nennen die Firma in der Kanalbeschreibung. Stand 20.10.2026: 17 deutschsprachige Spielfilmkanäle, davon 7 schon vorher aufgenommen.

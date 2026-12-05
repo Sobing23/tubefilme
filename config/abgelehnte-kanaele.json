@@ -1,0 +1,89 @@
+{
+  "hinweis": "Geprüfte und bewusst nicht aufgenommene Kanäle (Begründung im README, Abschnitt \"Bewusst nicht aufgenommen\"). Die Kanalsuche blendet sie aus.",
+  "kanaele": [
+    {
+      "name": "XorboD",
+      "channelId": "UCU8wCz7vkJVManfP3gXUZ4g"
+    },
+    {
+      "name": "Filme Gucken TV",
+      "channelId": "UCZV0tyYJkMUHi77lAOqkgJQ"
+    },
+    {
+      "name": "DUDU",
+      "channelId": "UC3dI0Q_1GFzB88Jm8XS6AdA"
+    },
+    {
+      "name": "DasFliegendeGehirn",
+      "channelId": "UCVvUfrlfDEPoFNVqTKDGJFg"
+    },
+    {
+      "name": "Volle Power Filme",
+      "channelId": "UC-W2gLviKYA-G9FlERrOfsg"
+    },
+    {
+      "name": "Deutsch Knallhart",
+      "channelId": "UChdsePumnXsycplDMEVY4zw"
+    },
+    {
+      "name": "Amelia",
+      "channelId": "UCAsU4g5ehWUOH40mTbbhE5g"
+    },
+    {
+      "name": "KinoReflexion",
+      "channelId": "UCVcwTyQIBRqZ5e_wm6Ph7cw"
+    },
+    {
+      "name": "myActionHero",
+      "channelId": "UC-xQPJ6tqaWVYavQHZ_Vz1Q"
+    },
+    {
+      "name": "MovieSpark",
+      "channelId": "UCjHTqetXAZ2Sd-9lwP9YvZw"
+    },
+    {
+      "name": "ZEIT FÜR FILM",
+      "channelId": "UCq7CXecrxamZRHmVeShNPkQ"
+    },
+    {
+      "name": "KinoFalle",
+      "channelId": "UCUP4lmBxbQMdq6IsXjeb3IQ"
+    },
+    {
+      "name": "MegaAction TV",
+      "channelId": "UChaTUNJZ30cjCdXgOA6oPlQ"
+    },
+    {
+      "name": "Cult Cinema Classics",
+      "channelId": "UCycDFnpMeWzaITQSD1dWsOA"
+    },
+    {
+      "name": "ickeboo",
+      "channelId": "UCFUsqVbQm_McqZfh4EBgc-g"
+    },
+    {
+      "name": "Thomas Heusner",
+      "channelId": "UCw0_FxLtEHKFvoOXipACqZA"
+    },
+    {
+      "name": "Cowboy Filme - Western Movies",
+      "channelId": "UCtnSmfVH1brwwMk8JYmYPvw"
+    },
+    {
+      "name": "Golden Frame KINO",
+      "channelId": "UCHvggQm37DoBWI4afvIueZg"
+    },
+    {
+      "name": "Braventa Films",
+      "channelId": "UCz8hnri6mJv2ZmHJrSvGyAA"
+    },
+    {
+      "name": "Bombay Nights",
+      "channelId": "UCtHTtZzMkLYGeOTq1nWYCGA"
+    },
+    {
+      "name": "Kinderfilme (PLAION)",
+      "channelId": "UCmZUsl5MLqXIhuSTVP6x-EA"
+    }
+  ]
+}
