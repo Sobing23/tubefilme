@@ -112090,4 +112090,17 @@ Gemeinsam machen sich Petros, sein Hund Uzo und Opa auf die abenteuerliche Reise
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/the-12th-man-kampf-ums-ueberleben-2</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/uWGa8w8Z_J0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The 12th Man - Kampf ums Überleben – ganzer Film auf Deutsch</video:title>
+      <video:description>Von den Nazis verfolgt, versucht er, das neutrale Schweden zu erreichen. Dabei muss er verschneite Berge, eisige Kälte, Hunger und extreme Erschöpfung überwinden. Dank seiner unglaublichen Willenskraft und der Unterstützung der einheimischen Bevölkerung kämpft er unermüdlich um sein Überleben.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/uWGa8w8Z_J0</video:player_loc>
+      <video:duration>7807</video:duration>
+      <video:publication_date>2026-12-06T16:06:22Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>

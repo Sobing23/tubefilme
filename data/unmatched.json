@@ -1,17 +1,5 @@
 [
   {
-    "videoId": "zMZyqWsm528",
-    "youtubeTitle": "HAPPY BIRTHDAY",
-    "suchbegriff": "HAPPY BIRTHDAY",
-    "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 90) ohne Bestätigung durch Titel, Jahr oder Besetzung",
-    "tmdbTopKandidat": {
-      "id": 37936,
-      "title": "Ab in die Ewigkeit",
-      "release_date": "1981-05-15"
-    }
-  },
-  {
     "videoId": "F5vWC1NEyg0",
     "youtubeTitle": "Pocahontas",
     "suchbegriff": "Pocahontas",
@@ -33,18 +21,6 @@
       "id": 150535,
       "title": "Alice im Wunderland",
       "release_date": "1949-05-13"
-    }
-  },
-  {
-    "videoId": "uWGa8w8Z_J0",
-    "youtubeTitle": "🎬 Nach einer wahren Geschichte! Ein unglaublicher Kampf ums Überleben!",
-    "suchbegriff": "Nach einer wahren Geschichte! Ein unglaublicher Kampf ums Überleben!",
-    "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 136 min, Video 130 min)",
-    "tmdbTopKandidat": {
-      "id": 435577,
-      "title": "The 12th Man - Kampf ums Überleben",
-      "release_date": "2017-12-25"
     }
   }
 ]
