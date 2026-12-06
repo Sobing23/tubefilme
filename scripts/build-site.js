@@ -1044,7 +1044,22 @@ function findeAehnliche(film, alle, anzahl) {
   return aus;
 }
 
-async function schreibeWennGeaendert(pfad, inhalt) {
+// Vorschaubild beim Teilen (seit 06.12.2026): Seiten ohne eigenes Bild
+// (Entdecken, Bestenlisten, Personen, Neu, Quellen, 404 ...) zeigten in
+// WhatsApp & Co. gar kein Bild. Sie bekommen og-image.png (1200 x 630).
+const OG_STANDARD = `<meta property="og:image" content="${BASE_URL}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">`;
+function mitVorschaubild(pfad, inhalt) {
+  if (!pfad.endsWith(".html") || !inhalt.includes("</head>")) return inhalt;
+  let zusatz = "";
+  if (!inhalt.includes('property="og:image"')) zusatz += OG_STANDARD + "\n";
+  if (!inhalt.includes('name="twitter:card"')) zusatz += '<meta name="twitter:card" content="summary_large_image">\n';
+  return zusatz ? inhalt.replace("</head>", zusatz + "</head>") : inhalt;
+}
+
+async function schreibeWennGeaendert(pfad, roh) {
+  const inhalt = mitVorschaubild(pfad, roh);
   try {
     const alt = await fs.readFile(pfad, "utf-8");
     if (alt === inhalt) return false;
@@ -1767,7 +1782,7 @@ function vorabKarten(filme) {
         const fallback = `onload="if(this.naturalWidth<=120){${wechsel}}" onerror="${wechsel}"`;
         bild = `<div class="poster-yt "><img class="poster-yt-bg" src="${hoch}" ${fallback} alt="" aria-hidden="true"><img class="poster-yt-img" src="${hoch}" ${fallback} ${laden} alt="${escapeHtml(m.title)}"></div>`;
       }
-      return `<a class="card" href="/${FILM_DIR}/${m.slug}"><div class="poster-frame">${m.matchConfidence === "niedrig" ? '<div class="low-confidence" title="Zuordnung unsicher">?</div>' : ""}${m.fsk ? `<div class="fsk-badge">FSK ${escapeHtml(String(m.fsk))}</div>` : ""}<button class="fav " data-fav="${m.videoId}">♥</button>${bild}</div><div class="meta"><div>${escapeHtml(m.title)}</div><div class="year">${jahrVon(m)} · ${escapeHtml(genreNamen(m.genreIds).slice(0, 2).join(", "))}</div></div></a>`;
+      return `<a class="card" href="/${FILM_DIR}/${m.slug}"><div class="poster-frame">${m.matchConfidence === "niedrig" ? '<div class="low-confidence" title="Zuordnung unsicher">?</div>' : ""}${m.fsk ? `<div class="fsk-badge">FSK ${escapeHtml(String(m.fsk))}</div>` : ""}<button class="fav " data-fav="${m.videoId}" aria-label="Merken" aria-pressed="false">♥</button>${bild}</div><div class="meta"><div>${escapeHtml(m.title)}</div><div class="year">${jahrVon(m)} · ${escapeHtml(genreNamen(m.genreIds).slice(0, 2).join(", "))}</div></div></a>`;
     })
     .join("");
   return { html, anzahl: imIndex.length, ids: reihe.map((m) => m.videoId) };
@@ -2296,7 +2311,10 @@ function baueStartseite(filme, thema = null) {
 <link rel="alternate" type="application/rss+xml" title="tubefilme: neue Filme" href="${BASE_URL}/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kostenlose YouTube-Filme: ${anzahl} ganze Filme auf Deutsch">
-<meta property="og:image" content="${BASE_URL}/icon-512.png">
+<meta property="og:image" content="${BASE_URL}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="${escapeHtml(beschreibung)}">
 <meta property="og:url" content="${BASE_URL}/">
 <link rel="preconnect" href="https://image.tmdb.org">
