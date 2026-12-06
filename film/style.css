@@ -9,7 +9,12 @@ body{min-height:100vh;display:flex;flex-direction:column}
 body>*{width:100%;box-sizing:border-box;flex-shrink:0}
 body>footer{margin-top:auto}
 header.top{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid #2a2a2a}
-header.top .marke{font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;white-space:nowrap}
+header.top .marke{font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center}
+/* Filmstreifen-Symbol vor dem Schriftzug (seit 06.12.2026) */
+header.top .marke-symbol{flex:none;margin-right:8px}
+/* Unter 1400 px nur der Würfel ohne "Zufall" -- sonst rutschen bei 1280 px
+   Breite Entdecken/Merkliste in eine zweite Zeile (Symbol kostet 32 px) */
+@media(max-width:1400px){header.top .knopf-text{display:none}}
 header.top .marke span{color:var(--accent)}
 header.top .kopf-form{display:contents}
 header.top .search-wrap{position:relative;flex:1;min-width:180px;max-width:360px}
