@@ -27,9 +27,11 @@ header.top .umbruch,header.top .filter-knopf{display:none}
    "Filter" -- vorher war der Kopf rund 210 px hoch, jetzt rund 110 px. */
 @media(max-width:640px){
   header.top{position:static;gap:8px;padding:10px 14px}
-  header.top .marke{font-size:18px;order:0}
+  header.top .marke{font-size:18px;order:0;min-height:44px;display:inline-flex;align-items:center}
   header.top nav{order:1;margin-left:auto;gap:12px}
   header.top nav a.knopf{padding:8px 12px}
+  /* Tippflächen mind. 44 px hoch (06.12.2026, vorher 21 px) */
+  header.top nav a{min-height:44px;display:inline-flex;align-items:center}
   header.top .umbruch{display:block;order:2;flex-basis:100%;height:0}
   header.top .search-wrap{order:3;flex:1 1 0;min-width:0;max-width:none}
   header.top .filter-knopf{order:4;display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:8px;border:1px solid #333;background:#1a1a1a;color:var(--text);font-size:14px;font-family:inherit;cursor:pointer}
@@ -109,7 +111,7 @@ footer .fuss-nav a,footer .recht a{color:inherit}
 .quellen .faq summary{cursor:pointer;font-weight:600}
 .quellen .faq p{color:#d4d4d4;line-height:1.55;font-size:15px}
 .sprung{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:14px}
-.sprung a{color:var(--text-dim)}
+.sprung a{color:var(--text-dim);display:inline-block;padding:4px 0}
 .kategorie-text a{color:var(--text)}
 .leise{color:var(--text-dim);font-weight:normal}
 .liste{list-style:none;margin:20px 0 0;padding:0}

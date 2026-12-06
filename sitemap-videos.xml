@@ -112103,4 +112103,43 @@ Gemeinsam machen sich Petros, sein Hund Uzo und Opa auf die abenteuerliche Reise
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/abwaerts-ins-grauen</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-Aa7_FzCw3A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Abwärts ins Grauen (1985) – ganzer Film auf Deutsch</video:title>
+      <video:description>Ein Liebespaar entdeckt auf einer Bergwanderung eine mysteriöse Mine, in deren Stollen sich ein Grab befindet. Als der Mann das Grabkreuz herauszieht, bebt die Erde und lässt ein glibberiges Monster frei. Zur gleichen Zeit begibt sich eine Gruppe von Freizeit-Bergleuten in die Mine, um sie zu untersuchen...</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-Aa7_FzCw3A</video:player_loc>
+      <video:duration>5522</video:duration>
+      <video:publication_date>2026-12-06T17:00:25Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/top-gunner</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BNq2VQa5ucM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Top Gunner (2020) – ganzer Film auf Deutsch</video:title>
+      <video:description>Die US-Kampfjetpiloten Lt. Brown (Carol Anne Watts), Lt. Marcus und Lt. Spielman (Julian Cavett) haben gerade frisch ihre Ausbildung abgeschlossen und dienen seitdem auf einer abgelegenen US-Air Force-Luftwaffentrainingsbasis. Unter der Leitung des kriegserprobten Colonels (Eric Roberts) ist es nun ihre Aufgabe, eine neu entwickelte, genverändernde Biowaffe aus russischem Besitz vor einer russischen Kommandoeinheit zu beschützen. Die Russen wollen ihre Waffe natürlich wieder in ihren Besitz bringen. Die Uhr tickt und es kommt zu einem internationalen Zwischenfall, der einen Krieg zwischen den Vereinigten Staaten und Russland auslösen könnte ...</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BNq2VQa5ucM</video:player_loc>
+      <video:duration>5040</video:duration>
+      <video:publication_date>2026-12-06T17:00:19Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/the-field-guide-to-evil</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/a2RTBSrErtQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Field Guide to Evil (2019) – ganzer Film auf Deutsch</video:title>
+      <video:description>Acht Regisseure aus verschiedenen Teilen der Erde inszenierten für diese internationale, düstere Horror-Anthologie eine einzigartige Sammlung von Mythen und Sagenwelten aus ihren Herkunftsländern. Die ursprünglichen Geschichten von Dämonen, Kryptiden und anderen Monstern wurden geschaffen, um den dunkelsten Ängsten der Menschheit Logik zu verleihen und legten den Grundstein für das, was wir heute als Horror-Genre kennen. Ein wahres Handbuch des Grauens!</video:description>
+      <video:player_loc>https://www.youtube.com/embed/a2RTBSrErtQ</video:player_loc>
+      <video:duration>7075</video:duration>
+      <video:publication_date>2026-12-06T17:00:05Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>

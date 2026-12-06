@@ -11832,5 +11832,15 @@
     "title": "Ballerina",
     "tmdbId": 312858,
     "channelName": "Planet Movies"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 120 min, Video 68 min) -- wird neu gesucht",
+    "videoId": "APKdpIOOsww",
+    "youtubeTitle": "Doorways - Die 4. Dimension (1993) | Ganzer Film auf Deutsch",
+    "title": "Doorways",
+    "tmdbId": 1080420,
+    "channelName": "CineCult Reloaded"
   }
 ]
