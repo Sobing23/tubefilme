@@ -55,6 +55,65 @@ const SUCHEN = [
 // Kanalsuche (Rechteinhaber nennen sich in der Kanalbeschreibung)
 const KANAL_SUCHEN = ["PLAION PICTURES", "Spielfilme kostenlos lizenziert", "ganze Filme deutsch Kanal"];
 
+// Runde 2 (seit 06.12.2026, SUCHRUNDE=2): andere Begriffe, weil Runde 1 immer
+// dieselben Kanäle findet -- Nischen, Jahrzehnte, und die Namen deutscher
+// Verleiher und Labels als Kanalsuche.
+const SUCHEN_2 = [
+  "ganzer film deutsch 2026",
+  "neuer film in voller länge deutsch",
+  "spielfilm deutsch hd komplett",
+  "klassiker der filmgeschichte deutsch ganzer film",
+  "film noir deutsch ganzer film",
+  "stummfilm deutsch ganzer film",
+  "defa film ganzer film",
+  "deutscher film 50er jahre ganzer film",
+  "70er jahre film deutsch ganzer film",
+  "80er jahre actionfilm deutsch ganzer film",
+  "eastern ganzer film deutsch",
+  "italowestern ganzer film deutsch",
+  "monsterfilm ganzer film deutsch",
+  "endzeitfilm ganzer film deutsch",
+  "psychothriller ganzer film deutsch",
+  "romantische komödie ganzer film deutsch",
+  "musikfilm ganzer film deutsch",
+  "sportfilm ganzer film deutsch",
+  "abenteuerfilm für kinder ganzer film deutsch",
+  "märchenfilm ganzer film deutsch",
+  "anime film deutsch ganzer film",
+  "arthouse film deutsch ganzer film",
+  "independent film deutsch ganzer film",
+  "wahre begebenheit film deutsch ganzer film",
+  "tv film deutsch ganzer film zdf ard klassiker",
+];
+const KANAL_SUCHEN_2 = [
+  "Tiberius Film",
+  "Busch Media Group",
+  "Lighthouse Home Entertainment",
+  "Great Movies",
+  "SchröderMedia",
+  "KSM Film",
+  "Pidax Film",
+  "Filmjuwelen",
+  "Splendid Film",
+  "Ascot Elite",
+  "EuroVideo",
+  "Eurovideo Medien",
+  "capelight pictures",
+  "Koch Films",
+  "MFA+ FilmDistribution",
+  "Meteor Film",
+  "White Pearl Movies",
+  "justbridge entertainment",
+  "Indeed Film",
+  "UCM.ONE",
+  "Alive AG Film",
+  "Beta Film",
+  "Constantin Film ganze Filme",
+  "Filmverleih offizieller Kanal ganze Filme",
+  "kostenlose Filme offiziell lizenziert deutsch",
+];
+const RUNDE = process.env.SUCHRUNDE === "2" ? 2 : 1;
+
 const LIZENZ = /lizenz|lizenziert|licen[cs]e|rechteinhaber|rights holder|offiziell(er)? kanal|official channel|vertrieb|verleih|distribut|©|℗|gmbh|ltd\.?|inc\.?|pictures|entertainment|home entertainment/i;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -96,18 +155,18 @@ async function main() {
     if (titel && t.titel.length < 5) t.titel.push(titel);
   };
   let bekannteTreffer = 0;
-  for (const q of SUCHEN) {
+  for (const q of RUNDE === 2 ? SUCHEN_2 : SUCHEN) {
     const j = await api("search", { part: "snippet", q, type: "video", videoDuration: "long", relevanceLanguage: "de", regionCode: "DE", maxResults: "50" }, 100);
     for (const it of j.items || []) {
       if (bekannt.has(it.snippet.channelId)) bekannteTreffer++;
       merke(it.snippet.channelId, it.snippet.channelTitle, q, it.snippet.title);
     }
   }
-  for (const q of KANAL_SUCHEN) {
+  for (const q of RUNDE === 2 ? KANAL_SUCHEN_2 : KANAL_SUCHEN) {
     const j = await api("search", { part: "snippet", q, type: "channel", relevanceLanguage: "de", regionCode: "DE", maxResults: "50" }, 100);
     for (const it of j.items || []) merke(it.snippet.channelId, it.snippet.channelTitle, `Kanal: ${q}`, null);
   }
-  console.log(`Kanalsuche: ${SUCHEN.length + KANAL_SUCHEN.length} Suchen, ${bekannteTreffer} Treffer bei bekannten Kanälen, ${treffer.size} neue Kanäle.`);
+  console.log(`Kanalsuche Runde ${RUNDE}: ${RUNDE === 2 ? SUCHEN_2.length + KANAL_SUCHEN_2.length : SUCHEN.length + KANAL_SUCHEN.length} Suchen, ${bekannteTreffer} Treffer bei bekannten Kanälen, ${treffer.size} neue Kanäle.`);
 
   // 2. Steckbriefe (die meistgetroffenen zuerst)
   const kandidaten = [...treffer.values()].sort((a, b) => b.anzahl - a.anzahl).slice(0, MAX_KANDIDATEN);
