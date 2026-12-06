@@ -688,6 +688,8 @@ Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 
 - **YouTube** liefert keine FSK, nur „altersbeschränkt“ bei 242 Videos; als „FSK 18“ gelesen stimmt das nur zu 59 % — unbrauchbar als FSK-Quelle. Aber: Altersbeschränkte Videos verlangen eine Anmeldung und lassen sich eingebettet meist nicht abspielen — offen, ob check-availability.js das erkennen sollte.
 - Für die übrigen rund 4.000 Lücken gibt es keine frei nutzbare Quelle.
 
+**FSK aus Wikidata** (`scripts/fetch-fsk-wikidata.js`, im Scan nach fetch-fsk.js): füllt nur Lücken, überschreibt nie eine FSK von TMDB; Marke `fskQuelle: "wikidata"`; bei mehreren Freigaben zählt die höchste. Fällt Wikidata aus oder liefert weniger als 5.000 Filme, ändert der Schritt nichts und der Scan läuft weiter. Rund jede siebte dieser Angaben dürfte eine Stufe danebenliegen (Messlauf: 86 % Übereinstimmung).
+
 ## Rundgang vom 06.12.2026
 
 **Fehlzuordnungen bei bekannten Filmen.** Beim Durchsehen der neuen Bestenlisten fielen Blockbuster auf, die es auf diesen Kanälen nicht geben kann: „Ballerina“ (John Wick, 2025) bei Planet Movies, „Alien“ (1979) bei CiNENET SciFi, „Tarzan“ (Disney) bei FFF Kino. Ursache jedes Mal ein gleichnamiger kleiner Film.

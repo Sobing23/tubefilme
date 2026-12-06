@@ -121,6 +121,11 @@ jobs:
           TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
         run: node scripts/fetch-fsk.js
 
+      # Lücken (TMDB hat keine deutsche Freigabe) aus Wikidata füllen.
+      # Fällt Wikidata aus, ändert der Schritt nichts und der Scan läuft weiter.
+      - name: FSK-Lücken aus Wikidata füllen
+        run: node scripts/fetch-fsk-wikidata.js
+
       # Filme mit TMDB-Treffer ohne Poster: alle Poster in allen Sprachen
       # abfragen, sonst als geprüft markieren (erneut nach 30 Tagen).
       # Stimmenzahl von TMDB für gewichtete Bewertungen (Top 10, Sortierung
