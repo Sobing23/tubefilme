@@ -3912,5 +3912,35 @@
     "title": "Power of Rome",
     "tmdbId": 799299,
     "channelName": "Deutsch Film Hub"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "5YOK63mX6W8",
+    "youtubeTitle": "DER KANDIDAT | Kompletter Film | Deutsch",
+    "title": "Der Kandidat",
+    "tmdbId": 349128,
+    "channelName": "ARTHAUS"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "BFElTiCIlkw",
+    "youtubeTitle": "AFRICAN SAFARI | Kompletter Film | Deutsch",
+    "title": "African Safari 3D",
+    "tmdbId": 225570,
+    "channelName": "ARTHAUS"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "UYOeDWlpoeM",
+    "youtubeTitle": "Easy Rider: The Ride Back | 70 Jahre Motorrad-Leidenschaft & Familienkonflikte | Ganzer Film",
+    "title": "Easy Rider",
+    "tmdbId": 217642,
+    "channelName": "myMOVIE Action"
   }
 ]
