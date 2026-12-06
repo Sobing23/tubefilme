@@ -388893,23 +388893,42 @@
     "publishedAt": "2024-05-21T19:40:43Z",
     "channelName": "FFF Kino",
     "channelId": "UCZJ6YfaiyPINSInT6i7VzaQ",
-    "tmdbId": null,
+    "tmdbId": 979189,
     "title": "Tarzan: The Epic Adventures",
-    "originalTitle": null,
+    "originalTitle": "Tarzan: The Epic Adventures",
     "overview": "Wenn Sie Legend Of Tarzan und Robin Hood mögen, dürfen Sie sich diesen spannenden Abenteurfilm aus den 90er Jahren mit Joe Lara in der Hauptrolle nicht entgehen lassen. Gerade als er bereit ist, der Zivilisation den Rücken zu kehren, wird Tarzan zusammen mit der schönen Colette vom Waffenhändler Nikolai Rokoff und seinem Handlanger gefangen genommen. Dem Herrn des Dschungels gelingt die Flucht und er rennt los, um Rokoffs schändliche Pläne zu vereiteln. Aber der Bösewicht hat sich bereits mit Königin Mara von den Flesh Eaters im Erdkern zusammengetan.",
-    "releaseDate": "1996-01-01",
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Titel aus der Videobeschreibung ermittelt -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
+    "releaseDate": "1996-08-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yTiOKiPZcJ5yqa8RHP5kwxQGYnF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ct602KHHVsvZKIIpgh6mHEcHCQ.jpg",
+    "voteAverage": 6.6,
+    "genreIds": [
+      12,
+      10770,
+      28,
+      14
+    ],
+    "matchSource": "korrektur",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Tarzan: The Epic Adventures\"",
+    "runtime": 90,
+    "plausibel": "korrekturtitel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Joe Lara",
+      "Andrew Divoff",
+      "Ralph Wilcox",
+      "Nicholas Worth",
+      "Cory Everson"
+    ],
+    "director": [
+      "Brian Yuzna"
+    ],
+    "writer": [
+      "Burton Armus"
+    ],
     "fsk": null,
-    "titelKorrigiert": true,
+    "voteCount": 4,
+    "stimmenStand": "2026-12-06",
     "slug": "tarzan-the-epic-adventures"
   },
   {
@@ -388920,29 +388939,42 @@
     "publishedAt": "2024-08-18T16:00:06Z",
     "channelName": "CiNENET SciFi",
     "channelId": "UCt1Z0c9gr47RExl_5FHEdWQ",
-    "tmdbId": null,
-    "title": "Alien 2 - Sulla Terra",
-    "originalTitle": null,
-    "overview": "Ein Raumschiff landet nach einer fehlgeschlagenen Mission wieder auf der Erde, aber die Astronauten wurden durch abscheuliche Kreaturen ersetzt, die in den Körper von Menschen eindringen und sie explodieren lassen können. Bei Kontakt mit den Wesen, muss Gruppe von Höhlenforschern um ihr Leben kämpfen.",
-    "releaseDate": "1980-01-01",
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
+    "tmdbId": 42872,
+    "title": "Alien - Die Saat des Grauens kehrt zurück",
+    "originalTitle": "Alien 2 - Sulla terra",
+    "overview": "Die NASA treibt die Erforschung des Weltraums voran und schickt immer wieder Astronauten ins All. Die letzte Raumkapsel, die zur Erde zurückkehrt, ist jedoch leer, von der Besatzung fehlt jede Spur. In der Nähe des Landeplatzes sind gerade einige Höhlenforscher dabei, die hiesige Unterwelt zu erkunden. Sie entdecken einen seltsamen Stein und nehmen ihn mit. Dass es sich dabei nicht um ein Stück Fels, sondern um eine außerirdische Lebensform handelt, merken sie erst im Laufe der Expedition, als sie tief im Inneren des Berges sind ... doch dann ist es schon zu spät - das Monster tötet fast alle Mitglieder der Expedition. Für die Überlebenden beginnt ein Wettlauf um Leben und Tod, denn der Killer aus dem All ist bereits auf dem Weg zur nächsten Stadt ...",
+    "releaseDate": "1980-04-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oqb4fEgk0k0orq64RmlQX13a865.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qB9ByLtpl0soAgntH9sIOUxReVx.jpg",
+    "voteAverage": 3.5,
     "genreIds": [
+      27,
       878
     ],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Titel aus der Videobeschreibung ermittelt -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "titelKorrigiert": true,
-    "overviewQuelle": "youtube",
-    "slug": "alien-2-sulla-terra",
-    "videoJahr": 1980,
-    "angabenQuelle": "youtube"
+    "matchSource": "korrektur",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Alien 2 - Sulla Terra\"",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Belinda Mayne",
+      "Mark Bodin",
+      "Michele Soavi",
+      "Benedetta Fantoli",
+      "Roberto Barrese"
+    ],
+    "director": [
+      "Biagio Proietti",
+      "Ciro Ippolito"
+    ],
+    "writer": [
+      "Ciro Ippolito"
+    ],
+    "fsk": "16",
+    "voteCount": 82,
+    "stimmenStand": "2026-12-06",
+    "slug": "alien-die-saat-des-grauens-kehrt-zurueck-2"
   },
   {
     "videoId": "6LGIBqnA-jk",
@@ -388973,5 +389005,40 @@
     "slug": "legacy-3",
     "videoJahr": 2011,
     "angabenQuelle": "youtube"
+  },
+  {
+    "videoId": "Ua-Kdcb2Q3U",
+    "youtubeTitle": "Ballerina | visuell imponierender Film mit beeindruckenden Tanzszenen | ganzer Film in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Ua-Kdcb2Q3U/hqdefault.jpg",
+    "duration": "PT2H11M39S",
+    "publishedAt": "2023-09-22T09:28:08Z",
+    "channelName": "Planet Movies",
+    "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw",
+    "tmdbId": null,
+    "title": "Ballerina",
+    "originalTitle": null,
+    "overview": "Als Yulia eines Tages auf einen alten Balletttänzer trifft, öffnet sich eine Türe zur glitzernden Welt des Balletts. Er erkennt ihr großes Talent und bringt sie auf die Ballettschule des legendären Bolschoi-Theaters. Doch vor dem Glanz und dem Ruhm sind ab sofort harte Arbeit, Neid und der ständige Ehrgeiz, noch besser zu werden ihr Alltag. Yulia will ihre strenge Lehrerin Galina und den brillanten Choreographen Antoin überzeugen und so ihren Platz in der ersten Reihe als Primaballerina erkämpfen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Alisa Freundlich",
+      "Valentine Telichkina",
+      "Alexander Domogarow",
+      "Nicolas Le Riche",
+      "Margarita Simonowa"
+    ],
+    "director": [
+      "Valeriy Todorovskiy"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "ballerina"
   }
 ]
