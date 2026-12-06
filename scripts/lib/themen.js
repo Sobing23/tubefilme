@@ -5,7 +5,7 @@
 // Ausschluss nicht greift. In einer Regel müssen alle genannten Bedingungen
 // passen (siehe _hinweis in config/themen.json).
 
-const jahr = (m) => parseInt(String(m.releaseDate || "").slice(0, 4), 10) || 0;
+const jahr = (m) => parseInt(String(m.releaseDate || "").slice(0, 4), 10) || m.videoJahr || 0;
 const fskWert = (m) => String(m.fsk ?? "").replace(/\D/g, "");
 
 function regelPasst(r, m, re) {

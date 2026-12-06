@@ -673,6 +673,21 @@ Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 13
 
 Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
 
+## Angaben aus dem Video, strukturierte Daten, FSK-Messlauf (06.12.2026 abends)
+
+**Angaben aus dem Video** (`scripts/fill-from-video.js`, `scripts/lib/video-angaben.js`, im Scan vor fetch-cast.js): Für Filme ohne TMDB-Zuordnung werden Jahr, Regie und Besetzung aus Videotitel und YouTube-Beschreibung übernommen („Regie:“, „Regisseur:“, „Darsteller:“, „Schauspieler:“, „Mit:“, „Cast:“ auch mit einer Zeile je Person, „Jahr:“, „Land/Jahr:“, „(1994)“ im Titel). Erster Lauf: 738 von 1.354 Filmen (Jahr 408, Regie 557, Besetzung 458), Personenseiten 724 → 767.
+- Felder: `cast`, `director`, `videoJahr`, Marke `angabenQuelle: "youtube"`. `jahrVon()` in build-site.js fällt auf `videoJahr` zurück (Filmseite, Jahrzehnt-Filter, Index, Themenregeln).
+- Streng: Ein Name braucht 2 bis 4 groß geschriebene Wörter, keine Ziffern/Links; lieber keine Angabe als eine falsche. Geprüft an 1.580 verschiedenen Namen, kein Fehlgriff in der Stichprobe.
+- Bekommt ein Film später eine TMDB-Zuordnung, räumt das Skript die YouTube-Angaben ab und fetch-cast.js holt im selben Lauf die TMDB-Besetzung.
+- Das Jahr im Videotitel ist bei CiNENET teils das deutsche Veröffentlichungsjahr, nicht das Produktionsjahr.
+
+**Strukturierte Daten der Filmseiten** (Movie): zusätzlich `duration` (TMDB-Laufzeit, sonst Videolänge), `contentRating` („FSK 12“), `inLanguage: de`, `isAccessibleForFree: true`, `sameAs` (TMDB-Eintrag, macht gleichnamige Filme eindeutig), `datePublished` auch aus `videoJahr`.
+
+**FSK-Messlauf** (Workflow „FSK-Messlauf“, `scripts/fsk-messlauf.js`, nur Bericht): 4.515 von 8.653 Filmen ohne FSK.
+- **Wikidata** (FSK-Feld P1981 über TMDB-Nummer P4947, 19.313 Filme): würde 497 Lücken füllen (0: 31, 6: 64, 12: 204, 16: 150, 18: 48). Kontrolle an 1.415 Filmen mit vorhandener FSK: 86 % gleich; Abweichungen fast immer eine Stufe (Neuprüfungen, Schnittfassungen).
+- **YouTube** liefert keine FSK, nur „altersbeschränkt“ bei 242 Videos; als „FSK 18“ gelesen stimmt das nur zu 59 % — unbrauchbar als FSK-Quelle. Aber: Altersbeschränkte Videos verlangen eine Anmeldung und lassen sich eingebettet meist nicht abspielen — offen, ob check-availability.js das erkennen sollte.
+- Für die übrigen rund 4.000 Lücken gibt es keine frei nutzbare Quelle.
+
 ## Rundgang vom 06.12.2026
 
 **Fehlzuordnungen bei bekannten Filmen.** Beim Durchsehen der neuen Bestenlisten fielen Blockbuster auf, die es auf diesen Kanälen nicht geben kann: „Ballerina“ (John Wick, 2025) bei Planet Movies, „Alien“ (1979) bei CiNENET SciFi, „Tarzan“ (Disney) bei FFF Kino. Ursache jedes Mal ein gleichnamiger kleiner Film.

@@ -105,6 +105,12 @@ jobs:
       - name: Mehrfacheinträge zusammenführen
         run: node scripts/merge-duplicates.js
 
+      # Filme ohne TMDB-Daten: Jahr, Regie und Besetzung aus der YouTube-
+      # Beschreibung übernehmen; bei inzwischen gefundenen Filmen wieder
+      # abräumen, damit der nächste Schritt die TMDB-Besetzung holt.
+      - name: Angaben aus dem Video übernehmen (Filme ohne TMDB)
+        run: node scripts/fill-from-video.js
+
       - name: Cast-Daten für Schauspieler-Suche nachladen
         env:
           TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}

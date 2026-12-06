@@ -222,8 +222,16 @@ function istAlteAdresse(slug, titel) {
   return !new RegExp(`^${basis.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}-\\d+$`).test(slug);
 }
 
+// Jahr laut TMDB, sonst das im Video genannte (videoJahr, fill-from-video.js)
 function jahrVon(m) {
-  return (m.releaseDate || "").slice(0, 4) || "";
+  return (m.releaseDate || "").slice(0, 4) || (m.videoJahr ? String(m.videoJahr) : "");
+}
+
+// Laufzeit in Minuten: TMDB, sonst Videolänge
+function minutenVon(m) {
+  if (m.runtime > 0) return m.runtime;
+  const x = String(m.duration || "").match(/PT(?:(\d+)H)?(?:(\d+)M)?/);
+  return x ? (parseInt(x[1] || 0, 10) * 60 + parseInt(x[2] || 0, 10)) : 0;
 }
 
 function genreNamen(ids) {
@@ -831,7 +839,15 @@ function filmSeite(m, aehnliche) {
     ...(m.originalTitle && m.originalTitle !== m.title ? { alternateName: m.originalTitle } : {}),
     ...(m.overview ? { description: m.overview } : {}),
     ...(poster ? { image: poster } : {}),
-    ...(m.releaseDate ? { datePublished: m.releaseDate } : {}),
+    ...(m.releaseDate ? { datePublished: m.releaseDate } : m.videoJahr ? { datePublished: String(m.videoJahr) } : {}),
+    // Seit 06.12.2026 für Suchmaschinen und KI-Crawler: Laufzeit, FSK,
+    // Sprache, "kostenlos" und der Verweis auf den TMDB-Eintrag (macht
+    // gleichnamige Filme eindeutig)
+    ...(minutenVon(m) ? { duration: `PT${minutenVon(m)}M` } : {}),
+    ...(m.fsk != null && m.fsk !== "" ? { contentRating: `FSK ${String(m.fsk).replace(/\D/g, "")}` } : {}),
+    inLanguage: "de",
+    isAccessibleForFree: true,
+    ...(m.tmdbId ? { sameAs: [`https://www.themoviedb.org/movie/${m.tmdbId}`] } : {}),
     ...(genres.length ? { genre: genres } : {}),
     ...(m.director && m.director.length
       ? { director: m.director.map((n) => ({ "@type": "Person", name: n })) }
@@ -860,7 +876,7 @@ function filmSeite(m, aehnliche) {
     jahr,
     m.duration ? dauerLesbar(m.duration) : "",
     genres.length ? "@@GENRES@@" : "",
-    m.fsk ? `FSK ${m.fsk}` : "",
+    m.fsk ? `FSK ${String(m.fsk).replace(/\D/g, "")}` : "",
     m.voteAverage ? `★ ${Number(m.voteAverage).toFixed(1)}` : "",
   ].filter(Boolean).join(" · ");
 
@@ -1084,7 +1100,7 @@ function kopfAuswahlErmitteln(filme) {
   for (const m of filme) {
     if (m.verfuegbar === false) continue;
     (m.genreIds || []).forEach((id) => GENRES[id] && genres.add(GENRES[id]));
-    const j = parseInt((m.releaseDate || "").slice(0, 4), 10);
+    const j = parseInt(jahrVon(m), 10);
     if (j > 1880 && j < 2100) jahrzehnte.add(Math.floor(j / 10) * 10);
   }
   KOPF_GENRES = [...genres].sort((a, b) => a.localeCompare(b, "de"));
