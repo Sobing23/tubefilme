@@ -304,6 +304,79 @@
       "minStimmen": 30,
       "anzahl": 25,
       "thema": "martial-arts-filme"
+    },
+    {
+      "slug": "beste-filme-der-70er",
+      "titel": "Die besten kostenlosen Filme der 70er auf YouTube",
+      "kurz": "Filme der 70er",
+      "einleitung": "New Hollywood, Eurocrime und Kung-Fu-Welle: die bestbewerteten Filme aus den Jahren 1970 bis 1979, die gerade kostenlos und auf Deutsch auf YouTube laufen.",
+      "minStimmen": 100,
+      "regeln": [
+        {
+          "jahrVon": 1970,
+          "jahrBis": 1979
+        }
+      ],
+      "anzahl": 25
+    },
+    {
+      "slug": "beste-filme-der-2000er",
+      "titel": "Die besten kostenlosen Filme der 2000er auf YouTube",
+      "kurz": "Filme der 2000er",
+      "einleitung": "Die bestbewerteten Filme aus den Jahren 2000 bis 2009, die gerade kostenlos und auf Deutsch auf YouTube laufen.",
+      "minStimmen": 200,
+      "regeln": [
+        {
+          "jahrVon": 2000,
+          "jahrBis": 2009
+        }
+      ],
+      "anzahl": 25
+    },
+    {
+      "slug": "beste-filme-der-2010er",
+      "titel": "Die besten kostenlosen Filme der 2010er auf YouTube",
+      "kurz": "Filme der 2010er",
+      "einleitung": "Die bestbewerteten Filme aus den Jahren 2010 bis 2019, die gerade kostenlos und auf Deutsch auf YouTube laufen.",
+      "minStimmen": 200,
+      "regeln": [
+        {
+          "jahrVon": 2010,
+          "jahrBis": 2019
+        }
+      ],
+      "anzahl": 25
+    },
+    {
+      "slug": "beste-neue-filme",
+      "titel": "Die besten kostenlosen neuen Filme auf YouTube",
+      "kurz": "Neue Filme ab 2020",
+      "einleitung": "Aktuelles Kino zum Nulltarif: die bestbewerteten Filme ab 2020, die gerade kostenlos und auf Deutsch auf YouTube laufen.",
+      "minStimmen": 100,
+      "regeln": [
+        {
+          "jahrVon": 2020
+        }
+      ],
+      "anzahl": 25
+    },
+    {
+      "slug": "beste-weihnachts-liebesfilme",
+      "titel": "Die besten kostenlosen Weihnachts-Liebesfilme auf YouTube",
+      "kurz": "Weihnachts-Liebesfilme",
+      "einleitung": "Romantik unterm Tannenbaum: die bestbewerteten Liebesfilme zur Weihnachtszeit, die gerade kostenlos und auf Deutsch auf YouTube laufen.",
+      "minStimmen": 15,
+      "thema": "weihnachts-liebesfilme",
+      "anzahl": 25
+    },
+    {
+      "slug": "beste-filme-ueber-den-zweiten-weltkrieg",
+      "titel": "Die besten kostenlosen Filme über den Zweiten Weltkrieg auf YouTube",
+      "kurz": "Zweiter Weltkrieg",
+      "einleitung": "Front, Widerstand und Heimatfront: die bestbewerteten Filme über die Jahre 1939 bis 1945, die gerade kostenlos und auf Deutsch auf YouTube laufen.",
+      "minStimmen": 50,
+      "thema": "filme-ueber-den-zweiten-weltkrieg",
+      "anzahl": 25
     }
   ]
 }

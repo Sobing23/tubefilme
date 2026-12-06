@@ -67,7 +67,7 @@ jobs:
         run: |
           git config user.name "tubefilme-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ film/ genre/ jahrzehnt/ thema/ person/ kanal/ liste/ index.html alle.html quellen.html neu.html feed.xml impressum.html datenschutz.html sitemap.xml sitemap-videos.xml robots.txt llms.txt
+          git add data/ film/ genre/ jahrzehnt/ thema/ person/ kanal/ liste/ index.html alle.html quellen.html neu.html 404.html feed.xml impressum.html datenschutz.html sitemap.xml sitemap-videos.xml robots.txt llms.txt
           if git diff --staged --quiet; then
             echo "Keine Änderungen."
             exit 0

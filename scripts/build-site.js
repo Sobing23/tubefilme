@@ -374,7 +374,8 @@ function personenLinks(namen) {
 // match-tmdb.js nicht) und die Regie; wer beides war, zählt einmal.
 // Ausgelassen: Platzhalter ("K.A.") und Namen ohne lateinische Buchstaben
 // (der Slug wäre leer).
-const PERSON_MIN = 8;
+// 6 statt 8 seit 06.12.2026 (726 statt 334 Seiten)
+const PERSON_MIN = 6;
 const PERSON_DIR = "person";
 const PERSON_PLATZHALTER = /^(k\.?\s?a\.?|n\/?a|unbekannt|unknown|various|diverse)$/i;
 let PERSONEN = new Map(); // Name -> { name, slug, filme, spielt, regie }
@@ -805,6 +806,23 @@ function filmSeite(m, aehnliche) {
   const beschreibung = metaBeschreibung(m);
   const url = `${BASE_URL}/${FILM_DIR}/${m.slug}`;
 
+  // Brotkrumen (seit 06.12.2026): Startseite › erstes Genre mit eigener
+  // Seite › Film -- sichtbar und als BreadcrumbList
+  const krumeGenre = genres.find((g) => GENRE_SEITEN[g]) || null;
+  const krumen = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Startseite", item: `${BASE_URL}/` },
+      ...(krumeGenre ? [{ "@type": "ListItem", position: 2, name: GENRE_SEITEN[krumeGenre][1], item: `${BASE_URL}${genreSeitenLink(krumeGenre)}` }] : []),
+      { "@type": "ListItem", position: krumeGenre ? 3 : 2, name: m.title, item: url },
+    ],
+  };
+  // "Auf YouTube seit ..." -- Upload-Monat des Videos
+  const hochgeladen = /^\d{4}-\d{2}/.test(m.publishedAt || "")
+    ? new Date(`${m.publishedAt.slice(0, 7)}-15T12:00:00Z`).toLocaleDateString("de-DE", { month: "long", year: "numeric", timeZone: "UTC" })
+    : "";
+
   // Strukturierte Daten, damit Suchmaschinen den Inhalt als Film erkennen
   const strukturiert = {
     "@context": "https://schema.org",
@@ -870,12 +888,14 @@ ${poster ? `<meta property="og:image" content="${escapeHtml(poster)}">` : ""}
 <meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify(strukturiert)}</script>
+<script type="application/ld+json">${JSON.stringify(krumen).replace(/</g, "\\u003c")}</script>
 ${ICON_KOPF}
 <link rel="stylesheet" href="/film/style.css?v=${CSS_VERSION}">
 </head>
 <body>
 ${kopfbereich()}
 <main>
+  <nav class="brotkrumen" aria-label="Pfad"><a href="/">Startseite</a>${krumeGenre ? ` › <a href="${genreSeitenLink(krumeGenre)}">${escapeHtml(GENRE_SEITEN[krumeGenre][1])}</a>` : ""} › <span>${escapeHtml(m.title)}</span></nav>
   <h1>${escapeHtml(m.title)}</h1>
   ${nichtVerfuegbar ? "" : `<p class="frei">Ganzer Film · kostenlos auf YouTube · Deutsch</p>`}
   <div class="sub">${escapeHtml(infoZeile).replace("@@GENRES@@", genres.map((g) => `<a href="${genreSeitenLink(g)}">${escapeHtml(g)}</a>`).join(", "))}</div>
@@ -896,7 +916,7 @@ ${kopfbereich()}
     ${m.director && m.director.length ? `<p><span class="label">Regie:</span> ${personenLinks(m.director)}</p>` : ""}
     ${THEMEN_JE_FILM.has(m.videoId) ? `<p><span class="label">Themen:</span> ${THEMEN_JE_FILM.get(m.videoId).map((t) => `<a class="person" href="/thema/${t.slug}">${escapeHtml(t.name)}</a>`).join(", ")}</p>` : ""}
     ${m.originalTitle && m.originalTitle !== m.title ? `<p><span class="label">Originaltitel:</span> ${escapeHtml(m.originalTitle)}</p>` : ""}
-    <p><span class="label">Quelle:</span> ${KANAELE.has(m.channelName) ? `<a class="person" href="${kanalUrl(KANAELE.get(m.channelName))}">${escapeHtml(m.channelName)}</a>` : escapeHtml(m.channelName)} auf YouTube</p>
+    <p><span class="label">Quelle:</span> ${KANAELE.has(m.channelName) ? `<a class="person" href="${kanalUrl(KANAELE.get(m.channelName))}">${escapeHtml(m.channelName)}</a>` : escapeHtml(m.channelName)} auf YouTube${hochgeladen ? `, dort seit ${escapeHtml(hochgeladen)}` : ""}</p>
     <p class="melden"><button type="button" data-film="${escapeHtml(m.title)}" data-video="${escapeHtml(m.videoId)}" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
@@ -949,18 +969,61 @@ function dauerLesbar(iso) {
   return h > 0 ? `${h} Std ${min} Min` : `${min} Min`;
 }
 
-// Drei Filme mit den meisten gemeinsamen Genres -- sorgt zugleich für interne
-// Verlinkung, die Suchmaschinen beim Erfassen des Bestands hilft.
+// Ähnliche Filme (neu seit 06.12.2026). Vorher zählten nur gemeinsame Genres,
+// sortiert nach roher TMDB-Note: Unter "Zwölf Uhr mittags" standen damit
+// Western mit einer einzigen 10er-Stimme ("Die schwarze Bande") und die
+// Kartell-Satire "El Infierno". Jetzt Punkte für:
+//   - gemeinsame Besetzung/Regie (je 4, höchstens 8),
+//   - gemeinsame Genres, gewichtet danach, wie viel der Genres sich deckt (bis 6),
+//   - gemeinsames Thema aus config/themen.json (3),
+//   - zeitliche Nähe (bis 2, ab 25 Jahren Abstand 0),
+//   - gewichtete Note mal 0,8 (rund 4 bis 6,5) -- unter gleich nahen Filmen
+//     gewinnt der besser bewertete.
+// Nur veröffentlichte Filme, je TMDB-Film ein Upload, nie derselbe Film.
+// aehnlichVorbereiten() legt die Mengen einmal an (8.500 x 8.500 Vergleiche).
+let AEHNLICH = null;
+function aehnlichVorbereiten(alle) {
+  const liste = alle.filter((a) => a.verfuegbar !== false && !a.titelUnsicher && a.slug && (a.genreIds || []).length);
+  AEHNLICH = liste.map((a) => ({
+    a,
+    genres: new Set(a.genreIds),
+    leute: new Set([...(a.cast || []), ...(a.director || [])]),
+    themen: new Set((THEMEN_JE_FILM.get(a.videoId) || []).map((t) => t.slug)),
+    jahr: parseInt(jahrVon(a), 10) || 0,
+    note: gewichteteNote(a),
+  }));
+}
 function findeAehnliche(film, alle, anzahl) {
   const genres = new Set(film.genreIds || []);
-  if (genres.size === 0) return [];
-  return alle
-    .filter((a) => a.videoId !== film.videoId && a.verfuegbar !== false)
-    .map((a) => ({ a, gemeinsam: (a.genreIds || []).filter((g) => genres.has(g)).length }))
-    .filter((x) => x.gemeinsam > 0)
-    .sort((x, y) => y.gemeinsam - x.gemeinsam || (y.a.voteAverage || 0) - (x.a.voteAverage || 0))
-    .slice(0, anzahl)
-    .map((x) => x.a);
+  if (genres.size === 0 || !AEHNLICH) return [];
+  const leute = new Set([...(film.cast || []), ...(film.director || [])]);
+  const themen = new Set((THEMEN_JE_FILM.get(film.videoId) || []).map((t) => t.slug));
+  const jahr = parseInt(jahrVon(film), 10) || 0;
+  const treffer = [];
+  for (const x of AEHNLICH) {
+    if (x.a.videoId === film.videoId || (film.tmdbId && x.a.tmdbId === film.tmdbId)) continue;
+    let g = 0;
+    for (const id of x.genres) if (genres.has(id)) g++;
+    let p = 0;
+    for (const n of x.leute) if (leute.has(n)) p++;
+    if (g === 0 && p === 0) continue;
+    let t = 0;
+    for (const sl of x.themen) if (themen.has(sl)) t = 1;
+    const vereinigt = genres.size + x.genres.size - g;
+    const nah = jahr && x.jahr ? Math.max(0, 1 - Math.abs(jahr - x.jahr) / 25) : 0;
+    treffer.push({ x, punkte: Math.min(p, 2) * 4 + (g / vereinigt) * 6 + t * 3 + nah * 2 + x.note * 0.8 });
+  }
+  treffer.sort((a, b) => b.punkte - a.punkte);
+  const gesehen = new Set();
+  const aus = [];
+  for (const { x } of treffer) {
+    const k = x.a.tmdbId || x.a.videoId;
+    if (gesehen.has(k)) continue;
+    gesehen.add(k);
+    aus.push(x.a);
+    if (aus.length >= anzahl) break;
+  }
+  return aus;
 }
 
 async function schreibeWennGeaendert(pfad, inhalt) {
@@ -2016,6 +2079,44 @@ ${kopfbereich()}
 `;
 }
 
+// Fehlerseite 404.html (seit 06.12.2026): Vercel liefert sie für jede
+// unbekannte Adresse aus -- vor allem für Filmseiten, deren Film gelöscht
+// wurde. Vorher kam die nackte Vercel-Fehlerseite ohne Weg zurück.
+function fehlerSeite(filme) {
+  const beste = filme
+    .filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.slug && m.posterUrl)
+    .sort((a, b) => gewichteteNote(b) - gewichteteNote(a))
+    .slice(0, 12);
+  return `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seite nicht gefunden | tubefilme</title>
+<meta name="robots" content="noindex">
+${ICON_KOPF}
+<link rel="stylesheet" href="/${FILM_DIR}/style.css?v=${CSS_VERSION}">
+</head>
+<body>
+${kopfbereich()}
+<main class="kategorie">
+  <h1>Diese Seite gibt es nicht (mehr)</h1>
+  <p class="kategorie-text">Vielleicht war hier ein Film, der von YouTube verschwunden ist – das passiert, wenn eine Lizenz ausläuft. Such oben nach dem Titel oder stöbere weiter:</p>
+  <div class="jahrzehnte"><a href="/alle">Alle Filme</a><a href="/neu">Neu auf YouTube</a><a href="/liste">Bestenlisten</a><a href="/genre">Genres und Themen</a><a href="/person">Schauspieler &amp; Regie</a></div>
+  <section class="verwandt"><h2>Die bestbewerteten Filme</h2>
+  <div class="raster">
+    ${beste.map((m) => kachel(m)).join("\n    ")}
+  </div></section>
+</main>
+<footer>
+  <span><a href="/alle">Alle Filme durchsuchen</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
+  ${FUSS_RECHT}
+</footer>
+</body>
+</html>
+`;
+}
+
 // Übersicht /person (person/index.html): alle Personen mit eigener Seite,
 // nach Zahl der Filme, getrennt nach Schauspiel und reiner Regie.
 function personenUebersicht() {
@@ -2564,6 +2665,8 @@ async function main() {
   LISTEN = listenErmitteln(filme);
   console.log(`Themenseiten:           ${THEMEN.length} (${THEMEN.map((t) => `${t.slug} ${t.filme.length}`).join(", ")})`);
 
+  aehnlichVorbereiten(filme);
+
   // 2. Eine Seite je Film
   let neu = 0;
   let geaendert = 0;
@@ -2614,6 +2717,7 @@ async function main() {
   katErwartet.add(`${PERSON_DIR}/index.html`);
   await schreibeWennGeaendert("quellen.html", quellenSeite());
   await schreibeWennGeaendert("neu.html", neuSeite(filme));
+  await schreibeWennGeaendert("404.html", fehlerSeite(filme));
   await schreibeWennGeaendert("feed.xml", rssFeed(filme));
   await fs.mkdir("liste", { recursive: true });
   await schreibeWennGeaendert("liste/index.html", listenUebersicht());

@@ -467,7 +467,7 @@ Die Kanäle unterscheiden sich systematisch im Aufbau von Titel und Beschreibung
 
 Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also ohne Eintrag.
 
-### Die 80 Quellen
+### Die 84 Quellen
 
 | Kanal | Rechteinhaber | Profil |
 |---|---|---|
@@ -486,6 +486,10 @@ Fehlt ein Profil, gelten die Standardwerte — neue Kanäle funktionieren also o
 | CiNENET Deutschland | UCM.ONE GmbH | ✓ |
 | CiNENET Horror | CiNENET („offiziell von den Rechteinhabern lizenziert“) | `mindestMinuten` 40, Trailer/Making-of raus (neu 05.12.2026, Kanalsuche) |
 | CiNENET Klassiker | UCM.ONE (laut Beschreibung lizenziert) | `pipeAlsTitelvariante: false`, `mindestMinuten: 40`, `ausschlussMuster` (Mehrteiler) |
+| CiNENET HD | Great Movies / UCM.ONE (in jeder Videobeschreibung) | `mindestMinuten` 60, Trailer/Mehrteiler/Folgen raus (neu 06.12.2026, Kanalsuche Runde 2) |
+| CiNENET Western | Great Movies / UCM.ONE (in jeder Videobeschreibung) | `mindestMinuten` 60, Trailer/Mehrteiler/Folgen raus (neu 06.12.2026, Kanalsuche Runde 2) |
+| CiNENET Artkeim² | Kodachrome / UCM.ONE (in jeder Videobeschreibung) | `mindestMinuten` 60, englische Fassungen raus (neu 06.12.2026, Kanalsuche Runde 2) |
+| ARTHAUS | ARTHAUS, Label von STUDIOCANAL (offizieller Kanal) | `mindestMinuten` 60, Originalversionen/Trailer/Interviews raus (neu 06.12.2026, Kanalsuche Runde 2) |
 | CiNENET SciFi | CiNENET | `mindestMinuten` 40 (neu 05.12.2026, Kanalsuche) |
 | COMEDYPIE | PLAION PICTURES | |
 | Comfy Movies | keine Angabe | `pipeIstOriginaltitel` |
@@ -668,6 +672,27 @@ Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 13
 - **Hauptbild des Specials:** `fetchpriority="high"`, ohne `decoding="async"`.
 
 Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
+
+## Rundgang vom 06.12.2026
+
+**Fehlzuordnungen bei bekannten Filmen.** Beim Durchsehen der neuen Bestenlisten fielen Blockbuster auf, die es auf diesen Kanälen nicht geben kann: „Ballerina“ (John Wick, 2025) bei Planet Movies, „Alien“ (1979) bei CiNENET SciFi, „Tarzan“ (Disney) bei FFF Kino. Ursache jedes Mal ein gleichnamiger kleiner Film.
+- **Neue Regel „Film erschien erst nach dem Upload“** (`scripts/lib/upload-datum.js`): Liegt das TMDB-Erscheinungsdatum mehr als ein Jahr nach dem YouTube-Upload, ist es ein anderer Film. match-tmdb.js überspringt solche Kandidaten; verify-plausibility.js verwirft bestehende Zuordnungen (auch schon geprüfte, nie Handzuordnungen). Ausnahme dort: Laufzeit auf 3 Minuten gleich und Abstand unter drei Jahren — dann ist eher das TMDB-Datum falsch („Fest im Sattel“). 9 Treffer am 06.12.
+- **Von Hand gesperrt (30):** alle Filme mit mindestens 1.500 TMDB-Stimmen durchgesehen, deren Laufzeit mehr als 6 Minuten abweicht, dazu Stichproben. Verworfen u. a. Alien, Krieg der Welten (2005), TRON: Legacy, Ring, Jack and the Giants, Die drei Musketiere (2011), Stadt der Engel, Glory, Cargo, Pocahontas, Dornröschen, Bodyguard, Dick Tracy (1990), Easy Rider, Tarzan (1999), Alice im Wunderland (1951), Shelter (2026). Wo der echte Film aus der Beschreibung hervorging, steht er in data/titel-korrekturen.json (z. B. „Alien 2 - Sulla Terra“, „The Ring“ 1927, „Tarzan: The Epic Adventures“). „Fury S05 E13-17“ (Serienfolgen als „Herz aus Stahl“) entfernt.
+- **Bewusst keine automatische Laufzeit-Regel:** Unter 1.500 Stimmen sind die meisten Abweichungen von 12 bis 20 % echte Filme in gekürzter Fassung (Heavenly Creatures, Black Mask, Der Swimmingpool). Eine Automatik würde mehr richtige als falsche Zuordnungen kappen.
+
+**Ähnliche Filme neu** (`findeAehnliche`): Punkte für gemeinsame Besetzung/Regie, Genre-Überdeckung, gemeinsames Thema, zeitliche Nähe und gewichtete Note; je TMDB-Film ein Upload. Vorher nur „gemeinsame Genres, dann rohe TMDB-Note“ — unter „Zwölf Uhr mittags“ standen Western mit einer einzigen 10er-Stimme, jetzt andere Gary-Cooper-Western und Western der 50er.
+
+**Filmseiten:** Brotkrumen (Startseite › Genre › Film, auch als BreadcrumbList), „Quelle: … auf YouTube, dort seit <Monat Jahr>“.
+
+**404.html:** eigene Fehlerseite mit Suche, Einstiegen und den 12 bestbewerteten Filmen (vorher die nackte Vercel-Seite, z. B. wenn ein Film gelöscht wurde).
+
+**Personenseiten ab 6 statt 8 Filmen** (rund 715 statt 334).
+
+**11 neue Themen** (jetzt 27): Weihnachts-Liebesfilme, Vampirfilme, Geisterfilme, Tierhorror, Weltraumfilme, Zeitreisefilme, Endzeitfilme, Filme über den Zweiten Weltkrieg, Mafia- und Gangsterfilme, Ritter- und Wikingerfilme, Musikfilme. Verworfen nach Durchsicht: U-Boot-Filme (zu viele Fehltreffer). Neue Regelart `hauptgenre`.
+
+**6 neue Bestenlisten** (jetzt 26): 70er, 2000er, 2010er, neue Filme ab 2020, Weihnachts-Liebesfilme, Zweiter Weltkrieg.
+
+**Kanalsuche Runde 2** (`SUCHRUNDE=2`, Workflow-Eingabe `runde`): 25 Nischen-Suchbegriffe und 25 Verleiher-/Label-Namen als Kanalsuche, rund 5.200 Einheiten. Ergebnis 06.12.: 120 Steckbriefe, aufgenommen CiNENET HD, CiNENET Western, CiNENET Artkeim² und ARTHAUS; 22 abgelehnt (in config/abgelehnte-kanaele.json), u. a. PM Home Video und Stummfilm Kiste (private Mitschnitte), Film&Clips auf Deutsch, CinePlatz, 4K Filme Deutsch (italienische Filme, deutscher Ton nicht belegt), Watch Western, Freaky Films, Nostalgic Horror, „ARTE Film“ (neue Kanäle ohne erkennbaren Rechteinhaber).
 
 ## Neu-Seite, RSS, Bestenlisten, Fehler melden (05.12.2026)
 

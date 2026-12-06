@@ -31,6 +31,7 @@
 
 import fs from "fs/promises";
 import { extractPeople, personenAnteil } from "./lib/namen.js";
+import { erschienNachUpload } from "./lib/upload-datum.js";
 
 const FILME_PATH = "data/filme.json";
 const CANDIDATES_PATH = "data/candidates.json";
@@ -406,6 +407,35 @@ async function main() {
 
   const behalten = [];
   for (const m of filme) {
+    // Harte Regel vor allen Stufen, auch für schon geprüfte Einträge: Film
+    // erschien über ein Jahr nach dem Upload (lib/upload-datum.js)
+    // Ausnahme: Laufzeit stimmt auf 3 Minuten und der Abstand liegt unter
+    // drei Jahren -- dann führt TMDB eher ein falsches Datum ("Fest im
+    // Sattel": TMDB 2018, Upload 2016, 88 zu 87 Minuten).
+    const laufzeitBelegt =
+      m.runtime && Math.abs(m.runtime - videoMinuten(m.duration)) <= 3 && Date.parse(m.releaseDate) - Date.parse(m.publishedAt) < 3 * 365 * 864e5;
+    if (m.tmdbId && m.matchSource !== "manuell" && !laufzeitBelegt && erschienNachUpload(m.releaseDate, m.publishedAt)) {
+      if (NUR_PRUEFEN) {
+        verworfen.push(m);
+        behalten.push(m);
+        continue;
+      }
+      const liste = rejected[m.videoId] || [];
+      if (!liste.includes(m.tmdbId)) liste.push(m.tmdbId);
+      rejected[m.videoId] = liste;
+      protokoll.push({
+        datum: heute,
+        quelle: "filme.json",
+        grund: `Plausibilität: Film erschien erst ${(m.releaseDate || "").slice(0, 10)}, das Video steht seit ${(m.publishedAt || "").slice(0, 10)} auf YouTube -- wird neu gesucht`,
+        videoId: m.videoId,
+        youtubeTitle: m.youtubeTitle,
+        title: m.title,
+        tmdbId: m.tmdbId,
+        channelName: m.channelName,
+      });
+      verworfen.push(m);
+      continue;
+    }
     const geprueft = m.plausibel && m.plausibelVersion === PRUEF_VERSION;
     if (!m.tmdbId || m.matchSource === "manuell" || geprueft) {
       behalten.push(m);

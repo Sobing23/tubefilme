@@ -20,6 +20,7 @@
 // INKREMENTELL: Videos, die schon in data/filme.json, data/unmatched.json
 // ODER data/duplicates.json stehen, werden nicht erneut gegen TMDB gesucht.
 
+import { erschienNachUpload } from "./lib/upload-datum.js";
 import { kopfzeileAusBeschreibung, ermittleKopfzeilenKanaele } from "./lib/kopfzeile.js";
 import fs from "fs/promises";
 import { titelHinterVorsatz } from "./lib/titel-vorsatz.js";
@@ -878,6 +879,8 @@ async function findBestMatch(video, zusatzBegriffe = [], vorgabe = null) {
       for (const r of results.slice(0, 10)) {
         // Bereits als falsch erkannte Zuordnung für genau dieses Video
         if (istGesperrt(video.videoId, r.id)) continue;
+        // Film erschien über ein Jahr NACH dem Upload -> kann es nicht sein
+        if (erschienNachUpload(r.release_date, video.publishedAt)) continue;
         const { score, exactTitle } = scoreResult(r, q, info.year);
         const vorher = scored.get(r.id);
         if (!vorher || score > vorher.score) {

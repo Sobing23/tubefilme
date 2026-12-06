@@ -274,6 +274,210 @@
         }
       ],
       "ausschluss": "sherlock jr"
+    },
+    {
+      "slug": "weihnachts-liebesfilme",
+      "name": "Weihnachts-Liebesfilme",
+      "text": "Romantik unterm Tannenbaum: Liebesfilme und romantische Komödien, die zur Weihnachtszeit spielen – verschneite Kleinstädte, zweite Chancen und Happy End.",
+      "regeln": [
+        {
+          "genres": [
+            10749
+          ],
+          "titel": "weihnacht|christmas|xmas|\\badvent\\b|mistletoe|mistelzweig|santa|nikolaus|winterzauber|schneeflocke"
+        }
+      ]
+    },
+    {
+      "slug": "vampirfilme",
+      "name": "Vampirfilme",
+      "text": "Dracula, Nosferatu und ihre Nachfahren: Vampirfilme vom Stummfilm-Klassiker über Gothic-Horror bis zur Vampirkomödie.",
+      "regeln": [
+        {
+          "titel": "vampir|dracula|nosferatu|blutsauger"
+        },
+        {
+          "hauptgenre": [
+            27
+          ],
+          "inhalt": "vampir"
+        }
+      ],
+      "ausschluss": "zombie|war of the dead"
+    },
+    {
+      "slug": "geisterfilme",
+      "name": "Geisterfilme",
+      "text": "Spukhäuser, Poltergeister und ruhelose Seelen: Horrorfilme, in denen es umgeht.",
+      "regeln": [
+        {
+          "genres": [
+            27
+          ],
+          "titel": "\\bgeist(er)?\\b|ghost|spuk|haunt|poltergeist|paranormal"
+        },
+        {
+          "hauptgenre": [
+            27
+          ],
+          "inhalt": "spukhaus|poltergeist|spukt|geisterhaus|paranormale"
+        }
+      ],
+      "ausschluss": "geisterstadt|ghost writer|bloody outlaws|ghost-city"
+    },
+    {
+      "slug": "tierhorror",
+      "name": "Tierhorror",
+      "text": "Wenn die Natur zurückschlägt: Krokodile, Riesenschlangen, Spinnen und Piranhas – vom ernsten Survival-Thriller bis zum Monster-Trash. Haifilme haben eine eigene Seite.",
+      "regeln": [
+        {
+          "genres": [
+            27,
+            878,
+            28,
+            53
+          ],
+          "titel": "krokodil|croc|alligator|anaconda|\\bboa\\b|megaboa|python|piranha|spinnen des todes|spiders|arachn|killerameisen|killerbiene|grizzly|komodo|octopus|oktopus|killerwal"
+        }
+      ],
+      "ausschluss": "^spider\\b(?!s)|spider-man|monty python"
+    },
+    {
+      "slug": "weltraumfilme",
+      "name": "Weltraumfilme",
+      "text": "Raumschiffe, fremde Planeten und Missionen ins All: Science-Fiction, die im Weltraum spielt.",
+      "regeln": [
+        {
+          "genres": [
+            878
+          ],
+          "titel": "weltraum|raumschiff|raumkreuzer|\\bspace\\b|galax|planet|\\bmars\\b|\\bmond\\b|astronaut|kosmo|starship|orbit|apollo|im all\\b"
+        },
+        {
+          "hauptgenre": [
+            878
+          ],
+          "inhalt": "weltraum|raumschiff|raumstation|astronaut|im all\\b|ins all\\b|fremden planeten|\\bmars\\b"
+        }
+      ],
+      "ausschluss": "mr\\. nobody|krieg der welten|nuclear war|fortress|planet earth|planet of the sharks|sharks"
+    },
+    {
+      "slug": "zeitreisefilme",
+      "name": "Zeitreisefilme",
+      "text": "Zeitmaschinen, Zeitschleifen und Reisen in Vergangenheit und Zukunft.",
+      "regeln": [
+        {
+          "titel": "zeitreise|zeitmaschine|time machine|zeitschleife"
+        },
+        {
+          "inhalt": "zeitreise|zeitmaschine|zeitschleife|zeitreisende"
+        }
+      ],
+      "ausschluss": "dinosaurier|zeitreise in den krieg"
+    },
+    {
+      "slug": "endzeitfilme",
+      "name": "Endzeitfilme",
+      "text": "Die Welt nach der Katastrophe: postapokalyptische Science-Fiction und Action über die letzten Überlebenden.",
+      "regeln": [
+        {
+          "genres": [
+            878,
+            28,
+            53,
+            27
+          ],
+          "inhalt": "postapokalyp|endzeit|nach der apokalypse|nach dem atomkrieg|nach einem atomkrieg|letzten überlebenden|verwüsteten (welt|erde)|zerstörten (welt|erde)"
+        },
+        {
+          "titel": "endzeit|doomsday|wasteland|last (man|woman|boy|survivors?) on|postapokalyp"
+        }
+      ],
+      "ausschluss": "suburra|zombie"
+    },
+    {
+      "slug": "filme-ueber-den-zweiten-weltkrieg",
+      "name": "Filme über den Zweiten Weltkrieg",
+      "text": "Front, Widerstand und Heimatfront: Kriegsfilme und Dramen über die Jahre 1939 bis 1945.",
+      "regeln": [
+        {
+          "genres": [
+            10752
+          ],
+          "inhalt": "zweite[nr]? weltkrieg|wehrmacht|\\bnazis?\\b|stalingrad|normandie|\\b194[0-5]\\b|\\b1939\\b|ostfront|westfront 194|hitler|\\bss\\b|gestapo|besatzung"
+        },
+        {
+          "genres": [
+            10752
+          ],
+          "titel": "stalingrad|194[0-5]|d-day|normandie|panzer|wehrmacht"
+        }
+      ]
+    },
+    {
+      "slug": "mafia-und-gangsterfilme",
+      "name": "Mafia- und Gangsterfilme",
+      "text": "Paten, Clans und Kartelle: Krimis und Thriller aus der Welt des organisierten Verbrechens – von der italienischen Mafia bis zu Yakuza und Triaden.",
+      "regeln": [
+        {
+          "genres": [
+            80,
+            53,
+            28,
+            18
+          ],
+          "ohneGenres": [
+            16,
+            10751
+          ],
+          "inhalt": "mafia|mafiaboss|gangsterboss|kartell|yakuza|triaden|cosa nostra|camorra|drogenboss|drogenbaron|gangsterbande|mobster|verbrechersyndikat|gangstersyndikat"
+        },
+        {
+          "titel": "mafia|gangster|\\bpate\\b|yakuza|cosa nostra|camorra"
+        }
+      ],
+      "ausschluss": "dick und doof|schugada"
+    },
+    {
+      "slug": "ritter-und-wikingerfilme",
+      "name": "Ritter- und Wikingerfilme",
+      "text": "Schwerter, Burgen und Langschiffe: Abenteuer- und Historienfilme aus dem Mittelalter, von Robin Hood und König Artus bis zu den Wikingern.",
+      "regeln": [
+        {
+          "titel": "ritter|kreuzritter|kreuzzug|robin hood|ivanhoe|könig artus|king arthur|tafelrunde|excalibur|prinz eisenherz|wikinger|viking|\\bel cid\\b|templer|nibelungen|siegfried"
+        },
+        {
+          "genres": [
+            12,
+            28,
+            36
+          ],
+          "inhalt": "wikinger|kreuzritter|tafelrunde|könig artus|tempelritter"
+        }
+      ],
+      "ausschluss": "dark knight|jedi|ritter jamal|nachtritter|arme ritter|teitelbaum|unterwelt|fernost"
+    },
+    {
+      "slug": "musikfilme",
+      "name": "Musikfilme",
+      "text": "Bands, Bühnen und große Stimmen: Musikerbiografien, Musicals und Konzertfilme.",
+      "regeln": [
+        {
+          "hauptgenre": [
+            10402
+          ]
+        },
+        {
+          "genres": [
+            10402
+          ],
+          "ohneGenres": [
+            27,
+            53
+          ]
+        }
+      ]
     }
   ]
 }
