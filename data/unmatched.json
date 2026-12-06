@@ -1,22 +1,14 @@
 [
   {
-    "videoId": "_Qf3IT6fDiY",
-    "youtubeTitle": "Alice im Wunderland",
-    "suchbegriff": "Alice im Wunderland",
-    "erwartetesJahr": null,
-    "grund": "3 Zuordnungen bereits verworfen -- \"Alice im Wunderland\" ohne harten Beleg nicht übernommen",
+    "videoId": "APKdpIOOsww",
+    "youtubeTitle": "Doorways - Die 4. Dimension (1993) | Ganzer Film auf Deutsch",
+    "suchbegriff": "Doorways",
+    "erwartetesJahr": "1993",
+    "grund": "Schwache Übereinstimmung (Wert 63) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 150535,
-      "title": "Alice im Wunderland",
-      "release_date": "1949-05-13"
+      "id": 744274,
+      "title": "Doorways",
+      "release_date": "2015-01-30"
     }
-  },
-  {
-    "videoId": "qn1UYCA6ESY",
-    "youtubeTitle": "Trevor und der Penner - Christmas on Division Street (1991) | Ganzer Film auf Deutsch",
-    "suchbegriff": "Trevor und der Penner - Christmas on Division Street",
-    "erwartetesJahr": "1991",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
   }
 ]
