@@ -384309,5 +384309,89 @@
     "writer": [],
     "fsk": null,
     "titelUnsicher": true
+  },
+  {
+    "videoId": "vO1Dk_wBF60",
+    "youtubeTitle": "Petermann ist dagegen (1938) | Ganzer Film | Deutscher Filmklassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/vO1Dk_wBF60/hqdefault.jpg",
+    "duration": "PT1H14M45S",
+    "publishedAt": "2026-12-06T08:24:08Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 308565,
+    "title": "Petermann ist dagegen",
+    "originalTitle": "Petermann ist dagegen",
+    "overview": "Erlebnisse während einer Reise mit einem KDF-Dampfer (Kraft Durch Freude, eine Nazi-Kampagne, die es der Arbeiterklasse ermöglichte, bezahlbaren Urlaub zu machen, oft auf Dampfern).Der mürrische alte Petermann ist ein Nörgler, aber während einer KDF-Tour auf der „Der Deutschen“ gibt es so viel Freude, dass er sich in einen verspielten netten alten Kerl verwandelt. Trotz der offensichtlichen Werbung für das KDF-Konzept hat der Film einige schöne Momente.",
+    "releaseDate": "1938-01-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/y8Ngaz82lyfVsRjsS0IKKlHXiBV.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5.8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 75,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ernst Waldow",
+      "Fita Benkhoff",
+      "Walter Gross",
+      "Beppo Brem",
+      "F. W. Schröder-Schrom"
+    ],
+    "director": [
+      "Frank Wisbar"
+    ],
+    "writer": [
+      "August Hinrichs",
+      "Alf Teichs"
+    ],
+    "fsk": null,
+    "voteCount": 5,
+    "stimmenStand": "2026-12-06",
+    "slug": "petermann-ist-dagegen"
+  },
+  {
+    "videoId": "yKwZQ4sDwYc",
+    "youtubeTitle": "Steputat & Co. (1938) | Ganzer Film | Deutscher Filmklassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/yKwZQ4sDwYc/hqdefault.jpg",
+    "duration": "PT1H24M8S",
+    "publishedAt": "2026-12-06T08:22:53Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 492591,
+    "title": "Steputat & Co.",
+    "originalTitle": "Steputat & Co.",
+    "overview": "Eine nostalgische Reise in die Welt des deutschen Kinos der 1930er-Jahre! „Steputat & Co.“ aus dem Jahr 1938 ist ein Stück deutscher Filmgeschichte und entführt uns in eine längst vergangene Kinoepoche. Erleben Sie den besonderen Charme alter Schwarz-Weiß-Filme und die Schauspielkunst vergangener Zeiten. Ein besonderes Wiedersehen für Liebhaber historischer Filme, Freunde des klassischen deutschen Kinos und alle, die gerne in Erinnerungen schwelgen.",
+    "releaseDate": "1938-10-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gGp4CzFH8SbjkIOP6lYEqew2jKz.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5.8,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Hans Brausewetter",
+      "Käthe Haack",
+      "Eduard von Winterstein",
+      "Franz Schafheitlin",
+      "Hans Meyer-Hanno"
+    ],
+    "director": [
+      "Carl Boese"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 5,
+    "stimmenStand": "2026-12-06",
+    "slug": "steputat-co"
   }
 ]

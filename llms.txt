@@ -1,6 +1,6 @@
 # tubefilme
 
-> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.556 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 06.12.2026, täglich aktualisiert.
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.558 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 06.12.2026, täglich aktualisiert.
 
 Wichtige Fakten:
 
@@ -18,8 +18,8 @@ Wichtige Fakten:
 
 ## Genres
 
-- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.843 Filme
-- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.762 Filme
+- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.844 Filme
+- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.763 Filme
 - [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.661 Filme
 - [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.514 Filme
 - [Horrorfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/horrorfilme): 1.333 Filme
@@ -41,7 +41,7 @@ Wichtige Fakten:
 
 - [Filme der 1910er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1910er): 21 Filme
 - [Filme der 1920er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1920er): 54 Filme
-- [Filme der 1930er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1930er): 176 Filme
+- [Filme der 1930er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1930er): 178 Filme
 - [Filme der 1940er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1940er): 135 Filme
 - [Filme der 1950er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1950er): 457 Filme
 - [Filme der 1960er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1960er): 571 Filme
@@ -106,7 +106,7 @@ Wichtige Fakten:
 - [Grjngo Westernfilme](https://www.tubefilme.de/kanal/grjngo-westernfilme): 283 Filme
 - [Dzango](https://www.tubefilme.de/kanal/dzango): 239 Filme
 - [CinemaLegenden](https://www.tubefilme.de/kanal/cinemalegenden): 234 Filme
-- [All Time Classic Movies](https://www.tubefilme.de/kanal/all-time-classic-movies): 223 Filme
+- [All Time Classic Movies](https://www.tubefilme.de/kanal/all-time-classic-movies): 225 Filme
 - [daredo TV](https://www.tubefilme.de/kanal/daredo-tv): 220 Filme
 - [Artflix](https://www.tubefilme.de/kanal/artflix): 215 Filme
 - [DEFA Filmwelt](https://www.tubefilme.de/kanal/defa-filmwelt): 198 Filme
@@ -309,6 +309,7 @@ Wichtige Fakten:
 - [Waltraut Haas](https://www.tubefilme.de/person/waltraut-haas): 11 Filme
 - [Anthony C. Ferrante](https://www.tubefilme.de/person/anthony-c-ferrante): 10 Filme
 - [Benno Fürmann](https://www.tubefilme.de/person/benno-fuermann): 10 Filme
+- [Beppo Brem](https://www.tubefilme.de/person/beppo-brem): 10 Filme
 - [Bo Svenson](https://www.tubefilme.de/person/bo-svenson): 10 Filme
 - [Bruce Willis](https://www.tubefilme.de/person/bruce-willis): 10 Filme
 - [Buster Keaton](https://www.tubefilme.de/person/buster-keaton): 10 Filme
@@ -362,7 +363,6 @@ Wichtige Fakten:
 - [Andy Lau](https://www.tubefilme.de/person/andy-lau): 9 Filme
 - [Armin Rohde](https://www.tubefilme.de/person/armin-rohde): 9 Filme
 - [Barbara Stanwyck](https://www.tubefilme.de/person/barbara-stanwyck): 9 Filme
-- [Beppo Brem](https://www.tubefilme.de/person/beppo-brem): 9 Filme
 - [Bill Oberst Jr.](https://www.tubefilme.de/person/bill-oberst-jr): 9 Filme
 - [Brad Sykes](https://www.tubefilme.de/person/brad-sykes): 9 Filme
 - [Bruce Boxleitner](https://www.tubefilme.de/person/bruce-boxleitner): 9 Filme
@@ -418,6 +418,7 @@ Wichtige Fakten:
 - [Thomas Kretschmann](https://www.tubefilme.de/person/thomas-kretschmann): 9 Filme
 - [Tim Curry](https://www.tubefilme.de/person/tim-curry): 9 Filme
 - [Udo Kier](https://www.tubefilme.de/person/udo-kier): 9 Filme
+- [Walter Gross](https://www.tubefilme.de/person/walter-gross): 9 Filme
 - [Willem Dafoe](https://www.tubefilme.de/person/willem-dafoe): 9 Filme
 - [William Berger](https://www.tubefilme.de/person/william-berger): 9 Filme
 - [William Castle](https://www.tubefilme.de/person/william-castle): 9 Filme
@@ -509,5 +510,4 @@ Wichtige Fakten:
 - [Tom Selleck](https://www.tubefilme.de/person/tom-selleck): 8 Filme
 - [Tsui Hark](https://www.tubefilme.de/person/tsui-hark): 8 Filme
 - [Walter Giller](https://www.tubefilme.de/person/walter-giller): 8 Filme
-- [Walter Gross](https://www.tubefilme.de/person/walter-gross): 8 Filme
 - [Woody Strode](https://www.tubefilme.de/person/woody-strode): 8 Filme

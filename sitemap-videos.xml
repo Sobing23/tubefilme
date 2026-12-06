@@ -111295,4 +111295,30 @@ Gemeinsam machen sich Petros, sein Hund Uzo und Opa auf die abenteuerliche Reise
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/petermann-ist-dagegen</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/vO1Dk_wBF60/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Petermann ist dagegen (1938) – ganzer Film auf Deutsch</video:title>
+      <video:description>Erlebnisse während einer Reise mit einem KDF-Dampfer (Kraft Durch Freude, eine Nazi-Kampagne, die es der Arbeiterklasse ermöglichte, bezahlbaren Urlaub zu machen, oft auf Dampfern).Der mürrische alte Petermann ist ein Nörgler, aber während einer KDF-Tour auf der „Der Deutschen“ gibt es so viel Freude, dass er sich in einen verspielten netten alten Kerl verwandelt. Trotz der offensichtlichen Werbung für das KDF-Konzept hat der Film einige schöne Momente.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/vO1Dk_wBF60</video:player_loc>
+      <video:duration>4485</video:duration>
+      <video:publication_date>2026-12-06T08:24:08Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/steputat-co</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/yKwZQ4sDwYc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Steputat &amp; Co. (1938) – ganzer Film auf Deutsch</video:title>
+      <video:description>Eine nostalgische Reise in die Welt des deutschen Kinos der 1930er-Jahre! „Steputat &amp; Co.“ aus dem Jahr 1938 ist ein Stück deutscher Filmgeschichte und entführt uns in eine längst vergangene Kinoepoche. Erleben Sie den besonderen Charme alter Schwarz-Weiß-Filme und die Schauspielkunst vergangener Zeiten. Ein besonderes Wiedersehen für Liebhaber historischer Filme, Freunde des klassischen deutschen Kinos und alle, die gerne in Erinnerungen schwelgen.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/yKwZQ4sDwYc</video:player_loc>
+      <video:duration>5048</video:duration>
+      <video:publication_date>2026-12-06T08:22:53Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>
