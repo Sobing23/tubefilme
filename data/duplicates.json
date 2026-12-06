@@ -129405,5 +129405,16 @@
     "tmdbId": null,
     "title": "Anhedonia",
     "hinweis": "bei YouTube nicht mehr abspielbar (geloescht), durch anderen Upload ersetzt"
+  },
+  {
+    "videoId": "F0Nilm1TLgs",
+    "youtubeTitle": "Kidnapped - Entführt am hellichten Tag | TRUE CRIME THRILLER mit James Van Der Beek",
+    "channelName": "myMOVIE Action",
+    "channelId": "UCawxUoqklwBy31e2FgPETVQ",
+    "tmdbId": 19560,
+    "title": "Kidnapped - Entführt am hellichten Tag",
+    "bereitsVorhandenAufKanal": "Netzkino",
+    "ersatzFuer": "daHW7wWgn2M",
+    "hinweis": "bei der Übernahme aus YouTube erkannt: derselbe Film (gleicher Titel, gleiche Laufzeit)"
   }
 ]

@@ -305854,7 +305854,7 @@
     "tmdbId": 646310,
     "title": "Anhedonia",
     "originalTitle": "Anhedonia",
-    "overview": "Im Jahr 2020 bricht ein rätselhafter Massenphänomen über die Welt herein: Millionen Menschen erkranken schlagartig an Anhedonia — der Unfähigkeit, Freude, Lust oder Zufriedenheit zu empfinden. ￼ Die Brüder Franz und Fritz Freudenthal, Söhne aus aristokratischem Haus, gehören zu den Betroffenen. Getrieben von ihrer existenziellen Leere und dem Gefühl der sinnlosen Leere ihres Lebens, suchen sie verzweifelt nach einem Ausweg. Als sie von einer revolutionären Lust-Stimulus-Therapie hören — angepriesen als letzte Chance auf Heilung — greifen sie zu.",
+    "overview": "Wir schreiben das Jahr 2020. Täglich werden Milliarden Menschen Opfer einer digitalen, medialen, narzisstischen, hedonistischen, karrieregetriebenen und konsumorientierten Reizüberflutung – orchestriert vom Establishment. Plötzlich erkranken Millionen Bürger der westlichen Welt an Anhedonie – der Unfähigkeit, Freude oder Zufriedenheit zu empfinden. Eine Epidemie der inneren Leere breitet sich aus. Zwei ungleiche, aber unzertrennliche Brüder, Franz und Fritz Freudenthal, Söhne eines Adelsgeschlechts, leiden exemplarisch unter dieser kollektiven Sinnkrise.",
     "releaseDate": "2019-11-08",
     "posterUrl": "https://image.tmdb.org/t/p/w500/4D2l5or9e39jf3Fcd25OJ2iNqXq.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/dz1mpsYFquDqVDIg2PcyQgV82gj.jpg",
@@ -385911,32 +385911,42 @@
     "publishedAt": "2026-06-13T07:00:00Z",
     "channelName": "Planet Movies",
     "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw",
-    "tmdbId": null,
-    "title": "Righteous Thieves",
-    "originalTitle": null,
-    "overview": "Unter dem Deckmantel eines perfekt geplanten Überfalls dringt das Team in eine hochgesicherte Einrichtung ein, doch jeder Schritt birgt Risiken — und nicht jeder im Team sagt die Wahrheit.",
-    "releaseDate": "2023-01-01",
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Titel aus der Videobeschreibung ermittelt -- bei TMDB nicht gefunden",
+    "tmdbId": 845890,
+    "title": "Der große Raub - Righteous Thieves",
+    "originalTitle": "Righteous Thieves",
+    "overview": "Die Leiterin einer geheimen Organisation, die sich mit der Wiederbeschaffung unbezahlbarer Kunstwerke befasst, stellt eine Gruppe von Kunstdieben zusammen, um Werke zurückzuholen, die von den Nazis im Zweiten Weltkrieg gestohlen wurden. Dazu gehören Gemälde von Künstlern wie Monet, Picasso, Degas und Van Gogh, die sich nun im Besitz eines neonazistischen Milliardärs befinden. Während der geplante Raubüberfall näher rückt, wird die Loyalität der Crew jedoch auf die Probe gestellt.",
+    "releaseDate": "2023-03-10",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/h6WiAzJ6uuKsNhaIOksnDcvoRub.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4pcBm5stZGXZiqhS57T9ekQi8mj.jpg",
+    "voteAverage": 5.3,
+    "genreIds": [
+      28,
+      53,
+      80
+    ],
+    "matchSource": "korrektur",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Righteous Thieves\"",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
     "cast": [
+      "Lisa Vidal",
       "Cam Gigandet",
       "Jaina Lee Ortiz",
-      "Lisa Vidal",
       "Carlos Miranda",
       "Sasha Merci"
     ],
     "director": [
       "Anthony Nardolillo"
     ],
-    "writer": [],
-    "fsk": null,
-    "titelKorrigiert": true,
-    "slug": "righteous-thieves"
+    "writer": [
+      "Michael Corcoran"
+    ],
+    "fsk": "12",
+    "voteCount": 47,
+    "stimmenStand": "2026-12-06",
+    "slug": "der-grosse-raub-righteous-thieves"
   },
   {
     "videoId": "27zvc0C_uYA",
@@ -385991,5 +386001,185 @@
     "writer": [],
     "fsk": null,
     "slug": "glory"
+  },
+  {
+    "videoId": "_Qf3IT6fDiY",
+    "youtubeTitle": "Alice im Wunderland",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/_Qf3IT6fDiY/hqdefault.jpg",
+    "duration": "PT1H15M57S",
+    "publishedAt": "2014-08-28T20:28:54Z",
+    "channelName": "weloadtv",
+    "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
+    "tmdbId": 12155,
+    "title": "Alice im Wunderland",
+    "originalTitle": "Alice in Wonderland",
+    "overview": "Nach vielen Jahren kehrt die inzwischen 19-jährige Alice zurück ins Wunderland, einem faszinierenden Ort jenseits aller Vorstellungskraft. Dort trifft sie auf viele außergewöhnliche Charaktere wie den verrückten Hutmacher, die weiße und rote Königin, sowie das weiße Kaninchen. Auf ihrer unglaublichen Reise durch diese zauberhafte Welt findet Alice heraus, wer sie wirklich ist.",
+    "releaseDate": "2010-03-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/egaAiFKCYMep4RZGNgHAl8YlWVR.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ocOWbTzHcJVTw9Tz173KPeskDOP.jpg",
+    "voteAverage": 6.643,
+    "genreIds": [
+      10751,
+      14,
+      12
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Mehrdeutiger Titel (7 Filme), Laufzeit passt zu keinem (Video 76 min) -- bitte prüfen · Zuordnungswert 138 (Suchbegriff: \"Alice im Wunderland\")",
+    "runtime": 108,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mia Wasikowska",
+      "Johnny Depp",
+      "Anne Hathaway",
+      "Helena Bonham Carter",
+      "Crispin Glover"
+    ],
+    "director": [
+      "Tim Burton"
+    ],
+    "writer": [
+      "Linda Woolverton"
+    ],
+    "fsk": "12",
+    "voteCount": 15273,
+    "stimmenStand": "2026-12-06",
+    "slug": "alice-im-wunderland"
+  },
+  {
+    "videoId": "XyrSoG1z07E",
+    "youtubeTitle": "Les Miserables",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/XyrSoG1z07E/hqdefault.jpg",
+    "duration": "PT1H44M57S",
+    "publishedAt": "2014-05-21T23:25:13Z",
+    "channelName": "weloadtv",
+    "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
+    "tmdbId": 4415,
+    "title": "Les Misérables",
+    "originalTitle": "Les Misérables",
+    "overview": "Düsteres 19. Jahrhundert: Das Jahrhundert von satten Industriellen auf der einen Seite und einem traurigen Industrieproletariat auf der anderen Seite. Der Protagonist Valjean ist wegen des Diebstahls von Brot ins Gefängnis gekommen und hat dort 19 Jahre lang eingesessen. Nun, da er wieder in Freiheit ist, muß er erst einmal wieder Mensch werden. Ein Bischoff der ihm Zuflucht gewährt, ist einer der Wenigen, die Valjean ein zweite Chance geben. Dennoch gelingt es Valjean sein früheres Leben zurückzulassen, und er arbeitet sich hoch, bis er Bürgermeister einer kleinen Stadt wird. In Fantine die wegen ihrer unehelichen Tochter ihre Anstellung verliert und als Prostituierte ihre Tagewerk verrichte muss, findet er seine große Liebe. Doch die Vergangenheit holt Valjean ein - in Gestalt des Polizeiinspektors Javert der Valjean wiedererkennt und alles daran setzt, ihn wieder ins Gefängnis zu bringen.",
+    "releaseDate": "1998-05-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3TOgmlIY8X3WjIjvU7Z0jqeNkyU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/g1J3SBqxbeHLTatlzHp8bGhaAwO.jpg",
+    "voteAverage": 7.223,
+    "genreIds": [
+      80,
+      18,
+      36,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Mehrdeutiger Titel (7 Filme), Laufzeit passt zu keinem (Video 105 min) -- bitte prüfen · Zuordnungswert 135 (Suchbegriff: \"Les Miserables\")",
+    "runtime": 134,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Liam Neeson",
+      "Geoffrey Rush",
+      "Uma Thurman",
+      "Claire Danes",
+      "Hans Matheson"
+    ],
+    "director": [
+      "Bille August"
+    ],
+    "writer": [
+      "Rafael Yglesias"
+    ],
+    "fsk": "12",
+    "voteCount": 728,
+    "stimmenStand": "2026-12-06",
+    "slug": "les-miserables"
+  },
+  {
+    "videoId": "KzPTQg_aDsA",
+    "youtubeTitle": "Desperados - Der Hauch des Todes (1966) [Western] [Action] 🤠🔥 Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/KzPTQg_aDsA/hqdefault.jpg",
+    "duration": "PT1H31M54S",
+    "publishedAt": "2024-12-25T16:00:06Z",
+    "channelName": "CiNENET Western",
+    "channelId": "UCGmk4tvwkzTxAOus9gEGOmg",
+    "tmdbId": null,
+    "title": "Desperados",
+    "originalTitle": null,
+    "overview": "Desperados - Der Hauch des Todes (1966), unter der Regie von Julio Buchs, ist ein packender Western über Rache, Verrat und verlorene Liebe. Ein ehemaliger Konföderierter, dessen mexikanische Freundin während der Geburt stirbt, beginnt einen erbitterten Rachefeldzug gegen ihre Familie und all jene, die ihn betrogen haben. Getrieben von Schmerz und Wut wird er zum Gesetzlosen, der keine Gnade kennt. Ein fesselndes Abenteuer mit Ernest Borgnine und George Hilton, das Fans von Spaghetti-Western nicht verpassen dürfen.",
+    "releaseDate": "1966-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [
+      37,
+      28
+    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "slug": "desperados"
+  },
+  {
+    "videoId": "TXR10ZjATyc",
+    "youtubeTitle": "Verbotene Liebe (2012) [Drama] | Film (deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/TXR10ZjATyc/hqdefault.jpg",
+    "duration": "PT1H27M45S",
+    "publishedAt": "2014-06-26T23:00:02Z",
+    "channelName": "daredo TV",
+    "channelId": "UCxXbH7GLYnpfwcmDxoKIN-g",
+    "tmdbId": null,
+    "title": "Verbotene Liebe",
+    "originalTitle": null,
+    "overview": "atica Jackson ist der aufstrebende Filmstern im Hollywood der 30er Jahre. Doch trotz des beruflichen Erfolgs ist die Filmdiva mit ihrem Leben unzufrieden. Als sie bei einem Autounfall den verheirateten Playboy Hal kennen lernt und sich in ihn verliebt löst das nicht nur bei dessen eifersüchtiger Ehefrau katastrophale Auswirkungen aus.",
+    "releaseDate": "2012-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "verbotene-liebe-2"
+  },
+  {
+    "videoId": "Qf68Kyz1ivk",
+    "youtubeTitle": "CRACK (Krimi mit RICHARD GERE, kompletter Spielfilm) - ganze Filme deutsch auf Youtube schauen",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Qf68Kyz1ivk/hqdefault.jpg",
+    "duration": "PT1H13M44S",
+    "publishedAt": "2015-12-09T17:00:02Z",
+    "channelName": "Dzango",
+    "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
+    "tmdbId": null,
+    "title": "CRACK",
+    "originalTitle": null,
+    "overview": "New York. In dem Großstadtdschungel voller Hass und Mord herrscht das Gesetz der Wildnis. Hier überlebt nur der, der das Recht des Stärkeren für sich in Anspruch nimmt. Mitten in dieser Hölle auf Erden kämpft eine Undercover-Einheit der New Yorker Polizei gegen den organisierten Drogenhandel. Ihr Codename: Strike Force! Geschult auf ungewöhnliche Ermittlungsmethoden schlägt die \"\"Strike Force\"\" die Profi-Killer und Terror-Söldner mit ihren eigenen Waffen. Als das Sondereinsatzkommando gegen die Mafia antreten muss, scheinen die Tage der \"\"Strike Force\"\" gezählt....\n#Spielfilm #ganzerFilm",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Cliff Gorman",
+      "Richard Gere"
+    ],
+    "director": [
+      "Barry Shear"
+    ],
+    "writer": [],
+    "fsk": null,
+    "slug": "crack"
   }
 ]

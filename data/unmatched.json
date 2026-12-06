@@ -24,39 +24,51 @@
     }
   },
   {
-    "videoId": "KzPTQg_aDsA",
-    "youtubeTitle": "Desperados - Der Hauch des Todes (1966) [Western] [Action] 🤠🔥 Ganzer Film auf Deutsch",
-    "suchbegriff": "Desperados - Der Hauch des Todes",
-    "erwartetesJahr": "1966",
-    "grund": "Ein-Wort-Suchbegriff \"Desperados\" ohne Jahr/Besetzung -- Rest des Titels (\"hauch todes\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 706510,
-      "title": "Desperados",
-      "release_date": "2020-07-01"
-    }
-  },
-  {
-    "videoId": "F0Nilm1TLgs",
-    "youtubeTitle": "Kidnapped - Entführt am hellichten Tag | TRUE CRIME THRILLER mit James Van Der Beek",
-    "suchbegriff": "Kidnapped - Entführt am hellichten Tag",
+    "videoId": "F5vWC1NEyg0",
+    "youtubeTitle": "Pocahontas",
+    "suchbegriff": "Pocahontas",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"Kidnapped\" ohne Jahr/Besetzung -- Rest des Titels (\"entfuhrt hellichten tag\") fehlt im Treffer",
+    "grund": "3 Zuordnungen bereits verworfen -- \"Pocahontas\" ohne harten Beleg nicht übernommen",
     "tmdbTopKandidat": {
-      "id": 142150,
-      "title": "David Balfour - Zwischen Freiheit und Tod",
-      "release_date": "1995-11-05"
+      "id": 333323,
+      "title": "Pocahontas",
+      "release_date": "1995-10-16"
     }
   },
   {
-    "videoId": "TXR10ZjATyc",
-    "youtubeTitle": "Verbotene Liebe (2012) [Drama] | Film (deutsch)",
-    "suchbegriff": "Verbotene Liebe",
-    "erwartetesJahr": "2012",
-    "grund": "Schwache Übereinstimmung (Wert 86) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "videoId": "n_iZA7HbAOE",
+    "youtubeTitle": "TARZAN - DIE RÜCKKEHR | Ganzer ABENTEURFILM auf Deutsch in Voller Länge",
+    "suchbegriff": "TARZAN - DIE RÜCKKEHR",
+    "erwartetesJahr": null,
+    "grund": "3 Zuordnungen bereits verworfen -- \"Aliens - Die Rückkehr\" ohne harten Beleg nicht übernommen",
     "tmdbTopKandidat": {
-      "id": 195408,
-      "title": "Verbotene Liebe",
-      "release_date": "1987-11-06"
+      "id": 679,
+      "title": "Aliens - Die Rückkehr",
+      "release_date": "1986-07-18"
+    }
+  },
+  {
+    "videoId": "HsPc9-QDEEI",
+    "youtubeTitle": "Alien  - Das Saat des Grauens kehrt zurück (1980) [Sci-Fi] | ganzer Film mit (deutsch) ᴴᴰ",
+    "suchbegriff": "Alien - Das Saat des Grauens kehrt zurück",
+    "erwartetesJahr": "1980",
+    "grund": "3 Zuordnungen bereits verworfen -- \"Alien - Die Saat des Grauens kehrt zurück\" ohne harten Beleg nicht übernommen",
+    "tmdbTopKandidat": {
+      "id": 42872,
+      "title": "Alien - Die Saat des Grauens kehrt zurück",
+      "release_date": "1980-04-11"
+    }
+  },
+  {
+    "videoId": "6LGIBqnA-jk",
+    "youtubeTitle": "Legacy (2011) [Mystery] | Film (deutsch) ᴴᴰ",
+    "suchbegriff": "Legacy",
+    "erwartetesJahr": "2011",
+    "grund": "Schwache Übereinstimmung (Wert 80) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 312221,
+      "title": "Creed - Rocky's Legacy",
+      "release_date": "2015-11-25"
     }
   }
 ]
