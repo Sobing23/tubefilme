@@ -53,7 +53,12 @@ body{min-height:100vh;display:flex;flex-direction:column}
 body>*{width:100%;box-sizing:border-box;flex-shrink:0}
 body>footer{margin-top:auto}
 header.top{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid #2a2a2a}
-header.top .marke{font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;white-space:nowrap}
+header.top .marke{font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center}
+/* Filmstreifen-Symbol vor dem Schriftzug (seit 06.12.2026) */
+header.top .marke-symbol{flex:none;margin-right:8px}
+/* Unter 1400 px nur der Würfel ohne "Zufall" -- sonst rutschen bei 1280 px
+   Breite Entdecken/Merkliste in eine zweite Zeile (Symbol kostet 32 px) */
+@media(max-width:1400px){header.top .knopf-text{display:none}}
 header.top .marke span{color:var(--accent)}
 header.top .kopf-form{display:contents}
 header.top .search-wrap{position:relative;flex:1;min-width:180px;max-width:360px}
@@ -1127,7 +1132,7 @@ function kopfAuswahlErmitteln(filme) {
 function kopfbereich() {
   const absenden = `onchange="this.form.requestSubmit ? this.form.requestSubmit() : this.form.submit()"`;
   return `<header class="top">
-  <a class="marke" href="/">tube<span>filme</span></a>
+  <a class="marke" href="/"><svg class="marke-symbol" viewBox="6 6 52 52" width="24" height="24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="52" height="52" rx="9" fill="#e5533c"/><rect x="11" y="9" width="6" height="5" rx="1.2" fill="#121212"/><rect x="11" y="50" width="6" height="5" rx="1.2" fill="#121212"/><rect x="22" y="9" width="6" height="5" rx="1.2" fill="#121212"/><rect x="22" y="50" width="6" height="5" rx="1.2" fill="#121212"/><rect x="36" y="9" width="6" height="5" rx="1.2" fill="#121212"/><rect x="36" y="50" width="6" height="5" rx="1.2" fill="#121212"/><rect x="47" y="9" width="6" height="5" rx="1.2" fill="#121212"/><rect x="47" y="50" width="6" height="5" rx="1.2" fill="#121212"/><rect x="6" y="17" width="52" height="30" fill="#121212"/><path d="M27 23.5v17l14-8.5z" fill="#e5533c"/></svg>tube<span>filme</span></a>
   <span class="umbruch" aria-hidden="true"></span>
   <form class="kopf-form" action="/alle" method="get" role="search" onsubmit="for(const e of this.elements){if(e.name&&!e.value)e.disabled=true}">
     <div class="search-wrap">

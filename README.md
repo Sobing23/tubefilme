@@ -695,6 +695,10 @@ Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 
 
 **Vorschaubild beim Teilen (06.12.2026):** `og-image.png` (1200 × 630, Logo + „Kostenlose YouTube-Filme auf Deutsch“). Startseite und /alle nutzten vorher das quadratische App-Symbol; Entdecken, Bestenlisten, Personen, Neu, Quellen, Impressum und 404 hatten gar kein Bild. `schreibeWennGeaendert()` ergänzt es auf jeder Seite ohne eigenes `og:image` (Film-, Genre-, Themen-, Kanal- und Jahrzehntseiten behalten ihr Poster). Das Logo im strukturierten Datensatz (Organization) bleibt das quadratische `icon-512.png`.
 
+**Logo in der Kopfzeile (06.12.2026):** Filmstreifen-Symbol (aus favicon.svg, ohne dunklen Rand, inline als SVG mit `aria-hidden`, 24 px) vor dem Schriftzug, auch in alle.html. Damit Entdecken/Merkliste bei 1280 px Breite nicht in eine zweite Zeile rutschen, zeigt der Zufall-Knopf unter 1400 px nur den Würfel. Kopfhöhe von 360 bis 1920 px Breite unverändert gemessen.
+
+**Kanalseiten (/kanal) bleiben** (Entscheidung 06.12.2026).
+
 ## Rundgang vom 06.12.2026
 
 **Fehlzuordnungen bei bekannten Filmen.** Beim Durchsehen der neuen Bestenlisten fielen Blockbuster auf, die es auf diesen Kanälen nicht geben kann: „Ballerina“ (John Wick, 2025) bei Planet Movies, „Alien“ (1979) bei CiNENET SciFi, „Tarzan“ (Disney) bei FFF Kino. Ursache jedes Mal ein gleichnamiger kleiner Film.
