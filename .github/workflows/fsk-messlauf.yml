@@ -1,0 +1,27 @@
+name: FSK-Messlauf (nur Bericht)
+
+# Läuft NUR auf Knopfdruck. Misst, wie viele fehlende FSK-Freigaben sich
+# über Wikidata und über YouTubes eigene Einstufung füllen ließen und wie
+# verlässlich beide Quellen sind. Ändert keine Daten, committet nichts.
+# YouTube: rund 180 Einheiten.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  messlauf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Messlauf
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/fsk-messlauf.js
+      - name: Sicherstellen, dass keine Daten geändert wurden
+        run: git diff --exit-code -- data/ config/
