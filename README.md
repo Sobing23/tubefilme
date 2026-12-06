@@ -690,6 +690,8 @@ Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 
 
 **FSK aus Wikidata** (`scripts/fetch-fsk-wikidata.js`, im Scan nach fetch-fsk.js): füllt nur Lücken, überschreibt nie eine FSK von TMDB; Marke `fskQuelle: "wikidata"`; bei mehreren Freigaben zählt die höchste. Fällt Wikidata aus oder liefert weniger als 5.000 Filme, ändert der Schritt nichts und der Scan läuft weiter. Rund jede siebte dieser Angaben dürfte eine Stufe danebenliegen (Messlauf: 86 % Übereinstimmung).
 
+**Barrierefreiheit und Handy (06.12.2026)**, geprüft mit axe in 360 px Breite für jede Seitenart: kein seitliches Scrollen, keine Kontrastfehler. Behoben: Menüpunkte und Logo auf dem Handy mit 44 px hohen Tippflächen (vorher 17–21 px); „alle ansehen“, „Alle … Filme →“ und die Sprungmarken auf /genre mind. 24 px hoch; keine Schrift mehr unter 12 px (FSK-Schild, Jahreszahl auf Kacheln, Filterzahl); /alle hat einen `<main>`-Bereich; Bilder bei „Ähnliche Filme“ mit leerem alt, weil der Titel als Text darunter steht (vorher doppelte Ansage im Screenreader).
+
 ## Rundgang vom 06.12.2026
 
 **Fehlzuordnungen bei bekannten Filmen.** Beim Durchsehen der neuen Bestenlisten fielen Blockbuster auf, die es auf diesen Kanälen nicht geben kann: „Ballerina“ (John Wick, 2025) bei Planet Movies, „Alien“ (1979) bei CiNENET SciFi, „Tarzan“ (Disney) bei FFF Kino. Ursache jedes Mal ein gleichnamiger kleiner Film.

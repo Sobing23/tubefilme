@@ -71,9 +71,11 @@ header.top .umbruch,header.top .filter-knopf{display:none}
    "Filter" -- vorher war der Kopf rund 210 px hoch, jetzt rund 110 px. */
 @media(max-width:640px){
   header.top{position:static;gap:8px;padding:10px 14px}
-  header.top .marke{font-size:18px;order:0}
+  header.top .marke{font-size:18px;order:0;min-height:44px;display:inline-flex;align-items:center}
   header.top nav{order:1;margin-left:auto;gap:12px}
   header.top nav a.knopf{padding:8px 12px}
+  /* Tippflächen mind. 44 px hoch (06.12.2026, vorher 21 px) */
+  header.top nav a{min-height:44px;display:inline-flex;align-items:center}
   header.top .umbruch{display:block;order:2;flex-basis:100%;height:0}
   header.top .search-wrap{order:3;flex:1 1 0;min-width:0;max-width:none}
   header.top .filter-knopf{order:4;display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:8px;border:1px solid #333;background:#1a1a1a;color:var(--text);font-size:14px;font-family:inherit;cursor:pointer}
@@ -153,7 +155,7 @@ footer .fuss-nav a,footer .recht a{color:inherit}
 .quellen .faq summary{cursor:pointer;font-weight:600}
 .quellen .faq p{color:#d4d4d4;line-height:1.55;font-size:15px}
 .sprung{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:14px}
-.sprung a{color:var(--text-dim)}
+.sprung a{color:var(--text-dim);display:inline-block;padding:4px 0}
 .kategorie-text a{color:var(--text)}
 .leise{color:var(--text-dim);font-weight:normal}
 .liste{list-style:none;margin:20px 0 0;padding:0}
@@ -940,7 +942,7 @@ ${kopfbereich()}
     <h2>Ähnliche Filme</h2>
     <div class="similar-grid">
       ${aehnliche.map((a) => `<a href="/${FILM_DIR}/${a.slug}">
-        <img src="${escapeHtml(posterFuer(a))}" loading="lazy" alt="${escapeHtml(a.title)}">
+        <img src="${escapeHtml(posterFuer(a))}" loading="lazy" alt="">
         <div>${escapeHtml(a.title)}</div>
       </a>`).join("")}
     </div>
@@ -2312,7 +2314,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
 .special h2{font-size:22px;margin:2px 0 0;line-height:1.2}
 .special-kopf p{margin:2px 0 0;color:var(--text-dim);font-size:14px}
-.special-alle{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap}
+.special-alle{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap;display:inline-block;padding:6px 0}
 .special-alle:hover{color:var(--accent)}
 .special-buehne{position:relative}
 .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;border-radius:10px;scrollbar-width:none;background:#1a1a1a}
@@ -2337,7 +2339,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .intro p{margin:0;color:var(--text-dim);font-size:14px}
 .reihe{max-width:1400px;margin:0 auto;padding:22px 0 4px;content-visibility:auto;contain-intrinsic-size:auto 290px}
 .reihe h2{font-size:16px;margin:0 0 10px;padding:0 20px;font-weight:600}
-.reihe h2 .mehr{font-size:12px;color:var(--text-dim);text-decoration:none;font-weight:normal;margin-left:8px}
+.reihe h2 .mehr{font-size:13px;color:var(--text-dim);text-decoration:none;font-weight:normal;margin-left:4px;display:inline-block;padding:6px 4px}
 .reihe h2 .mehr:hover{color:var(--accent)}
 .reihe-strip{display:flex;gap:12px;overflow-x:auto;padding:0 20px 10px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
 .reihe-strip::-webkit-scrollbar{height:8px}
@@ -2349,7 +2351,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .kachel-yt img.fg{position:absolute;top:50%;left:50%;width:145%;height:auto;object-fit:contain;transform:translate(-50%,-50%);border-radius:0;background:none}
 .kachel-titel{display:block;font-size:12px;margin-top:6px;line-height:1.3;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.kachel-jahr{display:block;font-size:11px;color:var(--text-dim)}
+.kachel-jahr{display:block;font-size:12px;color:var(--text-dim)}
 @media(max-width:640px){
   .kachel{flex:0 0 108px}
   .kachel img,.kachel-yt{width:108px;height:162px}
@@ -2376,7 +2378,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .text p strong{color:var(--text);font-weight:600}
 .block{max-width:1400px;margin:0 auto;padding:26px 20px 6px}
 .block h2{font-size:18px;margin:0 0 12px;font-weight:600}
-.block h2 .mehr{font-size:12px;color:var(--text-dim);text-decoration:none;font-weight:normal;margin-left:8px}
+.block h2 .mehr{font-size:13px;color:var(--text-dim);text-decoration:none;font-weight:normal;margin-left:4px;display:inline-block;padding:6px 4px}
 .genre-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .genre-kachel{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:10px;background:linear-gradient(135deg,#202020,#181818);border:1px solid #2a2a2a;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
 .genre-kachel:hover{border-color:var(--accent);transform:translateY(-2px)}
@@ -2405,7 +2407,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .tmdb-hinweis{max-width:1400px;margin:18px auto 0;padding:0 20px;font-size:12px;color:var(--text-dim)}
 .entdecken h2{display:flex;align-items:baseline;gap:12px;margin-top:22px}
 .entdecken h2:first-child{margin-top:0}
-.entdecken .mehr{font-size:13px;font-weight:normal;color:var(--text-dim)}
+.entdecken .mehr{font-size:13px;font-weight:normal;color:var(--text-dim);display:inline-block;padding:6px 0}
 .quellen-hinweis{margin:18px 0 0;color:var(--text-dim);font-size:14px;line-height:1.5}
 .quellen-hinweis a{color:var(--text)}
 @media(max-width:640px){

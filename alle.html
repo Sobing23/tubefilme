@@ -114,7 +114,7 @@
   header .umbruch, .filter-knopf { display: none; }
   .filter-knopf { align-items: center; gap: 6px; padding: 10px 12px; }
   header.filter-offen .filter-knopf, .filter-knopf.hat-filter { border-color: var(--accent); color: var(--accent); }
-  .filter-zahl:not(:empty) { background: var(--accent); color: #fff; border-radius: 9px; font-size: 11px; font-weight: 700; padding: 1px 6px; }
+  .filter-zahl:not(:empty) { background: var(--accent); color: #fff; border-radius: 9px; font-size: 12px; font-weight: 700; padding: 1px 6px; }
 
   #status {
     padding: 40px 20px;
@@ -187,7 +187,7 @@
     display: inline-block;
     background: #333;
     border-radius: 4px;
-    font-size: 11px;
+    font-size: 12px;
     padding: 1px 6px;
     font-weight: bold;
   }
@@ -288,9 +288,11 @@
        Merkliste; darunter Suche, Filter, Zufall; Auswahlfelder erst nach
        Tippen auf "Filter". Die Zahl am Knopf zeigt aktive Filter. */
     header { padding: 10px 14px; gap: 8px; }
-    header .marke { font-size: 18px; order: 0; }
+    header .marke { font-size: 18px; order: 0; min-height: 44px; display: inline-flex; align-items: center; }
     header nav { order: 1; gap: 12px; }
     header nav button { padding: 8px 12px; }
+    /* Tippflächen mind. 44 px hoch (06.12.2026, vorher 17 px) */
+    header nav a { min-height: 44px; display: inline-flex; align-items: center; }
     header .umbruch { display: block; order: 2; flex-basis: 100%; height: 0; }
     .search-wrap { order: 3; flex: 1 1 0; min-width: 0; max-width: none; }
     .filter-knopf { order: 4; display: inline-flex; }
@@ -430,6 +432,7 @@
   </nav>
 </header>
 
+<main>
 <div id="status" style="display:none">Lade Filme...</div>
 <h1 class="seiten-titel">Alle kostenlosen YouTube-Filme auf Deutsch</h1>
 <!-- Filmzahl und die ersten 24 Karten setzt build-site.js beim Bauen ein
@@ -447,6 +450,7 @@
   }
 </script>
 <div id="nachlademarke" style="padding:24px 20px 60px;text-align:center;color:var(--text-dim);font-size:13px;"></div>
+</main>
 <footer class="fuss">
   <span><a href="/genre">Filme entdecken</a> -- Filmdaten: TMDB -- Wiedergabe über YouTube</span>
   <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
