@@ -5930,16 +5930,6 @@
     "totSeit": "2026-10-13"
   },
   {
-    "videoId": "SFkj_VFyeNA",
-    "title": "Anhedonia",
-    "channelName": "CiNENET Deutschland",
-    "tmdbId": 646310,
-    "grund": "geloescht",
-    "detail": "Video nicht mehr abrufbar",
-    "geprueftAm": "2026-12-06",
-    "totSeit": "2026-10-31"
-  },
-  {
     "videoId": "aqGzxIrOME4",
     "title": "Baby Frankenstein",
     "channelName": "Lichtprojektor",
@@ -6898,5 +6888,15 @@
     "detail": "Einbetten vom Kanal untersagt",
     "geprueftAm": "2026-12-06",
     "totSeit": "2026-12-05"
+  },
+  {
+    "videoId": "FqqkCXyp3s4",
+    "title": "Der Mann Ohne Gnade Die Rache kommt nach dem Bürgerkrieg",
+    "channelName": "CiNENET Western",
+    "tmdbId": null,
+    "grund": "gesperrt_de",
+    "detail": "in Deutschland gesperrt",
+    "geprueftAm": "2026-12-06",
+    "totSeit": "2026-12-06"
   }
 ]

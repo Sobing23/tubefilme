@@ -11762,5 +11762,65 @@
     "title": "Blinde Wut",
     "tmdbId": 14615,
     "channelName": "Grjngo Westernfilme"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 48 min, Video 97 min) -- wird neu gesucht",
+    "videoId": "F5vWC1NEyg0",
+    "youtubeTitle": "Pocahontas",
+    "title": "Pocahontas",
+    "tmdbId": 55346,
+    "channelName": "weloadtv"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 158 min, Video 105 min) -- wird neu gesucht",
+    "videoId": "XyrSoG1z07E",
+    "youtubeTitle": "Les Miserables",
+    "title": "Les Misérables",
+    "tmdbId": 82695,
+    "channelName": "weloadtv"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 12 min, Video 74 min) -- wird neu gesucht",
+    "videoId": "Qf68Kyz1ivk",
+    "youtubeTitle": "CRACK (Krimi mit RICHARD GERE, kompletter Spielfilm) - ganze Filme deutsch auf Youtube schauen",
+    "title": "Crack",
+    "tmdbId": 439156,
+    "channelName": "Dzango"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 77 min, Video 132 min) -- wird neu gesucht",
+    "videoId": "Ua-Kdcb2Q3U",
+    "youtubeTitle": "Ballerina | visuell imponierender Film mit beeindruckenden Tanzszenen | ganzer Film in HD",
+    "title": "Ballerina",
+    "tmdbId": 136345,
+    "channelName": "Planet Movies"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Jahr widerspricht (TMDB 2002, Video 1996) -- wird neu gesucht",
+    "videoId": "n_iZA7HbAOE",
+    "youtubeTitle": "TARZAN - DIE RÜCKKEHR | Ganzer ABENTEURFILM auf Deutsch in Voller Länge",
+    "title": "Die Rückkehr",
+    "tmdbId": 390815,
+    "channelName": "FFF Kino"
+  },
+  {
+    "datum": "2026-12-06",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "HsPc9-QDEEI",
+    "youtubeTitle": "Alien  - Das Saat des Grauens kehrt zurück (1980) [Sci-Fi] | ganzer Film mit (deutsch) ᴴᴰ",
+    "title": "The Alien Dead",
+    "tmdbId": 25712,
+    "channelName": "CiNENET SciFi"
   }
 ]

@@ -433,6 +433,11 @@
       "permanent": true
     },
     {
+      "source": "/film/faeuste-colts-und-totengraeber",
+      "destination": "/film/faeuste-colts-und-totengraeber-2",
+      "permanent": true
+    },
+    {
       "source": "/film/die-drei-musketiere-der-neuzeit-2",
       "destination": "/film/die-drei-musketiere-der-neuzeit-4",
       "permanent": true
@@ -830,6 +835,11 @@
     {
       "source": "/film/grosser-adler-haeuptling-der-cheyenne-2",
       "destination": "/film/grosser-adler-haeuptling-der-cheyenne",
+      "permanent": true
+    },
+    {
+      "source": "/film/lederstrumpf-und-chingachgook-2",
+      "destination": "/film/lederstrumpf-und-chingachgook",
       "permanent": true
     },
     {
