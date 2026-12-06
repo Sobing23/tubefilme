@@ -384082,53 +384082,6 @@
     "slug": "making-spirits-bright-ein-helles-licht-zur-weihnachtszeit"
   },
   {
-    "videoId": "_Qf3IT6fDiY",
-    "youtubeTitle": "Alice im Wunderland",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/_Qf3IT6fDiY/hqdefault.jpg",
-    "duration": "PT1H15M57S",
-    "publishedAt": "2014-08-28T20:28:54Z",
-    "channelName": "weloadtv",
-    "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
-    "tmdbId": 25694,
-    "title": "Alice im Wunderland",
-    "originalTitle": "Alice in Wonderland",
-    "overview": "Im viktorianischen England träumt ein gelangweiltes junges Mädchen davon, eine Fantasiewelt namens Wunderland betreten zu haben, die von noch fantastischeren Gestalten bevölkert ist.",
-    "releaseDate": "1933-12-18",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/k4hlsqfhEtTrEtiDE647qxTR6PI.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/g1LcYjBXzjqNrGXYTRll1jNRTfb.jpg",
-    "voteAverage": 6.143,
-    "genreIds": [
-      10751,
-      14,
-      35,
-      12
-    ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (8 Filme) -- Laufzeit entschied: TMDB 76 min, Video 76 min · Zuordnungswert 134 (Suchbegriff: \"Alice im Wunderland\")",
-    "runtime": 76,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "cast": [
-      "Charlotte Henry",
-      "Richard Arlen",
-      "Roscoe Ates",
-      "William Austin",
-      "Gary Cooper"
-    ],
-    "director": [
-      "Norman Z. McLeod"
-    ],
-    "writer": [
-      "Joseph L. Mankiewicz",
-      "William Cameron Menzies"
-    ],
-    "fsk": null,
-    "voteCount": 70,
-    "stimmenStand": "2026-12-06",
-    "slug": "alice-im-wunderland"
-  },
-  {
     "videoId": "aMgMN58Z-qM",
     "youtubeTitle": "Live or Let Die (2020) [Horror] [Action] | Der Kampf gegen die Untoten | Ganzer Film auf deutsch",
     "youtubeThumbnail": "https://i.ytimg.com/vi/aMgMN58Z-qM/hqdefault.jpg",
@@ -384959,46 +384912,6 @@
     "voteCount": 120,
     "stimmenStand": "2026-12-06",
     "slug": "der-weltmeister"
-  },
-  {
-    "videoId": "6LGIBqnA-jk",
-    "youtubeTitle": "Legacy (2011) [Mystery] | Film (deutsch) ᴴᴰ",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/6LGIBqnA-jk/hqdefault.jpg",
-    "duration": "PT1H32M52S",
-    "publishedAt": "2017-12-04T23:00:01Z",
-    "channelName": "daredo TV",
-    "channelId": "UCxXbH7GLYnpfwcmDxoKIN-g",
-    "tmdbId": 100441,
-    "title": "David Garrett - Legacy Live In Baden Baden",
-    "originalTitle": "David Garrett - Legacy Live In Baden Baden",
-    "overview": "Alle David Garrett Fans können sich freuen – zusätzlich zu dem Album „Legacy“ erscheint die David Garrett Blu-ray „Legacy: Live in Baden Baden“. Die Blu-ray enthält die Dokumentation über David Garrett „Playing For My Life“, sowie das komplette Baden-Baden-Konzert von David Garrett. Unter dem Dirigat von Lorenzo Coladonato spielt der Geiger das Violinkonzert zusammen mit der Russischen Nationalphilharmonie. Mit diesen Aufnahmen zeigt David Garrett, wo seine musikalischen Wurzeln liegen und gibt den Anstoß für ein neues Kapitel seiner Erfolgsgeschichte, die zwei Welten vereint, wie es nur wenigen Künstlern gelingt.",
-    "releaseDate": "2011-05-06",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yvDb1xgKvIUpNql0qO8xBQx4QWn.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gUMROxInr8djnhahZBY8IirQipY.jpg",
-    "voteAverage": 5.3,
-    "genreIds": [
-      10402
-    ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Zuordnungswert 89 (Suchbegriff: \"Legacy\")",
-    "runtime": 0,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "cast": [
-      "David Garrett",
-      "Владимир Спиваков",
-      "Lorenzo Coladonato",
-      "Russian National Philharmonic Orchestra"
-    ],
-    "director": [
-      "Torben Schmidt Jacobsen"
-    ],
-    "writer": [],
-    "fsk": "0",
-    "voteCount": 3,
-    "stimmenStand": "2026-12-06",
-    "slug": "david-garrett-legacy-live-in-baden-baden"
   },
   {
     "videoId": "FjsFrdj9bmw",
