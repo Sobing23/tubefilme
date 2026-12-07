@@ -389771,5 +389771,181 @@
     "videoJahr": 1993,
     "angabenQuelle": "youtube",
     "slug": "doorways-die-4-dimension"
+  },
+  {
+    "videoId": "wUVd5GpYyZk",
+    "youtubeTitle": "Hast du jemals Angst gehabt? (Hai mai avuto paura?) | Zwei Brüder | Ganzer Film 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/wUVd5GpYyZk/hqdefault.jpg",
+    "duration": "PT1H36M14S",
+    "publishedAt": "2026-12-06T20:00:05Z",
+    "channelName": "Kino Deutsch",
+    "channelId": "UCBHYbV2w8dE__bS6fNdCbpw",
+    "tmdbId": 1997,
+    "title": "Zwei Brüder",
+    "originalTitle": "Deux Frères",
+    "overview": "Jean-Jacques Annaud hat mit \"Zwei Brüder\" einen bildgewaltigen Film geschaffen, der zwar nur eine einfache Geschichte erzählt, aber eine wichtige Botschaft transportiert. Wie schon bei \"Der Bär\" konzentriert er sich auf seine tierischen Hauptdarsteller, lässt jedoch die menschliche Komponente nicht außer Acht und findet ein Ende, das allem Zweifel zum Trotz eines voller Hoffnung ist. \"Zwei Brüder\" ist ein Film für Jung und Alt, der zum Staunen und Mitbangen einlädt und darüber hinaus versucht, beim Zuschauer ein Bewusstsein für die ihn umgebende Natur zu schaffen. Fazit: Ein schöner, ein wichtiger Film.",
+    "releaseDate": "2004-04-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2mt2n6PpWahcWL91Y0xxRS7V0oO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3pZP6t6DV3bsE9AtACZNMnullB2.jpg",
+    "voteAverage": 7.16,
+    "genreIds": [
+      12,
+      18,
+      10751
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 135 (Suchbegriff: \"Zwei Brüder\")",
+    "runtime": 109,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Guy Pearce",
+      "Jean-Claude Dreyfus",
+      "Freddie Highmore",
+      "Philippine Leroy-Beaulieu",
+      "Moussa Maaskri"
+    ],
+    "director": [
+      "Jean-Jacques Annaud"
+    ],
+    "writer": [
+      "Jean-Jacques Annaud",
+      "Alain Godard"
+    ],
+    "fsk": "6",
+    "fskQuelle": "wikidata",
+    "voteCount": 920,
+    "stimmenStand": "2026-12-07",
+    "slug": "zwei-brueder"
+  },
+  {
+    "videoId": "eHLuFJGEVy0",
+    "youtubeTitle": "SNOW WHITE AND THE SEVEN SAMURAI – Schneewittchen wird zur tödlichen Kampfmaschine!",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/eHLuFJGEVy0/hqdefault.jpg",
+    "duration": "PT1H27M45S",
+    "publishedAt": "2026-12-06T18:30:39Z",
+    "channelName": "Dzango",
+    "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
+    "tmdbId": 1252168,
+    "title": "Snow White and the 7 Samurai",
+    "originalTitle": "Snow White and the 7 Samurai",
+    "overview": "Anyas Voights (Fiona Dorn) Vater Joseph (Eric Roberts) ist das Oberhaupt der weltweit agierenden Verbrecherorganisation der „Vier Säulen“. Als er von einem Auftragskiller in seinem eigenen Haus überfallen und ermordet wird, wird Anya fast sein ganzes Vermögen zugesprochen. Dies gefällt ihrer jungen Stiefmutter Quinn gar nicht, denn sie sah sich schon als Oberhaupt der Organisation. Deshalb setzt sie einen Auftragskiller (Quinton „Rampage“ Jackson) auf Anya an. Doch Anya kommt haarscharf mit dem Leben davon und wird von einer unbekannten Frau, Luna, aufgenommen. Diese bringt sie in das Geheimversteck der Onna-Musha, einer Gruppe weiblicher Samurai, die nach einem strengen Ehrencodex gegen das Böse in der Welt kämpfen. Anya lässt sich von den Frauen zur Onna-Musha ausbilden, um sich an Quinn zu rächen und sich ihr Erbe zurückzuholen …",
+    "releaseDate": "2024-03-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/s9Ztg1Z2c2r8YsRH10H8oM3LUIK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/c5DM1U0dAOG4MGZ8WYIxeZ3qSLE.jpg",
+    "voteAverage": 3.8,
+    "genreIds": [
+      28,
+      35
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Quinton 'Rampage' Jackson",
+      "Eric Roberts",
+      "Gina Vitori",
+      "Geena Alexandra",
+      "Jamal Waked"
+    ],
+    "director": [
+      "Michael Su"
+    ],
+    "writer": [
+      "Jacob David Smith",
+      "Marc Gottlieb"
+    ],
+    "fsk": "18",
+    "voteCount": 13,
+    "stimmenStand": "2026-12-07",
+    "slug": "snow-white-and-the-7-samurai"
+  },
+  {
+    "videoId": "iAB1FbMFKe8",
+    "youtubeTitle": "Die große Nummer (1942) | Ganzer Film | Deutscher Filmklassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/iAB1FbMFKe8/hqdefault.jpg",
+    "duration": "PT1H30M44S",
+    "publishedAt": "2026-12-07T05:39:50Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 300730,
+    "title": "Die große Nummer",
+    "originalTitle": "Die große Nummer",
+    "overview": "Willkommen in der faszinierenden Welt des Zirkus! „Die große Nummer“ aus dem Jahr 1942 entführt uns hinter die Kulissen der Manege, in eine Welt voller Leidenschaft, großer Gefühle, artistischer Darbietungen und menschlicher Schicksale. Ein nostalgischer Schwarz-Weiß-Klassiker, der den besonderen Charme des deutschen Kinos der 1940er-Jahre widerspiegelt. Für alle Liebhaber historischer Spielfilme, großer Zirkusgeschichten und deutscher Filmgeschichte ist dieser Film ein interessantes Wiedersehen mit einer vergangenen Kinoepoche.",
+    "releaseDate": "1943-01-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/x1eIt9RGOECT9IT46RBLhYcJOUW.jpg",
+    "backdropUrl": null,
+    "voteAverage": 8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Leny Marenbach",
+      "Maly Delschaft",
+      "Rudolf Prack",
+      "Paul Kemp",
+      "Charlott Daudert"
+    ],
+    "director": [
+      "Karl Anton"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 1,
+    "stimmenStand": "2026-12-07",
+    "slug": "die-grosse-nummer"
+  },
+  {
+    "videoId": "FJkAyUPgMN0",
+    "youtubeTitle": "Wie konntest Du, Veronika! (1940) | Ganzer Film | Deutsche Filmkomödie",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/FJkAyUPgMN0/hqdefault.jpg",
+    "duration": "PT1H23M27S",
+    "publishedAt": "2026-12-07T05:38:19Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 294612,
+    "title": "Wie konntest Du, Veronika!",
+    "originalTitle": "Wie konntest Du, Veronika!",
+    "overview": "Ein nostalgisches Wiedersehen mit einem deutschen Schwarz-Weiß-Klassiker aus dem Jahr 1940! Liebe, Missverständnisse und unterhaltsame Verwicklungen sorgen für kurzweilige Unterhaltung mit dem unverwechselbaren Charme damaliger Filmproduktionen. Ein besonderes Filmerlebnis für Liebhaber alter deutscher Spielfilme, nostalgischer Komödien und historischer Filmkunst. Der Film ist auch ein Zeitdokument seiner Entstehungsepoche während des Nationalsozialismus.",
+    "releaseDate": "1940-08-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ktvgr70ttKZK2AasVKp1R0BG4e.jpg",
+    "backdropUrl": null,
+    "voteAverage": 10,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Gusti Huber",
+      "Wolf Albach-Retty",
+      "Grethe Weiser",
+      "Ralph Arthur Roberts",
+      "Erich Ponto"
+    ],
+    "director": [
+      "Milo Harbich"
+    ],
+    "writer": [
+      "Thea von Harbou"
+    ],
+    "fsk": null,
+    "voteCount": 1,
+    "stimmenStand": "2026-12-07",
+    "slug": "wie-konntest-du-veronika"
   }
 ]
