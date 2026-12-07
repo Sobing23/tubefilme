@@ -699,6 +699,8 @@ Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 
 
 **Kanalseiten (/kanal) bleiben** (Entscheidung 06.12.2026).
 
+**Search Console vom 07.12.2026 und robots.txt:** 74 × „Alternative Seite mit richtigem kanonischen Tag“ = ausschließlich `/alle?q=…` (gewollt). 666 × „Gecrawlt – zurzeit nicht indexiert“: 259 Filmseiten, 202 `/alle?q=…`, 190 Personenseiten, 14 Themen, 1 Kanal. Die Film- und Personenseiten unterscheiden sich nicht messbar vom Rest (TMDB 82 % gegenüber 84 %, Beschreibung gleich häufig, alle verfügbar) – normale schrittweise Aufnahme einer neuen Domain, kein Fehler; „Fehlerbehebung prüfen“ ist dort sinnlos (663 × „Fehlgeschlagen“). Folge: robots.txt sperrt seitdem `/alle?` und `/alle.html?` für alle Crawler (über 41.000 Links auf Personensuchen kosteten Crawl-Zeit). `/alle` selbst bleibt erlaubt; geprüft mit protego: /alle, Film-, Personen- und Startseite erlaubt, alle /alle-Varianten mit Zusatz gesperrt.
+
 ## Rundgang vom 06.12.2026
 
 **Fehlzuordnungen bei bekannten Filmen.** Beim Durchsehen der neuen Bestenlisten fielen Blockbuster auf, die es auf diesen Kanälen nicht geben kann: „Ballerina“ (John Wick, 2025) bei Planet Movies, „Alien“ (1979) bei CiNENET SciFi, „Tarzan“ (Disney) bei FFF Kino. Ursache jedes Mal ein gleichnamiger kleiner Film.

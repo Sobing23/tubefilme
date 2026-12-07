@@ -1,46 +1,68 @@
 User-agent: *
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: GPTBot
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: Claude-User
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 User-agent: Bingbot
 Allow: /
 Disallow: /review
+Disallow: /alle?
+Disallow: /alle.html?
 
 Sitemap: https://www.tubefilme.de/sitemap.xml
 Sitemap: https://www.tubefilme.de/sitemap-videos.xml

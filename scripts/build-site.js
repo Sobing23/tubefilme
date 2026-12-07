@@ -2810,14 +2810,22 @@ async function main() {
     `\n</urlset>\n`;
   await schreibeWennGeaendert("sitemap.xml", sitemap);
   await schreibeWennGeaendert("sitemap-videos.xml", videoSitemap(filme));
-  // robots.txt: Alle dürfen alles außer /review. KI-Crawler stehen
+  // robots.txt: Alle dürfen alles außer /review und /alle mit Zusatz. KI-Crawler stehen
   // zusätzlich ausdrücklich da (seit 01.12.2026) -- inhaltlich gleich, aber
   // eindeutig für Betreiber, die nur nach ihrem eigenen Namen suchen.
+  //
+  // /alle mit Zusatz (?q=, ?merkliste=, ?zufall=, ?genre=, ?kanal= ...) ist
+  // gesperrt (seit 07.12.2026): über 41.000 Links auf Personensuchen ließen
+  // Google Hunderte Suchergebnisse crawlen statt Filmseiten (Search Console:
+  // 202 "gecrawlt -- nicht indexiert", 74 "alternative Seite mit kanonischem
+  // Tag"). Alle Varianten verweisen kanonisch auf /alle; /alle selbst bleibt
+  // erlaubt ("/alle?" ist länger als "/", die Sperre gewinnt nur dort).
   const kiCrawler = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bingbot"];
+  const robotsRegeln = `Allow: /\nDisallow: /review\nDisallow: /alle?\nDisallow: /alle.html?\n`;
   await schreibeWennGeaendert(
     "robots.txt",
-    `User-agent: *\nAllow: /\nDisallow: /review\n\n` +
-      kiCrawler.map((b) => `User-agent: ${b}\nAllow: /\nDisallow: /review\n`).join("\n") +
+    `User-agent: *\n${robotsRegeln}\n` +
+      kiCrawler.map((b) => `User-agent: ${b}\n${robotsRegeln}`).join("\n") +
       `\nSitemap: ${BASE_URL}/sitemap.xml\nSitemap: ${BASE_URL}/sitemap-videos.xml\n`
   );
   await schreibeWennGeaendert("llms.txt", baueLlmsTxt(filme, kategorien));
