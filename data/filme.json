@@ -66282,13 +66282,13 @@
     "genresGeprueft": true
   },
   {
-    "videoId": "QPxRIiqxDZg",
-    "youtubeTitle": "TEXAS – Kampf um die Freiheit (WESTERN ABENTEUER ganzer Film Deutsch, Westernfilme komplett 2024)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/QPxRIiqxDZg/hqdefault.jpg",
+    "videoId": "Cr-Xm3yUwss",
+    "youtubeTitle": "Texas - Kampf um die Freiheit | 4K | Abenteuer | Maria Conchita Alonso | Western | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Cr-Xm3yUwss/hqdefault.jpg",
     "duration": "PT2H51M35S",
     "publishedAt": "2024-08-25T11:00:31Z",
-    "channelName": "Netzkino",
-    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "channelName": "Grjngo Westernfilme",
+    "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
     "tmdbId": 144048,
     "title": "Texas - Kampf um die Freiheit",
     "originalTitle": "Texas",
@@ -66321,9 +66321,6 @@
     "runtime": 180,
     "voteCount": 8,
     "stimmenStand": "2026-12-01",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "gesperrt_de",
-    "nichtVerfuegbarSeit": "2026-12-01",
     "genresGeprueft": true
   },
   {
@@ -84943,7 +84940,10 @@
     "runtime": 141,
     "plausibelVersion": 4,
     "voteCount": 6476,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "0PmWOJtOfeM",
@@ -92967,7 +92967,10 @@
     "runtime": 67,
     "plausibelVersion": 4,
     "voteCount": 7,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "Hz4EsIBVZpQ",
@@ -107831,12 +107834,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "SPTdz2iRRVE",
-    "youtubeTitle": "III - Das Ritual (2016) [Horror-Thriller] | Film (deutsch) ᴴᴰ",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/SPTdz2iRRVE/hqdefault.jpg",
+    "videoId": "k0HoC472hq8",
+    "youtubeTitle": "III - Das Ritual (2016)  | ganzer Film (deutsch) ᴴᴰ",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/k0HoC472hq8/hqdefault.jpg",
     "duration": "PT1H17M13S",
     "publishedAt": "2021-10-07T18:00:07Z",
-    "channelName": "CiNENET Deutschland",
+    "channelName": "CiNENET Horror",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
     "tmdbId": 329013,
     "title": "III - Das Ritual",
@@ -123526,7 +123529,10 @@
     "plausibelVersion": 4,
     "voteCount": 84,
     "stimmenStand": "2026-12-01",
-    "fskQuelle": "wikidata"
+    "fskQuelle": "wikidata",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "jjblDGfKhM4",
@@ -158499,12 +158505,12 @@
     "overviewQuelle": "youtube"
   },
   {
-    "videoId": "A2zRQOnXYWk",
-    "youtubeTitle": "❤️ Dieser Film trifft jede Frau mitten ins Herz | Auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/A2zRQOnXYWk/hqdefault.jpg",
+    "videoId": "ENfEGCfYcOI",
+    "youtubeTitle": "🤣🍿Diese Komödie versüßt Ihnen den Tag! Gute Laune und Lachtränen garantiert! | Walk of Fame |  HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ENfEGCfYcOI/hqdefault.jpg",
     "duration": "PT1H20M18S",
     "publishedAt": "2026-02-24T16:00:24Z",
-    "channelName": "CinemaLegenden",
+    "channelName": "Lichtprojektor",
     "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
     "tmdbId": 425124,
     "title": "Walk of Fame",
@@ -158520,8 +158526,6 @@
     "matchSource": "titel-fallback",
     "matchConfidence": "hoch",
     "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Walk of Fame (Evrit-memoeuro)\" · Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 83 min) · Zuordnungswert 105 (Suchbegriff: \"Walk of Fame\")",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
     "runtime": 83,
     "plausibel": "titel",
     "plausibelVersion": 4,
@@ -158541,7 +158545,6 @@
     "fsk": null,
     "voteCount": 38,
     "stimmenStand": "2026-12-04",
-    "nichtVerfuegbarSeit": "2026-10-13",
     "slug": "walk-of-fame",
     "overviewQuelle": "youtube"
   },
@@ -220822,7 +220825,10 @@
     "plausibelVersion": 4,
     "voteCount": 5,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "Ua7nfSM9NaU",
@@ -220868,7 +220874,10 @@
     "plausibelVersion": 4,
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "PgZUgTrFcME",
@@ -220918,12 +220927,12 @@
     "overviewQuelle": "youtube"
   },
   {
-    "videoId": "evWjVuNTNjU",
-    "youtubeTitle": "🔥 Ein Gefängnisraub gerät völlig außer Kontrolle! | Action Thriller | Ganzer Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/evWjVuNTNjU/hqdefault.jpg",
+    "videoId": "yrNElzSnSpw",
+    "youtubeTitle": "🔥 SIE BRACHEN IN DAS HOCHSICHERHEITSGEFÄNGNIS EIN – JETZT BEGINNT DIE HÖLLE! | Action-Thriller",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/yrNElzSnSpw/hqdefault.jpg",
     "duration": "PT1H26M16S",
     "publishedAt": "2026-06-25T14:00:16Z",
-    "channelName": "KinoWelt Deutsch",
+    "channelName": "Unfassbare Filme",
     "channelId": "UCy5ahYyXTmSoetwtNXibbCQ",
     "tmdbId": 445962,
     "title": "Larceny",
@@ -221007,7 +221016,10 @@
     "plausibelVersion": 4,
     "voteCount": 41,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "aDn3MRc3S6Q",
@@ -221052,7 +221064,10 @@
     "plausibelVersion": 4,
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "y_u0Bs0wE7o",
@@ -221092,7 +221107,10 @@
     "plausibelVersion": 4,
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "773vx9cGUSk",
@@ -221182,7 +221200,10 @@
     "plausibelVersion": 4,
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "74002OJgNBs",
@@ -223487,7 +223508,10 @@
     "runtime": 106,
     "plausibelVersion": 4,
     "voteCount": 6,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "eLEDFIEeSNA",
@@ -223523,7 +223547,10 @@
     "fsk": null,
     "slug": "american-homefront",
     "kopfzeileGeprueft": true,
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "xf1JlNjtSZo",
@@ -223569,16 +223596,19 @@
     "runtime": 85,
     "plausibelVersion": 4,
     "voteCount": 5,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
-    "videoId": "JXu_B4p5x1g",
-    "youtubeTitle": "😱 Seine Rückkehr nach Devils Lake wird zum Albtraum! | Mystery-Thriller | Ganzer Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/JXu_B4p5x1g/hqdefault.jpg",
+    "videoId": "w9q5j6vUPL8",
+    "youtubeTitle": "Thriller | Das Böse wartet auf seine Rückkehr | Devil's Lake | Filme deutsch komplet",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/w9q5j6vUPL8/hqdefault.jpg",
     "duration": "PT1H29M39S",
     "publishedAt": "2026-07-05T14:02:22Z",
-    "channelName": "KinoWelt Deutsch",
-    "channelId": "UCy5ahYyXTmSoetwtNXibbCQ",
+    "channelName": "KinoWucht",
+    "channelId": "UCCYMsl9VC3BR6M-iv5feZkg",
     "tmdbId": null,
     "title": "Devil's Lake",
     "originalTitle": null,
@@ -223640,7 +223670,10 @@
     "fsk": null,
     "slug": "the-lost-thoughts-of-midnight",
     "kopfzeileGeprueft": true,
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "McBMKwRJdG8",
@@ -223676,7 +223709,10 @@
     "fsk": null,
     "slug": "drei-verlorene-seelen-auf-der-suche-nach-sich-selbst",
     "kopfzeileGeprueft": true,
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "_nzbzqnO4aQ",
@@ -223748,7 +223784,10 @@
     "fsk": null,
     "slug": "love-market",
     "kopfzeileGeprueft": true,
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "oMaog5K8rEg",
@@ -230320,7 +230359,10 @@
     "fsk": null,
     "slug": "rash",
     "kopfzeileGeprueft": true,
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "IgwbVzzdCfU",
@@ -316795,12 +316837,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "wDa2qxPUtTc",
-    "youtubeTitle": "🎬 Er jagt Gangster um ein tödliches Geheimnis! | Action-Thriller | Ganzer Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/wDa2qxPUtTc/hqdefault.jpg",
+    "videoId": "Dvfv4Z-aF7s",
+    "youtubeTitle": "Die Mafia schickte ihre gefährlichsten Auftragskiller, um ihn auszuschalten | ACTIONFILM",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Dvfv4Z-aF7s/hqdefault.jpg",
     "duration": "PT1H32M3S",
     "publishedAt": "2026-08-29T14:54:46Z",
-    "channelName": "KinoWelt Deutsch",
+    "channelName": "CinemaLegenden",
     "channelId": "UCxjFB79ChibMp-hr1vlK7sg",
     "tmdbId": 28019,
     "title": "Give 'em Hell, Malone",
@@ -317972,7 +318014,10 @@
     "plausibelVersion": 4,
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
     "videoId": "CJLSuzIqEWo",
@@ -357428,12 +357473,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "aA3gc1asYvE",
-    "youtubeTitle": "A Santa Story - Ein tierisches Weihnachten | ganzer Weihnachtsfilm auf Deutsch | mit Eric Roberts",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/aA3gc1asYvE/hqdefault.jpg",
+    "videoId": "LKb7HQv0JEg",
+    "youtubeTitle": "A Santa Story - Ein tierisches Weihnachten | CA (2021) | Weihnachtsfilm",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/LKb7HQv0JEg/hqdefault.jpg",
     "duration": "PT1H34M",
     "publishedAt": "2026-11-22T09:30:37Z",
-    "channelName": "Kixi - Familienfilme",
+    "channelName": "Himmlisches Kino",
     "channelId": "UC4lbM0AqXtucqPY1ses71Sg",
     "tmdbId": 488670,
     "title": "A Santa Story",
@@ -357466,9 +357511,6 @@
       "Bryan Michael Stoller"
     ],
     "fsk": "6",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_einbettbar",
-    "nichtVerfuegbarSeit": "2026-11-25",
     "slug": "a-santa-story",
     "voteCount": 8,
     "stimmenStand": "2026-12-01"
@@ -389947,5 +389989,314 @@
     "voteCount": 1,
     "stimmenStand": "2026-12-07",
     "slug": "wie-konntest-du-veronika"
+  },
+  {
+    "videoId": "D_8TAUKISjY",
+    "youtubeTitle": "Dieser Film beruht auf einer beeindruckenden wahren Geschichte | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/D_8TAUKISjY/hqdefault.jpg",
+    "duration": "PT1H48M10S",
+    "publishedAt": "2026-12-07T16:00:35Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": 1200208,
+    "title": "The Shamrock Spitfire",
+    "originalTitle": "The Shamrock Spitfire",
+    "overview": "Mit gerade einmal 21 Jahren führt Brendan „Paddy“ Finucane bereits einen ganzen Jagdverband. Der irische Pilot wird im Zweiten Weltkrieg zum jüngsten Wing Commander in der Geschichte der Royal Air Force. Wie fühlt es sich an, so jung schon für andere Piloten verantwortlich zu sein?",
+    "releaseDate": "2024-02-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AsSxBwz8ubOSneq3C2bBkqAHpz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5mjyOjp4QU5GL1hsUJbVurXUKYI.jpg",
+    "voteAverage": 5.4,
+    "genreIds": [
+      10752,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 104 min) · Zuordnungswert 105 (Suchbegriff: \"The Shamrock Spitfire\")",
+    "runtime": 104,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Carl Wharton",
+      "Jamie B. Chambers",
+      "Ryan O'Grady",
+      "Chris Wilson",
+      "Chris Kaye"
+    ],
+    "director": [
+      "Dominic Higgins",
+      "Ian Higgins"
+    ],
+    "writer": [
+      "Dominic Higgins",
+      "Ian Higgins"
+    ],
+    "fsk": null,
+    "voteCount": 13,
+    "stimmenStand": "2026-12-08",
+    "slug": "the-shamrock-spitfire"
+  },
+  {
+    "videoId": "aoZRV-H5Ajo",
+    "youtubeTitle": "Unglaublicher Survival Horror: Shelter - Gefangene der Angst (2021) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/aoZRV-H5Ajo/hqdefault.jpg",
+    "duration": "PT1H36M50S",
+    "publishedAt": "2026-12-07T19:15:38Z",
+    "channelName": "Screamtime",
+    "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA",
+    "tmdbId": 769364,
+    "title": "Shelter",
+    "originalTitle": "We Need to Do Something",
+    "overview": "Nachdem Melissa und ihre Familie während eines Sturms im Badezimmer Zuflucht gesucht haben, werden sie plötzlich in dem Raum eingesperrt und können ihn aus eigener Kraft nicht mehr verlassen. Als eine bösartige Macht versucht von außen einzudringen, vermutet Melissa, dass ihre Freundin etwas mit dem Unheil zu tun haben könnte, das gerade über sie hereinbricht.",
+    "releaseDate": "2021-09-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v2xf25xXOcpssJE9c8FT6IFo5bI.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aEuqobdECu21h7Wy0wkCbjXMWZN.jpg",
+    "voteAverage": 5.2,
+    "genreIds": [
+      27,
+      9648
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 97,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Sierra McCormick",
+      "Vinessa Shaw",
+      "Pat Healy",
+      "John James Cronin",
+      "Lisette Olivera"
+    ],
+    "director": [
+      "Sean King O'Grady"
+    ],
+    "writer": [
+      "Max Booth III"
+    ],
+    "fsk": "16",
+    "voteCount": 91,
+    "stimmenStand": "2026-12-08",
+    "slug": "shelter"
+  },
+  {
+    "videoId": "8Ten9TPeXPQ",
+    "youtubeTitle": "[HD] Hochstapler und Ponys (Tragikomödie 2024 in HD, mit Timo Jacobs und Kathrin Laser)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/8Ten9TPeXPQ/hqdefault.jpg",
+    "duration": "PT1H37M41S",
+    "publishedAt": "2026-12-07T16:00:17Z",
+    "channelName": "Highresworld Deutsch",
+    "channelId": "UCJ1l7ArIR1jhnF2qLSJ-TZQ",
+    "tmdbId": 1380772,
+    "title": "Hochstapler und Ponys",
+    "originalTitle": "Hochstapler und Ponys",
+    "overview": "Als er erfährt, dass seine Ex-Freundin eines seiner Drehbücher als ihres ausgegeben und daraus einen Film gedreht hat, der bei einem renommierten Festival einen großen Preis gewinnt, reist der betrogene Mann ihr nach, um sie zur Rede zu stellen.",
+    "releaseDate": "2025-10-09",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jXhHLEKiKd8BzteX4o7sywll4cO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hR0WYJu7GD2C3CCOToZHxYS31S5.jpg",
+    "voteAverage": 0,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Timo Jacobs",
+      "Katrin Laser",
+      "Max Bertani",
+      "Carol Wior",
+      "Jack Del Rey"
+    ],
+    "director": [
+      "Timo Jacobs"
+    ],
+    "writer": [
+      "Oliver Held",
+      "Timo Jacobs"
+    ],
+    "fsk": "16",
+    "voteCount": 0,
+    "stimmenStand": "2026-12-08",
+    "slug": "hochstapler-und-ponys"
+  },
+  {
+    "videoId": "6C6oun_YPUw",
+    "youtubeTitle": "Mord am Weihnachtsmann | 1941 | Weihnachtsfilm auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/6C6oun_YPUw/hqdefault.jpg",
+    "duration": "PT1H39M44S",
+    "publishedAt": "2026-12-07T18:00:00Z",
+    "channelName": "Artflix",
+    "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
+    "tmdbId": 6296,
+    "title": "Mord am Weihnachtsmann",
+    "originalTitle": "L'Assassinat du Père Noël",
+    "overview": "Jedes Jahr zum Heiligen Abend verkleidet sich der alte Globushersteller Gaspard Cornusse als Weihnachtsmann und beschenkt die Kinder des Ortes. Bei seinem Gang durch die Stadt wird Cornusse getötet. Der Verdacht fällt auf den undurchsichtigen Baron Roland, der sich in Cornusse‘ Tochter Catherine verliebt hat…",
+    "releaseDate": "1941-10-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yWV5hqVXPC4HrhsxU9zmhXVhFNG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cZLqEIrySzN2m5MAzoeAr6ypdDg.jpg",
+    "voteAverage": 6.8,
+    "genreIds": [
+      80,
+      9648
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Harry Baur",
+      "Renée Faure",
+      "Robert Le Vigan",
+      "Raymond Rouleau",
+      "Michel François"
+    ],
+    "director": [
+      "Christian-Jaque"
+    ],
+    "writer": [
+      "Charles Spaak"
+    ],
+    "fsk": null,
+    "voteCount": 26,
+    "stimmenStand": "2026-12-08",
+    "slug": "mord-am-weihnachtsmann"
+  },
+  {
+    "videoId": "OmeZWBT1l8s",
+    "youtubeTitle": "Was geschah in dieser Nacht? (1941) – Deutsche Filmkomödie mit Theo Lingen",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/OmeZWBT1l8s/hqdefault.jpg",
+    "duration": "PT1H15M33S",
+    "publishedAt": "2026-12-08T10:36:01Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 300978,
+    "title": "Was geschah in dieser Nacht?",
+    "originalTitle": "Was geschah in dieser Nacht?",
+    "overview": "Witwe Marion hofft auf einen Heiratsantrag ihres neuen Freundes Johannes, der das auch endlich machen will. Doch dann kommt es zu ein paar Verwechslungen, woraufhin Marion und ihre energische Cousine Julia glauben, dass Johannes schon verheiratet ist und das bislang verschwiegen hat.",
+    "releaseDate": "1941-10-31",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/A282Ozjpo63riL8ZjfpzXIZF09U.jpg",
+    "backdropUrl": null,
+    "voteAverage": 6,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 80,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Lili Muráti",
+      "Theo Lingen",
+      "Lucie Englisch",
+      "Irene von Meyendorff",
+      "Karl Ludwig Diehl"
+    ],
+    "director": [
+      "Theo Lingen"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 6,
+    "stimmenStand": "2026-12-08",
+    "slug": "was-geschah-in-dieser-nacht"
+  },
+  {
+    "videoId": "uGF7I4cE_3Q",
+    "youtubeTitle": "Die unheimliche Wandlung des Alex Roscher (1943) – Deutscher Filmklassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uGF7I4cE_3Q/hqdefault.jpg",
+    "duration": "PT1H22M58S",
+    "publishedAt": "2026-12-08T10:34:47Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 988293,
+    "title": "Die unheimliche Wandlung des Alex Roscher",
+    "originalTitle": "Die unheimliche Wandlung des Alex Roscher",
+    "overview": "Der Spiegel der Helena, ein wertvolles Schmuckstück, ist aus einem Bremer Museum gestohlen worden und soll über die Alpen zur Grenze geschafft werden. Alex Roscher, der Grenzbeamte, stellt die Schmuggler, wird dabei aber in eine Schießerei verwickelt",
+    "releaseDate": "1943-12-09",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": 0,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Viktoria von Ballasko",
+      "Rudolf Prack",
+      "Oskar Sima",
+      "Ernst Fritz Fürbringer",
+      "Albert Janscheck"
+    ],
+    "director": [
+      "Paul May"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 0,
+    "stimmenStand": "2026-12-08",
+    "posterGeprueft": "2026-12-08",
+    "slug": "die-unheimliche-wandlung-des-alex-roscher"
+  },
+  {
+    "videoId": "ItCWDTb-K3I",
+    "youtubeTitle": "Dieser Film ist jede Minute wert 🎬 Schwere Verletzung hat sein Leben für immer auf den Kopf gestellt",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ItCWDTb-K3I/hqdefault.jpg",
+    "duration": "PT1H26M18S",
+    "publishedAt": "2026-12-06T20:14:05Z",
+    "channelName": "NEORA",
+    "channelId": "UC2MtVsxZ4v7mnC7W_WHeR4w",
+    "tmdbId": null,
+    "title": "Ein Schuss unter Freunden",
+    "originalTitle": null,
+    "overview": "Die Situation verkompliziert sich, als der Held sich unerwartet in die Frau seines gelähmten Freundes verliebt. Dieses verbotene Gefühl wird zu einer weiteren schweren Prüfung, denn er weiß, dass jeder Schritt das Vertrauen missbrauchen und die letzten Reste menschlicher Würde zerstören kann. Der gelähmte Polizist selbst gibt derweil nicht auf – er kämpft verzweifelt um Selbstachtung, um das Recht, gehört zu werden, und darum, trotz seiner körperlichen Einschränkungen ein starker Mensch zu bleiben.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "ein-schuss-unter-freunden"
+  },
+  {
+    "videoId": "eYGv_XHsnPY",
+    "youtubeTitle": "😱 EINE UNHEIMLICHE VILLA, EINE UNGLÜCKLICHE EHE UND EINE GEFÄHRLICHE LIEBE! | Drama",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/eYGv_XHsnPY/hqdefault.jpg",
+    "duration": "PT1H42M51S",
+    "publishedAt": "2026-12-06T18:50:27Z",
+    "channelName": "Unfassbare Filme",
+    "channelId": "UCxjFB79ChibMp-hr1vlK7sg",
+    "tmdbId": null,
+    "title": "Effi Briest",
+    "originalTitle": null,
+    "overview": "Der ehrgeizige Husar Baron von Instetten wird Küstenverwalter und hofft auf eine Beförderung. Luise veranlasst ihre Tochter Effi dazu, ihn anstelle ihres Cousins ​​Dagobert zu heiraten. Da Effi glaubt, es spuke in ihrem Haus, lässt sie sich später auf eine Affäre mit dem verheirateten Major von Crampas ein.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "effi-briest-2"
   }
 ]
