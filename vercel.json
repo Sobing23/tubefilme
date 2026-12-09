@@ -1781,6 +1781,11 @@
       "source": "/film/honigkuckuckskinder",
       "destination": "/film/honigkuckuckskinder-2",
       "permanent": true
+    },
+    {
+      "source": "/film/krampus-2-die-abrechnung",
+      "destination": "/film/krampus-2-die-abrechnung-2",
+      "permanent": true
     }
   ]
 }

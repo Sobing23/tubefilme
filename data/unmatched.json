@@ -1,10 +1,98 @@
 [
   {
-    "videoId": "v6AEa28hQg4",
-    "youtubeTitle": "13 | 2010 | Thriller mit Jason Statham & 50 Cent",
-    "suchbegriff": "13",
-    "erwartetesJahr": "2005",
+    "videoId": "YLwulixq_V4",
+    "youtubeTitle": "Er will seine Tochter retten, ohne zu ahnen, dass er längst tot ist | HORRORFILM",
+    "suchbegriff": "Er will seine Tochter retten, ohne zu ahnen, dass er längst tot ist",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"The Ballerina\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 498596,
+      "title": "The Ballerina",
+      "release_date": "2017-10-20"
+    }
+  },
+  {
+    "videoId": "cAA4PtoS0mA",
+    "youtubeTitle": "Der Nussknacker und der Mäusekönig | US (2015) | Trickfilm, Animation, Kinder",
+    "suchbegriff": "Der Nussknacker und der Mäusekönig",
+    "erwartetesJahr": "2015",
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "18uj7D9mDT0",
+    "youtubeTitle": "Ein Weihnachtsmenü fürs Herz - The Christmas Cookbook | WEIHNACHTSFILM🎄",
+    "suchbegriff": "Ein Weihnachtsmenü fürs Herz - The Christmas Cookbook",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 76) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 1564000,
+      "title": "The Christmas Cookbook - Ein Weihnachtsmenü fürs Herz",
+      "release_date": "2025-12-03"
+    }
+  },
+  {
+    "videoId": "7SEg0nZrvPA",
+    "youtubeTitle": "Mystery | Er war UNSCHULDIG… doch sie machten ihn zum VERSUCHSOBJEKT! Filme deutsch komplet 4K",
+    "suchbegriff": "Mystery",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"The Jacket\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 9667,
+      "title": "The Jacket",
+      "release_date": "2005-03-04"
+    }
+  },
+  {
+    "videoId": "OWgRfv5mmAI",
+    "youtubeTitle": "BRUTALER 80ER-ACTIONFILM – THUNDER 3 – DER UNBESIEGBARE: Die Rache beginnt! (Filme Deutsch)",
+    "suchbegriff": "Thunder III",
+    "erwartetesJahr": null,
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 16)",
+    "tmdbTopKandidat": {
+      "id": 148280,
+      "title": "Thunder 3",
+      "release_date": "1988-08-13"
+    }
+  },
+  {
+    "videoId": "tTAeIjh88y8",
+    "youtubeTitle": "1938 – REVOLUTIONSHOCHZEIT | Liebe in Zeiten des politischen Umbruchs",
+    "suchbegriff": "1938 – REVOLUTIONSHOCHZEIT",
+    "erwartetesJahr": "1938",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "Lkm-eMqZWjI",
+    "youtubeTitle": "1932 – DIE ODER KEINE! Deutschland am Scheideweg der Geschichte",
+    "suchbegriff": "1932 – DIE ODER KEINE! Deutschland am Scheideweg der Geschichte",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "l2Y3UGgDvr0",
+    "youtubeTitle": "🔥🤣 Eine völlig verrückte Krimikomödie: Vom Casinoräuber zum Leiter des Sicherheitsdienstes | HD",
+    "suchbegriff": "Eine völlig verrückte Krimikomödie: Vom Casinoräuber zum Leiter des Sicherheitsdienstes",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"Windfall\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 850018,
+      "title": "Windfall",
+      "release_date": "2022-03-11"
+    }
+  },
+  {
+    "videoId": "_fNmWQ00NGI",
+    "youtubeTitle": "🔥 Ein fesselnder KRIMINALFILM, der dich bis zum Ende in Atem hält! | Ganzer Film auf Deutsch",
+    "suchbegriff": "Ein fesselnder KRIMINALFILM, der dich bis zum Ende in Atem hält!",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"Rash\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 930417,
+      "title": "Rash",
+      "release_date": ""
+    }
   }
 ]
