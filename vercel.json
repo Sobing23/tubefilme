@@ -164,12 +164,12 @@
     },
     {
       "source": "/film/die-rache-des-ritters-ivanhoe-2",
-      "destination": "/film/die-rache-des-ritters-ivanhoe",
+      "destination": "/film/die-rache-des-ritter-ivanhoe",
       "permanent": true
     },
     {
       "source": "/film/die-rache-des-ritters-ivanhoe-3",
-      "destination": "/film/die-rache-des-ritters-ivanhoe",
+      "destination": "/film/die-rache-des-ritter-ivanhoe",
       "permanent": true
     },
     {
@@ -393,11 +393,6 @@
       "permanent": true
     },
     {
-      "source": "/film/unsichtbar-und-extrem-toedlich",
-      "destination": "/film/unsichtbar-und-extrem-todlich",
-      "permanent": true
-    },
-    {
       "source": "/film/african-poltergeist",
       "destination": "/film/african-poltergeist-2",
       "permanent": true
@@ -484,7 +479,7 @@
     },
     {
       "source": "/film/fuzzy-der-held-des-westens-2",
-      "destination": "/film/fuzzy-der-held-des-westens",
+      "destination": "/film/held-des-westens",
       "permanent": true
     },
     {
@@ -799,7 +794,7 @@
     },
     {
       "source": "/film/abenteuer-im-grand-canyon-2",
-      "destination": "/film/abenteuer-im-grand-canyon",
+      "destination": "/film/brighty-abenteuer-im-grand-canyon",
       "permanent": true
     },
     {
@@ -824,17 +819,12 @@
     },
     {
       "source": "/film/die-legende-vom-einsamen-ranger-3",
-      "destination": "/film/die-legende-vom-einsamen-ranger",
+      "destination": "/film/die-legende-vom-lone-ranger",
       "permanent": true
     },
     {
       "source": "/film/drei-halunken-erster-klasse-2",
-      "destination": "/film/drei-halunken-erster-klasse",
-      "permanent": true
-    },
-    {
-      "source": "/film/10-000-blutige-dollar-2",
-      "destination": "/film/10-000-blutige-dollar",
+      "destination": "/film/stetson-drei-halunken-erster-klasse",
       "permanent": true
     },
     {
@@ -1069,7 +1059,7 @@
     },
     {
       "source": "/film/giulia",
-      "destination": "/film/giulia-2",
+      "destination": "/film/ich-will-dich-guilia",
       "permanent": true
     },
     {
@@ -1100,11 +1090,6 @@
     {
       "source": "/film/the-spring-of-my-life-2",
       "destination": "/film/la-primavera-della-mia-vita",
-      "permanent": true
-    },
-    {
-      "source": "/film/11-11-11-deine-letzten-tage-haben-begonnen-2",
-      "destination": "/film/11-11-11-deine-letzten-tage-haben-begonnen",
       "permanent": true
     },
     {
@@ -1158,11 +1143,6 @@
       "permanent": true
     },
     {
-      "source": "/film/11-11-11-deine-letzten-tage-haben-begonnen-3",
-      "destination": "/film/11-11-11-deine-letzten-tage-haben-begonnen",
-      "permanent": true
-    },
-    {
       "source": "/film/wir-sind-das-volk-liebe-kennt-keine-grenzen-2",
       "destination": "/film/wir-sind-das-volk-liebe-kennt-keine-grenzen",
       "permanent": true
@@ -1180,11 +1160,6 @@
     {
       "source": "/film/helden-der-hoelle-5",
       "destination": "/film/helden-der-hoelle",
-      "permanent": true
-    },
-    {
-      "source": "/film/11-11-11-deine-letzten-tage-haben-begonnen-4",
-      "destination": "/film/11-11-11-deine-letzten-tage-haben-begonnen",
       "permanent": true
     },
     {
@@ -1235,11 +1210,6 @@
     {
       "source": "/film/der-falsche-mann-3",
       "destination": "/film/der-falsche-mann",
-      "permanent": true
-    },
-    {
-      "source": "/film/11-11-11-deine-letzten-tage-haben-begonnen-5",
-      "destination": "/film/11-11-11-deine-letzten-tage-haben-begonnen",
       "permanent": true
     },
     {
@@ -1584,7 +1554,7 @@
     },
     {
       "source": "/film/fuer-das-grosse-geld-setzt-er-sein-leben-aufs-spiel",
-      "destination": "/film/13-3",
+      "destination": "/film/13-4",
       "permanent": true
     },
     {
@@ -1745,6 +1715,11 @@
     {
       "source": "/film/krampus-2-die-abrechnung",
       "destination": "/film/krampus-2-die-abrechnung-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/13-3",
+      "destination": "/film/13-4",
       "permanent": true
     }
   ]

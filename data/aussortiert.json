@@ -11912,5 +11912,45 @@
     "title": "La gàbia",
     "tmdbId": 967849,
     "channelName": "CiNENET SciFi"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "GOBN97l-lKQ",
+    "youtubeTitle": "Damals in Caliente | KOLORIERT | ROY ROGERS | Cowboyfilm",
+    "title": "In Old Caliente",
+    "tmdbId": 68093,
+    "channelName": "Grjngo Westernfilme"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "rZjU1g2YZeU",
+    "youtubeTitle": "Flesh Of The Living Dead (Horrorfilme deutsch ganzer Film)",
+    "title": "The Wickeds - Das Böse lebt...",
+    "tmdbId": 201171,
+    "channelName": "weloadtv"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "jCYox8jMJ_M",
+    "youtubeTitle": "Reise ins Ungewisse | Ganzer Film über eine Psychiatrie-Flucht, die völlig außer Kontrolle gerät",
+    "title": "Meurtrieres",
+    "tmdbId": 51244,
+    "channelName": "wocomoMOVIES"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "Sx7wO_F5IMc",
+    "youtubeTitle": "Megaquake - Kalifornien am Abgrund | Countdown bis zum großen Beben!",
+    "title": "20.0 Megaquake",
+    "tmdbId": 1089345,
+    "channelName": "myMOVIE Action"
   }
 ]

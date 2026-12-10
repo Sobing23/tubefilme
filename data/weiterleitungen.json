@@ -177,14 +177,14 @@
   {
     "von": "die-rache-des-ritters-ivanhoe-2",
     "zielVideoId": "dChQlgZxJd4",
-    "zielSlug": "die-rache-des-ritters-ivanhoe",
+    "zielSlug": "die-rache-des-ritter-ivanhoe",
     "seit": "2026-11-12",
     "grund": "zusammengeführt"
   },
   {
     "von": "die-rache-des-ritters-ivanhoe-3",
     "zielVideoId": "dChQlgZxJd4",
-    "zielSlug": "die-rache-des-ritters-ivanhoe",
+    "zielSlug": "die-rache-des-ritter-ivanhoe",
     "seit": "2026-11-12",
     "grund": "zusammengeführt"
   },
@@ -744,7 +744,7 @@
   {
     "von": "fuzzy-der-held-des-westens-2",
     "zielVideoId": "MgFtO2ZnO1I",
-    "zielSlug": "fuzzy-der-held-des-westens",
+    "zielSlug": "held-des-westens",
     "seit": "2026-11-12",
     "grund": "zusammengeführt"
   },
@@ -1241,7 +1241,7 @@
   {
     "von": "abenteuer-im-grand-canyon-2",
     "zielVideoId": "bl_kMVYzmbk",
-    "zielSlug": "abenteuer-im-grand-canyon",
+    "zielSlug": "brighty-abenteuer-im-grand-canyon",
     "seit": "2026-11-12",
     "grund": "zusammengeführt"
   },
@@ -1276,14 +1276,14 @@
   {
     "von": "die-legende-vom-einsamen-ranger-3",
     "zielVideoId": "VTY3FYLiUlQ",
-    "zielSlug": "die-legende-vom-einsamen-ranger",
+    "zielSlug": "die-legende-vom-lone-ranger",
     "seit": "2026-11-12",
     "grund": "zusammengeführt"
   },
   {
     "von": "drei-halunken-erster-klasse-2",
     "zielVideoId": "VdH093gak5M",
-    "zielSlug": "drei-halunken-erster-klasse",
+    "zielSlug": "stetson-drei-halunken-erster-klasse",
     "seit": "2026-11-12",
     "grund": "zusammengeführt"
   },
@@ -1640,7 +1640,7 @@
   {
     "von": "giulia",
     "zielVideoId": "OamPCvv9jcU",
-    "zielSlug": "giulia-2",
+    "zielSlug": "ich-will-dich-guilia",
     "seit": "2026-11-12",
     "grund": "zusammengeführt"
   },
@@ -2748,6 +2748,13 @@
     "zielVideoId": "lBzvACXApp0",
     "zielSlug": "krampus-2-die-abrechnung-2",
     "seit": "2026-12-09",
+    "grund": "zusammengeführt"
+  },
+  {
+    "von": "13-3",
+    "zielVideoId": "v6AEa28hQg4",
+    "zielSlug": "13-4",
+    "seit": "2026-12-10",
     "grund": "zusammengeführt"
   }
 ]

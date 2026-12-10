@@ -1,34 +1,122 @@
 [
   {
-    "videoId": "Rbq65HZYufA",
-    "youtubeTitle": "Wenn die Hochzeit platzt | Von gebrochenen Herzen & neuen Wegen | Ganzer Film",
-    "suchbegriff": "Wenn die Hochzeit platzt",
-    "erwartetesJahr": "1994",
+    "videoId": "cpPc3DEqQEk",
+    "youtubeTitle": "Die Ludolfs - Dankeschön für Italien | KOMÖDIE",
+    "suchbegriff": "Die Ludolfs - Dankeschön für Italien",
+    "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "off7dbfZbb8",
-    "youtubeTitle": "Die Legende von Black Charley | Fred Williamson | Action | 4K | Westernfilm | Deutsch",
-    "suchbegriff": "Die Legende von Black Charley",
+    "videoId": "wSt-Z8lnnKU",
+    "youtubeTitle": "The Princess and the Dragon | Ganzer Film, deutsch",
+    "suchbegriff": "The Princess and the Dragon",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"4K\" ohne Jahr/Besetzung -- Rest des Titels (\"legende black charley\") fehlt im Treffer",
+    "grund": "Schwache Übereinstimmung (Wert 50) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 543481,
-      "title": "Evolution 4K",
-      "release_date": "2018-06-12"
+      "id": 1118796,
+      "title": "Mia and the Dragon Princess",
+      "release_date": "2023-04-21"
     }
   },
   {
-    "videoId": "Vi2JVl5SuPI",
-    "youtubeTitle": "🔥 ABSOLUT SEHENSWERT! | Ein packender ACTIONFILM, der jede Minute wert ist | AUF DEUTSCH",
-    "suchbegriff": "ABSOLUT SEHENSWERT!",
+    "videoId": "DeBWdStE5Y0",
+    "youtubeTitle": "Sphinx - Fight to Death - mit Mirko Cro Cop Filipovic (Actionfilme auf Deutsch komplett anschauen)",
+    "suchbegriff": "Sphinx - Fight to Death - mit Mirko Cro Cop Filipovic",
     "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 145 min, Video 134 min)",
+    "grund": "Ein-Wort-Suchbegriff \"Sphinx\" ohne Jahr/Besetzung -- Rest des Titels (\"fight death\") fehlt im Treffer",
     "tmdbTopKandidat": {
-      "id": 12289,
-      "title": "Red Cliff",
-      "release_date": "2008-07-10"
+      "id": 47890,
+      "title": "Der Fluch der Sphinx",
+      "release_date": "1981-02-11"
+    }
+  },
+  {
+    "videoId": "WWN7ikKBXWM",
+    "youtubeTitle": "Monster - Die Wahrheit kommt immer ans Licht [HD] (Horrorfilm | deutsch)",
+    "suchbegriff": "Monster - Die Wahrheit kommt immer ans Licht",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Monster\" ohne Jahr/Besetzung -- Rest des Titels (\"wahrheit kommt immer ans licht\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 504,
+      "title": "Monster",
+      "release_date": "2003-12-24"
+    }
+  },
+  {
+    "videoId": "Sb6tw5gU2FE",
+    "youtubeTitle": "Banditenjäger | KOLORIERT | Westernklassiker",
+    "suchbegriff": "Banditenjäger",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "vlg_1xCKxS0",
+    "youtubeTitle": "Hard Lessons (1987) mit Denzel Washington - Hitze der Gewalt [Drama] [Biografie] | Ganzer Film",
+    "suchbegriff": "Hard Lessons",
+    "erwartetesJahr": "1987",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert -2)",
+    "tmdbTopKandidat": {
+      "id": 50820,
+      "title": "Hard Lessons - Mörderischer Tausch 3",
+      "release_date": "1999-08-14"
+    }
+  },
+  {
+    "videoId": "xQSezidGOzU",
+    "youtubeTitle": "Der Teufel mit den 7 Gesichtern (1971) [Thriller] [Krimi] | Ganzer Film auf deutsch",
+    "suchbegriff": "Der Teufel mit den 7 Gesichtern",
+    "erwartetesJahr": "1971",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "CmlRDSelT0Q",
+    "youtubeTitle": "Dinosaurus Rex",
+    "suchbegriff": "Dinosaurus Rex",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "jDvPRmErBrw",
+    "youtubeTitle": "The Cage (2021) | ganzer Film (deutsch) ᴴᴰ",
+    "suchbegriff": "The Cage",
+    "erwartetesJahr": "2021",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 39)",
+    "tmdbTopKandidat": {
+      "id": 768331,
+      "title": "Ariaferma",
+      "release_date": "2021-10-14"
+    }
+  },
+  {
+    "videoId": "fApWnoMfx3o",
+    "youtubeTitle": "Der Glöckner von Notre Dame (1996) | Ganzer Film [Deutsch]",
+    "suchbegriff": "Der Glöckner von Notre Dame",
+    "erwartetesJahr": "1996",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "j2Q3D8UViW8",
+    "youtubeTitle": "Attack Of The Mega Snakes (2001) [Horror] | Film (deutsch)",
+    "suchbegriff": "Attack Of The Mega Snakes",
+    "erwartetesJahr": "2001",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "735LbQwNZMM",
+    "youtubeTitle": "Thunderbird – Schatten der Vergangenheit (2021) | Komplett, auf Deutsch und in HD",
+    "suchbegriff": "Thunderbird – Schatten der Vergangenheit",
+    "erwartetesJahr": "2021",
+    "grund": "Ein-Wort-Suchbegriff \"Thunderbird\" ohne Jahr/Besetzung -- Rest des Titels (\"schatten vergangenheit\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 639357,
+      "title": "Thunderbird",
+      "release_date": "2019-12-04"
     }
   }
 ]
