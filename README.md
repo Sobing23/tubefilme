@@ -1008,13 +1008,13 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 
 ## Offene Punkte
 
+(Stand 10.12.2026: erledigt und gestrichen sind „Fury“-Serienzusammenschnitte – kein Video mit `SxxEyy` mehr im Bestand – und „Jugend-Zeit“ – nicht mehr im Bestand.)
+
 - **Visuelles Design** der öffentlichen Seite
 - **Rückmeldefunktion für Besucher** (falscher Film, Video nicht abspielbar, weitere Gründe noch zu definieren) — bräuchte den ersten serverseitigen Code im Projekt, etwa eine Vercel-Function
 - **Restfälle mit Werbeüberschrift** (27 am 25.11.2026, vor allem Free Movies Deutschland und Filmhof Welt; nicht veröffentlicht, Warteliste) — Beschreibungen ohne jeden Namen; lösbar nur über das Video selbst (Vorspann/Abspann) oder Rückfrage beim Kanal
-- **1.686 Filme ohne TMDB-Treffer** — gezielt bekannte Titel heraussuchen und über `manual-matches.json` zuordnen (am 12.11.2026 für 16 weloadtv-Filme gemacht; offen u. a. „1984“ (1956), „She“, „Tarzan bei den Affen“, deren Fassungen sich über die Laufzeit nicht eindeutig zuordnen ließen)
-- **Fury (Grjngo Westernfilme)** — Zusammenschnitte einer TV-Serie (`S05 E13-17`), rutschen durch den Serienfilter, weil weder „Folge" noch „Staffel" im Titel steht. Entscheiden, ob ein globales Muster `SxxEyy` ergänzt wird
-- **„Jugend-Zeit"** (DEFA, 1978) ist derzeit als „Jugend-Zeit zu zweit" (1981) zugeordnet — prüfen
-- **Aufteilung von `filme.json`** — mit über 14 MB wird das Speichern im Review-Werkzeug zunehmend träge
+- **Filme ohne TMDB-Treffer** (1.686 am 12.11.2026, 1.353 am 10.12.2026) — gezielt bekannte Titel heraussuchen und über `manual-matches.json` zuordnen (am 12.11.2026 für 16 weloadtv-Filme gemacht; offen u. a. „1984“ (1956), „She“, „Tarzan bei den Affen“, deren Fassungen sich über die Laufzeit nicht eindeutig zuordnen ließen)
+- **Aufteilung von `filme.json`** — mit 16,6 MB (10.12.2026) wird das Speichern im Review-Werkzeug zunehmend träge
 - **Kanäle mit hoher Fluktuation** über mehrere Prüfläufe beobachten und entscheiden, ob sie sich lohnen
 
 ## Impressum und Datenschutz
