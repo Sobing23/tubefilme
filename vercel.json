@@ -443,6 +443,11 @@
       "permanent": true
     },
     {
+      "source": "/film/attack-of-the-mega-snakes",
+      "destination": "/film/attack-of-the-mega-snakes-2",
+      "permanent": true
+    },
+    {
       "source": "/film/jackie-chans-rache",
       "destination": "/film/jackie-chans-rache-2",
       "permanent": true

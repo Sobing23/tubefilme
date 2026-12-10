@@ -1,122 +1,86 @@
 [
   {
-    "videoId": "cpPc3DEqQEk",
-    "youtubeTitle": "Die Ludolfs - Dankeschön für Italien | KOMÖDIE",
-    "suchbegriff": "Die Ludolfs - Dankeschön für Italien",
+    "videoId": "M46v7ZQPmfc",
+    "youtubeTitle": "Ein Überlebensfilm, der dich bis zum Ende nicht loslässt | AUF DEUTSCH",
+    "suchbegriff": "Ein Überlebensfilm, der dich bis zum Ende nicht loslässt",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"Fallout\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 2397,
+      "title": "Fallout - Gefahr aus dem All",
+      "release_date": "1998-01-01"
+    }
+  },
+  {
+    "videoId": "rZjU1g2YZeU",
+    "youtubeTitle": "Flesh Of The Living Dead (Horrorfilme deutsch ganzer Film)",
+    "suchbegriff": "Flesh Of The Living Dead",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 89) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 36837,
+      "title": "Flesh Eater",
+      "release_date": "1988-08-17"
+    }
+  },
+  {
+    "videoId": "GOBN97l-lKQ",
+    "youtubeTitle": "Damals in Caliente | KOLORIERT | ROY ROGERS | Cowboyfilm",
+    "suchbegriff": "Damals in Caliente",
+    "erwartetesJahr": null,
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 37)",
+    "tmdbTopKandidat": {
+      "id": 600558,
+      "title": "Roy Rogers, King of the Cowboys",
+      "release_date": "1992-10-01"
+    }
+  },
+  {
+    "videoId": "Sx7wO_F5IMc",
+    "youtubeTitle": "Megaquake - Kalifornien am Abgrund | Countdown bis zum großen Beben!",
+    "suchbegriff": "Megaquake - Kalifornien am Abgrund",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Megaquake\" ohne Jahr/Besetzung -- Rest des Titels (\"kalifornien abgrund\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 331178,
+      "title": "Megaquake 10.0",
+      "release_date": "2012-01-11"
+    }
+  },
+  {
+    "videoId": "jCYox8jMJ_M",
+    "youtubeTitle": "Reise ins Ungewisse | Ganzer Film über eine Psychiatrie-Flucht, die völlig außer Kontrolle gerät",
+    "suchbegriff": "Reise ins Ungewisse",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 46) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 788391,
+      "title": "Berlina - Eine Reise ins Ungewisse",
+      "release_date": "1992-01-08"
+    }
+  },
+  {
+    "videoId": "IfNVEQVjt-s",
+    "youtubeTitle": "🌴 Sie landen in einer vergessenen Welt voller Dinosaurier! Unglaubliche Abenteuer | Ganzer Film HD",
+    "suchbegriff": "Sie landen in einer vergessenen Welt voller Dinosaurier! Unglaubliche Abenteuer",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "wSt-Z8lnnKU",
-    "youtubeTitle": "The Princess and the Dragon | Ganzer Film, deutsch",
-    "suchbegriff": "The Princess and the Dragon",
-    "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 50) ohne Bestätigung durch Titel, Jahr oder Besetzung",
-    "tmdbTopKandidat": {
-      "id": 1118796,
-      "title": "Mia and the Dragon Princess",
-      "release_date": "2023-04-21"
-    }
-  },
-  {
-    "videoId": "DeBWdStE5Y0",
-    "youtubeTitle": "Sphinx - Fight to Death - mit Mirko Cro Cop Filipovic (Actionfilme auf Deutsch komplett anschauen)",
-    "suchbegriff": "Sphinx - Fight to Death - mit Mirko Cro Cop Filipovic",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"Sphinx\" ohne Jahr/Besetzung -- Rest des Titels (\"fight death\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 47890,
-      "title": "Der Fluch der Sphinx",
-      "release_date": "1981-02-11"
-    }
-  },
-  {
-    "videoId": "WWN7ikKBXWM",
-    "youtubeTitle": "Monster - Die Wahrheit kommt immer ans Licht [HD] (Horrorfilm | deutsch)",
-    "suchbegriff": "Monster - Die Wahrheit kommt immer ans Licht",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"Monster\" ohne Jahr/Besetzung -- Rest des Titels (\"wahrheit kommt immer ans licht\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 504,
-      "title": "Monster",
-      "release_date": "2003-12-24"
-    }
-  },
-  {
-    "videoId": "Sb6tw5gU2FE",
-    "youtubeTitle": "Banditenjäger | KOLORIERT | Westernklassiker",
-    "suchbegriff": "Banditenjäger",
+    "videoId": "P6n-xTD9uZA",
+    "youtubeTitle": "😱 Sie flohen für ein besseres Leben, doch verloren das Wertvollste, was sie hatten  | Ganzer Film HD",
+    "suchbegriff": "Sie flohen für ein besseres Leben, doch verloren das Wertvollste, was sie hatten",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "vlg_1xCKxS0",
-    "youtubeTitle": "Hard Lessons (1987) mit Denzel Washington - Hitze der Gewalt [Drama] [Biografie] | Ganzer Film",
-    "suchbegriff": "Hard Lessons",
-    "erwartetesJahr": "1987",
-    "grund": "Kein ausreichend plausibler Treffer (bester Wert -2)",
-    "tmdbTopKandidat": {
-      "id": 50820,
-      "title": "Hard Lessons - Mörderischer Tausch 3",
-      "release_date": "1999-08-14"
-    }
-  },
-  {
-    "videoId": "xQSezidGOzU",
-    "youtubeTitle": "Der Teufel mit den 7 Gesichtern (1971) [Thriller] [Krimi] | Ganzer Film auf deutsch",
-    "suchbegriff": "Der Teufel mit den 7 Gesichtern",
-    "erwartetesJahr": "1971",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "CmlRDSelT0Q",
-    "youtubeTitle": "Dinosaurus Rex",
-    "suchbegriff": "Dinosaurus Rex",
+    "videoId": "1T0XV28ow1k",
+    "youtubeTitle": "BRUTALER ITALOWESTERN – STINKENDE DOLLAR:Ein Goldraub endet im blutigen Verrat (Westernfilm Deutsch)",
+    "suchbegriff": "I due facce del dollaro",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "jDvPRmErBrw",
-    "youtubeTitle": "The Cage (2021) | ganzer Film (deutsch) ᴴᴰ",
-    "suchbegriff": "The Cage",
-    "erwartetesJahr": "2021",
-    "grund": "Kein ausreichend plausibler Treffer (bester Wert 39)",
-    "tmdbTopKandidat": {
-      "id": 768331,
-      "title": "Ariaferma",
-      "release_date": "2021-10-14"
-    }
-  },
-  {
-    "videoId": "fApWnoMfx3o",
-    "youtubeTitle": "Der Glöckner von Notre Dame (1996) | Ganzer Film [Deutsch]",
-    "suchbegriff": "Der Glöckner von Notre Dame",
-    "erwartetesJahr": "1996",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "j2Q3D8UViW8",
-    "youtubeTitle": "Attack Of The Mega Snakes (2001) [Horror] | Film (deutsch)",
-    "suchbegriff": "Attack Of The Mega Snakes",
-    "erwartetesJahr": "2001",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "735LbQwNZMM",
-    "youtubeTitle": "Thunderbird – Schatten der Vergangenheit (2021) | Komplett, auf Deutsch und in HD",
-    "suchbegriff": "Thunderbird – Schatten der Vergangenheit",
-    "erwartetesJahr": "2021",
-    "grund": "Ein-Wort-Suchbegriff \"Thunderbird\" ohne Jahr/Besetzung -- Rest des Titels (\"schatten vergangenheit\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 639357,
-      "title": "Thunderbird",
-      "release_date": "2019-12-04"
-    }
   }
 ]
