@@ -11842,5 +11842,75 @@
     "title": "Doorways",
     "tmdbId": 1080420,
     "channelName": "CineCult Reloaded"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "xQSezidGOzU",
+    "youtubeTitle": "Der Teufel mit den 7 Gesichtern (1971) [Thriller] [Krimi] | Ganzer Film auf deutsch",
+    "title": "Die Diamantenlady",
+    "tmdbId": 94744,
+    "channelName": "CiNENET Deutschland"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "CmlRDSelT0Q",
+    "youtubeTitle": "Dinosaurus Rex",
+    "title": "Poseidon Rex",
+    "tmdbId": 244852,
+    "channelName": "CiNENET Deutschland"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 60 min, Video 79 min) -- wird neu gesucht",
+    "videoId": "Sb6tw5gU2FE",
+    "youtubeTitle": "Banditenjäger | KOLORIERT | Westernklassiker",
+    "title": "Crooked River",
+    "tmdbId": 63442,
+    "channelName": "Grjngo Westernfilme"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 91 min, Video 50 min) -- wird neu gesucht",
+    "videoId": "fApWnoMfx3o",
+    "youtubeTitle": "Der Glöckner von Notre Dame (1996) | Ganzer Film [Deutsch]",
+    "title": "Der Glöckner von Notre Dame",
+    "tmdbId": 10545,
+    "channelName": "daredo TV"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "wSt-Z8lnnKU",
+    "youtubeTitle": "The Princess and the Dragon | Ganzer Film, deutsch",
+    "title": "Принцесса и дракон",
+    "tmdbId": 518604,
+    "channelName": "Kixi - Familienfilme"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "735LbQwNZMM",
+    "youtubeTitle": "Thunderbird – Schatten der Vergangenheit (2021) | Komplett, auf Deutsch und in HD",
+    "title": "썬더버드",
+    "tmdbId": 962931,
+    "channelName": "Adrenalin"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 20 min, Video 83 min) -- wird neu gesucht",
+    "videoId": "jDvPRmErBrw",
+    "youtubeTitle": "The Cage (2021) | ganzer Film (deutsch) ᴴᴰ",
+    "title": "La gàbia",
+    "tmdbId": 967849,
+    "channelName": "CiNENET SciFi"
   }
 ]

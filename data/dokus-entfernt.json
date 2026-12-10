@@ -3942,5 +3942,15 @@
     "title": "Easy Rider",
     "tmdbId": 217642,
     "channelName": "myMOVIE Action"
+  },
+  {
+    "datum": "2026-12-10",
+    "quelle": "filme.json",
+    "grund": "Spielfilm mit falscher Doku-Zuordnung -- wird neu gesucht",
+    "videoId": "cpPc3DEqQEk",
+    "youtubeTitle": "Die Ludolfs - Dankeschön für Italien | KOMÖDIE",
+    "title": "Die Ludolfs - Der Film",
+    "tmdbId": 26226,
+    "channelName": "myMOVIE"
   }
 ]

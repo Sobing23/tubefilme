@@ -129,7 +129,7 @@
     },
     {
       "source": "/film/in-der-tiefe-wartet-der-tod-2",
-      "destination": "/film/in-der-tiefe-wartet-der-tod",
+      "destination": "/film/nine-miles-down",
       "permanent": true
     },
     {
@@ -138,18 +138,13 @@
       "permanent": true
     },
     {
-      "source": "/film/das-cowgirl-und-die-wildpferde",
-      "destination": "/film/das-cowgirl-und-die-wildpferde-3",
-      "permanent": true
-    },
-    {
       "source": "/film/dick-und-doof-als-stierkaempfer-1945",
-      "destination": "/film/dick-und-doof-als-stierkaempfer",
+      "destination": "/film/dick-und-doof-die-stierkaempfer",
       "permanent": true
     },
     {
       "source": "/film/das-narbengesicht-2",
-      "destination": "/film/das-narbengesicht",
+      "destination": "/film/narbengesicht",
       "permanent": true
     },
     {
@@ -313,11 +308,6 @@
       "permanent": true
     },
     {
-      "source": "/film/die-drei-musketiere-der-neuzeit-3",
-      "destination": "/film/die-drei-musketiere-der-neuzeit-4",
-      "permanent": true
-    },
-    {
       "source": "/film/bad-boys-from-ghetto-city-2",
       "destination": "/film/bad-boys-from-ghetto-city-3",
       "permanent": true
@@ -433,16 +423,6 @@
       "permanent": true
     },
     {
-      "source": "/film/faeuste-colts-und-totengraeber",
-      "destination": "/film/faeuste-colts-und-totengraeber-2",
-      "permanent": true
-    },
-    {
-      "source": "/film/die-drei-musketiere-der-neuzeit-2",
-      "destination": "/film/die-drei-musketiere-der-neuzeit-4",
-      "permanent": true
-    },
-    {
       "source": "/film/wenn-die-sonne-verglueht-supernova-2",
       "destination": "/film/wenn-die-sonne-verglueht-supernova",
       "permanent": true
@@ -465,11 +445,6 @@
     {
       "source": "/film/criminal-and-punishment",
       "destination": "/film/criminal-and-punishment-2",
-      "permanent": true
-    },
-    {
-      "source": "/film/attack-of-the-mega-snakes",
-      "destination": "/film/attack-of-the-mega-snakes-2",
       "permanent": true
     },
     {
@@ -744,7 +719,7 @@
     },
     {
       "source": "/film/indio-2-the-revolt-2",
-      "destination": "/film/indio-2-the-revolt",
+      "destination": "/film/indio-2-die-revolte",
       "permanent": true
     },
     {
@@ -863,11 +838,6 @@
       "permanent": true
     },
     {
-      "source": "/film/zwei-himmelhunde-im-wilden-westen-2",
-      "destination": "/film/zwei-himmelhunde-im-wilden-westen",
-      "permanent": true
-    },
-    {
       "source": "/film/john-wayne-highnoon-in-helltown",
       "destination": "/film/john-wayne-highnoon-in-helltown-2",
       "permanent": true
@@ -889,7 +859,7 @@
     },
     {
       "source": "/film/i-want-to-kill",
-      "destination": "/film/i-want-to-kill-2",
+      "destination": "/film/blade-der-kontrabulle",
       "permanent": true
     },
     {
@@ -1010,11 +980,6 @@
     {
       "source": "/film/der-dritte-weltkrieg-russische-invasion-auf-die-usa",
       "destination": "/film/der-dritte-weltkrieg-russische-invasion-auf-die-usa-3",
-      "permanent": true
-    },
-    {
-      "source": "/film/hercules-die-grosse-schlacht-um-hellas",
-      "destination": "/film/hercules-die-grosse-schlacht-um-hellas-2",
       "permanent": true
     },
     {
@@ -1300,11 +1265,6 @@
     {
       "source": "/film/der-falsche-mann-4",
       "destination": "/film/der-falsche-mann",
-      "permanent": true
-    },
-    {
-      "source": "/film/das-cowgirl-und-die-wildpferde-2",
-      "destination": "/film/das-cowgirl-und-die-wildpferde-3",
       "permanent": true
     },
     {
