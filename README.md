@@ -673,6 +673,26 @@ Am 01.12.2026 lud die Startseite am Handy rund 10,6 MB, davon 10,2 MB Poster: 13
 
 Gemessen mit Lighthouse (Handy, Platzhalterbilder in TMDB-Größe): 10,6 MB → 1,0 MB, 148 → 21 Bilder beim Öffnen, Leistungswert 90–97 → 95–99. Beim Durchscrollen und Wischen erscheinen alle Bilder (geprüft). Die Werte für das größte Element schwanken in der Testumgebung zwischen 1,8 und 3,2 s, mit und ohne diese Änderungen gleich.
 
+## TMDB-Nummern über Wikidata (10.12.2026)
+
+Für Filme ohne TMDB-Zuordnung sucht `scripts/match-wikidata.js` (im Scan direkt vor match-tmdb.js) bei Wikidata nach dem Titel – deutsch, Alias, englisch, Originaltitel – und prüft die Kandidaten gegen das, was das Video hergibt: Jahr ±1 und Regie aus Titel/Beschreibung, Videolänge ±5 min. Regeln und Stufen in `scripts/lib/wikidata-abgleich.js`, gemeinsam genutzt mit dem Messlauf.
+
+**Messlauf** (Workflow „TMDB-Wikidata-Messlauf“, `scripts/tmdb-wikidata-messlauf.js`, nur Bericht): Kontrolle an 7.307 Filmen mit bekannter Zuordnung, als hätten sie keine:
+
+| Stufe | richtig |
+|---|---|
+| sicher, voller Titel, Jahr/Regie bestätigt | 99 % (2.633/2.647) |
+| sicher, voller Titel, nur Laufzeit | 99 % (1.150/1.164) |
+| sicher, gekürzter Titel, Jahr/Regie | 95 % |
+| sicher, gekürzter Titel, nur Laufzeit | 90 % |
+| mehrere Kandidaten, einer per Jahr/Regie bestätigt | 98 % |
+| mehrere Kandidaten, einer nur per Laufzeit | 72 % / 53 % |
+| nur Titel, nichts bestätigt | 90 % / 52 % |
+
+Bei den 1.353 Filmen ohne Zuordnung: 112 in den übernommenen Stufen (≥ 95 %), 107 in unsichereren, 1.031 ohne jeden Titeltreffer (meist Werbesatz statt Titel). Einschränkung: Die Kontrolle läuft an Filmen, die die TMDB-Suche ohnehin fand (leichtere Fälle).
+
+**Übernahme:** nur die Stufen ≥ 95 % (`wirdUebernommen()`). Treffer landen in `data/wikidata-matches.json` (`treffer`: videoId → TMDB-Nummer, `geprueft`: videoId → Datum). match-tmdb.js wendet sie an wie Handzuordnungen, aber mit `matchSource: "wikidata"` und nur für Einträge ohne TMDB-Nummer – verify-plausibility.js prüft sie also wie jede normale Zuordnung. Handzuordnung und Sperre (`rejected-matches.json`) haben Vorrang; ein gesperrter Treffer wird beim nächsten Lauf ohne diese Nummer neu geprüft. Steht der Film schon von einem anderen Kanal in der Bibliothek, wird der Eintrag zum Duplikat (wie bei jeder Zuordnung). Wikidata wird nur abgefragt, wenn Filme ungeprüft oder vor über 30 Tagen geprüft sind (7 Abfragen, rund 2,5 min); fällt eine Abfrage aus, ändert sich nichts.
+
 ## Angaben aus dem Video, strukturierte Daten, FSK-Messlauf (06.12.2026 abends)
 
 **Angaben aus dem Video** (`scripts/fill-from-video.js`, `scripts/lib/video-angaben.js`, im Scan vor fetch-cast.js): Für Filme ohne TMDB-Zuordnung werden Jahr, Regie und Besetzung aus Videotitel und YouTube-Beschreibung übernommen („Regie:“, „Regisseur:“, „Darsteller:“, „Schauspieler:“, „Mit:“, „Cast:“ auch mit einer Zeile je Person, „Jahr:“, „Land/Jahr:“, „(1994)“ im Titel). Erster Lauf: 738 von 1.354 Filmen (Jahr 408, Regie 557, Besetzung 458), Personenseiten 724 → 767.

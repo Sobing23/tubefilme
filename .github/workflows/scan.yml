@@ -44,6 +44,13 @@ jobs:
       - name: Shorts/Trailer/Serien rausfiltern
         run: node scripts/filter-movies.js
 
+      # Filme ohne TMDB-Zuordnung über deutsche Titel bei Wikidata finden
+      # (nur sichere Stufen; schreibt data/wikidata-matches.json, angewendet
+      # im nächsten Schritt). Fragt Wikidata nur, wenn Filme noch ungeprüft
+      # oder älter als 30 Tage geprüft sind; bei Ausfall ändert sich nichts.
+      - name: TMDB-Nummern über Wikidata finden
+        run: node scripts/match-wikidata.js
+
       - name: TMDB-Metadaten zuordnen
         env:
           TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}

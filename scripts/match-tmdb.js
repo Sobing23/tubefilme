@@ -81,6 +81,11 @@ function channelProfile(channelId) {
 const BEARER_TOKEN = process.env.TMDB_BEARER_TOKEN;
 const CANDIDATES_PATH = "data/candidates.json";
 const MANUAL_MATCHES_PATH = "data/manual-matches.json";
+// Treffer aus Wikidata (scripts/match-wikidata.js, seit 10.12.2026). Werden
+// wie manuelle Overrides angewendet, aber mit matchSource "wikidata" -- damit
+// gelten für sie alle Prüfungen (verify-plausibility.js), und eine Sperre in
+// rejected-matches.json hat Vorrang.
+const WIKIDATA_MATCHES_PATH = "data/wikidata-matches.json";
 const OUT_MATCHED = "data/filme.json";
 const OUT_UNMATCHED = "data/unmatched.json";
 const OUT_DUPLICATES = "data/duplicates.json";
@@ -1215,8 +1220,26 @@ async function main() {
   let overridesApplied = 0;
   let genresRepariert = 0;
 
-  for (const [videoId, tmdbId] of Object.entries(manualMatches)) {
+  let wikidataTreffer = {};
+  try {
+    wikidataTreffer = JSON.parse(await fs.readFile(WIKIDATA_MATCHES_PATH, "utf-8")).treffer || {};
+  } catch {
+    // noch keine Wikidata-Treffer
+  }
+  let wikidataAngewendet = 0;
+  const overrides = [
+    ...Object.entries(manualMatches).map(([videoId, tmdbId]) => [videoId, tmdbId, "manuell"]),
+    ...Object.entries(wikidataTreffer)
+      // Handzuordnung und Sperre gehen vor
+      .filter(([videoId, tmdbId]) => !(videoId in manualMatches) && !istGesperrt(videoId, tmdbId))
+      .map(([videoId, tmdbId]) => [videoId, tmdbId, "wikidata"]),
+  ];
+
+  for (const [videoId, tmdbId, quelle] of overrides) {
     const existingIdx = matched.findIndex((m) => m.videoId === videoId);
+    // Wikidata ersetzt nur Einträge OHNE TMDB-Nummer. Hat der Film inzwischen
+    // eine (normale Suche, Handzuordnung), bleibt sie.
+    if (quelle === "wikidata" && (existingIdx === -1 || matched[existingIdx].tmdbId)) continue;
     if (existingIdx !== -1 && matched[existingIdx].tmdbId === tmdbId) {
       // Einmalige Reparatur (03.12.2026): Von Hand zugeordnete Filme hatten
       // nie Genres -- die Einzelabfrage liefert "genres" statt "genre_ids",
@@ -1249,7 +1272,7 @@ async function main() {
 
     const video = candById.get(videoId);
     if (!video) {
-      console.log(`   Hinweis: manueller Override für ${videoId} -- Video nicht in candidates.json gefunden, übersprungen.`);
+      console.log(`   Hinweis: ${quelle === "wikidata" ? "Wikidata-Treffer" : "manueller Override"} für ${videoId} -- Video nicht in candidates.json gefunden, übersprungen.`);
       continue;
     }
 
@@ -1257,7 +1280,7 @@ async function main() {
       headers: { Authorization: `Bearer ${BEARER_TOKEN}`, accept: "application/json" },
     });
     if (!res.ok) {
-      console.log(`   Hinweis: manueller Override für ${videoId} -- TMDB-ID ${tmdbId} nicht abrufbar.`);
+      console.log(`   Hinweis: ${quelle === "wikidata" ? "Wikidata-Treffer" : "manueller Override"} für ${videoId} -- TMDB-ID ${tmdbId} nicht abrufbar.`);
       continue;
     }
     const movie = await res.json();
@@ -1277,14 +1300,19 @@ async function main() {
     const dpIdx = duplicates.findIndex((d) => d.videoId === videoId);
     if (dpIdx !== -1) duplicates.splice(dpIdx, 1);
 
-    addResult(video, movie, "manuell", "hoch");
+    addResult(video, movie, quelle, "hoch");
     const neuerEintrag = matched[matched.length - 1];
     if (alteBeschreibung && neuerEintrag && neuerEintrag.videoId === videoId && !neuerEintrag.overview) {
       neuerEintrag.overview = alteBeschreibung;
     }
     alreadyProcessed.add(videoId);
-    overridesApplied++;
-    console.log(`   Manueller Override angewendet: "${video.title}" -> "${movie.title}"`);
+    if (quelle === "wikidata") {
+      wikidataAngewendet++;
+      console.log(`   Wikidata-Treffer angewendet: "${video.title}" -> "${movie.title}" (${(movie.release_date || "").slice(0, 4)})`);
+    } else {
+      overridesApplied++;
+      console.log(`   Manueller Override angewendet: "${video.title}" -> "${movie.title}"`);
+    }
 
     await sleep(DELAY_MS);
   }
@@ -1297,7 +1325,8 @@ async function main() {
   );
 
   if (genresRepariert) console.log(`Genres bei von Hand zugeordneten Filmen nachgetragen: ${genresRepariert}`);
-  if (newCandidates.length === 0 && overridesApplied === 0 && genresRepariert === 0) {
+  if (wikidataAngewendet) console.log(`Wikidata-Treffer angewendet: ${wikidataAngewendet}`);
+  if (newCandidates.length === 0 && overridesApplied === 0 && wikidataAngewendet === 0 && genresRepariert === 0) {
     console.log("Nichts Neues zu tun.");
     return;
   }
