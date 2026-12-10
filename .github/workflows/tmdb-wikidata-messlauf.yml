@@ -1,0 +1,25 @@
+name: TMDB-Wikidata-Messlauf (nur Bericht)
+
+# Läuft NUR auf Knopfdruck. Misst, wie viele Filme ohne TMDB-Zuordnung sich
+# über deutsche Titel bei Wikidata (mit Jahr, Regie, Laufzeit als Bestätigung)
+# zuordnen ließen und wie verlässlich das ist. Ändert keine Daten, committet
+# nichts. Kein YouTube-Kontingent.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  messlauf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Messlauf
+        run: node scripts/tmdb-wikidata-messlauf.js
+      - name: Sicherstellen, dass keine Daten geändert wurden
+        run: git diff --exit-code -- data/ config/
