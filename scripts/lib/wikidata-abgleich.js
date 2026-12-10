@@ -36,6 +36,14 @@ const ABFRAGEN = {
   minuten: `SELECT ?tmdb ?w WHERE { ?f wdt:P4947 ?tmdb; wdt:P2047 ?w. }`,
 };
 
+// Mindestzahl Zeilen je Abfrage, rund 85 % des Messlaufs vom 10.12.2026.
+// Wikidata liefert bei Überlast manchmal eine abgeschnittene Antwort mit
+// Status 200 (Scan vom 10.12.2026: deutsche Titel 40.789 statt 115.758,
+// Regie 61.669 statt 190.050). Mit unvollständigen Daten fehlen Kandidaten
+// und Widersprüche -- die gemessenen Trefferquoten gelten dann nicht mehr.
+// Solche Antworten zählen deshalb als ausgefallen.
+const MINDEST_ZEILEN = { de: 98000, alias: 32000, en: 220000, original: 160000, jahr: 290000, regie: 160000, minuten: 140000 };
+
 function csvZeilen(text) {
   // Zwei Spalten "tmdb,w"; w kann in Anführungszeichen stehen
   const out = [];
@@ -53,7 +61,8 @@ function csvZeilen(text) {
 // WIKIDATA_DIR=ordner: CSV-Dateien statt Netz (Test ohne Wikidata)
 async function lade(name) {
   if (process.env.WIKIDATA_DIR) return csvZeilen(fs.readFileSync(`${process.env.WIKIDATA_DIR}/${name}.csv`, "utf-8"));
-  for (let versuch = 1; versuch <= 2; versuch++) {
+  for (let versuch = 1; versuch <= 3; versuch++) {
+    if (versuch > 1) await new Promise((ok) => setTimeout(ok, 20000));
     try {
       const res = await fetch(`https://query.wikidata.org/sparql?query=${encodeURIComponent(ABFRAGEN[name])}`, {
         headers: { Accept: "text/csv", "User-Agent": "tubefilme/1.0 (https://www.tubefilme.de)" },
@@ -61,6 +70,7 @@ async function lade(name) {
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const zeilen = csvZeilen(await res.text());
+      if (zeilen.length < MINDEST_ZEILEN[name]) throw new Error(`nur ${zeilen.length} Zeilen, mindestens ${MINDEST_ZEILEN[name]} erwartet -- Antwort vermutlich abgeschnitten`);
       console.log(`Wikidata ${name}: ${zeilen.length} Zeilen`);
       return zeilen;
     } catch (e) {

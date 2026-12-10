@@ -1220,13 +1220,41 @@ async function main() {
   let overridesApplied = 0;
   let genresRepariert = 0;
 
-  let wikidataTreffer = {};
+  let wikidataStand = {};
   try {
-    wikidataTreffer = JSON.parse(await fs.readFile(WIKIDATA_MATCHES_PATH, "utf-8")).treffer || {};
+    wikidataStand = JSON.parse(await fs.readFile(WIKIDATA_MATCHES_PATH, "utf-8"));
   } catch {
     // noch keine Wikidata-Treffer
   }
+  const wikidataTreffer = wikidataStand.treffer || {};
   let wikidataAngewendet = 0;
+
+  // Gesperrte Wikidata-Zuordnungen zurücknehmen (Nachprüfung in
+  // match-wikidata.js oder Sperre von Hand): Eintrag entfernen, damit der
+  // Film unten als neuer Kandidat normal bei TMDB gesucht wird (und, falls
+  // nicht gefunden, über absorb-unmatched.js wieder ohne TMDB aufgenommen).
+  // Duplikat-Einträge nur, wenn sie über Wikidata entstanden sind.
+  const ueberWikidata = new Set(Object.keys(wikidataStand.titel || {}));
+  let wikidataZurueck = 0;
+  for (let i = matched.length - 1; i >= 0; i--) {
+    const m = matched[i];
+    if (m.matchSource === "wikidata" && istGesperrt(m.videoId, m.tmdbId)) {
+      console.log(`   Wikidata-Zuordnung zurückgenommen: "${m.title}" (TMDB ${m.tmdbId}) -- wird neu gesucht`);
+      tmdbIdToChannel.delete(m.tmdbId);
+      alreadyProcessed.delete(m.videoId);
+      matched.splice(i, 1);
+      wikidataZurueck++;
+    }
+  }
+  for (let i = duplicates.length - 1; i >= 0; i--) {
+    const d = duplicates[i];
+    if (ueberWikidata.has(d.videoId) && istGesperrt(d.videoId, d.tmdbId)) {
+      alreadyProcessed.delete(d.videoId);
+      duplicates.splice(i, 1);
+      wikidataZurueck++;
+    }
+  }
+  if (wikidataZurueck) console.log(`Wikidata-Zuordnungen zurückgenommen: ${wikidataZurueck}`);
   const overrides = [
     ...Object.entries(manualMatches).map(([videoId, tmdbId]) => [videoId, tmdbId, "manuell"]),
     ...Object.entries(wikidataTreffer)
@@ -1326,7 +1354,7 @@ async function main() {
 
   if (genresRepariert) console.log(`Genres bei von Hand zugeordneten Filmen nachgetragen: ${genresRepariert}`);
   if (wikidataAngewendet) console.log(`Wikidata-Treffer angewendet: ${wikidataAngewendet}`);
-  if (newCandidates.length === 0 && overridesApplied === 0 && wikidataAngewendet === 0 && genresRepariert === 0) {
+  if (newCandidates.length === 0 && overridesApplied === 0 && wikidataAngewendet === 0 && wikidataZurueck === 0 && genresRepariert === 0) {
     console.log("Nichts Neues zu tun.");
     return;
   }
