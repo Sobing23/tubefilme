@@ -11952,5 +11952,15 @@
     "title": "20.0 Megaquake",
     "tmdbId": 1089345,
     "channelName": "myMOVIE Action"
+  },
+  {
+    "datum": "2026-12-11",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "oWWx2a7BMrc",
+    "youtubeTitle": "🎬 Gilgi – eine von uns (1932) | Ein deutscher Filmklassiker aus der Weimarer Republik",
+    "title": "Eine von uns",
+    "tmdbId": 292244,
+    "channelName": "All Time Classic Movies"
   }
 ]

@@ -10775,7 +10775,10 @@
     "runtime": 104,
     "plausibelVersion": 4,
     "voteCount": 2434,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-11"
   },
   {
     "videoId": "jyJnhZtyofo",
@@ -120163,12 +120166,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "mUIML8vnx2M",
-    "youtubeTitle": "GNADENLOSER Kult-Wester - DER MANN MIT DER KUGELPEITSCHE - Filme auf Deutsch schauen, Westernfilm",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/mUIML8vnx2M/hqdefault.jpg",
+    "videoId": "b20-ia8UdWk",
+    "youtubeTitle": "Der Mann mit der Kugelpeitsche | 4K | Klaus Kinski | Chen Lee | Western | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/b20-ia8UdWk/hqdefault.jpg",
     "duration": "PT1H34M16S",
     "publishedAt": "2026-02-13T16:01:22Z",
-    "channelName": "Bulldox",
+    "channelName": "Grjngo Westernfilme",
     "channelId": "UCgsih0dGYPncJxONFcz3-UA",
     "tmdbId": 30489,
     "title": "Der Mann mit der Kugelpeitsche",
@@ -126650,12 +126653,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "rZkdy6aXyHk",
-    "youtubeTitle": "Krampus - The Christmas Devil (2013) [Horror] Anti-Weihnacht & Killer | Ganzer film auf deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/rZkdy6aXyHk/hqdefault.jpg",
+    "videoId": "uWqp3wXcl1s",
+    "youtubeTitle": "Krampus - The Christmas Devil (2013) [Horror] [Thriller] | Der Dämon der Weihnacht | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uWqp3wXcl1s/hqdefault.jpg",
     "duration": "PT1H18M20S",
     "publishedAt": "2025-12-28T22:55:24Z",
-    "channelName": "CiNENET Deutschland",
+    "channelName": "CiNENET Horror",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
     "tmdbId": 248561,
     "title": "Krampus: The Christmas Devil",
@@ -126691,9 +126694,6 @@
     "plausibel": "titel",
     "runtime": 83,
     "plausibelVersion": 4,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13",
     "voteCount": 110,
     "stimmenStand": "2026-12-01"
   },
@@ -211147,7 +211147,10 @@
     "runtime": 167,
     "plausibelVersion": 4,
     "voteCount": 4,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-11"
   },
   {
     "videoId": "CUPuRDeQuwg",
@@ -361571,7 +361574,10 @@
     "fsk": "16",
     "voteCount": 768,
     "stimmenStand": "2026-12-03",
-    "slug": "traitor"
+    "slug": "traitor",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-11"
   },
   {
     "videoId": "6Znm-RaNUPQ",
@@ -389810,5 +389816,827 @@
     "videoJahr": 2021,
     "angabenQuelle": "youtube",
     "slug": "thunderbird-schatten-der-vergangenheit"
+  },
+  {
+    "videoId": "efYT2YuwXEY",
+    "youtubeTitle": "Ein FILM, der dich in echte Weihnachtsstimmung versetzt | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/efYT2YuwXEY/hqdefault.jpg",
+    "duration": "PT1H26M53S",
+    "publishedAt": "2026-12-11T16:00:20Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": 881087,
+    "title": "My Favorite Christmas Melody",
+    "originalTitle": "My Favorite Christmas Melody",
+    "overview": "Abby schreibt Melodien, die jeder mitsummt. Schade nur, dass sie alle für Werbespots sind. Als sie über Weihnachten nach Hause kommt, bittet sie ein Musiklehrer um Hilfe. Er möchte das Kreativangebot seiner Schule retten. Vielleicht bekommt Abby dabei wieder Lust auf ein eigenes Lied. Und vielleicht gibt es sogar jemanden, dem sie es widmen möchte.",
+    "releaseDate": "2021-12-05",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eF6CEb6EOtkR4FNV8geEkmv7N4A.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rs3PUnBI2YSFpK20dF8X5mGPoCy.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      10770,
+      35,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 85 min) · Zuordnungswert 98 (Suchbegriff: \"My Favorite Christmas Melody\")",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Mya",
+      "Rainbow Sun Francks",
+      "Shakura S'Aida",
+      "Sonia Dhillon Tully",
+      "Carson Reaume"
+    ],
+    "director": [
+      "Michael Kennedy"
+    ],
+    "writer": [
+      "Josh Brekhus",
+      "Lauren Balson Carter"
+    ],
+    "fsk": null,
+    "voteCount": 8,
+    "stimmenStand": "2026-12-11",
+    "slug": "my-favorite-christmas-melody"
+  },
+  {
+    "videoId": "cCVJB9Dmmmk",
+    "youtubeTitle": "Alien Invasion - We do not come in peace (2023 | Der Jäger erwacht | Ganzer Film | HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/cCVJB9Dmmmk/hqdefault.jpg",
+    "duration": "PT1H13M31S",
+    "publishedAt": "2026-12-11T15:15:31Z",
+    "channelName": "Utopja",
+    "channelId": "UC5FelnKqltzYS3H1LPlC-Xg",
+    "tmdbId": 981314,
+    "title": "Alien Invasion",
+    "originalTitle": "Alien Invasion",
+    "overview": "Lyra wird an ihrem Geburtstag von einigen Freuden überrascht. Sie feiern ausgelassen und setzen die Party ohne Erlaubnis im Haus des Nachbarn fort. Im Erdgeschoss entdecken sie plötzlich ein überdimensionales Ei, aus dem eine merkwürdige, echsenähnliche Kreatur schlüpft, die eine Vorliebe für menschliches Blut zu haben scheint. Von den Machern von „Winnie the Pooh: Blood and Honey“.",
+    "releaseDate": "2023-05-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qqD7GBOIrgSMuXzCyXr0bhUG0Bv.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zKuZynhk4bXRCl9mFjfXEjWuxPw.jpg",
+    "voteAverage": 5.27,
+    "genreIds": [
+      27,
+      878
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 73,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Sarah T. Cohen",
+      "Amber Doig-Thorne",
+      "May Kelly",
+      "Benjamin Colbourne",
+      "Nikolai Leon"
+    ],
+    "director": [
+      "Fred Searle"
+    ],
+    "writer": [
+      "Craig McLearie"
+    ],
+    "fsk": null,
+    "voteCount": 102,
+    "stimmenStand": "2026-12-11",
+    "slug": "alien-invasion"
+  },
+  {
+    "videoId": "OR1HhltUZ1E",
+    "youtubeTitle": "Eine Tasse Tee für die Liebe - Eat a Bowl of Tea (1989) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/OR1HhltUZ1E/hqdefault.jpg",
+    "duration": "PT1H43M6S",
+    "publishedAt": "2026-12-11T15:00:33Z",
+    "channelName": "Comfy Movies",
+    "channelId": "UCMJcQ2tSjxO9ea5h0GWSTVw",
+    "tmdbId": 98984,
+    "title": "Eine Tasse Tee für die Liebe",
+    "originalTitle": "Eat a Bowl of Tea",
+    "overview": "New York, Chinatown, 1949. ben Loy (Russel Wong), ein in Amerika aufgewachsener Chinese, soll nach Sitte seiner Vorfahren verheiratet werden - in seiner alten Heimat, mit einer ihm zugedachten Braut. Die bild-hübsche Mei Oi (Cora Miao) und Ben Loy lieben einander auf den ersten Blick. Jedoch, zurück in New York, habert es mit dem Sex zwischen den frisch Vermählten. Während der junge Ehemann noch über seine Impotenz sinniert, wird seine Gattin in Richtung Liebhaber aktiv. Die Folgen der Affäre wirbeln die Sippe gehörig durcheinander: Zwar gibt´s endlich den ersehnten Nachwuchs, doch wie bloß läßt sich die ange-schlagene Familien-Ehre wiederherstellen?",
+    "releaseDate": "1989-07-21",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4Dnr4mggLVUFqT4NGsqiIE0Ex7z.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yFRZjwS6kKmJWSxbNkFc5iCykdm.jpg",
+    "voteAverage": 5.647,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 102,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "繆騫人",
+      "Russell Wong",
+      "Victor Wong",
+      "劉兆銘",
+      "Eric Tsang"
+    ],
+    "director": [
+      "Wayne Wang"
+    ],
+    "writer": [
+      "Judith Rascoe"
+    ],
+    "fsk": null,
+    "voteCount": 17,
+    "stimmenStand": "2026-12-11",
+    "slug": "eine-tasse-tee-fuer-die-liebe"
+  },
+  {
+    "videoId": "77D-Ie7Bmb8",
+    "youtubeTitle": "Charlie Chan in Ägypten | 1935 | Aufbereiteter Filmklassiker | Warner Oland",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/77D-Ie7Bmb8/hqdefault.jpg",
+    "duration": "PT1H12M4S",
+    "publishedAt": "2026-12-10T18:00:04Z",
+    "channelName": "Artflix",
+    "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
+    "tmdbId": 33390,
+    "title": "Charlie Chan in Ägypten",
+    "originalTitle": "Charlie Chan in Egypt",
+    "overview": "In einem der berühmtesten und komplexesten Filme der Charlie-Chan-Serie wird der berühmte Ermittler angeheuert, um einen verschwundenen Archäologen zu finden, der während der Ausgrabungen eines antiken Kunstschatzes verschwunden ist. Chan muss die Geschichten des Ausgrabungsteams durchleuchten, den Sohn des vermissten Wissenschaftlers ertragen, herausfinden, wie unbezahlbare Objekte plötzlich in privaten Kunstsammlungen auftauchen können und eine Flut an scheinbar übernatürlichen Ereignissen bewältigen.",
+    "releaseDate": "1935-06-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1skaeqBp4h3jjXrYV6Qt2759Epb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gcN3mJRajOWCs8DkoxGB6quaR8C.jpg",
+    "voteAverage": 6.897,
+    "genreIds": [
+      9648
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 73,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Warner Oland",
+      "Pat Paterson",
+      "Thomas Beck",
+      "Rita Hayworth",
+      "Stepin Fetchit"
+    ],
+    "director": [
+      "Louis King"
+    ],
+    "writer": [
+      "Robert Ellis",
+      "Helen Logan"
+    ],
+    "fsk": null,
+    "voteCount": 34,
+    "stimmenStand": "2026-12-11",
+    "slug": "charlie-chan-in-aegypten"
+  },
+  {
+    "videoId": "65KeQWmMWQc",
+    "youtubeTitle": "Fegefeuer - Miss Sadie Thompson (1953) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/65KeQWmMWQc/hqdefault.jpg",
+    "duration": "PT1H30M51S",
+    "publishedAt": "2026-12-10T17:00:16Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": 44140,
+    "title": "Fegefeuer",
+    "originalTitle": "Miss Sadie Thompson",
+    "overview": "Sie ist jung, bildhübsch und ein Vulkan glühender Leidenschaft - immer bereit zu expoldieren: Sadie Thompson fiel es deshalb auch nicht schwer, mit ihren weiblichen Vorzügen in zwielichtigen Night-Clubs vorzügliches Geld zu verdienen. Zur gleichen Zeit - mitten im Zweiten Weltkrieg - verdient sich Sergeant O'Hara fernab auf einer tropischen Insel seine Brötchen auf härtere Weise. Ihm untersteht dort die rauhe Mannschaft des Marinestützpunktes, die Frauen wie Sadie seit Monaten nur von den Fotos ihrer Spindwände kennen. Da spült das Schicksal Sadie an den Strand eben dieser Insel. Klar, dass Sergeant O'Hara alle Hände voll zu tun hat, seine Männer unter Kontrolle zu halten - bis er selbst außer Kontrolle gerät und bei Sadie Feuer fängt. Doch da gibt es einen Mann der das junge Glück gefährdet. Er ist skrupellos, kennt Sadies Vergangenheit und begehrt sie - um jeden noch so schmutzigen Preis.",
+    "releaseDate": "1953-12-23",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eVZZz9UVvm4y9kxqFTFzyhQVz1N.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5OMMPh1WG3yUNA6Z4SFhpLfaXQF.jpg",
+    "voteAverage": 5.4,
+    "genreIds": [
+      18,
+      10402,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Rita Hayworth",
+      "José Ferrer",
+      "Aldo Ray",
+      "Russell Collins",
+      "Diosa Costello"
+    ],
+    "director": [
+      "Curtis Bernhardt"
+    ],
+    "writer": [
+      "Harry Kleiner",
+      "W. Somerset Maugham"
+    ],
+    "fsk": "18",
+    "fskQuelle": "wikidata",
+    "voteCount": 31,
+    "stimmenStand": "2026-12-11",
+    "slug": "fegefeuer"
+  },
+  {
+    "videoId": "n8SBYAAnl9M",
+    "youtubeTitle": "Kampf gegen die Mondhaie: Shark   Side of the Moon (2022) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/n8SBYAAnl9M/hqdefault.jpg",
+    "duration": "PT1H28M30S",
+    "publishedAt": "2026-12-11T16:15:05Z",
+    "channelName": "Mockbuster",
+    "channelId": "UCXxH-t5DOtijabDffEEdMOQ",
+    "tmdbId": 1011679,
+    "title": "Shark Side of the Moon",
+    "originalTitle": "Shark Side of the Moon",
+    "overview": "Vor Jahrzehnten entwickelte die UDSSR unsterbliche Haie und sendete sie auf den Mond. Jetzt fliegt ein Team amerikanischer Astronauten zur dunklen Seite des Mondes.",
+    "releaseDate": "2022-08-12",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v5CfpzxoJDkZxjZAizClFdlEF0U.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AsEgGeccI32SwMBkxpwhOkhbzmF.jpg",
+    "voteAverage": 4.9,
+    "genreIds": [
+      28,
+      878,
+      53,
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Maxi Witrak",
+      "Ego Mikitas",
+      "Michael Marcel",
+      "Tania Fox",
+      "Konstantin Podprugin"
+    ],
+    "director": [
+      "Tammy Klein",
+      "Glenn Campbell"
+    ],
+    "writer": [
+      "Ryan Ebert",
+      "Anna Rasmussen"
+    ],
+    "fsk": null,
+    "voteCount": 170,
+    "stimmenStand": "2026-12-11",
+    "slug": "shark-side-of-the-moon"
+  },
+  {
+    "videoId": "x_R7NulNFto",
+    "youtubeTitle": "🎬 Der Andere (1930) – Ein geheimnisvoller Kriminalfilm der Weimarer Republik",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/x_R7NulNFto/hqdefault.jpg",
+    "duration": "PT1H22M9S",
+    "publishedAt": "2026-12-11T08:16:36Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 263026,
+    "title": "Der Andere",
+    "originalTitle": "Der Andere",
+    "overview": "Der Film ist eine Dr.-Jekyll-und-Mr.-Hyde-Geschichte. Hallers ist ein Staatsanwalt, der tagsüber das Verbrechen bekämpft und sich nächtens in einen Verbrecher verwandelt. Das andere Ich Hallers verliebt sich in die zwielichtige Frau Amalie Frieben, die in der Unterwelt als Rote Male bekannt ist. Staatsanwalt Dr. Hallers ist Amalies größter Feind, doch erkennt sie den verwandelten Hallers nicht wieder und überredet ihn, Hallers zu ermorden. Er lässt sich sogar darauf ein und bricht gemeinsam mit dem Gastwirt Dickert in sein eigenes Haus ein. In seinen eigenen vier Wänden bricht das andere Ich des Staatsanwalt wieder durch und er lässt den Gastwirt verhaften. Durch diese Handlung wird sein Doppelleben erkannt und Hallers Persönlichkeitsspaltung kann behandelt werden. Hallers steht vor einem lebenslangen Aufenthalt in einer geschlossenen Anstalt, doch der Staatsanwalt nimmt den schweren Kampf mit dem Anderen auf und wird geheilt.",
+    "releaseDate": "1930-08-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mkxFusPVluhDwMakc5EirmKOQ4j.jpg",
+    "backdropUrl": null,
+    "voteAverage": 6.4,
+    "genreIds": [
+      80,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Fritz Kortner",
+      "Käthe von Nagy",
+      "Heinrich George",
+      "Hermine Sterler",
+      "Eduard von Winterstein"
+    ],
+    "director": [
+      "Robert Wiene"
+    ],
+    "writer": [
+      "Johannes Brandt"
+    ],
+    "fsk": "12",
+    "voteCount": 5,
+    "stimmenStand": "2026-12-11",
+    "slug": "der-andere"
+  },
+  {
+    "videoId": "m4DuBQhnMls",
+    "youtubeTitle": "Gejagt und in Ketten gelegt (1998) [Action] [Thriller] | Tia Carrere, Regie Ken Russel | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/m4DuBQhnMls/hqdefault.jpg",
+    "duration": "PT1H28M36S",
+    "publishedAt": "2026-12-11T17:00:04Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": 142147,
+    "title": "Gejagt und in Ketten gelegt",
+    "originalTitle": "Dogboys",
+    "overview": "Wegen eines geringfügigen Delikts landet Julian Taylor (Dean Cain) in einer gnadenlosen Strafanstalt, in der Gesetz und Menschlichkeit längst außer Kraft gesetzt sind. Der sadistische Oberaufseher Captain Brown (Bryan Brown) führt dort ein blutiges Schreckensregiment und missbraucht wehrlose Häftlinge als lebende Zielscheiben, um seine abgerichtete Hundestaffel für die Menschenjagd zu trainieren. Als sich der eigenwillige Julian den brutalen Misshandlungen widersetzt, erklärt ihn Brown kurzerhand selbst zum nächsten Freiwild.",
+    "releaseDate": "1998-04-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ojNKxddfCz2nXjIyXEeYWLUaShr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aCVF4B9QcbYPjPyNyK4G4PekCAk.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      10770,
+      28,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 92,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Bryan Brown",
+      "Dean Cain",
+      "Tia Carrere",
+      "Ken James",
+      "Sean McCann"
+    ],
+    "director": [
+      "Ken Russell"
+    ],
+    "writer": [
+      "Hugh Martin",
+      "Dennis Kleinman",
+      "Rob Stork"
+    ],
+    "fsk": null,
+    "voteCount": 11,
+    "stimmenStand": "2026-12-11",
+    "slug": "gejagt-und-in-ketten-gelegt"
+  },
+  {
+    "videoId": "Wa3-P8saHvc",
+    "youtubeTitle": "Ein Psychothriller, der unter die Haut geht: Fear X (2003) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Wa3-P8saHvc/hqdefault.jpg",
+    "duration": "PT1H31M10S",
+    "publishedAt": "2026-12-10T16:30:01Z",
+    "channelName": "TitanumX",
+    "channelId": "UCnlIBYHTpD2R3BQuE6nsSKw",
+    "tmdbId": 37696,
+    "title": "Fear X - Im Angesicht der Angst",
+    "originalTitle": "Fear X",
+    "overview": "Die Frau von Security Guard Harry wurde ermordet und nicht einmal die Polizei kann ihm sagen warum. Gequält von seinem schweren Verlust macht er sich selber auf die Suche des Mörders. Tag und Nacht sieht er sich immer wieder erfolglos die Aufnahmen der Überwachungskameras des Einkaufszentrums an, in dem sie ermordet wurde. Eine Spur führt ihn plötzlich nach Montana, wo seine Fragen bei den Anwohnern für Unruhe sorgen. Doch Harry gibt nicht auf, bevor er den Grund für den Tod seiner Frau weiss. Bis auf einmal der Mörder von Harry's Ermittlungen erfährt und ihn für immer zum Schweigen bringen will...",
+    "releaseDate": "2003-04-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jAUkbAqUQPVHayhClVA3lRJTbnm.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/59v7l22qddItsMuq2O3sD6WHNBb.jpg",
+    "voteAverage": 5.836,
+    "genreIds": [
+      18,
+      53,
+      9648
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "John Turturro",
+      "Deborah Kara Unger",
+      "Stephen Eric McIntyre",
+      "William Allen Young",
+      "Gene Davis"
+    ],
+    "director": [
+      "Nicolas Winding Refn"
+    ],
+    "writer": [
+      "Hubert Selby Jr.",
+      "Nicolas Winding Refn"
+    ],
+    "fsk": "16",
+    "fskQuelle": "wikidata",
+    "voteCount": 217,
+    "stimmenStand": "2026-12-11",
+    "slug": "fear-x-im-angesicht-der-angst"
+  },
+  {
+    "videoId": "NqaB3tYDcd0",
+    "youtubeTitle": "Getting Straight (1970) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/NqaB3tYDcd0/hqdefault.jpg",
+    "duration": "PT2H5M22S",
+    "publishedAt": "2026-12-11T17:00:34Z",
+    "channelName": "Absolute Action",
+    "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
+    "tmdbId": 42588,
+    "title": "Getting Straight",
+    "originalTitle": "Getting Straight",
+    "overview": "Der Master-Student Harry Bailey war einst einer der bekanntesten studentischen Aktivisten auf dem Campus; doch jetzt, da er für seinen Master-Abschluss zurückgekehrt ist, versucht er, sich eher unauffällig zu verhalten. Das Problem: Auf dem Campus brodelt es vor lauter studentischer Bewegungen, und Harrys Freundin Jan ist in die meisten davon verwickelt. Je näher Harry seinem Studienabschluss kommt, desto mehr stellt er fest, dass seine unangepasste, konventionenfeindliche Haltung ihn eher auf die Seite der Studierenden als auf die der Dozenten rückt.",
+    "releaseDate": "1970-05-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qwyyq5lMFWTO1xS2qWI48Be5tdU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hvoAaSlYJepuRnzSkC6qiWtssiS.jpg",
+    "voteAverage": 6.276,
+    "genreIds": [
+      35,
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 124,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Elliott Gould",
+      "Candice Bergen",
+      "Robert F. Lyons",
+      "Cecil Kellaway",
+      "Jeff Corey"
+    ],
+    "director": [
+      "Richard Rush"
+    ],
+    "writer": [
+      "Robert Kaufman"
+    ],
+    "fsk": null,
+    "voteCount": 38,
+    "stimmenStand": "2026-12-11",
+    "slug": "getting-straight"
+  },
+  {
+    "videoId": "7t9c8JUMnh4",
+    "youtubeTitle": "Black and White (2000) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/7t9c8JUMnh4/hqdefault.jpg",
+    "duration": "PT1H39M30S",
+    "publishedAt": "2026-12-10T17:00:06Z",
+    "channelName": "Absolute Action",
+    "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
+    "tmdbId": 38809,
+    "title": "Black & White - Gefährlicher Verdacht",
+    "originalTitle": "Black and White",
+    "overview": "James Tobacks Darstellung der Vermischung weißer und schwarzer Kultur auf den Straßen Manhattans wirkt, als würden zwei Filme aufeinander prallen. Im Mittelpunkt des Geschehens steht eine Gruppe weißer Oberklasse-Teenager  die sich der Hip-Hop-Kultur bedienen, um gegen ihren üppigen Lebensstil zu rebellieren. Diesen gegenüber steht eine Gangsta- und Drogendealer-Posse  die versucht, über ihre Musik von der Straße weg zu kommen und ins Musikgeschäft einzusteigen.",
+    "releaseDate": "1999-09-04",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uzFgLnuvC7IngemxqpplSx1Zq8R.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/n7ylI2IACVkXqKUEiHnTZlZBaYe.jpg",
+    "voteAverage": 4.68,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Robert Downey Jr.",
+      "Scott Caan",
+      "Stacy Edwards",
+      "Allan Houston",
+      "Gaby Hoffmann"
+    ],
+    "director": [
+      "James Toback"
+    ],
+    "writer": [
+      "James Toback"
+    ],
+    "fsk": "12",
+    "fskQuelle": "wikidata",
+    "voteCount": 75,
+    "stimmenStand": "2026-12-11",
+    "slug": "black-white-gefaehrlicher-verdacht"
+  },
+  {
+    "videoId": "uqDNgAjIqf0",
+    "youtubeTitle": "Schatten der Angst - Fragment of Fear (1971) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uqDNgAjIqf0/hqdefault.jpg",
+    "duration": "PT1H35M35S",
+    "publishedAt": "2026-12-11T17:00:06Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 75905,
+    "title": "Schatten der Angst",
+    "originalTitle": "Fragment of Fear",
+    "overview": "Ex-Junkie und Buchautor Tim (David Hemmings) erholt sich mit Tante Lucy (Flora Robson) in Italien. Als die Dame ohne erkenn­bares Motiv ermordet wird, stellt Tim daheim in England Nachforschungen an. Immer tiefer gerät er in ein Labyrinth aus Lügen und Täuschungen, die ihn an seinem Verstand zweifeln lassen…Mitunter halluzinatorisch-verwirrender, aber packender Thriller.",
+    "releaseDate": "1970-09-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/g0FVuvvekTgfJzgVEoObJ6v2Kdj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/msn7JgJQYw4Vrz5uLpJYpxP8k0v.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      53,
+      80,
+      9648
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "David Hemmings",
+      "Gayle Hunnicutt",
+      "Wilfrid Hyde-White",
+      "Flora Robson",
+      "Adolfo Celi"
+    ],
+    "director": [
+      "Richard C. Sarafian"
+    ],
+    "writer": [
+      "Paul Dehn"
+    ],
+    "fsk": null,
+    "voteCount": 39,
+    "stimmenStand": "2026-12-11",
+    "slug": "schatten-der-angst"
+  },
+  {
+    "videoId": "R3RCzg7WZUw",
+    "youtubeTitle": "Das Haus der blutigen Hände - The Mad Room (1969) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/R3RCzg7WZUw/hqdefault.jpg",
+    "duration": "PT1H33M3S",
+    "publishedAt": "2026-12-10T17:00:21Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 139132,
+    "title": "Das Haus der blutigen Hände",
+    "originalTitle": "The Mad Room",
+    "overview": "Die Sekretärin einer exzentrischen Generalswitwe und reichen Schlossbesitzerin muss ihre beiden jüngeren Geschwister zu sich nehmen. Brüderchen und Schwesterchen kommen direkt aus der Nervenheilanstalt, weil sie verdächtigt wurden, ihre Eltern auf grausame Art und Weise umgebracht und anschließend zerstückelt zu haben. Kaum sind die Kinder da, wird auch schon die Schlossherrin ermordet.",
+    "releaseDate": "1969-05-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rYS9iqvukBOKIE4c0sShHOUrRMs.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qF6RCrEC1g7QxrhRG3uaNtLoWzo.jpg",
+    "voteAverage": 6.2,
+    "genreIds": [
+      27,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 92,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Stella Stevens",
+      "Shelley Winters",
+      "Skip Ward",
+      "Carol Cole",
+      "Severn Darden"
+    ],
+    "director": [
+      "Bernard Girard"
+    ],
+    "writer": [
+      "Reginald Denham",
+      "Bernard Girard",
+      "A.Z. Martin"
+    ],
+    "fsk": null,
+    "voteCount": 13,
+    "stimmenStand": "2026-12-11",
+    "slug": "das-haus-der-blutigen-haende"
+  },
+  {
+    "videoId": "n4pUDa0s1NI",
+    "youtubeTitle": "Bloody Santa - Tödliche Weihnachten (2023) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/n4pUDa0s1NI/hqdefault.jpg",
+    "duration": "PT1H16M11S",
+    "publishedAt": "2026-12-11T17:00:29Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 1176128,
+    "title": "Bloody Santa: Tödliche Weihnachten",
+    "originalTitle": "Santa Isn't Real",
+    "overview": "Nach einem brutalen Angriff am Weihnachtsabend versucht die junge Nikki ihre Freunde davon zu überzeugen, dass der Täter der Weihnachtsmann \"Kris Kringle\" war. Doch keiner glaubt ihr! Als Kringle aber beim nächsten Weihnachtsfest zurückkehrt, um die Gruppe in ihrer abgelegenen Hütte zu terrorisieren, gibt es keine Zweifel mehr und die Freunde müssen um ihr Überleben kämpfen.",
+    "releaseDate": "2023-12-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vWWU7Swdhb0g4SeQRqbgKUZMqtt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sAvcdgOzcxFoQPCdEputkyNR7yK.jpg",
+    "voteAverage": 6.7,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 76,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kaya Coleman",
+      "Scarlett Sperduto",
+      "Trey Anderson",
+      "Cissy Ly",
+      "Dana Millican"
+    ],
+    "director": [
+      "Zac Locke"
+    ],
+    "writer": [
+      "Zac Locke"
+    ],
+    "fsk": "16",
+    "voteCount": 24,
+    "stimmenStand": "2026-12-11",
+    "slug": "bloody-santa-toedliche-weihnachten"
+  },
+  {
+    "videoId": "rZjU1g2YZeU",
+    "youtubeTitle": "Flesh Of The Living Dead (Horrorfilme deutsch ganzer Film)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/rZjU1g2YZeU/hqdefault.jpg",
+    "duration": "PT1H22M41S",
+    "publishedAt": "2013-04-11T16:26:24Z",
+    "channelName": "weloadtv",
+    "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
+    "tmdbId": null,
+    "title": "Flesh Of The Living Dead",
+    "originalTitle": null,
+    "overview": "Sieben junge Leute denken an nichts Böses, als sie passend zu Halloweenfest das Wochenende in einem abgelegenen alten Haus mit düsterer Vorgeschichte verbringen. Prompt kommt es zu unschönen Ausschreitungen mit Geistern, Vampiren und Scharen gieriger Zombies, als zwei Grabräuber auf dem Friedhof nebenan die Gruft eines Dämonenfürsten schänden und ihre untoten Verfolger auf der Flucht geradewegs zum Gehöft der Kids lenken. Eine Belagerung auf Leben und Tod entbrennt.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "slug": "flesh-of-the-living-dead"
+  },
+  {
+    "videoId": "GOBN97l-lKQ",
+    "youtubeTitle": "Damals in Caliente | KOLORIERT | ROY ROGERS | Cowboyfilm",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/GOBN97l-lKQ/hqdefault.jpg",
+    "duration": "PT46M43S",
+    "publishedAt": "2024-09-04T12:00:25Z",
+    "channelName": "Grjngo Westernfilme",
+    "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
+    "tmdbId": null,
+    "title": "Damals in Caliente",
+    "originalTitle": null,
+    "overview": "Don Josés Vorarbeiter Sujarto ist ein Informant für eine Bande von Gesetzlosen. Nachdem Don Josés Sohn Carlos ausgeraubt wird, finden Roy und Gabby die Banditen, werden aber schließlich gefangen genommen und für den Raub verantwortlich gemacht. Sie geraten noch tiefer in Schwierigkeiten, als Sujarto Don Jose tötet und Roy beschuldigt. Sie können entkommen und Roy überzeugt Carlos davon, dass Sujarto seinen Vater getötet hat. Roy hat daraufhin einen Plan, der Sujarto und die Bande ans Licht bringen wird.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Roy Rogers",
+      "Lynne Roberts"
+    ],
+    "director": [
+      "Joseph Kane"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "damals-in-caliente"
+  },
+  {
+    "videoId": "Sx7wO_F5IMc",
+    "youtubeTitle": "Megaquake - Kalifornien am Abgrund | Countdown bis zum großen Beben!",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Sx7wO_F5IMc/hqdefault.jpg",
+    "duration": "PT1H24M17S",
+    "publishedAt": "2026-10-25T15:00:23Z",
+    "channelName": "myMOVIE Action",
+    "channelId": "UCawxUoqklwBy31e2FgPETVQ",
+    "tmdbId": null,
+    "title": "Megaquake - Kalifornien am Abgrund",
+    "originalTitle": null,
+    "overview": "Am erwarteten Epizentrum versammelt sich ein Team aus erfahrenen Rettungskräften und Katastrophenspezialisten. Gegen alle Widerstände, gegen die Angst und gegen die Uhr kämpfen sie unermüdlich darum, so viele Menschenleben wie möglich zu retten. Jede Sekunde zählt, jede Entscheidung kann Leben kosten.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "William Baldwin",
+      "McKenzie Westmore",
+      "Grant Bowler",
+      "Tyler Christopher"
+    ],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "megaquake-kalifornien-am-abgrund"
+  },
+  {
+    "videoId": "jCYox8jMJ_M",
+    "youtubeTitle": "Reise ins Ungewisse | Ganzer Film über eine Psychiatrie-Flucht, die völlig außer Kontrolle gerät",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jCYox8jMJ_M/hqdefault.jpg",
+    "duration": "PT1H37M38S",
+    "publishedAt": "2025-02-08T16:00:47Z",
+    "channelName": "wocomoMOVIES",
+    "channelId": "UClVQAVNmaAZeEOXpOOe0OKw",
+    "tmdbId": null,
+    "title": "Reise ins Ungewisse",
+    "originalTitle": null,
+    "overview": "Nina und Lizzy lernen sich in der psychiatrischen Klinik kennen, in die sie eingewiesen wurden. Nina leidet unter Schuldgefühlen wegen des Todes ihres Vaters und ist seitdem in tiefer Depression. Lizzy, ein leicht instabiles Mädchen, wurde nach einem Suizidversuch dort untergebracht. Eines Samstagabends überredet Lizzy Nina, heimlich aus der Klinik auszubrechen, um mit ihrem Freund Malik und ihren gemeinsamen Freunden die Stadt unsicher zu machen. Doch die Dinge laufen nicht wie geplant. Ganz und gar nicht…",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "reise-ins-ungewisse"
+  },
+  {
+    "videoId": "IfNVEQVjt-s",
+    "youtubeTitle": "🌴 Sie landen in einer vergessenen Welt voller Dinosaurier! Unglaubliche Abenteuer | Ganzer Film HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/IfNVEQVjt-s/hqdefault.jpg",
+    "duration": "PT1H21M26S",
+    "publishedAt": "2026-12-10T14:53:52Z",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": null,
+    "title": "Sie landen in einer vergessenen Welt voller Dinosaurier! Unglaubliche Abenteuer",
+    "originalTitle": null,
+    "overview": "Als ein Dokumentarfilmteam aufbricht, um einen Naturfilm zu drehen, ahnt es nicht, dass eine unglaubliche Entdeckung auf es wartet. Tief in einer unerforschten Region stößt das Team auf ein geheimnisvolles, magisches Portal, das in eine faszinierende Welt voller Dinosaurier führt. Inmitten dieser prähistorischen Geschöpfe begegnen die Reisenden einem kleinen Dinosaurier namens Spike. Das einzigartige kleine Wesen begeistert die Forscher so sehr, dass sie beschließen, es mitzunehmen. Doch seine Ankunft in der Menschenwelt ist erst der Anfang eines großen Abenteuers. Spike trifft auf neue Freunde, steht vor unerwarteten Herausforderungen und gefährlichen Situationen – und erlebt dabei jede Menge urkomische Momente. Wird der kleine Dinosaurier seinen Platz unter den Menschen finden – und schließlich in seine eigentliche Heimat zurückkehren können? Es erwartet euch eine spannende Familienges",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
+  },
+  {
+    "videoId": "P6n-xTD9uZA",
+    "youtubeTitle": "😱 Sie flohen für ein besseres Leben, doch verloren das Wertvollste, was sie hatten  | Ganzer Film HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/P6n-xTD9uZA/hqdefault.jpg",
+    "duration": "PT1H27M26S",
+    "publishedAt": "2026-12-10T14:10:21Z",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": null,
+    "title": "Sie flohen für ein besseres Leben, doch verloren das Wertvollste, was sie hatten",
+    "originalTitle": null,
+    "overview": "Eine berührende, dramatische Geschichte über eine chinesische Familie, die ihre Heimat verlässt und in eine deutsche Kleinstadt zieht, um sich ein neues Leben aufzubauen. In der fremden Umgebung stoßen die Protagonisten auf kulturelle Unterschiede, Sprachbarrieren und die Schwierigkeit, sich in eine Gesellschaft einzuleben, deren Traditionen und Werte sich deutlich von ihren eigenen unterscheiden. Nach und nach beeinflussen die alltäglichen Herausforderungen nicht nur ihre Wahrnehmung der neuen Welt, sondern auch die Beziehungen innerhalb der Familie. Besonders schwer trifft es ein Paar, dessen Ehe durch Missverständnisse, innere Widersprüche und die Veränderungen, die ein neues Leben mit sich bringt, bedroht wird.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
+  },
+  {
+    "videoId": "1T0XV28ow1k",
+    "youtubeTitle": "BRUTALER ITALOWESTERN – STINKENDE DOLLAR:Ein Goldraub endet im blutigen Verrat (Westernfilm Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/1T0XV28ow1k/hqdefault.jpg",
+    "duration": "PT1H34M26S",
+    "publishedAt": "2026-12-10T14:00:37Z",
+    "channelName": "Bronco",
+    "channelId": "UCpypMfxKgMf8uxYjlxKwumA",
+    "tmdbId": null,
+    "title": "BRUTALER ITALOWESTERN - STINKENDE DOLLAR:Ein Goldraub endet im blutigen Verrat",
+    "originalTitle": null,
+    "overview": "Eine Bande skrupelloser Gesetzloser führt einen erfolgreichen Goldraub durch und flieht mit ihrer wertvollen Beute. Doch die Freude über den gelungenen Coup hält nicht lange an.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [
+      "Roberto Bianchi Montero"
+    ],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true,
+    "videoJahr": 1967,
+    "angabenQuelle": "youtube"
   }
 ]

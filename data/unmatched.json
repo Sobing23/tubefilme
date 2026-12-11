@@ -1,84 +1,92 @@
 [
   {
-    "videoId": "M46v7ZQPmfc",
-    "youtubeTitle": "Ein Überlebensfilm, der dich bis zum Ende nicht loslässt | AUF DEUTSCH",
-    "suchbegriff": "Ein Überlebensfilm, der dich bis zum Ende nicht loslässt",
+    "videoId": "VhXu5CkYREs",
+    "youtubeTitle": "🎬 Ein Film, Den Man Bis Zum Ende Sehen Sollte! 😱 Die Heimliche Affäre Eines Verheirateten Mannes",
+    "suchbegriff": "Ein Film, Den Man Bis Zum Ende Sehen Sollte! 😱 Die Heimliche Affäre Eines Verheirateten Mannes",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Fallout\" aus der Beschreibung ohne Jahr/Besetzung",
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 96 min, Video 89 min)",
     "tmdbTopKandidat": {
-      "id": 2397,
-      "title": "Fallout - Gefahr aus dem All",
-      "release_date": "1998-01-01"
+      "id": 81672,
+      "title": "Appassionata - Erstes Verlangen",
+      "release_date": "1974-05-22"
     }
   },
   {
-    "videoId": "rZjU1g2YZeU",
-    "youtubeTitle": "Flesh Of The Living Dead (Horrorfilme deutsch ganzer Film)",
-    "suchbegriff": "Flesh Of The Living Dead",
+    "videoId": "67cWvlyPkU8",
+    "youtubeTitle": "Keanu Reeves im eiskalten Thriller Siberia - Tödliche Nähe, Ganzer Actionfilm auf Deutsch kostenlos",
+    "suchbegriff": "Siberia",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Siberia\" ohne Jahr/Besetzung -- Rest des Titels (\"keanu reeves eiskalten\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 438689,
+      "title": "Siberia - Tödliche Nähe",
+      "release_date": "2018-07-13"
+    }
+  },
+  {
+    "videoId": "M6lybCi6BDE",
+    "youtubeTitle": "😱 Horrorfilm | Ohne Erinnerung erwacht er in der HÖLLE! | Filme deutsch komplett",
+    "suchbegriff": "Horrorfilm",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "XoCd_iw6xKA",
+    "youtubeTitle": "Tödliches Schweigen - Bond of Silence (2010) | Ganzer Film auf Deutsch",
+    "suchbegriff": "Tödliches Schweigen - Bond of Silence",
+    "erwartetesJahr": "2010",
+    "grund": "Schwache Übereinstimmung (Wert 86) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 466386,
+      "title": "Tödliches Schweigen",
+      "release_date": "1997-05-03"
+    }
+  },
+  {
+    "videoId": "A9KiKKVe_Y4",
+    "youtubeTitle": "der Teufel kommt um 4 | kompletter Film",
+    "suchbegriff": "der Teufel kommt um 4",
     "erwartetesJahr": null,
     "grund": "Schwache Übereinstimmung (Wert 89) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 36837,
-      "title": "Flesh Eater",
-      "release_date": "1988-08-17"
+      "id": 31916,
+      "title": "Der Teufel kommt um vier",
+      "release_date": "1961-10-18"
     }
   },
   {
-    "videoId": "GOBN97l-lKQ",
-    "youtubeTitle": "Damals in Caliente | KOLORIERT | ROY ROGERS | Cowboyfilm",
-    "suchbegriff": "Damals in Caliente",
+    "videoId": "PCT5b5Rx24g",
+    "youtubeTitle": "Ein Engel zu Weihnachten (2012) [Familie] [Drama] [Weihnachten] | Herzergreifendes Weihnachtswunder",
+    "suchbegriff": "Ein Engel zu Weihnachten",
+    "erwartetesJahr": "2012",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "FDrshvZzkhc",
+    "youtubeTitle": "😱 DIESER ACTIONFILM WIRD DICH VON DER ERSTEN MINUTE AN FESSELN! | AUF DEUTSCH",
+    "suchbegriff": "DIESER ACTIONFILM WIRD DICH VON DER ERSTEN MINUTE AN FESSELN!",
     "erwartetesJahr": null,
-    "grund": "Kein ausreichend plausibler Treffer (bester Wert 37)",
+    "grund": "Schwache Übereinstimmung (Wert 66) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 600558,
-      "title": "Roy Rogers, King of the Cowboys",
-      "release_date": "1992-10-01"
+      "id": 336492,
+      "title": "Willkommen auf Deutsch",
+      "release_date": "2014-10-28"
     }
   },
   {
-    "videoId": "Sx7wO_F5IMc",
-    "youtubeTitle": "Megaquake - Kalifornien am Abgrund | Countdown bis zum großen Beben!",
-    "suchbegriff": "Megaquake - Kalifornien am Abgrund",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"Megaquake\" ohne Jahr/Besetzung -- Rest des Titels (\"kalifornien abgrund\") fehlt im Treffer",
-    "tmdbTopKandidat": {
-      "id": 331178,
-      "title": "Megaquake 10.0",
-      "release_date": "2012-01-11"
-    }
-  },
-  {
-    "videoId": "jCYox8jMJ_M",
-    "youtubeTitle": "Reise ins Ungewisse | Ganzer Film über eine Psychiatrie-Flucht, die völlig außer Kontrolle gerät",
-    "suchbegriff": "Reise ins Ungewisse",
-    "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 46) ohne Bestätigung durch Titel, Jahr oder Besetzung",
-    "tmdbTopKandidat": {
-      "id": 788391,
-      "title": "Berlina - Eine Reise ins Ungewisse",
-      "release_date": "1992-01-08"
-    }
-  },
-  {
-    "videoId": "IfNVEQVjt-s",
-    "youtubeTitle": "🌴 Sie landen in einer vergessenen Welt voller Dinosaurier! Unglaubliche Abenteuer | Ganzer Film HD",
-    "suchbegriff": "Sie landen in einer vergessenen Welt voller Dinosaurier! Unglaubliche Abenteuer",
+    "videoId": "8UYF6eGfyiY",
+    "youtubeTitle": "🔥 Ein knallharter ACTIONFILM, der dich bis zum Ende fesselt! | Ganzer Film auf Deutsch",
+    "suchbegriff": "Ein knallharter ACTIONFILM, der dich bis zum Ende fesselt!",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "P6n-xTD9uZA",
-    "youtubeTitle": "😱 Sie flohen für ein besseres Leben, doch verloren das Wertvollste, was sie hatten  | Ganzer Film HD",
-    "suchbegriff": "Sie flohen für ein besseres Leben, doch verloren das Wertvollste, was sie hatten",
-    "erwartetesJahr": null,
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "1T0XV28ow1k",
-    "youtubeTitle": "BRUTALER ITALOWESTERN – STINKENDE DOLLAR:Ein Goldraub endet im blutigen Verrat (Westernfilm Deutsch)",
-    "suchbegriff": "I due facce del dollaro",
+    "videoId": "HwiCUm6rlZw",
+    "youtubeTitle": "Wenn alte Wunden aufreißen: Ein Weihnachtsfest voller Geheimnisse und Dramen! | Film",
+    "suchbegriff": "Wenn alte Wunden aufreißen: Ein Weihnachtsfest voller Geheimnisse und Dramen!",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null

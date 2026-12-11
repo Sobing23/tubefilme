@@ -3952,5 +3952,15 @@
     "title": "Die Ludolfs - Der Film",
     "tmdbId": 26226,
     "channelName": "myMOVIE"
+  },
+  {
+    "datum": "2026-12-11",
+    "quelle": "filme.json",
+    "grund": "TMDB-Genre Dokumentarfilm",
+    "videoId": "XZwlu9HHuYs",
+    "youtubeTitle": "Le Favolose | Die Fabelhaften | Das Recht, man selbst zu sein | Ganzer Film 4K",
+    "title": "Le favolose",
+    "tmdbId": 970229,
+    "channelName": "Deutsch Film Hub"
   }
 ]
