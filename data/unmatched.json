@@ -1,94 +1,110 @@
 [
   {
-    "videoId": "VhXu5CkYREs",
-    "youtubeTitle": "🎬 Ein Film, Den Man Bis Zum Ende Sehen Sollte! 😱 Die Heimliche Affäre Eines Verheirateten Mannes",
-    "suchbegriff": "Ein Film, Den Man Bis Zum Ende Sehen Sollte! 😱 Die Heimliche Affäre Eines Verheirateten Mannes",
+    "videoId": "9_XcxRfxxxA",
+    "youtubeTitle": "Im Galopp ins Weihnachtsglück | Romantischer Weihnachtsfilm🎄",
+    "suchbegriff": "Im Galopp ins Weihnachtsglück",
     "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 96 min, Video 89 min)",
+    "grund": "Schwache Übereinstimmung (Wert 83) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 81672,
-      "title": "Appassionata - Erstes Verlangen",
-      "release_date": "1974-05-22"
+      "id": 1570327,
+      "title": "Im Galopp ins Weihnachtsglück - A Wild West Christmas",
+      "release_date": "2025-11-20"
     }
   },
   {
-    "videoId": "67cWvlyPkU8",
-    "youtubeTitle": "Keanu Reeves im eiskalten Thriller Siberia - Tödliche Nähe, Ganzer Actionfilm auf Deutsch kostenlos",
-    "suchbegriff": "Siberia",
+    "videoId": "mbT4KQMWgbQ",
+    "youtubeTitle": "THRILLER | Ihre Schwester wurde tot gefunden… doch das BABY ist verschwunden! Filme deutsch komplet",
+    "suchbegriff": "THRILLER",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"Siberia\" ohne Jahr/Besetzung -- Rest des Titels (\"keanu reeves eiskalten\") fehlt im Treffer",
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 0 min, Video 86 min)",
     "tmdbTopKandidat": {
-      "id": 438689,
-      "title": "Siberia - Tödliche Nähe",
-      "release_date": "2018-07-13"
+      "id": 1499255,
+      "title": "Snatched From The Crib",
+      "release_date": "2025-05-02"
     }
   },
   {
-    "videoId": "M6lybCi6BDE",
-    "youtubeTitle": "😱 Horrorfilm | Ohne Erinnerung erwacht er in der HÖLLE! | Filme deutsch komplett",
-    "suchbegriff": "Horrorfilm",
+    "videoId": "Cwlp--BHsQ0",
+    "youtubeTitle": "ADORMIDERA ─ FESTUNG DES VERRATS | Mittelalter-Abenteuer | Ganzer Film auf Deutsch",
+    "suchbegriff": "ADORMIDERA ─ FESTUNG DES VERRATS",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "XoCd_iw6xKA",
-    "youtubeTitle": "Tödliches Schweigen - Bond of Silence (2010) | Ganzer Film auf Deutsch",
-    "suchbegriff": "Tödliches Schweigen - Bond of Silence",
-    "erwartetesJahr": "2010",
-    "grund": "Schwache Übereinstimmung (Wert 86) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "videoId": "PteHPQ9DIdo",
+    "youtubeTitle": "Sieben goldene Männer | Vertrauen hat seinen Preis | Ganzer Film HD",
+    "suchbegriff": "Sieben goldene Männer",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 65) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 466386,
-      "title": "Tödliches Schweigen",
-      "release_date": "1997-05-03"
+      "id": 168529,
+      "title": "7 goldene Männer",
+      "release_date": "1965-10-21"
     }
   },
   {
-    "videoId": "A9KiKKVe_Y4",
-    "youtubeTitle": "der Teufel kommt um 4 | kompletter Film",
-    "suchbegriff": "der Teufel kommt um 4",
+    "videoId": "8fkZ2N_X7AE",
+    "youtubeTitle": "Zurückgelassen | Adam Sandler | KOMÖDIE | Ganzer Film | Film Komplett auf Deutsch",
+    "suchbegriff": "Zurückgelassen",
     "erwartetesJahr": null,
     "grund": "Schwache Übereinstimmung (Wert 89) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 31916,
-      "title": "Der Teufel kommt um vier",
-      "release_date": "1961-10-18"
+      "id": 19157,
+      "title": "Adam Sandler's Love Boat",
+      "release_date": "1989-05-11"
     }
   },
   {
-    "videoId": "PCT5b5Rx24g",
-    "youtubeTitle": "Ein Engel zu Weihnachten (2012) [Familie] [Drama] [Weihnachten] | Herzergreifendes Weihnachtswunder",
-    "suchbegriff": "Ein Engel zu Weihnachten",
-    "erwartetesJahr": "2012",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "FDrshvZzkhc",
-    "youtubeTitle": "😱 DIESER ACTIONFILM WIRD DICH VON DER ERSTEN MINUTE AN FESSELN! | AUF DEUTSCH",
-    "suchbegriff": "DIESER ACTIONFILM WIRD DICH VON DER ERSTEN MINUTE AN FESSELN!",
+    "videoId": "SE3X3GFaLYk",
+    "youtubeTitle": "✨🎄 Eine Wunderschöne Weihnachtsgeschichte, Die Jede Frau Begeistern Wird! | Ganzer Film auf Deutsch",
+    "suchbegriff": "Eine Wunderschöne Weihnachtsgeschichte, Die Jede Frau Begeistern Wird!",
     "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 66) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "grund": "Titel aus der Beschreibung (\"A Candlelit Christmas\") nicht exakt und vollständig bei TMDB, ohne Jahr/Besetzung",
     "tmdbTopKandidat": {
-      "id": 336492,
-      "title": "Willkommen auf Deutsch",
-      "release_date": "2014-10-28"
+      "id": 975288,
+      "title": "Scentsational Christmas",
+      "release_date": "2022-12-05"
     }
   },
   {
-    "videoId": "8UYF6eGfyiY",
-    "youtubeTitle": "🔥 Ein knallharter ACTIONFILM, der dich bis zum Ende fesselt! | Ganzer Film auf Deutsch",
-    "suchbegriff": "Ein knallharter ACTIONFILM, der dich bis zum Ende fesselt!",
-    "erwartetesJahr": null,
+    "videoId": "oWWx2a7BMrc",
+    "youtubeTitle": "🎬 Gilgi – eine von uns (1932) | Ein deutscher Filmklassiker aus der Weimarer Republik",
+    "suchbegriff": "Gilgi – eine von uns",
+    "erwartetesJahr": "1932",
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "HwiCUm6rlZw",
-    "youtubeTitle": "Wenn alte Wunden aufreißen: Ein Weihnachtsfest voller Geheimnisse und Dramen! | Film",
-    "suchbegriff": "Wenn alte Wunden aufreißen: Ein Weihnachtsfest voller Geheimnisse und Dramen!",
-    "erwartetesJahr": null,
+    "videoId": "8h_5wuZ9JZw",
+    "youtubeTitle": "1930 – Boykott (aka Primanerehre)",
+    "suchbegriff": "1930 – Boykott",
+    "erwartetesJahr": "1930",
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "9IPXDa3AYaw",
+    "youtubeTitle": "HEINZ ERHARDT – NATÜRLICH DIE AUTOFAHRER | DEUTSCHER FILMKLASSIKER",
+    "suchbegriff": "HEINZ ERHARDT – NATÜRLICH DIE AUTOFAHRER",
+    "erwartetesJahr": "1959",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert -9)",
+    "tmdbTopKandidat": {
+      "id": 572099,
+      "title": "100 Jahre Heinz Erhardt – Die besten Gags, die schönsten Sketche",
+      "release_date": "2009-02-19"
+    }
+  },
+  {
+    "videoId": "oUK83BC75nw",
+    "youtubeTitle": "🔥 Einer dieser Filme, von denen man einfach nicht loskommt! | Axolotl Overkill | Ganzer Film HD",
+    "suchbegriff": "Einer dieser Filme, von denen man einfach nicht loskommt!",
+    "erwartetesJahr": null,
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 91 min, Video 82 min)",
+    "tmdbTopKandidat": {
+      "id": 427025,
+      "title": "Axolotl Overkill",
+      "release_date": "2017-06-29"
+    }
   }
 ]

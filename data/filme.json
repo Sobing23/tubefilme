@@ -288027,7 +288027,10 @@
     "plausibel": "titel",
     "plausibelVersion": 4,
     "voteCount": 12,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-12"
   },
   {
     "videoId": "CDJuM7oCPzQ",
@@ -390581,7 +390584,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "P6n-xTD9uZA",
@@ -390607,7 +390611,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "1T0XV28ow1k",
@@ -390638,5 +390643,780 @@
     "titelUnsicher": true,
     "videoJahr": 1967,
     "angabenQuelle": "youtube"
+  },
+  {
+    "videoId": "w2tHbBqttn0",
+    "youtubeTitle": "Ein Weihnachtsfilm über die wahre Liebe, der das Herz berührt | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/w2tHbBqttn0/hqdefault.jpg",
+    "duration": "PT1H25M16S",
+    "publishedAt": "2026-12-12T16:00:03Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": 1057095,
+    "title": "An Eclectic Christmas",
+    "originalTitle": "An Eclectic Christmas",
+    "overview": "Für wen sind all die Weihnachtsgeschenke im kleinen Vintage-Laden bestimmt? Im Testament ihrer Tante findet die Nichte nur Hinweise. Zum Glück hilft ihr ein charmanter Mann aus dem Ort bei der Suche. Bald freut sie sich auf das nächste Treffen mit ihm genauso sehr wie auf das nächste gelöste Rätsel.",
+    "releaseDate": "2022-12-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dOcxObgzg3EbyPXiNzKMhSJnVSn.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iO7ZVQWlWRMSxNffJtpCL82w2xe.jpg",
+    "voteAverage": 4.7,
+    "genreIds": [
+      10749,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 85 min) · Zuordnungswert 98 (Suchbegriff: \"An Eclectic Christmas\")",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Hannah Galway",
+      "Jeremy Walmsley",
+      "Nola Augustson",
+      "Vivien Endicott Douglas",
+      "Jill Frappier"
+    ],
+    "director": [
+      "Lane Shefter Bishop"
+    ],
+    "writer": [
+      "Isabel Dréan",
+      "Melissa Hill"
+    ],
+    "fsk": null,
+    "voteCount": 6,
+    "stimmenStand": "2026-12-12",
+    "slug": "an-eclectic-christmas"
+  },
+  {
+    "videoId": "L7oYfsbN-2w",
+    "youtubeTitle": "A Christmas Love Story | UK (2023) | Weihnachtsfilm, Romantische Komödie",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/L7oYfsbN-2w/hqdefault.jpg",
+    "duration": "PT1H30M47S",
+    "publishedAt": "2026-12-12T14:00:16Z",
+    "channelName": "Himmlisches Kino",
+    "channelId": "UC1l_Jg95Dxb7jHiWVRt1J0Q",
+    "tmdbId": 626313,
+    "title": "A Christmas Love Story",
+    "originalTitle": "A Christmas Love Story",
+    "overview": "Eine Jugendchorleiterin muss ein großes Lied für die Heiligabendshow schreiben, wird jedoch abgelenkt, als ein Junge mit einer goldenen Stimme ihrem Chor beitritt, was für seinen verwitweten Vater eine Neuigkeit sein wird.",
+    "releaseDate": "2019-12-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uCkgza1eyHnK3TFzLwrvvVf8p22.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/an81PRNlpgSOvpMzrb9QKARH12e.jpg",
+    "voteAverage": 6.6,
+    "genreIds": [
+      10749,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Jahr weicht ab: erwartet 2023, TMDB 2019 · Zuordnungswert 117 (Suchbegriff: \"A Christmas Love Story\")",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kristin Chenoweth",
+      "Scott Wolf",
+      "Kevin G. Quinn",
+      "Keith Robinson",
+      "Jennifer Aspen"
+    ],
+    "director": [
+      "Eric Close"
+    ],
+    "writer": [
+      "Nicole Baxter"
+    ],
+    "fsk": null,
+    "voteCount": 37,
+    "stimmenStand": "2026-12-12",
+    "slug": "a-christmas-love-story-3"
+  },
+  {
+    "videoId": "aIzPYJpeIOU",
+    "youtubeTitle": "BLUTIGER SOMMER – DAS CAMP DES GRAUENS – Ein Ferienlager wird zum Schauplatz grausamer Morde (Film)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/aIzPYJpeIOU/hqdefault.jpg",
+    "duration": "PT1H24M46S",
+    "publishedAt": "2026-12-11T18:30:19Z",
+    "channelName": "Dzango",
+    "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
+    "tmdbId": 13567,
+    "title": "Blutiger Sommer - Das Camp des Grauens",
+    "originalTitle": "Sleepaway Camp",
+    "overview": "In einem amerikanischen Feriencamp muß eine junge Frau erleben, wie ihr Vater und ihr Bruder einen schrecklichen Unfall erleiden. Acht Jahre später kommt sie aus Zufall an den Ort des Grauens zurück, und plötzlich ereignet sich eine Serie von Morden, der die Kinder des Camps zum Opfer fallen...",
+    "releaseDate": "1983-11-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ypkhgfPx2wOQ3Z1jroMkvmh7CX9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nQbvPYjj3U3pz8alPpHIdvVIoHx.jpg",
+    "voteAverage": 6.3,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mike Kellin",
+      "Katherine Kamhi",
+      "Paul DeAngelo",
+      "Jonathan Tiersten",
+      "Felissa Rose"
+    ],
+    "director": [
+      "Robert Hiltzik"
+    ],
+    "writer": [
+      "Robert Hiltzik"
+    ],
+    "fsk": "16",
+    "voteCount": 854,
+    "stimmenStand": "2026-12-12",
+    "slug": "blutiger-sommer-das-camp-des-grauens"
+  },
+  {
+    "videoId": "gwSSSLGVHTc",
+    "youtubeTitle": "Im geheimen Bunker wartet eine Armee der Untoten: The Dam (2025) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gwSSSLGVHTc/hqdefault.jpg",
+    "duration": "PT1H39M",
+    "publishedAt": "2026-12-12T15:00:29Z",
+    "channelName": "CREATURE - Monsterfilme",
+    "channelId": "UCH4I_tzzjILdRTy9ttm49Kg",
+    "tmdbId": 1446765,
+    "title": "The Dam",
+    "originalTitle": "Каховський обʼєкт",
+    "overview": "Ukrainische Soldaten entdecken einen verborgenen sowjetischen Forschungsbunker mit Spuren von Menschenexperimenten. Sie stellen fest, dass die Anlage nicht verlassen ist - sondern von Untoten bewohnt wird.",
+    "releaseDate": "2025-10-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lRRSf1wlvwIcCWYIvcjJGHxDMaD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cmQNqcCIcL3w6OdBY3g6NSiQzix.jpg",
+    "voteAverage": 5.656,
+    "genreIds": [
+      28,
+      27,
+      53
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 99,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Марина Кошкіна",
+      "Дмитро Павко",
+      "Володимир Ращук",
+      "Oleksandr Yatsentiuk",
+      "Михайло Дзюба"
+    ],
+    "director": [
+      "Олексій Тараненко"
+    ],
+    "writer": [
+      "Yaroslav Voytseshek"
+    ],
+    "fsk": "18",
+    "voteCount": 16,
+    "stimmenStand": "2026-12-12",
+    "slug": "the-dam"
+  },
+  {
+    "videoId": "2aiPL368YN4",
+    "youtubeTitle": "[HD] Der Nikolaus im Haus (Weihnachtskomödie 2008, ganzer Film auf Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/2aiPL368YN4/hqdefault.jpg",
+    "duration": "PT1H28M40S",
+    "publishedAt": "2026-12-12T16:00:26Z",
+    "channelName": "Highresworld Deutsch",
+    "channelId": "UCJ1l7ArIR1jhnF2qLSJ-TZQ",
+    "tmdbId": 243095,
+    "title": "Der Nikolaus im Haus",
+    "originalTitle": "Der Nikolaus im Haus",
+    "overview": "Klaudia Wehmeyer, stolze Mitinhaberin einer Konditorei, muss sich vor Gericht verantworten, weil ihr Geschäftsführer Müller und ihr betrügerischer Kompagnon Lehmann sie beschuldigen, eine halbe Million Euro unterschlagen zu haben. Nachdem sie zu Unrecht zu einer Haftstrafe verurteilt wird, flieht die temperamentvolle Frau kurz entschlossen aus dem Gerichtssaal. Getarnt mit einem Nikolauskostüm will sie in Lehmanns Villa einbrechen, um auf eigene Faust Beweise für ihre Unschuld zu sammeln. Als der Plan missglückt, findet sie bei zwei Nachbarskindern Unterschlupf, die glauben, den echten Nikolaus vor sich zu haben. Der alleinerziehende Vater der beiden ist über den wildfremden Gast allerdings alles andere als erfreut. Erst als er Klaudia besser kennenlernt spürt er, dass mehr hinter dem Nikolauskostüm steckt als eine einfache Einbrecherin.",
+    "releaseDate": "2008-12-05",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mzs7tOeA1Pnig6hg1QnwjjQWAe6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r7uYlA6K9Gcrpv83pPHnE71UHei.jpg",
+    "voteAverage": 5.6,
+    "genreIds": [
+      10770,
+      10749,
+      35
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Christine Neubauer",
+      "Bernhard Schir",
+      "Pamina Grünsteidl",
+      "Otto Tausig",
+      "Fritz von Friedl"
+    ],
+    "director": [
+      "Gabi Kubach"
+    ],
+    "writer": [],
+    "fsk": "0",
+    "voteCount": 4,
+    "stimmenStand": "2026-12-12",
+    "slug": "der-nikolaus-im-haus"
+  },
+  {
+    "videoId": "_00hqiuSWO0",
+    "youtubeTitle": "Im Geheimdienst | 1946 | Gary Cooper | Thriller auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/_00hqiuSWO0/hqdefault.jpg",
+    "duration": "PT1H33M18S",
+    "publishedAt": "2026-12-11T18:00:13Z",
+    "channelName": "Artflix",
+    "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
+    "tmdbId": 44043,
+    "title": "Im Geheimdienst",
+    "originalTitle": "Cloak and Dagger",
+    "overview": "Im Auftrag des amerikanischen Geheimdienstes wird Physikprofessor Alvah Jesper gegen Ende des Zweiten Weltkriegs nach Europa geschickt, um Informationen über die Atombombenforschungen der Nazis zu sammeln. Nachdem seine frühere Kollegin Katerin Lodor von eben diesen ermordet wurde, begibt sich Jesper nach Italien, um dort Professor Polda ausfindig zu machen. Dessen Tochter Maria wurde von den Nazis entführt, um ihn zur Mitarbeit zu bewegen. Jesper versucht, mit Hilfe von Partisanen Maria zu befreien, während er sich selbst in die Untergrundkämpferin Gina verliebt.",
+    "releaseDate": "1946-09-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qycmdR08MKrbfhw8HoYChDU9CPO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/u11RPFi4hAArznfs86EdN23ZarM.jpg",
+    "voteAverage": 6.533,
+    "genreIds": [
+      18,
+      53,
+      10752
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 106,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Gary Cooper",
+      "Lilli Palmer",
+      "Robert Alda",
+      "Vladimir Sokoloff",
+      "J. Edward Bromberg"
+    ],
+    "director": [
+      "Fritz Lang"
+    ],
+    "writer": [
+      "Boris Ingster",
+      "John Larkin",
+      "Albert Maltz"
+    ],
+    "fsk": "16",
+    "fskQuelle": "wikidata",
+    "voteCount": 75,
+    "stimmenStand": "2026-12-12",
+    "slug": "im-geheimdienst"
+  },
+  {
+    "videoId": "jCbqSgDS8MA",
+    "youtubeTitle": "Das Philadelphia Experiment Reactivated | Ein Kriegsschiff kehrt nach zurück | ganzer Film in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jCbqSgDS8MA/hqdefault.jpg",
+    "duration": "PT1H28M54S",
+    "publishedAt": "2026-12-12T08:00:00Z",
+    "channelName": "Planet Movies",
+    "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw",
+    "tmdbId": 122293,
+    "title": "Das Philadelphia Experiment - Reactivated",
+    "originalTitle": "The Philadelphia Experiment",
+    "overview": "Ein geheimes Regierungsprojekt versucht, das \"Philadelphia Experiment\" aus dem 2. Weltkrieg wieder herzustellen, das Kriegsschiffe unsichtbar machen sollte. Als das gelingt, wird plötzlich das original Kriegsschiff in die Gegenwart katapultiert, welches 1943 bei dem ersten Versuch verschwand. Doch das Schiff bringt auch Tod und Zerstörung mit in das 21. Jahrhundert. Nun liegt es an dem einen, letzten Überlebenden des ersten Experiments, die Katastrophe zu stoppen.",
+    "releaseDate": "2012-07-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/u949RECMfY6vQahxMnNQmTG5ESU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ro4yf72eAePdsWZ82VTtOsH4dCp.jpg",
+    "voteAverage": 4.825,
+    "genreIds": [
+      12,
+      878,
+      53,
+      9648
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ryan Robbins",
+      "Nicholas Lea",
+      "Malcolm McDowell",
+      "Emilie Ullerup",
+      "Michael Paré"
+    ],
+    "director": [
+      "Paul Ziller"
+    ],
+    "writer": [
+      "Andy Briggs"
+    ],
+    "fsk": "12",
+    "voteCount": 160,
+    "stimmenStand": "2026-12-12",
+    "slug": "das-philadelphia-experiment-reactivated"
+  },
+  {
+    "videoId": "AyCLE5h-NYw",
+    "youtubeTitle": "WINDFALL | Heist-Actionthriller mit Casper Van Dien und Robert Englund | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/AyCLE5h-NYw/hqdefault.jpg",
+    "duration": "PT1H37M45S",
+    "publishedAt": "2026-12-12T16:00:32Z",
+    "channelName": "FFF Kino",
+    "channelId": "UCZJ6YfaiyPINSInT6i7VzaQ",
+    "tmdbId": 62583,
+    "title": "Windfall - Der stürmischste Coup aller Zeiten",
+    "originalTitle": "Windfall",
+    "overview": "Fans von Ocean's Eleven und Hard Rain dürfen diesen Heist-Actionthriller mit Casper Van Dien und Robert Englund nicht verpassen. Die beiden Räuber Ace und Scratch werden beim Ausrauben eines Casino-Tresors erwischt und nach einer langen Verfolgungsjagd vom Besitzer gestellt. Statt sie ins Gefängnis zu schicken, macht er ihnen ein ungewöhnliches Angebot: Sie sollen als Sicherheitsberater für ihn arbeiten. Dem bisherigen Sicherheitschef Bill Trask gefällt das gar nicht.",
+    "releaseDate": "2002-11-28",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6buZSWTYAQxDi1ncIyfHJAzIQOr.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5,
+    "genreIds": [
+      28,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 102,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Casper Van Dien",
+      "Gregg Henry",
+      "Robert Englund",
+      "Libby Hudson",
+      "Ray Wise"
+    ],
+    "director": [
+      "Gerry Lively"
+    ],
+    "writer": [
+      "Adrian Fulle",
+      "Zani Leo",
+      "Craig J. Nevius"
+    ],
+    "fsk": null,
+    "voteCount": 14,
+    "stimmenStand": "2026-12-12",
+    "slug": "windfall-der-stuermischste-coup-aller-zeiten"
+  },
+  {
+    "videoId": "XH-n6GBPR7Q",
+    "youtubeTitle": "Brand in der Oper (1930) – Ein dramatischer Klassiker der frühen Tonfilmzeit",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/XH-n6GBPR7Q/hqdefault.jpg",
+    "duration": "PT1H24M43S",
+    "publishedAt": "2026-12-12T07:14:57Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 510850,
+    "title": "Brand in der Oper",
+    "originalTitle": "Brand in der Oper",
+    "overview": "Der junge Sekretär Richard Faber und sein Chef sind in die Sängerin Floriane verliebt. Als bei ihrem ersten Auftritt an der Oper ein Feuer ausbricht, versuchen die beiden Rivalen, Floriane zu retten.",
+    "releaseDate": "1930-10-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yhVcuhxgaj377CU8I41sUvp5040.jpg",
+    "backdropUrl": null,
+    "voteAverage": 7.5,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 104,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Gustav Fröhlich",
+      "Gustaf Gründgens",
+      "Gertrud Arnold",
+      "Marianne Fröhlich",
+      "Julius Falkenstein"
+    ],
+    "director": [
+      "Carl Froelich"
+    ],
+    "writer": [
+      "Walter Reisch",
+      "Walter Supper"
+    ],
+    "fsk": null,
+    "voteCount": 2,
+    "stimmenStand": "2026-12-12",
+    "slug": "brand-in-der-oper"
+  },
+  {
+    "videoId": "WP1NeJbFpFo",
+    "youtubeTitle": "Alarmstufe V (1941) | Deutscher Filmklassiker | Historischer Schwarz-Weiß-Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/WP1NeJbFpFo/hqdefault.jpg",
+    "duration": "PT1H27M20S",
+    "publishedAt": "2026-12-05T13:36:12Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 302068,
+    "title": "Alarmstufe V",
+    "originalTitle": "Alarmstufe V",
+    "overview": "Entdecken Sie mit „Alarmstufe V“ aus dem Jahr 1941 ein historisches Stück deutscher Filmgeschichte. Der Schwarz-Weiß-Film vermittelt einen Eindruck von der Atmosphäre und Filmkunst der frühen 1940er-Jahre. Eine nostalgische Zeitreise für Liebhaber alter Filme, historischer Kinoaufnahmen und deutscher Filmklassiker. Dieser Film wird aus filmhistorischem und dokumentarischem Interesse präsentiert. Er ist im zeitgeschichtlichen Kontext des Zweiten Weltkriegs und der nationalsozialistischen Herrschaft zu betrachten. Viel Vergnügen mit diesem historischen Filmdokument!",
+    "releaseDate": "1941-12-22",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": 10,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Heli Finkenzeller",
+      "Ernst von Klipstein",
+      "Ernst Fritz Fürbringer",
+      "Charlotte Dalys",
+      "Albert Lippert"
+    ],
+    "director": [
+      "Alois Johannes Lippl"
+    ],
+    "writer": [
+      "Fred Andreas",
+      "Alois Johannes Lippl"
+    ],
+    "fsk": null,
+    "voteCount": 1,
+    "stimmenStand": "2026-12-12",
+    "posterGeprueft": "2026-12-12",
+    "slug": "alarmstufe-v"
+  },
+  {
+    "videoId": "uj8_lEFiP30",
+    "youtubeTitle": "Verliebtes Abenteuer (1938) – Deutscher Filmklassiker voller Romantik und Charme",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uj8_lEFiP30/hqdefault.jpg",
+    "duration": "PT1H23M56S",
+    "publishedAt": "2026-12-05T13:30:51Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 436160,
+    "title": "Verliebtes Abenteuer",
+    "originalTitle": "Verliebtes Abenteuer",
+    "overview": "Gutgelaunt und hartnäckig macht der charmante Tom der feinen Olivia den Hof. Zunächst weist sie ihn empört ab, aber dann findet sie doch Gefallen an diesem aufdringlichen Kerl, der ihr überallhin folgt. Sie verbringen einen gemeinsamen Abend, doch dann stellt Olivia fest, dass ihr ein wertvolles Armband gestohlen wurde. Nun hält sie Tom für den berüchtigten Juwelendieb, der seit einiger Zeit die Gegend unsicher macht. Sie folgt ihm nach Nizza, wo sie ihn zusammen mit der steinreichen Diamantenkönigin Mrs. Mérival sieht. Als Tom von Olivias Verdacht erfährt, erzählt er ihr, er plane, Mrs. Mérival zu berauben. Verzweifelt versucht Olivia, ihn davon abzuhalten, und, als er den Raub vermeintlich begeht, ihn vor der Verfolgung durch die Polizei zu beschützen. Am nächsten Tag erfährt sie voller Entsetzen, dass der Juwelendieb verhaftet wurde. Tom jedoch ist in Wirklichkeit der Neffe der reichen Mrs. Mérival, der nun weiß, dass Olivia ihn wirklich liebt.",
+    "releaseDate": "1938-12-23",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": 7.5,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Olga Tschechowa",
+      "Paul Klinger",
+      "Georg Alexander",
+      "Erika von Thellmann",
+      "Heinz Schorlemmer"
+    ],
+    "director": [
+      "Hans H. Zerlett"
+    ],
+    "writer": [
+      "Hans H. Zerlett"
+    ],
+    "fsk": null,
+    "voteCount": 2,
+    "stimmenStand": "2026-12-12",
+    "posterGeprueft": "2026-12-12",
+    "slug": "verliebtes-abenteuer"
+  },
+  {
+    "videoId": "wGVh3RPKbo4",
+    "youtubeTitle": "Großalarm (1938) | Deutscher Spielfilm | Historischer Schwarz-Weiß-Klassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/wGVh3RPKbo4/hqdefault.jpg",
+    "duration": "PT1H27M42S",
+    "publishedAt": "2026-12-04T10:38:24Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 286068,
+    "title": "Großalarm",
+    "originalTitle": "Großalarm",
+    "overview": "Der Zeitungsfahrer Paul verliebt sich in Lotte, die im Kiosk ihrer Mutter arbeitet. Eines Tages hilft Paul einem Mann mit einem schwarzen Mercedes bei einer Autopanne. Dabei fällt dem Mann ein Notizbuch aus der Tasche, das Paul für sein eigenes hält und einsteckt. Tatsächlich handelt es sich aber um Notizen einer Autoschieberbande, die nun alles daransetzt, das Buch wiederzubekommen.",
+    "releaseDate": "1938-04-15",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": 7,
+    "genreIds": [
+      80
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ursula Grabley",
+      "Paul Klinger",
+      "Lina Carstens",
+      "Elsa Wagner",
+      "Hilde Körber"
+    ],
+    "director": [
+      "Georg Jacoby"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 2,
+    "stimmenStand": "2026-12-12",
+    "posterGeprueft": "2026-12-12",
+    "slug": "grossalarm"
+  },
+  {
+    "videoId": "EtL1-OZAk0w",
+    "youtubeTitle": "DREI MANN IN EINEM BOOT (1961) – HEINZ ERHARDT | DEUTSCHER FILMKLASSIKER",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/EtL1-OZAk0w/hqdefault.jpg",
+    "duration": "PT1H26M24S",
+    "publishedAt": "2026-11-08T10:41:58Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 12631,
+    "title": "Drei Mann in einem Boot",
+    "originalTitle": "Drei Mann in einem Boot",
+    "overview": "Harry, Georg und Jerome haben es schwer: Die Frauen verstehen sie einfach nicht! Deshalb beschließen sie gemeinsam auf einem gecharterten Motorboot vom Bodensee aus den Rhein hinauf zu schippern, um für kurze Zeit ihre Probleme mit der holden Weiblichkeit zu vergessen. Auf dieser Reise geraten die drei \"Junggesellen auf Zeit\" in allerhand Turbulenzen, bevor sie dann doch wieder in den sicheren Hafen zu ihren Liebsten zurückkehren.",
+    "releaseDate": "1961-08-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9qChtlvC6yjiVplQQnE3XZXPMtt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jaDNIi3qXsYf57QzJD25jR5nXey.jpg",
+    "voteAverage": 6.8,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Walter Giller",
+      "Heinz Erhardt",
+      "Hans-Joachim Kulenkampff",
+      "Susanne Cramer",
+      "Loni Heuser"
+    ],
+    "director": [
+      "Helmut Weiss"
+    ],
+    "writer": [
+      "Wolf Neumeister"
+    ],
+    "fsk": "6",
+    "voteCount": 23,
+    "stimmenStand": "2026-12-12",
+    "slug": "drei-mann-in-einem-boot"
+  },
+  {
+    "videoId": "67cWvlyPkU8",
+    "youtubeTitle": "Keanu Reeves im eiskalten Thriller Siberia - Tödliche Nähe, Ganzer Actionfilm auf Deutsch kostenlos",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/67cWvlyPkU8/hqdefault.jpg",
+    "duration": "PT1H44M27S",
+    "publishedAt": "2026-12-10T19:15:06Z",
+    "channelName": "Free Films Action",
+    "channelId": "UC40R8fSroyRd52QDEBf4Mqw",
+    "tmdbId": null,
+    "title": "Keanu Reeves im eiskalten Thriller Siberia",
+    "originalTitle": null,
+    "overview": "Im romantischen Thriller Siberia begibt sich Keanu Reeves im Norden Russlands auf die Suche nach seinem Geschäftspartner und findet stattdessen die Liebe.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Keanu Reeves",
+      "Boris Gulyarin",
+      "Ashley St. George"
+    ],
+    "director": [
+      "Matthew Ross"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "keanu-reeves-im-eiskalten-thriller-siberia"
+  },
+  {
+    "videoId": "M6lybCi6BDE",
+    "youtubeTitle": "😱 Horrorfilm | Ohne Erinnerung erwacht er in der HÖLLE! | Filme deutsch komplett",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/M6lybCi6BDE/hqdefault.jpg",
+    "duration": "PT1H24M33S",
+    "publishedAt": "2026-12-11T16:09:03Z",
+    "channelName": "KinoWucht",
+    "channelId": "UCCYMsl9VC3BR6M-iv5feZkg",
+    "tmdbId": null,
+    "title": "Ohne Erinnerung erwacht er in der HÖLLE!",
+    "originalTitle": null,
+    "overview": "Ein Mann erwacht in einem Krankenhaus, ohne sich an seinen Namen, seine Vergangenheit oder die Umstände erinnern zu können, die ihn dorthin geführt haben. Während er versucht, sein Gedächtnis wiederzuerlangen, erlebt er seltsame und unheimliche Ereignisse, die ihn zunehmend an der Realität zweifeln lassen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
+  },
+  {
+    "videoId": "XoCd_iw6xKA",
+    "youtubeTitle": "Tödliches Schweigen - Bond of Silence (2010) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/XoCd_iw6xKA/hqdefault.jpg",
+    "duration": "PT1H27M40S",
+    "publishedAt": "2026-12-11T17:00:05Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": null,
+    "title": "Tödliches Schweigen - Bond of Silence",
+    "originalTitle": null,
+    "overview": "In einer tragischen Halloween-Nacht wird Bob McIntosh vor seinem eigenen Haus Opfer eines sinnlosen und brutalen Gewaltverbrechens durch eine Gruppe junger Männer. Für seine Ehefrau Katy bricht eine Welt zusammen, doch der wahre Albtraum beginnt erst bei den anschließenden Ermittlungen: Obwohl Dutzende Partygäste und Nachbarn die Tat mitangesehen haben, verweigert jeder Einzelne die Aussage gegenüber der Polizei. Gefangen zwischen tiefer Trauer und der fassungslosen Wut über diese Mauer des Schweigens, beginnt Katy einen verzweifelten und mutigen Kampf um die Wahrheit, um die Gemeinschaft mit ihrer eigenen moralischen Verantwortung zu konfrontieren und Gerechtigkeit für ihren verstorbenen Mann zu erwirken.",
+    "releaseDate": "2010-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "videoJahr": 2010,
+    "angabenQuelle": "youtube",
+    "slug": "toedliches-schweigen-bond-of-silence"
+  },
+  {
+    "videoId": "A9KiKKVe_Y4",
+    "youtubeTitle": "der Teufel kommt um 4 | kompletter Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/A9KiKKVe_Y4/hqdefault.jpg",
+    "duration": "PT2H1M20S",
+    "publishedAt": "2026-12-11T17:00:05Z",
+    "channelName": "Sony Pics at Home DE",
+    "channelId": "UCXsB2iMamYqS_t-Kpo61tOw",
+    "tmdbId": null,
+    "title": "der Teufel kommt um 4",
+    "originalTitle": null,
+    "overview": "Ein Wasserflugzeug landet bei der Insel Talua, um drei Kriminelle abzuladen – unter anderem Harry (Frank Sinatra, Oscarpreisträger 1954 als Bester Nebendarsteller in From Here to Eternity) – und einen jungen Priester, Pater Perreau (Kerwin Mathews), der den alten, jähzornigen Pater Doonan (Spencer Tracy, Oscarpreisträger 1938 als bester Hauptdarsteller in Captains Courageous und 1939 als Bester Hauptdarsteller in Boys Town) ablösen soll. Als Talua von einem Erdbeben und einem Vulkanausbruch heimgesucht wird, überredet Pater Doonan Harry dazu, mit ihm per Fallschirm in den Bergen abzuspringen, um ein abgelegenes Krankenhaus zu retten. Der Trupp – größtenteils Kinder – gerät durch Schlammlawinen, Waldbrände, fließende Lava und den drohenden Zusammenbruch einer Brücke auf dem mühsamen Weg zur Sicherheit, in Gefahr. Tracy und Sinatra befinden sich in diesem spannenden Abenteuerfilm als ungew",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "der-teufel-kommt-um-4"
+  },
+  {
+    "videoId": "FDrshvZzkhc",
+    "youtubeTitle": "😱 DIESER ACTIONFILM WIRD DICH VON DER ERSTEN MINUTE AN FESSELN! | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/FDrshvZzkhc/hqdefault.jpg",
+    "duration": "PT1H35M8S",
+    "publishedAt": "2026-12-11T17:27:08Z",
+    "channelName": "Unfassbare Filme",
+    "channelId": "UCxjFB79ChibMp-hr1vlK7sg",
+    "tmdbId": null,
+    "title": "DIESER ACTIONFILM WIRD DICH VON DER ERSTEN MINUTE AN FESSELN!",
+    "originalTitle": null,
+    "overview": "Left Behind 3: World At War Die Welt versinkt im Chaos, als Nicolae Carpathia weltweit nukleare Sprengsätze zündet und mehrere verheerende Angriffe sowohl gegen die „Tribulation Force“ als auch gegen eine internationale Miliz unter der Führung des US-Präsidenten Gerald Fitzhugh verübt. Tauche ein in eine Welt voller Spannung, Emotionen und unvergesslicher Geschichten. Entdecke fesselnde Storys, starke Charaktere und bewegende Momente. Egal ob du deutsche Filme, Hollywood-Blockbuster oder versteckte Indie-Perlen suchst – hier erlebst du echtes Kino-Feeling direkt zu Hause.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true,
+    "overviewQuelle": "youtube"
+  },
+  {
+    "videoId": "8UYF6eGfyiY",
+    "youtubeTitle": "🔥 Ein knallharter ACTIONFILM, der dich bis zum Ende fesselt! | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/8UYF6eGfyiY/hqdefault.jpg",
+    "duration": "PT1H31M58S",
+    "publishedAt": "2026-12-11T15:00:14Z",
+    "channelName": "KinoWelt Deutsch",
+    "channelId": "UCy5ahYyXTmSoetwtNXibbCQ",
+    "tmdbId": null,
+    "title": "Ein knallharter ACTIONFILM, der dich bis zum Ende fesselt!",
+    "originalTitle": null,
+    "overview": "Der abgebrühte Privatdetektiv Malone gerät bei einem gefährlichen Auftrag ins Visier skrupelloser Gangster. Um ein wertvolles Geheimnis zu schützen, muss er sich gegen Auftragskiller und mächtige Verbrecher behaupten. Schon bald entwickelt sich sein Auftrag zu einem gnadenlosen Kampf ums Überleben.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Ving Rhames",
+      "Gregory Harrison",
+      "Mark Hosack",
+      "Thomas Jane",
+      "Doug Hutchison"
+    ],
+    "director": [
+      "Russell Mulcahy"
+    ],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true,
+    "angabenQuelle": "youtube"
+  },
+  {
+    "videoId": "HwiCUm6rlZw",
+    "youtubeTitle": "Wenn alte Wunden aufreißen: Ein Weihnachtsfest voller Geheimnisse und Dramen! | Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HwiCUm6rlZw/hqdefault.jpg",
+    "duration": "PT1H41M52S",
+    "publishedAt": "2026-12-10T18:00:23Z",
+    "channelName": "Free Movies Deutschland",
+    "channelId": "UCzEM7lABab3RcmVAZXbYhig",
+    "tmdbId": null,
+    "title": "Wenn alte Wunden aufreißen: Ein Weihnachtsfest voller Geheimnisse und Dramen!",
+    "originalTitle": null,
+    "overview": "Miranda und Dan laden ihre Familie zum ersten gemeinsamen Weihnachtsfest nach dem Tod der Eltern in ihr noch unsaniertes englisches Landhaus ein. Doch die erhoffte Besinnlichkeit weicht schnell einem turbulenten Chaos, als das Dach leckt, die polnischen Handwerker abreisen und der neue Herd den Geist aufgibt. Während Dans ältester Sohn Harry aufgrund einer Drogenpsychose in eine Klinik eingeliefert werden muss, sorgt die Ankunft von Mirandas Schwester Leila und ihrem alkoholkranken Ehemann Trent für zusätzliche Spannungen. Am Weihnachtstisch eskaliert die Situation endgültig, als Leila ihren Anteil am geerbten Haus einfordert, da die versprochenen Finanzanlagen der Eltern völlig wertlos sind. Zwischen heimlichen Affären, einem verbrannten Truthahn und einem hart umkämpften Fußballspiel gegen die Dorfbewohner brechen alte Wunden auf. Trotz aller Katastrophen und bitteren Wahrheiten findet",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
   }
 ]
