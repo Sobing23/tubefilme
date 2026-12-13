@@ -1,110 +1,34 @@
 [
   {
-    "videoId": "9_XcxRfxxxA",
-    "youtubeTitle": "Im Galopp ins Weihnachtsglück | Romantischer Weihnachtsfilm🎄",
-    "suchbegriff": "Im Galopp ins Weihnachtsglück",
-    "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 83) ohne Bestätigung durch Titel, Jahr oder Besetzung",
-    "tmdbTopKandidat": {
-      "id": 1570327,
-      "title": "Im Galopp ins Weihnachtsglück - A Wild West Christmas",
-      "release_date": "2025-11-20"
-    }
-  },
-  {
-    "videoId": "mbT4KQMWgbQ",
-    "youtubeTitle": "THRILLER | Ihre Schwester wurde tot gefunden… doch das BABY ist verschwunden! Filme deutsch komplet",
-    "suchbegriff": "THRILLER",
-    "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 0 min, Video 86 min)",
-    "tmdbTopKandidat": {
-      "id": 1499255,
-      "title": "Snatched From The Crib",
-      "release_date": "2025-05-02"
-    }
-  },
-  {
-    "videoId": "Cwlp--BHsQ0",
-    "youtubeTitle": "ADORMIDERA ─ FESTUNG DES VERRATS | Mittelalter-Abenteuer | Ganzer Film auf Deutsch",
-    "suchbegriff": "ADORMIDERA ─ FESTUNG DES VERRATS",
+    "videoId": "QcAJYnArStk",
+    "youtubeTitle": "Schlittenfahrt ins Weihnachtsglück - Sie verlieben sich im Schneeparadies - Ganzer Weihnachtsfilm",
+    "suchbegriff": "Schlittenfahrt ins Weihnachtsglück - Sie verlieben sich im Schneeparadies - Ganzer Weihnachtsfilm",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "PteHPQ9DIdo",
-    "youtubeTitle": "Sieben goldene Männer | Vertrauen hat seinen Preis | Ganzer Film HD",
-    "suchbegriff": "Sieben goldene Männer",
+    "videoId": "xCCllLPyf_8",
+    "youtubeTitle": "😱 Im gekauften Haus begann ETWAS, Jagd auf sie zu machen | Foreclosure 2 | Ganzer Horrorfilm",
+    "suchbegriff": "Im gekauften Haus begann ETWAS, Jagd auf sie zu machen",
     "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 65) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "grund": "Ein-Wort-Titel \"Foreclosure 2\" aus der Beschreibung ohne Jahr/Besetzung",
     "tmdbTopKandidat": {
-      "id": 168529,
-      "title": "7 goldene Männer",
-      "release_date": "1965-10-21"
+      "id": 1272300,
+      "title": "Foreclosure 2",
+      "release_date": "2024-04-08"
     }
   },
   {
-    "videoId": "8fkZ2N_X7AE",
-    "youtubeTitle": "Zurückgelassen | Adam Sandler | KOMÖDIE | Ganzer Film | Film Komplett auf Deutsch",
-    "suchbegriff": "Zurückgelassen",
-    "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 89) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "videoId": "wQ4QaXIil6Y",
+    "youtubeTitle": "Drei Outlaws kämpfen für die Unschuld eines Gefangenen | Three Crosses Not to Die | 4K",
+    "suchbegriff": "Drei Outlaws kämpfen für die Unschuld eines Gefangenen",
+    "erwartetesJahr": "1968",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 43)",
     "tmdbTopKandidat": {
-      "id": 19157,
-      "title": "Adam Sandler's Love Boat",
-      "release_date": "1989-05-11"
-    }
-  },
-  {
-    "videoId": "SE3X3GFaLYk",
-    "youtubeTitle": "✨🎄 Eine Wunderschöne Weihnachtsgeschichte, Die Jede Frau Begeistern Wird! | Ganzer Film auf Deutsch",
-    "suchbegriff": "Eine Wunderschöne Weihnachtsgeschichte, Die Jede Frau Begeistern Wird!",
-    "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung (\"A Candlelit Christmas\") nicht exakt und vollständig bei TMDB, ohne Jahr/Besetzung",
-    "tmdbTopKandidat": {
-      "id": 975288,
-      "title": "Scentsational Christmas",
-      "release_date": "2022-12-05"
-    }
-  },
-  {
-    "videoId": "oWWx2a7BMrc",
-    "youtubeTitle": "🎬 Gilgi – eine von uns (1932) | Ein deutscher Filmklassiker aus der Weimarer Republik",
-    "suchbegriff": "Gilgi – eine von uns",
-    "erwartetesJahr": "1932",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "8h_5wuZ9JZw",
-    "youtubeTitle": "1930 – Boykott (aka Primanerehre)",
-    "suchbegriff": "1930 – Boykott",
-    "erwartetesJahr": "1930",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "9IPXDa3AYaw",
-    "youtubeTitle": "HEINZ ERHARDT – NATÜRLICH DIE AUTOFAHRER | DEUTSCHER FILMKLASSIKER",
-    "suchbegriff": "HEINZ ERHARDT – NATÜRLICH DIE AUTOFAHRER",
-    "erwartetesJahr": "1959",
-    "grund": "Kein ausreichend plausibler Treffer (bester Wert -9)",
-    "tmdbTopKandidat": {
-      "id": 572099,
-      "title": "100 Jahre Heinz Erhardt – Die besten Gags, die schönsten Sketche",
-      "release_date": "2009-02-19"
-    }
-  },
-  {
-    "videoId": "oUK83BC75nw",
-    "youtubeTitle": "🔥 Einer dieser Filme, von denen man einfach nicht loskommt! | Axolotl Overkill | Ganzer Film HD",
-    "suchbegriff": "Einer dieser Filme, von denen man einfach nicht loskommt!",
-    "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 91 min, Video 82 min)",
-    "tmdbTopKandidat": {
-      "id": 427025,
-      "title": "Axolotl Overkill",
-      "release_date": "2017-06-29"
+      "id": 145379,
+      "title": "Tre Croci Per Non Morire",
+      "release_date": "1968-11-23"
     }
   }
 ]

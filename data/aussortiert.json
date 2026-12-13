@@ -11962,5 +11962,15 @@
     "title": "Eine von uns",
     "tmdbId": 292244,
     "channelName": "All Time Classic Movies"
+  },
+  {
+    "datum": "2026-12-13",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 59 min, Video 79 min) -- wird neu gesucht",
+    "videoId": "Sb6tw5gU2FE",
+    "youtubeTitle": "Banditenjäger | KOLORIERT | Westernklassiker",
+    "title": "West of the Brazos",
+    "tmdbId": 330890,
+    "channelName": "Grjngo Westernfilme"
   }
 ]
