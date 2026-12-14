@@ -5932,7 +5932,10 @@
     "runtime": 105,
     "plausibelVersion": 4,
     "voteCount": 122,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "dQ907fkCYYY",
@@ -5979,7 +5982,10 @@
     "runtime": 86,
     "plausibelVersion": 4,
     "voteCount": 232,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "2OnWL61sguo",
@@ -25432,7 +25438,10 @@
     "runtime": 95,
     "plausibelVersion": 4,
     "voteCount": 1941,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "2cvsYbrRjlo",
@@ -26982,7 +26991,10 @@
     "runtime": 104,
     "plausibelVersion": 4,
     "voteCount": 97,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "1hKPM_L-sTQ",
@@ -68718,7 +68730,10 @@
     "runtime": 94,
     "plausibelVersion": 4,
     "voteCount": 57,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "-DJHwe_R-48",
@@ -138530,7 +138545,10 @@
     "runtime": 84,
     "plausibelVersion": 4,
     "voteCount": 22,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "_nwN2D5OYs0",
@@ -182601,7 +182619,10 @@
     "runtime": 125,
     "plausibelVersion": 4,
     "voteCount": 184,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "0sCrSXeugTU",
@@ -188938,12 +188959,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "RYAc5InfTAc",
-    "youtubeTitle": "The Warrant: Breaker's Law | Neal McDonough | Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/RYAc5InfTAc/hqdefault.jpg",
+    "videoId": "L6Q4Gd9JJ3Y",
+    "youtubeTitle": "Diese Stadt braucht dringend Hilfe | The Warrant - Breaker's Law (Western | Drama | Action)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/L6Q4Gd9JJ3Y/hqdefault.jpg",
     "duration": "PT1H28M14S",
     "publishedAt": "2025-05-04T12:00:44Z",
-    "channelName": "Grjngo Westernfilme",
+    "channelName": "Dzango",
     "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
     "tmdbId": 1032134,
     "title": "The Warrant: Breaker's Law",
@@ -188983,12 +189004,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "tevZ8Xm6_jg",
-    "youtubeTitle": "The Warrant | Neal McDonough | Deutsch | Western",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/tevZ8Xm6_jg/hqdefault.jpg",
+    "videoId": "LERA7F21xL8",
+    "youtubeTitle": "THE WARRANT – Zwei Kriegskameraden werden zu erbitterten Todfeinden! (Western | Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/LERA7F21xL8/hqdefault.jpg",
     "duration": "PT1H24M51S",
     "publishedAt": "2025-05-02T12:01:36Z",
-    "channelName": "Grjngo Westernfilme",
+    "channelName": "Bulldox",
     "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
     "tmdbId": 676156,
     "title": "The Warrant",
@@ -219899,7 +219920,7 @@
     "tmdbId": 651448,
     "title": "Darkslide",
     "originalTitle": "Darkslide",
-    "overview": "Eine Gruppe von Freunden begibt sich auf einen Trip, der Surfen und Skateboarding verbindet, doch die unbeschwerte Reise verwandelt sich schnell in einen Kampf ums Überleben. In einer abgelegenen Gegend geraten sie in eine gefährliche Situation, in der jede Entscheidung tödlich sein kann. Vertrauen zerbricht, und Angst zwingt sie, an ihre Grenzen zu gehen. Drama • Thriller • Action • Mystery • Krimi Fokus auf Story und Stimmung",
+    "overview": "Fünf Freunde machen sich auf die Suche nach einem Mann, der unter mysteriösen Umständen an einem abgelegenen Bergsee verschwunden ist. Was als gemeinsames Abenteuer beginnt, entwickelt sich schnell zu einem Albtraum. In den Tiefen eines Höhlensystems lauert eine gefährliche Kreatur, die ihnen keinen Ausweg lässt. Ein erbitterter Kampf ums Überleben beginnt. Drama • Thriller • Action • Mystery • Krimi Fokus auf Story und Stimmung",
     "releaseDate": "2016-11-17",
     "posterUrl": "https://image.tmdb.org/t/p/w500/tBrm4WCJu2Pybdw63qi2hoQtBSl.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/op14w44FvLUqH7TWyT1ijzrSfXV.jpg",
@@ -227911,7 +227932,10 @@
     "writer": [],
     "fsk": null,
     "slug": "sappho",
-    "kopfzeileGeprueft": true
+    "kopfzeileGeprueft": true,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "tZDaJHBwu1c",
@@ -228153,12 +228177,12 @@
     "slug": "phase-iv-spiel-des-todes"
   },
   {
-    "videoId": "2ZHaGDgmkAw",
-    "youtubeTitle": "Das Weihnachtswunder",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/2ZHaGDgmkAw/hqdefault.jpg",
+    "videoId": "1gRkr3agh_0",
+    "youtubeTitle": "Das Weihnachtswunder (Weihnachtsfilm deutsch ganzer Film)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/1gRkr3agh_0/hqdefault.jpg",
     "duration": "PT52M54S",
     "publishedAt": "2013-12-22T23:00:02Z",
-    "channelName": "CiNENET Deutschland",
+    "channelName": "weloadtv",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
     "tmdbId": null,
     "title": "Das Weihnachtswunder",
@@ -228758,7 +228782,10 @@
     "fsk": null,
     "voteCount": 7,
     "stimmenStand": "2026-12-04",
-    "slug": "all-in-time"
+    "slug": "all-in-time",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "RpzCjoVe2OA",
@@ -229707,7 +229734,10 @@
     "writer": [],
     "fsk": null,
     "slug": "dreamgirl",
-    "kopfzeileGeprueft": true
+    "kopfzeileGeprueft": true,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "VngLrMFBLho",
@@ -235358,12 +235388,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "LMU_TALFDPM",
-    "youtubeTitle": "Eine Familie zum Weihnachtsfest (Weihnachtsfilme deutsch ganzer Film)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/LMU_TALFDPM/hqdefault.jpg",
+    "videoId": "EeH4RRVyYqo",
+    "youtubeTitle": "Eine Familie zum Weihnachtsfest | Weihnachtsfilm Klassiker | Romantische Komödie",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/EeH4RRVyYqo/hqdefault.jpg",
     "duration": "PT1H27M25S",
     "publishedAt": "2025-12-01T19:32:20Z",
-    "channelName": "weloadtv",
+    "channelName": "Retroflix",
     "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
     "tmdbId": 70417,
     "title": "Hilfe, ich habe eine Familie",
@@ -235401,9 +235431,6 @@
     ],
     "fsk": "12",
     "slug": "hilfe-ich-habe-eine-familie",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-08",
     "voteCount": 77,
     "stimmenStand": "2026-12-01"
   },
@@ -247263,7 +247290,10 @@
     "fsk": "16",
     "slug": "tank-432",
     "voteCount": 47,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "k7YmFg2FZsQ",
@@ -252673,12 +252703,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "8SD5rOabkB4",
-    "youtubeTitle": "Dieser Hund rettet eine ganze Familie 🐾 Pluto - Ein Schutzengel auf vier Pfoten | Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/8SD5rOabkB4/hqdefault.jpg",
+    "videoId": "e-etF33aegw",
+    "youtubeTitle": "Pluto - Ein Schutzengel auf vier Pfoten (Hundefilm auf Deutsch • ganzer Familienfilm)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/e-etF33aegw/hqdefault.jpg",
     "duration": "PT1H27M26S",
     "publishedAt": "2026-08-26T13:30:08Z",
-    "channelName": "Fantasja",
+    "channelName": "Nanoki",
     "channelId": "UCn8xSBNGvaaU20JCJBuVPlQ",
     "tmdbId": 470205,
     "title": "Pluto - Ein Schutzengel auf vier Pfoten",
@@ -303072,15 +303102,18 @@
     "plausibelVersion": 4,
     "voteCount": 6,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
-    "videoId": "TqjVgxFcqXk",
-    "youtubeTitle": "😨🎬 Ein packender Krimi-Thriller, bei dem die Spannung mit jeder Minute steigt! | Ganzer Film HD",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/TqjVgxFcqXk/hqdefault.jpg",
+    "videoId": "hCysyFb2jyU",
+    "youtubeTitle": "Er riskiert alles, um seine Schwester zu retten | Dutch Kills | Filme deutsch komplet 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/hCysyFb2jyU/hqdefault.jpg",
     "duration": "PT1H32M4S",
     "publishedAt": "2026-09-17T13:23:03Z",
-    "channelName": "Kinohof",
+    "channelName": "KinoWucht",
     "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ",
     "tmdbId": 366967,
     "title": "Dutch Kills",
@@ -303122,12 +303155,12 @@
     "overviewQuelle": "youtube"
   },
   {
-    "videoId": "ysV6xvTWI9I",
-    "youtubeTitle": "🎬 Ein FILM, Der Sie Bis Zum Abspann Fesseln Wird! Romantisches Drama auf Deutsch | Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/ysV6xvTWI9I/hqdefault.jpg",
+    "videoId": "BU9dPziLe9Q",
+    "youtubeTitle": "Der große Bagarozy (KOMÖDIE mit TILL SCHWEIGER, Krimi Komödie auf Deutsch, ganzer Film kostenlos)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/BU9dPziLe9Q/hqdefault.jpg",
     "duration": "PT1H34M29S",
     "publishedAt": "2026-09-15T12:36:27Z",
-    "channelName": "Kinohof",
+    "channelName": "COMEDYPIE",
     "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ",
     "tmdbId": 9765,
     "title": "Der große Bagarozy",
@@ -303313,12 +303346,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "4LmrX1yw_Vk",
-    "youtubeTitle": "😱 Ihre Tochter Fand Neue Freunde, Doch Bald Hatte die Mutter Angst vor Ihnen | Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/4LmrX1yw_Vk/hqdefault.jpg",
+    "videoId": "RKTptQnZQmI",
+    "youtubeTitle": "Was als freundschaft begann, wurde zum tödlichen spiel! | Bad Influence | Filme deutsch komplet 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/RKTptQnZQmI/hqdefault.jpg",
     "duration": "PT1H29M22S",
     "publishedAt": "2026-06-23T12:02:52Z",
-    "channelName": "Kinohof",
+    "channelName": "KinoWucht",
     "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ",
     "tmdbId": 969584,
     "title": "Bad Influence",
@@ -323832,12 +323865,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "ZoLqw7qVlqs",
-    "youtubeTitle": "😨 Ein FILM, bei dem Sie von diesen spannenden Szenen nicht wegsehen können! | Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/ZoLqw7qVlqs/hqdefault.jpg",
+    "videoId": "9uzcMj1ReSI",
+    "youtubeTitle": "Diesen THRILLERFILM sollte man einmal im Leben gesehen haben | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/9uzcMj1ReSI/hqdefault.jpg",
     "duration": "PT1H26M32S",
     "publishedAt": "2026-11-04T13:07:53Z",
-    "channelName": "Kinohof",
+    "channelName": "CinemaLegenden",
     "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ",
     "tmdbId": 1010628,
     "title": "In Love with My Partner's Wife",
@@ -324560,7 +324593,10 @@
     "writer": [],
     "fsk": null,
     "slug": "gnadenloser-kampf-ums-ueberleben",
-    "kopfzeileGeprueft": true
+    "kopfzeileGeprueft": true,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "WY7yJG67qeY",
@@ -325795,13 +325831,13 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "7ebhdOYIiIo",
-    "youtubeTitle": "😱 In einem BUNKER unter den Trümmern gefangen: Nur einer kann überleben! | Fallout | Ganzer Film HD",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/7ebhdOYIiIo/hqdefault.jpg",
+    "videoId": "M46v7ZQPmfc",
+    "youtubeTitle": "Ein Überlebensfilm, der dich bis zum Ende nicht loslässt | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/M46v7ZQPmfc/hqdefault.jpg",
     "duration": "PT1H24M34S",
     "publishedAt": "2026-11-06T14:13:08Z",
-    "channelName": "Lichtprojektor",
-    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
     "tmdbId": null,
     "title": "Fallout",
     "originalTitle": null,
@@ -326740,7 +326776,10 @@
     "writer": [],
     "fsk": null,
     "slug": "ein-knallharter-rache-thriller",
-    "kopfzeileGeprueft": true
+    "kopfzeileGeprueft": true,
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "7O0kk-7tCwY",
@@ -343001,7 +343040,10 @@
     "slug": "web-of-lies",
     "voteCount": 16,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
     "videoId": "QWi8LNZIj34",
@@ -357892,12 +357934,12 @@
     "slug": "aleekah-ist-die-groesste"
   },
   {
-    "videoId": "YYGpo-ZpTTA",
-    "youtubeTitle": "Es weihnachtet wieder - Sei vorsichtig mit deinen Wünschen | ganzer Weihnachtsfilm auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/YYGpo-ZpTTA/hqdefault.jpg",
+    "videoId": "HYu6OEtKVag",
+    "youtubeTitle": "Es weihnachtet wieder - Sei vorsichtig mit Deinen Wünschen | US (2016) | Weihnachtsfilm",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/HYu6OEtKVag/hqdefault.jpg",
     "duration": "PT1H18M49S",
     "publishedAt": "2026-11-28T15:30:07Z",
-    "channelName": "Kixi - Familienfilme",
+    "channelName": "Himmlisches Kino",
     "channelId": "UC4lbM0AqXtucqPY1ses71Sg",
     "tmdbId": 427279,
     "title": "Es weihnachtet wieder",
@@ -357934,9 +357976,6 @@
       "George Saunders"
     ],
     "fsk": null,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_einbettbar",
-    "nichtVerfuegbarSeit": "2026-11-29",
     "slug": "es-weihnachtet-wieder",
     "voteCount": 20,
     "stimmenStand": "2026-12-01"
@@ -391953,7 +391992,8 @@
     "writer": [],
     "fsk": null,
     "overviewQuelle": "youtube",
-    "slug": "a-candlelit-christmas"
+    "slug": "a-candlelit-christmas",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "oWWx2a7BMrc",
@@ -392065,6 +392105,434 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "axolotl-overkill-2"
+    "slug": "axolotl-overkill-2",
+    "kopfzeileGeprueft": true
+  },
+  {
+    "videoId": "pdwcUQQmtnw",
+    "youtubeTitle": "In der Weihnachtsnacht findet sie die wahre Liebe | LIEBESFILM",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/pdwcUQQmtnw/hqdefault.jpg",
+    "duration": "PT1H27M37S",
+    "publishedAt": "2026-12-13T16:00:38Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": 1012286,
+    "title": "Santa Bootcamp - Training für ein perfektes Fest",
+    "originalTitle": "Santa Bootcamp",
+    "overview": "Der Kaufhausmagnat Ed beauftragt Event-Planerin Emily, eine Weihnachtsgala für seine Investoren zu organisieren. Dafür wird sie ins „Santa Bootcamp“ geschickt, um die nötige Inspiration für einen perfekten Abend zu bekommen.",
+    "releaseDate": "2022-12-05",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/c7jXCoxqB3LSfEUx34UseSfn4pC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9tNjPDy9hoYkOZteYgqSH1R0UbQ.jpg",
+    "voteAverage": 6.3,
+    "genreIds": [
+      10770,
+      35,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 85 min) · Zuordnungswert 128 (Suchbegriff: \"Santa Bootcamp\")",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Rita Moreno",
+      "Emily Kinney",
+      "John Schuck",
+      "Marissa Jaret Winokur",
+      "Deanne Bray"
+    ],
+    "director": [
+      "Melissa Joan Hart"
+    ],
+    "writer": [
+      "Michael J. Murray"
+    ],
+    "fsk": null,
+    "voteCount": 14,
+    "stimmenStand": "2026-12-14",
+    "slug": "santa-bootcamp-training-fuer-ein-perfektes-fest"
+  },
+  {
+    "videoId": "jwFPStV7kqs",
+    "youtubeTitle": "Ju-On The Curse 2 (ORIGINAL KULT HORRORREIHE | Ganzer Film Deutsch, Horrorfilme Deutsch komplett)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/jwFPStV7kqs/hqdefault.jpg",
+    "duration": "PT1H15M38S",
+    "publishedAt": "2026-12-13T16:00:20Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 44203,
+    "title": "Ju-on: The Curse 2",
+    "originalTitle": "呪怨2 ビデオ版",
+    "overview": "\"Ju-on: The Curse 2\" schließt direkt an seinen Vorgänger an und zeigt, dass auch die überlebenden Beteiligten des ersten Films, wie etwa der Immobilienmakler Suzuki (Makoto Ashikawa), nicht von dem Fluch verschont bleiben. Auch die Polizisten Kamio (Taro Suwa) und Lizuka (Reita Serizawa), die die mysteriösen Todesfälle aufklären wollen, begeben sich in große Gefahr.",
+    "releaseDate": "2000-03-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/12tjDjp5l8YVnvUoyrVzETnIOjQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tqn6XJnzZV25yU75tr6TFBUNs4P.jpg",
+    "voteAverage": 6.233,
+    "genreIds": [
+      27,
+      9648
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 76,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "大家由祐子",
+      "Tomohiro Kaku",
+      "芦川誠",
+      "藤貴子",
+      "Ryôta Koyama"
+    ],
+    "director": [
+      "Takashi Shimizu"
+    ],
+    "writer": [
+      "Takashi Shimizu"
+    ],
+    "fsk": null,
+    "voteCount": 193,
+    "stimmenStand": "2026-12-14",
+    "slug": "ju-on-the-curse-2"
+  },
+  {
+    "videoId": "czaTHB-3hy4",
+    "youtubeTitle": "PROMISES | GANZER FILM | 4K | Ein Moment bleibt",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/czaTHB-3hy4/hqdefault.jpg",
+    "duration": "PT1H51M32S",
+    "publishedAt": "2026-12-13T18:00:23Z",
+    "channelName": "Deutsch Film Hub",
+    "channelId": "UCMdvU2xCSxMUJKbwq5zEC4Q",
+    "tmdbId": 567663,
+    "title": "Promises",
+    "originalTitle": "Promises",
+    "overview": "Für Alexander bedeutet das Leben mit Frau und Tochter eine mühsam gewonnene Sicherheit. Laura begegnet ihm, als ihre eigene Hochzeit bevorsteht, und bringt diese Gewissheit ins Wanken. Ihre gegenseitige Anziehung muss neben Bindungen bestehen, die keiner von beiden einfach aufgeben kann.",
+    "releaseDate": "2017-03-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3lzK67x2Dn5pSaqKp5zvRyfgv1v.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/e0xi0SS9HcVZqhE9lGkjR1luTER.jpg",
+    "voteAverage": 2.3,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "mittel",
+    "hinweis": "Mehrdeutiger Titel (4 Filme) -- Laufzeit entschied: TMDB 112 min, Video 112 min (auch möglich: Promises 2021, 113 min; Promises 2001, 106 min) · Zuordnungswert 98 (Suchbegriff: \"Promises\")",
+    "runtime": 112,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Manu Intiraymi",
+      "Melody Brooke",
+      "Benjamin Dane",
+      "Kim Jackson Wheeler",
+      "Edgar Arreola"
+    ],
+    "director": [
+      "Melody Brooke"
+    ],
+    "writer": [
+      "Mike Henricks",
+      "Melody Brooke"
+    ],
+    "fsk": null,
+    "voteCount": 3,
+    "stimmenStand": "2026-12-14",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-14",
+    "slug": "promises-2"
+  },
+  {
+    "videoId": "59cEARcKSYE",
+    "youtubeTitle": "Der Rebell von Palawan | 4K | Abenteuer | George Montgomery | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/59cEARcKSYE/hqdefault.jpg",
+    "duration": "PT1H29M9S",
+    "publishedAt": "2026-12-13T18:00:37Z",
+    "channelName": "Grjngo Westernfilme",
+    "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
+    "tmdbId": 242483,
+    "title": "Der Rebell von Palawan",
+    "originalTitle": "Samar",
+    "overview": "Palawan ist eine Strafkolonie. 1870 flüchten die Insassen mit ihrem Direktor und unter Führung des Arztes Saunders in den lebensgefährlichen Dschungel, um dort ein menschenwürdigeres Leben aufzubauen…",
+    "releaseDate": "1962-04-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qT60T5qteQMIpOiI5MyHGu697vb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mnXAq1cSWzyIvAZ6TbbJ2qGukBr.jpg",
+    "voteAverage": 7,
+    "genreIds": [
+      12,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "George Montgomery",
+      "Gilbert Roland",
+      "Ziva Rodann",
+      "Joan O'Brien",
+      "Nico Minardos"
+    ],
+    "director": [
+      "George Montgomery"
+    ],
+    "writer": [
+      "George Montgomery",
+      "Ferde Grofé Jr."
+    ],
+    "fsk": "16",
+    "voteCount": 1,
+    "stimmenStand": "2026-12-14",
+    "slug": "der-rebell-von-palawan"
+  },
+  {
+    "videoId": "le-WR0ykpGI",
+    "youtubeTitle": "Süsse Weihnachten - A Belgian Chocolate Christmas - Kompletter Film auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/le-WR0ykpGI/hqdefault.jpg",
+    "duration": "PT1H20M36S",
+    "publishedAt": "2026-12-14T16:00:19Z",
+    "channelName": "Lighthouse Film",
+    "channelId": "UCSxze39-rNgu7v-qjLSBs4g",
+    "tmdbId": 1032588,
+    "title": "Süße Weihnachten - A Belgian Chocolate Christmas",
+    "originalTitle": "A Belgian Chocolate Christmas",
+    "overview": "Fotografin Kate übernimmt zu Weihnachten den Platz ihrer Freundin in einer belgischen Kochschule und nimmt Kontakt zum führenden Chocolatier Mathias auf. Während die Romantik aufblüht, besteht das einzige Problem in einer falschen Identität.",
+    "releaseDate": "2022-12-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jGnVo3rLaYbNfYjehE1ftkNhQ7u.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eJS4S6ydFPhGpuHzALiPmLReY6T.jpg",
+    "voteAverage": 5.2,
+    "genreIds": [
+      10770,
+      35,
+      18,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jaclyn Hales",
+      "Zane Stephens",
+      "Maria Pinsent",
+      "Sarah Pribis",
+      "Andrew Rogers"
+    ],
+    "director": [
+      "Maximilian Elfeldt"
+    ],
+    "writer": [
+      "Anna Rasmussen"
+    ],
+    "fsk": null,
+    "voteCount": 6,
+    "stimmenStand": "2026-12-14",
+    "slug": "suesse-weihnachten-a-belgian-chocolate-christmas"
+  },
+  {
+    "videoId": "p3Wp48eER-o",
+    "youtubeTitle": "Fatal Contact: Vogelgrippe in Amerika (2006) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/p3Wp48eER-o/hqdefault.jpg",
+    "duration": "PT1H24M52S",
+    "publishedAt": "2026-12-13T17:00:35Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": 24676,
+    "title": "Fatal Contact - Vogelgrippe in Amerika",
+    "originalTitle": "Fatal Contact: Bird Flu in America",
+    "overview": "Ein Land ohne Hoffnung auf Rettung, während die Vogelgrippe H5N1 immer weiter um sich greift. Als eine Mutation des Virus auf einem Dorfmarktplatz entdeckt wird, wendet sich die chinesische Regierung verzweifelt an Dr. Iris Varnack vom Epidemic Intelligence Service. Bei ihrer Ankunft stellt sie fest, dass es vielleicht schon zu spät ist - denn ein amerikanischer Geschäftsmann ist bereits als erster einem neuen Virusstamm zum Opfer gefallen, der von Mensch zu Mensch übertragen wird. Als die Grippe sich unaufhaltsam ausbreitet, beginnt für Gesundheitsminister Collin Reed ein Wettlauf mit der Zeit, um das unvermeidliche Chaos in den Griff zu bekommen. Denise Connelly, die Frau des Verstorbenen, tut was sie kann, um anderen am Virus erkrankten Menschen zu helfen. Aber mit dieser schrecklichen Entwicklung hatte niemand gerechnet - bis sie eintrat.",
+    "releaseDate": "2006-05-09",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/elGQY2vYM3EfsunwFeCGklqpRy2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ids1LQuqS3wm4gZv1cTZfAt45Ev.jpg",
+    "voteAverage": 5.9,
+    "genreIds": [
+      28,
+      18,
+      53,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 83,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Joely Richardson",
+      "Justina Machado",
+      "Ann Cusack",
+      "Scott Cohen",
+      "David Ramsey"
+    ],
+    "director": [
+      "Richard Pearce"
+    ],
+    "writer": [
+      "Ron McGee"
+    ],
+    "fsk": null,
+    "voteCount": 52,
+    "stimmenStand": "2026-12-14",
+    "slug": "fatal-contact-vogelgrippe-in-amerika"
+  },
+  {
+    "videoId": "V35lnu91wh0",
+    "youtubeTitle": "Solo (1996) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/V35lnu91wh0/hqdefault.jpg",
+    "duration": "PT1H30M17S",
+    "publishedAt": "2026-12-13T17:00:04Z",
+    "channelName": "Absolute Action",
+    "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
+    "tmdbId": 29621,
+    "title": "Solo",
+    "originalTitle": "Solo",
+    "overview": "Bei einer Militäraktion gegen terroristische Rebellen im Dschungel Mittelamerikas soll eine neue Geheimwaffe erprobt werden: Solo, ein Android, der als perfekte Kampfmaschine konstruiert wurde. Doch der Auftrag schlägt fehl, da die Programmierung Solo verbietet, unschuldige Zivilisten zu gefährden. Als die Militärs Solo neu programmieren wollen, flieht dieser mit einem Hubschrauber in den Urwald. Als auch ein Spezialkommando den immer menschlicher handelnden Androiden nicht zurückholen kann, wird ihm ein skrupelloser Artgenosse auf die Spur gesetzt...",
+    "releaseDate": "1996-08-23",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9qqdpyYVnU5zY5KsTKCIp5gpZoV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vuYYs28DH51wM9UAdJNcnvy14LS.jpg",
+    "voteAverage": 5,
+    "genreIds": [
+      28,
+      12,
+      878,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Mario Van Peebles",
+      "Barry Corbin",
+      "William Sadler",
+      "Jaime Osorio Gómez",
+      "Demián Bichir"
+    ],
+    "director": [
+      "Norberto Barba"
+    ],
+    "writer": [
+      "David L. Corley"
+    ],
+    "fsk": "18",
+    "voteCount": 89,
+    "stimmenStand": "2026-12-14",
+    "slug": "solo-2"
+  },
+  {
+    "videoId": "wgRWY21f_D4",
+    "youtubeTitle": "Stille Nacht, Horror Nacht (1994) | Komplett, auf Deutsch und in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/wgRWY21f_D4/hqdefault.jpg",
+    "duration": "PT1H22M19S",
+    "publishedAt": "2026-12-13T17:00:08Z",
+    "channelName": "Adrenalin",
+    "channelId": "UCzuSOYg9qWTHHEx2slmvbcA",
+    "tmdbId": 27414,
+    "title": "Stille Nacht - Horror Nacht",
+    "originalTitle": "Silent Night, Deadly Night",
+    "overview": "Der kleine Billy wird am Weihnachtsabend Zeuge, wie ein als Weihnachtsmann verkleideter Psychopath seine Eltern abschlachtet. Daraufhin landet er in einem Waisenhaus, wo unartiges Verhalten mit dem Gürtel bestraft wird. Jahre später, inzwischen 18jährig, arbeitet er als Lagerist in einem Warenhaus. Als sein Chef ihn am Weihnachtsabend darum bittet, für einen kranken Kollegen einzuspringen, der im Geschäft als Weihnachtsmann verkleidet Geschenke an die jungen Kunden verteilen soll, tickt Billy aus: Als Weihnachtsmann verkleidet, töter er jeden, der seiner Ansicht nach \"unartig\" war...",
+    "releaseDate": "1984-11-09",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fqM6KwcS2Vqx14DWUgtQpOnQ3mK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/x2vgmjG6yPh6dT6U4057KqsWXKh.jpg",
+    "voteAverage": 5.925,
+    "genreIds": [
+      53,
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein · Jahr weicht ab: erwartet 1994, TMDB 1984",
+    "runtime": 79,
+    "plausibel": "besetzung",
+    "plausibelVersion": 4,
+    "cast": [
+      "Robert Brian Wilson",
+      "Lilyan Chauvin",
+      "Gilmer McCormick",
+      "Charles Dierkop",
+      "Toni Nero"
+    ],
+    "director": [
+      "Charles E. Sellier Jr."
+    ],
+    "writer": [
+      "Michael Hickey"
+    ],
+    "fsk": "18",
+    "voteCount": 474,
+    "stimmenStand": "2026-12-14",
+    "slug": "stille-nacht-horror-nacht"
+  },
+  {
+    "videoId": "QcAJYnArStk",
+    "youtubeTitle": "Schlittenfahrt ins Weihnachtsglück - Sie verlieben sich im Schneeparadies - Ganzer Weihnachtsfilm",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/QcAJYnArStk/hqdefault.jpg",
+    "duration": "PT1H32M37S",
+    "publishedAt": "2026-12-13T08:00:17Z",
+    "channelName": "Moviedome",
+    "channelId": "UCh4JH8axA_jUjB8YoRnm0cg",
+    "tmdbId": null,
+    "title": "Schlittenfahrt ins Weihnachtsglück",
+    "originalTitle": null,
+    "overview": "Kurz vor Weihnachten erhält die Pariser Juristin Charlotte Marton (Julie De Bona) einen schwierigen Auftrag: Sie soll im verschneiten Lappland die hoch verschuldete Holzspielzeugfabrik von Martial Ducaux (Tomer Sisley) schließen. Doch der charmante Unternehmer ist fest entschlossen, seine Firma und die Arbeitsplätze seiner Mitarbeiter zu retten. Während Charlotte das winterliche Lappland kennenlernt und immer mehr Zeit mit Martial verbringt, beginnt sie an ihrem Auftrag zu zweifeln. Besonders seine liebevolle Fürsorge für die Kinder seiner verstorbenen Schwester berührt sie. Zwischen romantischen Schlittenfahrten, verschneiten Landschaften und festlicher Weihnachtsstimmung entwickelt sich eine unerwartete Liebesgeschichte. Doch kann Charlotte ihre Karriere riskieren, um ihrem Herzen zu folgen? Eine zauberhafte Weihnachtsromanze voller Liebe und winterlicher Magie.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [
+      "Arnauld Mercadier"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "schlittenfahrt-ins-weihnachtsglueck"
+  },
+  {
+    "videoId": "wQ4QaXIil6Y",
+    "youtubeTitle": "Drei Outlaws kämpfen für die Unschuld eines Gefangenen | Three Crosses Not to Die | 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/wQ4QaXIil6Y/hqdefault.jpg",
+    "duration": "PT1H33M59S",
+    "publishedAt": "2026-12-12T17:30:23Z",
+    "channelName": "Movie360",
+    "channelId": "UCsMdJzPiTH_TGpWSLg9fPrA",
+    "tmdbId": null,
+    "title": "Drei Outlaws kämpfen für die Unschuld eines Gefangenen",
+    "originalTitle": null,
+    "overview": "Schauen Sie sich „Three Crosses Not to Die“ (Tre croci per non morire / Django – Drei Kreuze für den Tod) an, einen spannenden, rasanten und atmosphärischen Italowestern unter der Regie von Sergio Garrone (Django – Die Totengräber warten schon) in voller Länge auf Deutsch, mit den genre-Ikonen Craig Hill (Für ein paar Dollar mehr, Scaramouche), Ida Galli (Ein Dollar zwischen den Zähnen) und Giovanni Cianfriglia (Django kennt kein Erbarmen) in den Hauptrollen! Jerry (Craig Hill), Reno und Paco sitzen gemeinsam hinter Gittern, als sie die Bekanntschaft eines jungen Mexikaners machen, der verzweifelt beteuert, unschuldig für ein grausames Verbrechen verurteilt worden zu sein.",
+    "releaseDate": "1968-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Craig Hill",
+      "Ida Galli",
+      "Giovanni Cianfriglia",
+      "Ken Wood",
+      "Adolfo Lastretti"
+    ],
+    "director": [
+      "Sergio Garrone"
+    ],
+    "writer": [],
+    "fsk": null,
+    "videoJahr": 1968,
+    "angabenQuelle": "youtube",
+    "slug": "drei-outlaws-kaempfen-fuer-die-unschuld-eines-gefangenen"
   }
 ]

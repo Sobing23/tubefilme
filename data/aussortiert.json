@@ -11972,5 +11972,15 @@
     "title": "West of the Brazos",
     "tmdbId": 330890,
     "channelName": "Grjngo Westernfilme"
+  },
+  {
+    "datum": "2026-12-14",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 95 min, Video 128 min) -- wird neu gesucht",
+    "videoId": "aMwCowE37kY",
+    "youtubeTitle": "Die Wahrheit - The Truth (1961) | Ganzer Film auf Deutsch",
+    "title": "Die drei Wahrheiten",
+    "tmdbId": 373281,
+    "channelName": "CineCult Reloaded"
   }
 ]

@@ -1,34 +1,82 @@
 [
   {
-    "videoId": "QcAJYnArStk",
-    "youtubeTitle": "Schlittenfahrt ins Weihnachtsglück - Sie verlieben sich im Schneeparadies - Ganzer Weihnachtsfilm",
-    "suchbegriff": "Schlittenfahrt ins Weihnachtsglück - Sie verlieben sich im Schneeparadies - Ganzer Weihnachtsfilm",
+    "videoId": "PavhYX2ft4g",
+    "youtubeTitle": "😱 Sie konnte entkommen… doch ER fand sie wieder!",
+    "suchbegriff": "Sie konnte entkommen… doch ER fand sie wieder!",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "xCCllLPyf_8",
-    "youtubeTitle": "😱 Im gekauften Haus begann ETWAS, Jagd auf sie zu machen | Foreclosure 2 | Ganzer Horrorfilm",
-    "suchbegriff": "Im gekauften Haus begann ETWAS, Jagd auf sie zu machen",
+    "videoId": "oOK3wIZ-t_M",
+    "youtubeTitle": "🎄Das Krampus Massaker - Bete, dass du nicht auf ihrer Liste stehst | Weihnachtshorror | Ganzer Film",
+    "suchbegriff": "Das Krampus Massaker - Bete, dass du nicht auf ihrer Liste stehst",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Foreclosure 2\" aus der Beschreibung ohne Jahr/Besetzung",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "Sb6tw5gU2FE",
+    "youtubeTitle": "Banditenjäger | KOLORIERT | Westernklassiker",
+    "suchbegriff": "Banditenjäger",
+    "erwartetesJahr": null,
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "t__4w9v7vLI",
+    "youtubeTitle": "😂🎄 Ich Empfehle Ihnen, Sich Diese Verrückte Weihnachtskomödie Anzusehen! | Ganzer Film auf Deutsch",
+    "suchbegriff": "Ich Empfehle Ihnen, Sich Diese Verrückte Weihnachtskomödie Anzusehen!",
+    "erwartetesJahr": null,
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 82 min, Video 87 min)",
     "tmdbTopKandidat": {
-      "id": 1272300,
-      "title": "Foreclosure 2",
-      "release_date": "2024-04-08"
+      "id": 241742,
+      "title": "Bone - Allein zu Haus",
+      "release_date": "2013-10-04"
     }
   },
   {
-    "videoId": "wQ4QaXIil6Y",
-    "youtubeTitle": "Drei Outlaws kämpfen für die Unschuld eines Gefangenen | Three Crosses Not to Die | 4K",
-    "suchbegriff": "Drei Outlaws kämpfen für die Unschuld eines Gefangenen",
-    "erwartetesJahr": "1968",
-    "grund": "Kein ausreichend plausibler Treffer (bester Wert 43)",
+    "videoId": "BzcyRBOrOyQ",
+    "youtubeTitle": "Die Abenteuer von Tom Sawyer (1939) – Ganzer Film auf Deutsch | Abenteuer & Familienklassiker",
+    "suchbegriff": "Die Abenteuer von Tom Sawyer",
+    "erwartetesJahr": "1939",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert -30)",
     "tmdbTopKandidat": {
-      "id": 145379,
-      "title": "Tre Croci Per Non Morire",
-      "release_date": "1968-11-23"
+      "id": 74705,
+      "title": "Приключения Тома Сойера и Гекльберри Финна",
+      "release_date": "1985-05-26"
+    }
+  },
+  {
+    "videoId": "DsiJ37Ig-ww",
+    "youtubeTitle": "Jesus von Nazareth Teil 2: Wunder und Zeichen (1977) [Drama] [Historie] [Klassiker] | Ganzer Film",
+    "suchbegriff": "Jesus von Nazareth Teil 2: Wunder und Zeichen",
+    "erwartetesJahr": "1977",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "NHMOziMrAKw",
+    "youtubeTitle": "😱 NICHT VERPASSEN! Dieses Virus verwandelt Menschen in MONSTER! | Vollständig Synchronisierter Film",
+    "suchbegriff": "NICHT VERPASSEN! Dieses Virus verwandelt Menschen in MONSTER!",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"The Virus\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 37576,
+      "title": "The Ring Virus",
+      "release_date": "1999-06-12"
+    }
+  },
+  {
+    "videoId": "WIQGvhWz_iM",
+    "youtubeTitle": "🔥 DOLPH LUNDGREN IN EINEM EXPLOSIVEN ACTIONFILM, DEN DU NICHT VERPASSEN DARFST! | AUF DEUTSCH",
+    "suchbegriff": "DOLPH LUNDGREN IN EINEM EXPLOSIVEN ACTIONFILM, DEN DU NICHT VERPASSEN DARFST!",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"Larceny\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 445962,
+      "title": "Larceny",
+      "release_date": "2017-03-09"
     }
   }
 ]
