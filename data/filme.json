@@ -150403,12 +150403,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "QFOuvXXgLvY",
-    "youtubeTitle": "Bei Anruf Liebe - mit Jesse Metcalf, ganzer Film auf Deutsch kostenlos schauen in HD",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/QFOuvXXgLvY/hqdefault.jpg",
+    "videoId": "emIEFVkhNKA",
+    "youtubeTitle": "Bei Anruf Liebe | Ganzer Spielfilm mit Jesse Metcalfe, Shriya Saran & Anupam Kher",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/emIEFVkhNKA/hqdefault.jpg",
     "duration": "PT1H41M7S",
     "publishedAt": "2026-03-18T23:00:06Z",
-    "channelName": "Free Films Emotion",
+    "channelName": "wocomoMOVIES",
     "channelId": "UC6DTsN_DKPGsPVckgfzYznw",
     "tmdbId": 17334,
     "title": "Bei Anruf Liebe",
@@ -150444,9 +150444,6 @@
     "plausibel": "titel",
     "runtime": 106,
     "plausibelVersion": 4,
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-10-13",
     "voteCount": 197,
     "stimmenStand": "2026-12-01"
   },
@@ -225111,7 +225108,10 @@
     "fsk": null,
     "slug": "make-up",
     "kopfzeileGeprueft": true,
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-15"
   },
   {
     "videoId": "Ne-pi9g5a74",
@@ -228784,7 +228784,7 @@
     "stimmenStand": "2026-12-04",
     "slug": "all-in-time",
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
@@ -229736,7 +229736,7 @@
     "slug": "dreamgirl",
     "kopfzeileGeprueft": true,
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
@@ -265092,7 +265092,10 @@
     "plausibelVersion": 4,
     "voteCount": 47,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-15"
   },
   {
     "videoId": "n5YbURsDhOk",
@@ -266081,7 +266084,10 @@
     "plausibelVersion": 4,
     "voteCount": 31,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-15"
   },
   {
     "videoId": "vWWmdJfr2fw",
@@ -303118,7 +303124,7 @@
     "tmdbId": 366967,
     "title": "Dutch Kills",
     "originalTitle": "Dutch Kills",
-    "overview": "In \"Dutch Kills\" versucht ein Mann, seine schwierige Vergangenheit endgültig hinter sich zu lassen und ein neues Leben zu beginnen. Als seine Schwester jedoch wegen einer alten finanziellen Verpflichtung in eine komplizierte Lage gerät, beschließt er, ihr zu helfen. Dafür nimmt er erneut Kontakt zu früheren Bekannten auf und lässt sich auf einen letzten riskanten Auftrag ein.",
+    "overview": "Ein verzweifelter Ex-Häftling muss seine alte Crew noch einmal zusammenbringen, um einen letzten Coup durchzuziehen. Er braucht das Geld, um die Schulden seiner Schwester bei einem gefährlichen lokalen Verbrecher zu begleichen. Doch die Rückkehr in die kriminelle Vergangenheit wird schnell zu einem riskanten Spiel, bei dem jeder Fehler tödliche Folgen haben kann.",
     "releaseDate": "2015-10-02",
     "posterUrl": "https://image.tmdb.org/t/p/w500/gtPYRWywBpy18CrQTBhULz9RA6Q.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/yDpSNY2DElt3awXgEpkkMDpzc2n.jpg",
@@ -303175,8 +303181,7 @@
       35
     ],
     "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 128 (Suchbegriff: \"Der grosse Bagarozy\")",
+    "matchConfidence": "hoch",
     "cast": [
       "Til Schweiger",
       "Corinna Harfouch",
@@ -303356,7 +303361,7 @@
     "tmdbId": 969584,
     "title": "Bad Influence",
     "originalTitle": "Bad Influence",
-    "overview": "In \"Bad Influence\" findet ein Mädchen nach dem Wechsel an eine neue Schule endlich Anschluss. Ihre Mutter freut sich zunächst über die neuen Freundschaften. Doch bald bemerkt sie, dass sich ihre Tochter verändert. Die Clique folgt ungewöhnlichen Regeln und beeinflusst zunehmend ihre Entscheidungen. Kann die Mutter das Vertrauen ihrer Tochter bewahren?",
+    "overview": "Eine alleinerziehende Mutter ist überglücklich, als ihre schüchterne Tochter endlich neue Freunde an ihrer Schule findet. Doch schon bald übt die neue Clique einen dunklen Einfluss auf das Mädchen aus und zieht sie in gefährliche Spiele und grausame Pläne hinein. Was als harmlose Freundschaft beginnt, entwickelt sich zu einem tödlichen Albtraum mit einem schockierenden Vorschlag: Lasst uns eure Eltern töten!",
     "releaseDate": "2022-05-20",
     "posterUrl": "https://image.tmdb.org/t/p/w500/cM1LwTThM1e32wFefYkWSzf6jpK.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/duo6SF2GpG9bz3ymoyInyRl5CLO.jpg",
@@ -323875,7 +323880,7 @@
     "tmdbId": 1010628,
     "title": "In Love with My Partner's Wife",
     "originalTitle": "In Love with My Partner's Wife",
-    "overview": "In \"In Love with My Partner's Wife\" erfährt der Ermittler Paul Ford, dass sein Kollege Frank Miller große Probleme mit seiner Frau Eve hat. Paul beschließt, ihr zu helfen, doch Frank ist mit seiner Einmischung nicht einverstanden. Schon bald gerät Paul durch falsche Anschuldigungen selbst in Schwierigkeiten. Nun muss er die Wahrheit ans Licht bringen und Eves Vertrauen bewahren",
+    "overview": "Detective Paul Ford würde für seinen Kollegen Frank Miller die Hand ins Feuer legen. Franks Frau Eve hat Angst vor ihrem eigenen Mann. Als Paul erfährt, wie Frank zu Hause mit ihr umgeht, hilft er ihr. Damit macht er sich ausgerechnet seinen engsten Kollegen zum Feind.",
     "releaseDate": "2022-08-13",
     "posterUrl": "https://image.tmdb.org/t/p/w500/7d53PAINezFyAatOeseLggypOtA.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/oK7WthAwf5g4dzpyPYBkNnRQJ2t.jpg",
@@ -330779,34 +330784,44 @@
     "publishedAt": "2026-11-11T13:00:36Z",
     "channelName": "Stash auf Deutsch",
     "channelId": "UCxouNAvM6cFw3xNftPP_4eQ",
-    "tmdbId": null,
+    "tmdbId": 1024026,
     "title": "Somehow",
-    "originalTitle": null,
-    "overview": "Große Dramenwerke offenbaren wahre Erkenntnisse über die menschliche Verfassung. Tiefgründige Charakterstudien, spannende emotionale Geschichten und alles dazwischen können Ihren Geist für neue, menschliche Erfahrungen öffnen. Entdecken Sie diese unabhängigen Geschichten von Filmemachern, die ihre Perspektive beleuchten, verfügbar auf Stash auf Deutsch.",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Titel aus der Videobeschreibung ermittelt -- bei TMDB nicht gefunden",
+    "originalTitle": "Somehow",
+    "overview": "Schmerzhaft nah, roh und wahrhaftig: SOMEHOW nimmt uns mit auf Alex' Flucht vor sich selbst, vor einem fast vergessenen Trauma aus der Kindheit. \"Nicht so werden wie mein Vater\" - ein Credo, das ihn über die Grenzen des Kontinents tragen wird, aber auch an den Rand des Verstands.  An einer Tankstelle springt eine geheimnisvolle Frau in sein Auto. Sie wird zu seiner Begleiterin, ohne Urteil. Eine turbulente Reise durch Europa beginnt: Drogen, Ekstase, flüchtige Kontakte, fremde Orte - sie erleben eine surreale Zeit im Rausch, irgendwo im Niemandsland.",
+    "releaseDate": "2022-09-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dGS4veOiTD8oipbS8hFX0Cojowp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bKAogSiXj5dDBwRJRgU1k6yilZp.jpg",
+    "voteAverage": 4.8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "korrektur",
+    "matchConfidence": "hoch",
+    "hinweis": "Bei der Nachsuche gefunden -- vorher aus YouTube übernommen als \"Somehow\" · Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "runtime": 102,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
     "cast": [
       "Alexander Peiler",
       "Rido Trian",
+      "Alicia Saleh",
+      "Hendrik Vogt",
       "Ulrich Cyran"
     ],
     "director": [
       "Aki T. Weisshaus"
     ],
-    "writer": [],
-    "fsk": null,
-    "titelKorrigiert": true,
-    "slug": "somehow",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
+    "writer": [
+      "Jessica Jacobi",
+      "Alexander Peiler"
+    ],
+    "fsk": "16",
+    "voteCount": 2,
+    "stimmenStand": "2026-12-15",
     "nichtVerfuegbarSeit": "2026-11-17",
-    "angabenQuelle": "youtube"
+    "slug": "somehow"
   },
   {
     "videoId": "38COmmP4PiA",
@@ -338137,7 +338152,10 @@
     "fsk": "16",
     "slug": "it-feeds",
     "voteCount": 268,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-15"
   },
   {
     "videoId": "bdjJDdnp894",
@@ -343090,9 +343108,9 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "3ZJBuKll-Ao",
-    "youtubeTitle": "‼️Spannendes Überlebensspiel, in dem das Opfer zum Jäger wird 🎬Im Fadenkreuz der Angst 🎬 Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/3ZJBuKll-Ao/hqdefault.jpg",
+    "videoId": "hFeXHO_6wso",
+    "youtubeTitle": "Dieser FILM wird Ihnen den Atem rauben! Die Rache gerät außer Kontrolle! | Ganzer Filme",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/hFeXHO_6wso/hqdefault.jpg",
     "duration": "PT1H30M35S",
     "publishedAt": "2026-08-11T18:02:41Z",
     "channelName": "NEORA",
@@ -343129,9 +343147,6 @@
     ],
     "fsk": "12",
     "slug": "im-fadenkreuz-der-angst",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-11-19",
     "voteCount": 15,
     "stimmenStand": "2026-12-01"
   },
@@ -361059,7 +361074,10 @@
     "voteCount": 65,
     "stimmenStand": "2026-12-03",
     "slug": "mr-pip",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-15"
   },
   {
     "videoId": "ueeeP250m9M",
@@ -364972,7 +364990,10 @@
     "fsk": null,
     "voteCount": 41,
     "stimmenStand": "2026-12-04",
-    "slug": "rosie"
+    "slug": "rosie",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "gesperrt_de",
+    "nichtVerfuegbarSeit": "2026-12-15"
   },
   {
     "videoId": "Vc1ov1UQ2gM",
@@ -365513,7 +365534,7 @@
     "stimmenStand": "2026-12-04",
     "slug": "a-different-sun",
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-09"
   },
   {
@@ -392534,5 +392555,589 @@
     "videoJahr": 1968,
     "angabenQuelle": "youtube",
     "slug": "drei-outlaws-kaempfen-fuer-die-unschuld-eines-gefangenen"
+  },
+  {
+    "videoId": "epPzOqzh6Zw",
+    "youtubeTitle": "Rosamunde Pilcher: Mein Unbekanntes Herz - Teil 1 - ganzer Film auf Deutsch kostenlos schauen in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/epPzOqzh6Zw/hqdefault.jpg",
+    "duration": "PT1H29M20S",
+    "publishedAt": "2026-12-14T23:00:08Z",
+    "channelName": "Free Films Emotion",
+    "channelId": "UC6DTsN_DKPGsPVckgfzYznw",
+    "tmdbId": 345969,
+    "title": "Rosamunde Pilcher: Mein unbekanntes Herz",
+    "originalTitle": "Rosamunde Pilcher: Mein unbekanntes Herz",
+    "overview": "Eigentlich sollte Elizabeth vor Freude tanzen: Erfolgreich bringt sie eine Herztransplantation hinter sich. Doch das Trauma der Nahtoderfahrung und die Gewissheit, ein fremdes Herz in sich zu tragen, lasten schwer auf ihr. Auch Andrew Shaw, der Witwer der Organspenderin, kommt mit der neuen Situation nicht zurecht. Mehr und mehr fühlt sich Elizabeth zu ihm hingezogen, während die Distanz zu ihrem Mann Duncan unaufhaltsam wächst. Kampflos will Duncan seine große Liebe aber nicht aufgeben.",
+    "releaseDate": "2014-04-21",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bmmnMIey0ic5EO32BqCkQC4BgBp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5X2s9qL5nVWkObuhQBUiCSpjCup.jpg",
+    "voteAverage": 3.8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 180,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Carolina Vera",
+      "Gedeon Burkhard",
+      "Greg Wise",
+      "Ralf Bauer",
+      "Jane Seymour"
+    ],
+    "director": [
+      "Giles Foster"
+    ],
+    "writer": [
+      "Matthew Thomas"
+    ],
+    "fsk": null,
+    "voteCount": 5,
+    "stimmenStand": "2026-12-15",
+    "slug": "rosamunde-pilcher-mein-unbekanntes-herz"
+  },
+  {
+    "videoId": "0Iu34-4Bc_k",
+    "youtubeTitle": "Rache ohne offenen Ausgang - Im Rausch der Sinne / Fieras sin jaula (1971) | GANZER FILM HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/0Iu34-4Bc_k/hqdefault.jpg",
+    "duration": "PT1H16M38S",
+    "publishedAt": "2026-12-15T17:40:10Z",
+    "channelName": "Kino Deutsch",
+    "channelId": "UCBHYbV2w8dE__bS6fNdCbpw",
+    "tmdbId": 105084,
+    "title": "Bitterer Whisky",
+    "originalTitle": "Fieras sin jaula",
+    "overview": "Obwohl die junge Alexa den fast 30 Jahre älteren Bankier Ronald geheiratet hat, lacht sie sich junge potente Männer für außereheliche Treffen an, die sie obendrein mit seinem Geld finanziert. Catalina, die Tochter von Ronald, riecht Lunte und versucht ihren Vater von der Falschheit seiner jungen Frau Alexa vergeblich zu überzeugen. Als Alexa mit ihrem neuen Liebhaber in einer einsam Villa an der Meeresküste die Nacht verbringt, entsteht eine lebensbedrohliche Situation. Der Rausch der Sinne wird zum Todesrausch, der nur von den Wellen der einsamen Meeresküste übertönt wird!",
+    "releaseDate": "1971-11-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sdaXvuC62YsL3hPesf9N8F6jX7H.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7oAbuDSw3Jq4EO5T6b1DAITryHM.jpg",
+    "voteAverage": 5.8,
+    "genreIds": [
+      18,
+      53,
+      27
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Juan Luis Galiardo",
+      "Curd Jürgens",
+      "Rosalba Neri",
+      "Emma Cohen",
+      "Manolo Otero"
+    ],
+    "director": [
+      "Juan Logar"
+    ],
+    "writer": [
+      "Jesús L. Folgar",
+      "Francesco Campitelli",
+      "Juan Logar"
+    ],
+    "fsk": "18",
+    "voteCount": 21,
+    "stimmenStand": "2026-12-15",
+    "slug": "bitterer-whisky"
+  },
+  {
+    "videoId": "xE5OW6Hyyqs",
+    "youtubeTitle": "El Alamein 1942 (KRIEGSFILM ganzer Film Deutsch, Kriegsdrama Filme Deutsch komplett neu 2026)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/xE5OW6Hyyqs/hqdefault.jpg",
+    "duration": "PT1H52M47S",
+    "publishedAt": "2026-12-14T18:00:28Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 26495,
+    "title": "El Alamein 1942 - Die Hölle des Wüstenkrieges",
+    "originalTitle": "El Alamein - La linea del fuoco",
+    "overview": "Bei El Alamein in Ägypten kämpfen 1942 104.000 Deutsche und Italiener unter der Führung Rommels gegen 195.000 alliierte Soldaten in der Entscheidungsschlacht um Afrika. Der junge Soldat Serra hat sich freiwillig zum Einsatz gemeldet und wird zur Pavia-Division geschickt, die an der südlichen Flanke stationiert ist. Zusammen mit seinen Vorgesetzten Leutnant Fiore und Sergente Rizzo erlebt er seine persönliche Hölle: gnadenlose Hitze, Durst, Krankheit, kein Nachschub und der ständige Artillerie-Beschuss durch die Engländer. Nach einem verheerenden nächtlichen Panzerangriff erhält seine Division den Befehl zum Rückzug. Zu Fuß müssen sie einen langen Marsch durch die Wüste antreten.",
+    "releaseDate": "2002-11-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/91q6ukW5xI2jQeNt8WpZX3tQlne.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/WT6DJukD0oNQ3r3e9YfFLQ8lae.jpg",
+    "voteAverage": 6.541,
+    "genreIds": [
+      28,
+      18
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 117,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Paolo Briguglia",
+      "Pierfrancesco Favino",
+      "Luciano Scarpa",
+      "Emilio Solfrizzi",
+      "Thomas Trabacchi"
+    ],
+    "director": [
+      "Enzo Monteleone"
+    ],
+    "writer": [
+      "Enzo Monteleone"
+    ],
+    "fsk": "16",
+    "voteCount": 110,
+    "stimmenStand": "2026-12-15",
+    "slug": "el-alamein-1942-die-hoelle-des-wuestenkrieges"
+  },
+  {
+    "videoId": "phEub76Nbi4",
+    "youtubeTitle": "Alfred Hitchcock Neuverfilmung - Eine Dame Verschwindet #ganzerfilm [HD] - Krimi | Pandastorm",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/phEub76Nbi4/hqdefault.jpg",
+    "duration": "PT1H26M4S",
+    "publishedAt": "2026-08-14T16:00:29Z",
+    "channelName": "Pandastorm Pictures",
+    "channelId": "UCg4OrITaT-hkDpv4mwko20w",
+    "tmdbId": 178146,
+    "title": "Eine Dame verschwindet",
+    "originalTitle": "The Lady Vanishes",
+    "overview": "Die schöne und verwöhnte Iris Carr reist mit dem Zug durch den Balkan und trifft auf die eigenartige, aber vor allem freundliche englische Dame Miss Froy. Nachdem Iris von einem Schlaf erwacht, trifft sie der Schock: Miss Froy ist spurlos verschwunden. Die Mitreisenden behaupten, Miss Froy habe niemals existiert. Für Iris beginnt eine lebensbedrohliche Spurensuche, die sie in eine düstere Intrige hineinzieht.",
+    "releaseDate": "2013-03-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sbwpSvf9xjNaJt2FMiETfmqcHTk.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/43oduu4qhXLkpRk0SVRP0FcWvFA.jpg",
+    "voteAverage": 6.3,
+    "genreIds": [
+      53,
+      9648
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 86,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tuppence Middleton",
+      "Keeley Hawes",
+      "Julian Rhind-Tutt",
+      "Sandy McDade",
+      "Pip Torrens"
+    ],
+    "director": [
+      "Diarmuid Lawrence"
+    ],
+    "writer": [
+      "Fiona Seres"
+    ],
+    "fsk": null,
+    "voteCount": 54,
+    "stimmenStand": "2026-12-15",
+    "slug": "eine-dame-verschwindet-2"
+  },
+  {
+    "videoId": "4cLqN0lQvB4",
+    "youtubeTitle": "Diesen Actionfilm musst du 2026 noch gesehen haben! (Ganzer Film: Muru)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/4cLqN0lQvB4/hqdefault.jpg",
+    "duration": "PT1H45M10S",
+    "publishedAt": "2026-12-15T15:00:34Z",
+    "channelName": "Moviedome",
+    "channelId": "UCh4JH8axA_jUjB8YoRnm0cg",
+    "tmdbId": 995885,
+    "title": "Muru",
+    "originalTitle": "Muru",
+    "overview": "Basierend auf einer wahren Begebenheit! Der Maori-Sergeant Tāwharau 'Taffy' gerät bei einem Anti-Terrorismus Einsatz zwischen die Fronten der Regierung und seinem Volk, als ein bewaffneter Überfall des Einsatzkommandos auf einen Schulbus eskaliert.",
+    "releaseDate": "2022-10-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bRfFe2m3ToX2TNFpKEv2W720izD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6U8K5xJYtN9JhZGbCZSiSXqrMXE.jpg",
+    "voteAverage": 6.4,
+    "genreIds": [
+      18,
+      28
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 104,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Cliff Curtis",
+      "Jay Ryan",
+      "Manu Bennett",
+      "Simone Kessell",
+      "Poroaki Merritt-McDonald"
+    ],
+    "director": [
+      "Tearepa Kahi"
+    ],
+    "writer": [
+      "Tearepa Kahi"
+    ],
+    "fsk": "16",
+    "voteCount": 15,
+    "stimmenStand": "2026-12-15",
+    "slug": "muru"
+  },
+  {
+    "videoId": "G86AkFnplNk",
+    "youtubeTitle": "Hard & Ugly (2017) [Komödie] [Indie] | Eine Nacht voller Begegnungen und Illusionen | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/G86AkFnplNk/hqdefault.jpg",
+    "duration": "PT1H11M2S",
+    "publishedAt": "2026-12-14T17:00:20Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": 466685,
+    "title": "Hard & Ugly – eine Liebesgeschichte",
+    "originalTitle": "Hard & Ugly – eine Liebesgeschichte",
+    "overview": "Et, gerade frisch aus seinem Job gefeuert, weil er nicht ins Konzept passt, hat keine Lust mehr. Vor allem nicht auf das Leben. Auf einer Brücke irgendwo in Berlin kommt es zum spontanen Selbstmordversuch; doch gerade als er sich müheselig über die Brüstung gequält hat, steht Carla vor ihm.",
+    "releaseDate": "2017-08-24",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/42uKiMIszgOq7ifAxBgckOgX7cU.jpg",
+    "backdropUrl": null,
+    "voteAverage": 8.3,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Patrick Güldenberg",
+      "Kristin Becker",
+      "Maximilian Gehrlinger",
+      "Ria Schindler",
+      "Daniele Rizzo"
+    ],
+    "director": [
+      "Malte Wirtz"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 3,
+    "stimmenStand": "2026-12-15",
+    "slug": "hard-ugly-eine-liebesgeschichte"
+  },
+  {
+    "videoId": "_pjxwnI9_1g",
+    "youtubeTitle": "Diesen düsteren Rache-Horror muss man gesehen haben: Everyone Will Burn (2021) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/_pjxwnI9_1g/hqdefault.jpg",
+    "duration": "PT1H54M31S",
+    "publishedAt": "2026-12-15T16:30:10Z",
+    "channelName": "TitanumX",
+    "channelId": "UCnlIBYHTpD2R3BQuE6nsSKw",
+    "tmdbId": 800989,
+    "title": "Everyone Will Burn",
+    "originalTitle": "Y todos arderán",
+    "overview": "In einem spanischen Dorf bereitet sich María José darauf vor, sich selbst umzubringen, da sie den Freitod ihres Sohnes nicht überwinden kann, in den die Dorfgemeinschaft ihn einst getrieben hat. Ein unbekanntes Mädchen mit übernatürlichen Kräften gibt ihr jedoch die Möglichkeit, sich zu rächen.",
+    "releaseDate": "2023-06-02",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jBK8l3EZpzTynzZwFkj9hxAbbC7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wnx67THAXz3JBkn4fra7IgyOP4v.jpg",
+    "voteAverage": 5.417,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Jahr weicht ab: erwartet 2021, TMDB 2023",
+    "runtime": 125,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Macarena Gómez",
+      "Rodolfo Sancho",
+      "Ana Milán",
+      "Rubén Ochandiano",
+      "Germán Torres"
+    ],
+    "director": [
+      "David Hebrero"
+    ],
+    "writer": [
+      "David Hebrero",
+      "Javier Kirán"
+    ],
+    "fsk": "16",
+    "voteCount": 30,
+    "stimmenStand": "2026-12-15",
+    "slug": "everyone-will-burn"
+  },
+  {
+    "videoId": "u4sdBC0ooAk",
+    "youtubeTitle": "WILDE WESTERN-ACTION – VIER FÄUSTE UND EIN HEISSER OFEN: Motorrad gegen eine ganze Armee (Western)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/u4sdBC0ooAk/hqdefault.jpg",
+    "duration": "PT1H21M4S",
+    "publishedAt": "2026-12-15T14:30:16Z",
+    "channelName": "Bronco",
+    "channelId": "UCpypMfxKgMf8uxYjlxKwumA",
+    "tmdbId": 12534,
+    "title": "Vier Fäuste und ein heißer Ofen",
+    "originalTitle": "Carambola, filotto... tutti in buca",
+    "overview": "Butch befreit seinen alten Kumpel Toby aus dem Knast. Auf einem Mottorad treten sie die Flucht an. Es beginnt eine ereignisreiche Verfolgungsjagd, denn das Gefährt dient dem Militär als Superwaffe und auch ein paar Gangster haben es auf den heißen Ofen abgesehen.",
+    "releaseDate": "1975-01-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/11r4pZChPjZmEz7EX8nNocsu9It.jpg",
+    "backdropUrl": null,
+    "voteAverage": 6,
+    "genreIds": [
+      35,
+      37
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Paul L. Smith",
+      "Antonio Cantafora",
+      "Glauco Onorato",
+      "Gabriella Andreini",
+      "Remo Capitani"
+    ],
+    "director": [
+      "Ferdinando Baldi"
+    ],
+    "writer": [
+      "Ferdinando Baldi",
+      "Nico Ducci",
+      "Mino Roli"
+    ],
+    "fsk": "12",
+    "voteCount": 8,
+    "stimmenStand": "2026-12-15",
+    "slug": "vier-faeuste-und-ein-heisser-ofen"
+  },
+  {
+    "videoId": "ZB0QL5P5pjI",
+    "youtubeTitle": "GET FAST - Flucht am Limit (AUFREGENDES DRAMA ganzer Film auf Deutsch, Filme kostenlos ansehen)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ZB0QL5P5pjI/hqdefault.jpg",
+    "duration": "PT1H28M32S",
+    "publishedAt": "2026-12-15T15:00:20Z",
+    "channelName": "FABELLA",
+    "channelId": "UCww-ReMpc2FgiGb6vIQddWg",
+    "tmdbId": 1369679,
+    "title": "Get Fast - Flucht am Limit",
+    "originalTitle": "Get Fast",
+    "overview": "Man kennt ihn nur als „The Thief“, und zusammen mit seinem Kumpel Vic hat der tollkühne Draufgänger gerade nicht nur die Gangsterkönigin  Nushi um zwei Taschen voller Geld erleichtert, sondern dabei auch noch ihren Bruder erschossen. Als Vic den Gangstern in die Hände fällt, sieht sich der Thief zur Flucht gezwungen – doch mit rachsüchtigen Gaunern und gierigen Cops  auf den Fersen ist es gar nicht so einfach, gleichzeitig das Geld im Auge zu behalten und seinen Freund aus misslicher Lage zu befreien.  Und genau in diesem Moment kreuzt der ahnungslose Teenager Tom mit seinem Eiscreme-Truck den Weg des Thiefs und findet sich unversehens direkt im Auge des Sturms. Inmitten einer wilden Hetzjagd auf qualmenden Reifen quer durch die Wüste muss das unfreiwillige Duo nun nicht nur vor der durchschlagenden Feuerkraft der Verfolger fliehen, sondern lernen, einander zu vertrauen, um diesen tödlichen Roadtrip lang genug zu überleben.",
+    "releaseDate": "2024-12-12",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wCYyKKKQAHjge3zlqjdBnZBvhI1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gcHyBZyCkpXZ2sav0Ij1Le4whhE.jpg",
+    "voteAverage": 6,
+    "genreIds": [
+      28,
+      80,
+      53
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "James Clayton",
+      "Lou Diamond Phillips",
+      "Fei Ren",
+      "Lee Majdoub",
+      "Alisha Ahamed"
+    ],
+    "director": [
+      "James Clayton"
+    ],
+    "writer": [
+      "Cooper Bibaud",
+      "Danny Mac",
+      "James Clayton"
+    ],
+    "fsk": "16",
+    "voteCount": 47,
+    "stimmenStand": "2026-12-15",
+    "slug": "get-fast-flucht-am-limit"
+  },
+  {
+    "videoId": "PavhYX2ft4g",
+    "youtubeTitle": "😱 Sie konnte entkommen… doch ER fand sie wieder!",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/PavhYX2ft4g/hqdefault.jpg",
+    "duration": "PT1H26M39S",
+    "publishedAt": "2026-12-13T19:46:36Z",
+    "channelName": "KinoWucht",
+    "channelId": "UCCYMsl9VC3BR6M-iv5feZkg",
+    "tmdbId": null,
+    "title": "Sie konnte entkommen… doch ER fand sie wieder!",
+    "originalTitle": null,
+    "overview": "Schon bald entführt er sie erneut und verschleppt sie an einen abgelegenen Ort, an dem niemand ihre Hilferufe hören kann. Auf sich allein gestellt, muss die Frau um ihr Leben kämpfen und einen Weg finden, ihrem Peiniger zu entkommen. Ein fesselnder Psychothriller voller Spannung, Angst und unerwarteter Wendungen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
+  },
+  {
+    "videoId": "oOK3wIZ-t_M",
+    "youtubeTitle": "🎄Das Krampus Massaker - Bete, dass du nicht auf ihrer Liste stehst | Weihnachtshorror | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/oOK3wIZ-t_M/hqdefault.jpg",
+    "duration": "PT1H32M39S",
+    "publishedAt": "2026-12-14T14:00:08Z",
+    "channelName": "Filmalarm",
+    "channelId": "UCFOSAYaXLPMdruA2oUpo0yg",
+    "tmdbId": null,
+    "title": "Das Krampus Massaker - Bete, dass du nicht auf ihrer Liste stehst",
+    "originalTitle": null,
+    "overview": "Weihnachtszeit in Cleveland: Vier junge Damen haben sich durch einige Verfehlungen eine Strafe eingehandelt und wurden vom Gericht zu 30 Tagen Sozialdienst verpflichtet. An Heiligabend sollen sie ihren letzten Dienst ableisten und alleinstehenden älteren Damen einen Besuch abstatten, um ihnen über die Feiertage Gesellschaft zu leisten. Dabei führt sie ihr Weg auch zum Haus von Dorothea (Kris Smith), einer älteren Dame, die die vier jungen Frauen überraschend herzlich empfängt und sie kurzerhand zum gemeinsamen Weihnachtsessen einlädt. Zunächst scheint alles auf einen gemütlichen und friedlichen Heiligabend hinauszulaufen. Doch als die Dunkelheit hereinbricht, verändert sich die freundliche Gastgeberin plötzlich auf erschreckende Weise. Schnell wird den jungen Frauen klar, dass in Dorotheas Haus etwas ganz und gar nicht stimmt. Denn die zahlreichen scharfen Messer und Äxte sind offenbar n",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [
+      "Eddie Lengyel"
+    ],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true,
+    "angabenQuelle": "youtube"
+  },
+  {
+    "videoId": "Sb6tw5gU2FE",
+    "youtubeTitle": "Banditenjäger | KOLORIERT | Westernklassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Sb6tw5gU2FE/hqdefault.jpg",
+    "duration": "PT1H18M30S",
+    "publishedAt": "2024-10-06T12:00:35Z",
+    "channelName": "Grjngo Westernfilme",
+    "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
+    "tmdbId": null,
+    "title": "Banditenjäger",
+    "originalTitle": null,
+    "overview": "Banditenjäger - Als Shamrock jung war, tötete die Katze seine Eltern. Jetzt ist Shamrock erwachsen und wird zum Marshal ernannt, als er einen Raubversuch von Tex und seinen Männern vereitelt. Tex arbeitet für die Katze und als er und seine Männer das Expressbüro ausrauben, nimmt Shamrock die Verfolgung auf und hofft, nicht nur die Bande, sondern auch die Katze zu erwischen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "James Ellison",
+      "Russell Hayden",
+      "Raymond Hatton"
+    ],
+    "director": [
+      "Thomas Carr"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "banditenjaeger"
+  },
+  {
+    "videoId": "BzcyRBOrOyQ",
+    "youtubeTitle": "Die Abenteuer von Tom Sawyer (1939) – Ganzer Film auf Deutsch | Abenteuer & Familienklassiker",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/BzcyRBOrOyQ/hqdefault.jpg",
+    "duration": "PT1H19M38S",
+    "publishedAt": "2026-12-14T12:46:05Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": null,
+    "title": "Die Abenteuer von Tom Sawyer",
+    "originalTitle": null,
+    "overview": "Der aufgeweckte und abenteuerlustige Tom Sawyer lebt in einer kleinen Stadt am Mississippi. Gemeinsam mit seinem besten Freund Huckleberry Finn erlebt er spannende Abenteuer, geheimnisvolle Begegnungen und gefährliche Situationen. Eine geheimnisvolle Schatzsuche stellt den Mut und die Freundschaft der beiden Jungen auf die Probe.",
+    "releaseDate": "1939-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Tommy Kelly",
+      "Jackie Moran",
+      "Ann Gillis"
+    ],
+    "director": [
+      "Norman Taurog"
+    ],
+    "writer": [],
+    "fsk": null,
+    "videoJahr": 1939,
+    "angabenQuelle": "youtube",
+    "slug": "die-abenteuer-von-tom-sawyer"
+  },
+  {
+    "videoId": "DsiJ37Ig-ww",
+    "youtubeTitle": "Jesus von Nazareth Teil 2: Wunder und Zeichen (1977) [Drama] [Historie] [Klassiker] | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/DsiJ37Ig-ww/hqdefault.jpg",
+    "duration": "PT1H34M23S",
+    "publishedAt": "2026-12-13T17:00:39Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": null,
+    "title": "Jesus von Nazareth Teil 2: Wunder und Zeichen",
+    "originalTitle": null,
+    "overview": "Am Ufer des Jordan zieht Johannes der Täufer große Menschenmengen in seinen Bann und tauft schließlich Jesus. Nach einer Zeit der Prüfung, in der er in der Wüste allen Versuchungen widersteht, beruft Jesus seine ersten Jünger und beginnt sein öffentliches Wirken voller Predigten, Nächstenliebe und Hoffnung. Auf seinem Weg vollbringt er bewegende Wunder - er heilt Kranke, speist eine riesige Menschenmenge, begegnet prägenden Wegbegleitern wie Maria Magdalena und erweckt Lazarus von den Toten.",
+    "releaseDate": "1977-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [
+      18,
+      36
+    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Robert Powell",
+      "Olivia Hussey",
+      "Laurence Olivier",
+      "Anne Bancroft"
+    ],
+    "director": [
+      "Franco Zeffirelli"
+    ],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "videoJahr": 1977,
+    "angabenQuelle": "youtube",
+    "slug": "jesus-von-nazareth-teil-2-wunder-und-zeichen"
+  },
+  {
+    "videoId": "NHMOziMrAKw",
+    "youtubeTitle": "😱 NICHT VERPASSEN! Dieses Virus verwandelt Menschen in MONSTER! | Vollständig Synchronisierter Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/NHMOziMrAKw/hqdefault.jpg",
+    "duration": "PT1H33M17S",
+    "publishedAt": "2026-12-14T14:19:59Z",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": null,
+    "title": "The Virus",
+    "originalTitle": null,
+    "overview": "Ein Sci-Fi-Horror-Thriller, in dem ein düsteres Geheimnis aus der Vergangenheit ein studentisches Forschungsprojekt in einen Kampf ums Überleben verwandelt. Nach den Ereignissen vom 11. September finanziert eine geheime Regierungsbehörde ein streng geheimes Projekt zur Entwicklung eines neuartigen biologischen Wirkstoffs, der Menschen dauerhaft die Fähigkeit nimmt, zu lügen. Die Experimente finden in einer abgelegenen Forschungseinrichtung in den Bergen von New Mexico statt, wo Wissenschaftler die Substanz – „Veritas PVH 13“ – an Strafgefangenen testen. Zunächst übertreffen die Ergebnisse alle Erwartungen, doch eine unerwartete Mutation des gefährlichen Virus lässt das Experiment in einer Katastrophe enden, die sowohl den Testpersonen als auch den Forschern das Leben kostet. Zehn Jahre später stößt eine Gruppe von Studierenden gemeinsam mit ihrem Professor während einer Exkursion auf das",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "the-virus"
   }
 ]
