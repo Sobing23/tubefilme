@@ -54293,14 +54293,6 @@
     "bereitsVorhandenAufKanal": "CinemaLegenden"
   },
   {
-    "videoId": "5zNAVeNwqw0",
-    "youtubeTitle": "😱 Sie werden das Ende nicht erwarten! Ein Ex-Polizist jagt einen brutalen Mörder | Ganzer Film",
-    "channelName": "KinoWelt Deutsch",
-    "tmdbId": 13855,
-    "title": "The Chaser",
-    "bereitsVorhandenAufKanal": "CinemaLegenden"
-  },
-  {
     "videoId": "p8gCfx3OXCU",
     "youtubeTitle": "😨 Nach wahren Ereignissen: Eine Mordserie versetzt eine ruhige Stadt in Angst | Krimi auf Deutsch",
     "channelName": "KinoWelt Deutsch",
@@ -131601,5 +131593,48 @@
     "tmdbId": null,
     "title": "Im Fadenkreuz der Angst",
     "hinweis": "bei YouTube nicht mehr abspielbar (geloescht), durch anderen Upload ersetzt"
+  },
+  {
+    "videoId": "UXKp0H1K0WE",
+    "youtubeTitle": "Eingeschneite Herzen - Ein romantisches Weihnachtsmärchen | WEIHNACHTSFILM mit MICHELLE TRACHTENBERG",
+    "channelName": "Weihnachtskino",
+    "tmdbId": 82630,
+    "title": "Eingeschneite Herzen",
+    "bereitsVorhandenAufKanal": "Netzkino"
+  },
+  {
+    "videoId": "4cK3a0UPHsc",
+    "youtubeTitle": "Jet Li auf Killerjagd: Contract   Killer - Im Auftrag des Todes (1998) (HD)",
+    "channelName": "Hakunan",
+    "tmdbId": 10616,
+    "title": "Jet Li Contract Killer - Im Auftrag des Todes",
+    "bereitsVorhandenAufKanal": "Netzkino"
+  },
+  {
+    "videoId": "x0RhSaFcyGE",
+    "youtubeTitle": "🎄🎁 Dieser Film Wird Jede Familie an Weihnachten in Feststimmung Versetzen! | Ganzer Film auf Deutsch",
+    "channelName": "Kinohof",
+    "tmdbId": 141476,
+    "title": "Als der Weihnachtsmann vom Himmel fiel",
+    "bereitsVorhandenAufKanal": "CinemaLegenden"
+  },
+  {
+    "videoId": "A89Hk_WpjlQ",
+    "youtubeTitle": "🎬Dieser Film lässt Ihnen das Blut in den Adern gefrieren! Überleben in der Eisfalle | Ganzer Film HD",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": 44363,
+    "title": "Frozen - Eiskalter Abgrund",
+    "bereitsVorhandenAufKanal": "CinemaLegenden",
+    "ersatzFuer": "-edefgTSuKE",
+    "hinweis": "bei der Übernahme aus YouTube erkannt: derselbe Film (gleicher Titel, gleiche Laufzeit)"
+  },
+  {
+    "videoId": "xwJkMasObnU",
+    "youtubeTitle": "The Chaser",
+    "channelName": "Lichtprojektor",
+    "tmdbId": null,
+    "title": "The Chaser",
+    "hinweis": "bei YouTube nicht mehr abspielbar (nicht_oeffentlich), durch anderen Upload ersetzt"
   }
 ]

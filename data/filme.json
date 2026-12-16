@@ -156625,7 +156625,10 @@
     "runtime": 108,
     "plausibelVersion": 4,
     "voteCount": 10,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-16"
   },
   {
     "videoId": "SCRMH0BXvkM",
@@ -225108,10 +225111,7 @@
     "fsk": null,
     "slug": "make-up",
     "kopfzeileGeprueft": true,
-    "overviewQuelle": "youtube",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "gesperrt_de",
-    "nichtVerfuegbarSeit": "2026-12-15"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "Ne-pi9g5a74",
@@ -321774,12 +321774,12 @@
     "overviewQuelle": "youtube"
   },
   {
-    "videoId": "xwJkMasObnU",
-    "youtubeTitle": "🔥 SPANNUNG, ACTION UND KRIMINALITÄT in einem Film | The Chaser | Ganzer Film auf Deutsch kostenlos",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/xwJkMasObnU/hqdefault.jpg",
+    "videoId": "5zNAVeNwqw0",
+    "youtubeTitle": "😱 Sie werden das Ende nicht erwarten! Ein Ex-Polizist jagt einen brutalen Mörder | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/5zNAVeNwqw0/hqdefault.jpg",
     "duration": "PT1H51M46S",
     "publishedAt": "2026-10-29T14:29:56Z",
-    "channelName": "Lichtprojektor",
+    "channelName": "KinoWelt Deutsch",
     "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
     "tmdbId": null,
     "title": "The Chaser",
@@ -324600,7 +324600,7 @@
     "slug": "gnadenloser-kampf-ums-ueberleben",
     "kopfzeileGeprueft": true,
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
@@ -326783,7 +326783,7 @@
     "slug": "ein-knallharter-rache-thriller",
     "kopfzeileGeprueft": true,
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
@@ -359649,7 +359649,10 @@
     "fsk": "12",
     "voteCount": 18,
     "stimmenStand": "2026-12-01",
-    "slug": "die-zuercher-verlobung"
+    "slug": "die-zuercher-verlobung",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-16"
   },
   {
     "videoId": "IfGmfYvJq9o",
@@ -361074,10 +361077,7 @@
     "voteCount": 65,
     "stimmenStand": "2026-12-03",
     "slug": "mr-pip",
-    "overviewQuelle": "youtube",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "gesperrt_de",
-    "nichtVerfuegbarSeit": "2026-12-15"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "ueeeP250m9M",
@@ -364990,10 +364990,7 @@
     "fsk": null,
     "voteCount": 41,
     "stimmenStand": "2026-12-04",
-    "slug": "rosie",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "gesperrt_de",
-    "nichtVerfuegbarSeit": "2026-12-15"
+    "slug": "rosie"
   },
   {
     "videoId": "Vc1ov1UQ2gM",
@@ -392977,7 +392974,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "oOK3wIZ-t_M",
@@ -393138,6 +393136,221 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-virus"
+    "slug": "the-virus",
+    "kopfzeileGeprueft": true
+  },
+  {
+    "videoId": "tacml5zZDF8",
+    "youtubeTitle": "Bei diesem HORRORFILM wird selbst die Stille unerträglich | AUF DEUTSCH",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/tacml5zZDF8/hqdefault.jpg",
+    "duration": "PT1H22M55S",
+    "publishedAt": "2026-12-15T16:00:37Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": null,
+    "title": "Bad Connection",
+    "originalTitle": null,
+    "overview": "Eine junge Kellnerin kauft ein gebrauchtes Handy und stößt darauf auf ein verstörendes Video. Sie ahnt nicht, dass das Handy gestohlen wurde. Doch jemand will es um jeden Preis zurück und ist ihr bereits auf den Fersen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "slug": "bad-connection"
+  },
+  {
+    "videoId": "eFbiQlgBKBM",
+    "youtubeTitle": "Diesen Hexen-Horror muss man gesehen haben: The Witch: Revenge (2024) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/eFbiQlgBKBM/hqdefault.jpg",
+    "duration": "PT1H31M27S",
+    "publishedAt": "2026-12-15T19:15:40Z",
+    "channelName": "Screamtime",
+    "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA",
+    "tmdbId": null,
+    "title": "Revenge",
+    "originalTitle": null,
+    "overview": "Olena ist eine uralte Hexe aus der ukrainischen Stadt Konotop. Weil sie sich in den sterblichen Andriy verliebt hat, lässt sie ihre übernatürlichen Kräfte hinter sich und hofft auf eine gemeinsame Zukunft mit ihm. Doch mit dem Beginn des Krieges zerbricht ihr Leben: Russische Soldaten besetzen die Stadt und ermorden ihren Verlobten.",
+    "releaseDate": "2024-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Tetiana Malkova",
+      "Taras Tsimbalyuk",
+      "Olena Khokhlatkina",
+      "Pavel Vishnyakov"
+    ],
+    "director": [
+      "Andriy Kolesnyk"
+    ],
+    "writer": [],
+    "fsk": null,
+    "videoJahr": 2024,
+    "angabenQuelle": "youtube",
+    "slug": "revenge-2"
+  },
+  {
+    "videoId": "FyrS9GO2-JI",
+    "youtubeTitle": "Sunyata - Das Verlangen nach Rache | Veronica Ferres | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/FyrS9GO2-JI/hqdefault.jpg",
+    "duration": "PT1H35M17S",
+    "publishedAt": "2026-12-14T18:00:03Z",
+    "channelName": "Bigtime",
+    "channelId": "UCMo_16a109pQo75cZOtNObg",
+    "tmdbId": null,
+    "title": "Sunyata - Das Verlangen nach Rache",
+    "originalTitle": null,
+    "overview": "Als seltsame, übernatürliche Morde plötzlich in einer friedlichen Stadt in aller Munde sind, müssen zwei Detektive ein tödliches Spiel lösen, aber wird der Mythos dieses Spiels Geheimnisse enthüllen, die zu nah an der eigenen Heimat liegen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Elyse Levesque",
+      "Veronica Ferres",
+      "Gina Stiebitz"
+    ],
+    "director": [
+      "Janice Woo"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "sunyata-das-verlangen-nach-rache"
+  },
+  {
+    "videoId": "6zbE2Lc5EJA",
+    "youtubeTitle": "Jesus von Nazareth Teil 3: Einzug in Jerusalem (1977) [Drama] [Historie] [Klassiker] | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/6zbE2Lc5EJA/hqdefault.jpg",
+    "duration": "PT1H34M13S",
+    "publishedAt": "2026-12-15T17:00:01Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": null,
+    "title": "Jesus von Nazareth Teil 3: Einzug in Jerusalem",
+    "originalTitle": null,
+    "overview": "Auf seinem Weg durch das Heilige Land verkündet Jesus die Botschaft vom Reich Gottes und schenkt den Menschen Hoffnung, Trost und Vergebung - darunter auch Maria Magdalena, der er ihre Sünden vergibt. Um seine Mission weiterzutragen, verleiht er seinen Jüngern die Kraft, Kranke zu heilen, und vollbringt selbst zahlreiche bewegende Wunder, die immer mehr Anhänger in seinen Bann ziehen.",
+    "releaseDate": "1977-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [
+      18,
+      36
+    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Robert Powell",
+      "Olivia Hussey",
+      "Laurence Olivier",
+      "Anne Bancroft"
+    ],
+    "director": [
+      "Franco Zeffirelli"
+    ],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "videoJahr": 1977,
+    "angabenQuelle": "youtube",
+    "slug": "jesus-von-nazareth-teil-3-einzug-in-jerusalem"
+  },
+  {
+    "videoId": "eMo4WiwQkps",
+    "youtubeTitle": "😱 Ein Junge wird Zeuge eines Mordes – eine blinde Frau rettet ihn vor korrupten Polizisten | HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/eMo4WiwQkps/hqdefault.jpg",
+    "duration": "PT1H29M40S",
+    "publishedAt": "2026-12-15T13:56:16Z",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": null,
+    "title": "Bei Einbruch der Dunkelheit",
+    "originalTitle": null,
+    "overview": "Ein packender Krimi, in dem eine zufällige Begegnung zum gefährlichen Kampf ums Überleben wird. Der kleine Tao wird Zeuge eines schrecklichen Verbrechens in einem chinesischen Restaurant in Wien. Er entkommt den Mördern nur knapp und gerät nun mitten in ein tödliches Spiel, denn die Kriminellen wollen keine Zeugen am Leben lassen. Auf der Suche nach Rettung landet der Junge zufällig in der Wohnung von Esther, einer jungen Frau, die vor Kurzem ihr Augenlicht verloren hat. Zunächst versteht sie nicht einmal, wer in ihrer Wohnung ist und warum sie so verängstigt ist. Doch Esther erkennt schnell, dass der Junge in großer Gefahr schwebt und beschließt, ihm zu helfen. Gemeinsam mit ihrem Ex-Verlobten Jerry versucht sie, Tao vor seinen Verfolgern zu schützen. Die Situation spitzt sich jedoch dramatisch zu, als sich herausstellt, dass der Junge von korrupten Polizisten gejagt wird, die selbst in",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "bei-einbruch-der-dunkelheit"
+  },
+  {
+    "videoId": "aMwCowE37kY",
+    "youtubeTitle": "Die Wahrheit - The Truth (1961) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/aMwCowE37kY/hqdefault.jpg",
+    "duration": "PT2H7M51S",
+    "publishedAt": "2026-12-13T17:00:00Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": null,
+    "title": "Die Wahrheit - The Truth",
+    "originalTitle": null,
+    "overview": "In einer Pariser Wohnung liegt der gefeierte Dirigent Gilbert Tellier tot in seinem Blut, erschossen aus nächster Nähe, während seine ehemalige Geliebte Dominique Marceau bewusstlos durch ausströmendes Gas dem Tod nur knapp entkommt. Was folgt, ist ein erbarmungsloser Mordprozess, der tief in die Abgründe menschlicher Obsession, Eifersucht und moralischer Vernichtung blickt. In Rückblenden enthüllt Die Wahrheit (La Vérité) das tödliche Psychospiel zwischen der unberechenbaren Dominique und dem Mann, den sie einst ihrer eigenen Schwester entriss. Getrieben von Zurückweisung, Demütigung und verzweifelter Leidenschaft verwandelt sich eine zerstörerische Affäre in ein blutiges Verbrechen, bei dem die Grenze zwischen Affekttat und kaltblütigem Mord verschwimmt. Im klaustrophobischen Gerichtssaal zerreißen Ankläger und Zeugen das Leben der Angeklagten Stück für Stück, während das Schafott als ",
+    "releaseDate": "1961-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "videoJahr": 1961,
+    "angabenQuelle": "youtube",
+    "slug": "die-wahrheit-the-truth"
+  },
+  {
+    "videoId": "TLFzrlz-ZiE",
+    "youtubeTitle": "Wenn eine Schülerin über Leichen geht, um Ballkönigin zu werden! | spannungsreicher Thriller",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/TLFzrlz-ZiE/hqdefault.jpg",
+    "duration": "PT1H27M15S",
+    "publishedAt": "2026-12-15T18:00:14Z",
+    "channelName": "Free Movies Deutschland",
+    "channelId": "UCzEM7lABab3RcmVAZXbYhig",
+    "tmdbId": null,
+    "title": "Wenn eine Schülerin über Leichen geht, um Ballkönigin zu werden!",
+    "originalTitle": null,
+    "overview": "Kurz vor dem Ende des Schuljahres tritt die trockene Alkoholikerin Julie Taylor eine neue Stelle als Mathelehrerin an der prestigeträchtigen Evendale Highschool an, nachdem ihre Vorgängerin Joan Harvey spurlos verschwunden ist. Während Julies Tochter Mia schnell Anschluss bei der beliebten, aber skrupellosen Schülerin Amy Turner findet, stößt Julie auf dunkle Geheimnisse über Amys manipulatives Verhalten und ihren unbedingten Willen, die Wahl zur Ballkönigin zu gewinnen. Um lästige Konkurrentinnen und kritische Lehrkräfte aus dem Weg zu räumen, schreckt Amy weder vor Erpressung noch vor verleumderischen Intrigen zurück, mit denen sie Julies Nüchternheit infrage stellt und das Vertrauen zwischen Mutter und Tochter zerstört. Als Julie die Fälschungen der Schülerin durchschaut und schließlich ihre Kündigung kassiert, eskaliert die Lage in der Nacht des Abschlussballs zu einer lebensgefährli",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
   }
 ]
