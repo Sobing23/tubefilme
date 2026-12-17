@@ -1086,16 +1086,32 @@ function seitenArt(pfad) {
   if (pfad === "index.html") return "start";
   return teil.replace(/\.html$/, "");
 }
-function mitWerbung(pfad, inhalt) {
-  if (!WERBUNG || !pfad.endsWith(".html") || OHNE_WERBUNG.has(pfad) || !inhalt.includes("<footer>")) return inhalt;
+// Ein Werbeplatz als HTML. art landet als aff_sub2 im Link (Bericht bei
+// NordVPN: welche Seite, welcher Platz). Leer, wenn keine Werbung aktiv ist.
+// Seit 17.12.2026 auch mitten in Startseite und /genre (art "start-mitte",
+// "genre-mitte"); der Platz vor dem Fuß kommt über mitWerbung() dazu.
+function werbeBlock(art) {
+  if (!WERBUNG) return "";
   const { cfg, klein, gross } = WERBUNG;
-  const href = `${cfg.link}&aff_sub2=${encodeURIComponent(seitenArt(pfad))}`;
+  const href = `${cfg.link}&aff_sub2=${encodeURIComponent(art)}`;
   const bild = klein && gross
     ? `<picture><source media="(min-width:760px)" srcset="${gross}" width="728" height="90"><img src="${klein}" width="300" height="250" loading="lazy" decoding="async" alt="${escapeHtml(cfg.alt || cfg.partner)}" style="display:block;margin:0 auto;max-width:100%;height:auto"></picture>`
     : `<img src="${klein || gross}" width="${klein ? 300 : 728}" height="${klein ? 250 : 90}" loading="lazy" decoding="async" alt="${escapeHtml(cfg.alt || cfg.partner)}" style="display:block;margin:0 auto;max-width:100%;height:auto">`;
-  const block = `<aside aria-label="Anzeige" style="max-width:760px;margin:40px auto 8px;padding:0 16px;text-align:center"><div style="font-size:12px;color:#9a9a9a;margin-bottom:4px">Anzeige</div><a href="${escapeHtml(href)}" rel="sponsored nofollow noopener" target="_blank">${bild}</a></aside>\n`;
+  return `<aside aria-label="Anzeige" style="max-width:760px;margin:40px auto 8px;padding:0 16px;text-align:center"><div style="font-size:12px;color:#9a9a9a;margin-bottom:4px">Anzeige</div><a href="${escapeHtml(href)}" rel="sponsored nofollow noopener" target="_blank">${bild}</a></aside>\n`;
+}
+
+function mitWerbung(pfad, inhalt) {
+  if (!WERBUNG || !pfad.endsWith(".html") || OHNE_WERBUNG.has(pfad) || !inhalt.includes("<footer>")) return inhalt;
+  const art = seitenArt(pfad);
   const i = inhalt.lastIndexOf("<footer>");
-  return inhalt.slice(0, i) + block + inhalt.slice(i);
+  let neu = inhalt.slice(0, i) + werbeBlock(art) + inhalt.slice(i);
+  // Textlink im Fuß, vor Impressum/Datenschutz
+  const text = WERBUNG.cfg.textlink;
+  if (text && neu.includes('<span class="recht">')) {
+    const href = `${WERBUNG.cfg.link}&aff_sub2=${encodeURIComponent(art + "-text")}`;
+    neu = neu.replace('<span class="recht">', `<span class="anzeige-text">Anzeige: <a href="${escapeHtml(href)}" rel="sponsored nofollow noopener" target="_blank" style="color:inherit">${escapeHtml(text)}</a></span><span class="recht">`);
+  }
+  return neu;
 }
 
 async function schreibeWennGeaendert(pfad, roh) {
@@ -1755,6 +1771,7 @@ ${kopfbereich()}
       )
       .join("\n    ")}
   </div>
+  ${werbeBlock("genre-mitte")}
   ${
     liste("/thema/").length
       ? `<section class="verwandt" id="themen"><h2>Themen</h2><div class="jahrzehnte">${liste("/thema/")
@@ -2443,7 +2460,6 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .genre-kachel:hover{border-color:var(--accent);transform:translateY(-2px)}
 .genre-kachel b{font-size:15px;font-weight:600}
 .genre-kachel span{font-size:12px;color:var(--text-dim)}
-.genre-mehr{display:none;margin-top:10px;width:100%;padding:11px;border-radius:10px;border:1px solid #2e2e2e;background:#1a1a1a;color:var(--text);font-size:14px;font-family:inherit;cursor:pointer}
 .jahrzehnte{display:flex;flex-wrap:wrap;gap:8px}
 .jahrzehnte a{display:inline-flex;align-items:baseline;gap:6px;padding:9px 14px;border-radius:999px;background:#1c1c1c;border:1px solid #2e2e2e;color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
 .jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
@@ -2476,8 +2492,6 @@ main#inhalt{max-width:none;margin:0;padding:0}
   .genre-raster{grid-template-columns:repeat(2,1fr);gap:8px}
   .genre-kachel{padding:12px 14px}
   .top-strip{padding:0 14px 10px 26px}
-  .genre-raster:not(.alle) .extra{display:none}
-  .genre-mehr{display:block}
   .top-kachel{grid-template-columns:auto 108px}
   .top-kachel img{width:108px;height:162px}
   .top-kachel .platz{font-size:88px;margin-right:-12px}
@@ -2500,11 +2514,10 @@ ${specialBlock(thema)}
 ${reihe("Neu dazugekommen", neu, "/neu")}
 
 <section class="block">
-  <h2>Nach Genre stöbern</h2>
+  <h2>Nach Genre stöbern <a class="mehr" href="/genre" aria-label="Alle ${genres.length} Genres ansehen">alle ${genres.length} ansehen</a></h2>
   <div class="genre-raster">
-    ${genres.map(([name, n], i) => `<a class="genre-kachel${i >= 10 ? " extra" : ""}" href="${genreSeitenLink(name)}"><b>${escapeHtml(name)}</b><span>${zahl(n)} Filme</span></a>`).join("\n    ")}
+    ${genres.slice(0, 6).map(([name, n]) => `<a class="genre-kachel" href="${genreSeitenLink(name)}"><b>${escapeHtml(name)}</b><span>${zahl(n)} Filme</span></a>`).join("\n    ")}
   </div>
-  ${genres.length > 10 ? `<button type="button" class="genre-mehr" onclick="this.previousElementSibling.classList.add('alle');this.remove()">Alle ${genres.length} Genres anzeigen</button>` : ""}
 </section>
 
 ${
@@ -2516,30 +2529,14 @@ ${
     : ""
 }
 
+${werbeBlock("start-mitte")}
 <section class="block">
-  <h2>Filme aus jedem Jahrzehnt</h2>
-  <div class="jahrzehnte">
-    ${jahrzehnte.map(([d, n]) => `<a href="/jahrzehnt/${d}er">${d}er<span>${zahl(n)}</span></a>`).join("\n    ")}
-  </div>
-</section>
-
-<section class="block entdecken">
-  ${LISTEN.length ? `<h2>Bestenlisten <a class="mehr" href="/liste" aria-label="Alle Bestenlisten ansehen">alle ansehen</a></h2>
-  <div class="jahrzehnte">
-    ${LISTEN.map((l) => `<a href="/liste/${l.slug}">${escapeHtml(l.kurz)}</a>`).join("\n    ")}
-  </div>` : ""}
-  <h2>Themen <a class="mehr" href="/genre#themen" aria-label="Alle Themen ansehen">alle ansehen</a></h2>
-  <div class="jahrzehnte">
-    ${THEMEN.map((t) => `<a href="/thema/${t.slug}">${escapeHtml(t.name)}<span>${zahl(t.filme.length)}</span></a>`).join("\n    ")}
-  </div>
-  <h2>Schauspieler mit den meisten Filmen <a class="mehr" href="/${PERSON_DIR}" aria-label="Alle Schauspieler und Regie ansehen">alle ansehen</a></h2>
-  <div class="jahrzehnte">
-    ${[...PERSONEN.values()]
-      .filter((p) => p.spielt > 0)
-      .sort((a, b) => b.filme.length - a.filme.length)
-      .slice(0, 16)
-      .map((p) => `<a href="/${PERSON_DIR}/${p.slug}">${escapeHtml(p.name)}<span>${zahl(p.filme.length)}</span></a>`)
-      .join("\n    ")}
+  <h2>Mehr entdecken</h2>
+  <div class="genre-raster">
+    <a class="genre-kachel" href="/genre#jahrzehnte"><b>Jahrzehnte</b><span>${jahrzehnte.length} Jahrzehnte</span></a>
+    ${LISTEN.length ? `<a class="genre-kachel" href="/liste"><b>Bestenlisten</b><span>${LISTEN.length} Listen</span></a>` : ""}
+    <a class="genre-kachel" href="/genre#themen"><b>Themen</b><span>${THEMEN.length} Themen</span></a>
+    <a class="genre-kachel" href="/${PERSON_DIR}"><b>Schauspieler &amp; Regie</b><span>${zahl(PERSONEN.size)} Personen</span></a>
   </div>
   <p class="quellen-hinweis">Alle Filme stammen aus ${KANAELE.size} geprüften YouTube-Kanälen – die größten sind ${(() => {
     const k = [...KANAELE.values()].filter((x) => x.seite).slice(0, 4).map((x) => `<a href="/${KANAL_DIR}/${x.slug}">${escapeHtml(x.name)}</a>`);

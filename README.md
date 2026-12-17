@@ -1028,6 +1028,10 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 
 ---
 
+## Startseite aufgeräumt (17.12.2026)
+
+„Nach Genre stöbern“ zeigt 6 Genres und „alle 18 ansehen“ (→ /genre) statt 10 plus Aufklappknopf. Die vier Abschnitte Jahrzehnte, Bestenlisten, Themen und „Schauspieler mit den meisten Filmen“ (zusammen rund 90 Links) sind ersetzt durch einen Block „Mehr entdecken“ mit vier Kacheln (Jahrzehnte → /genre#jahrzehnte, Bestenlisten → /liste, Themen → /genre#themen, Schauspieler & Regie → /person). Die Einzel-Links stehen weiter auf /genre, /liste und /person.
+
 ## Werbung: NordVPN-Partnerbanner (17.12.2026)
 
 Ein als „Anzeige“ gekennzeichnetes Banner vor dem Fuß jeder Seite (auf Filmseiten unter „Ähnliche Filme“, weit weg vom Player). Nicht auf Impressum, Datenschutz, 404 und /alle.
@@ -1036,6 +1040,8 @@ Ein als „Anzeige“ gekennzeichnetes Banner vor dem Fuß jeder Seite (auf Film
 - **Banner tauschen:** neue Drive-Nummern aus dem NordVPN-Ordner „Promo material → Banners“ eintragen (z. B. Generic/de/v2 oder eine Saisonkampagne mit Zeitraum). `scripts/fetch-werbung.js` (Scan-Schritt vor build-site.js) lädt fehlende Bilder nach `werbung/<nummer>.jpg` und prüft Format, Größe und höchstens 300 KB; Fehler ändern nichts.
 - **Warum kein Ad-Tag (JavaScript/iFrame) von NordVPN:** Die Ad-Gruppen im Partnerkonto waren am 17.12.2026 leer (Global 728x90) oder enthielten nur „inaktive Angebotsdateien“; dem Angebot NordVPN sind im Partnersystem keine Werbemittel zugeordnet. Ein Ad-Tag lädt außerdem ein Skript/iFrame von go.nordvpn.com bei jedem Seitenaufruf (Einwilligung nötig, PageSpeed). Das eigene Bild lädt nichts Fremdes; Daten gehen erst beim Klick an NordVPN.
 - **Technik:** `<picture>` – Handy 300x250, ab 760 px 728x90, nur das passende Format wird geladen, `loading="lazy"`, feste Maße (kein Springen). `rel="sponsored nofollow noopener"`. Datenschutzerklärung Abschnitt 6 enthält einen Absatz zu Partnerlinks, solange Werbung aktiv ist.
+- **Weitere Plätze (seit 17.12.2026 abends):** `werbeBlock(art)` zusätzlich mitten auf der Startseite (nach „Top 10“, `start-mitte`) und auf /genre (nach den Genre-Karten, `genre-mitte`); Textlink im Fuß vor Impressum/Datenschutz (`textlink` in der Konfiguration, `aff_sub2=<seitenart>-text`).
+- **Verfügbare Größen bei NordVPN** (Drive: Banners → Generic → de → v2): 160x600, 300x50, 300x250, 300x600, 320x50, 728x90, 970x90, 970x250, 1200x628, 1200x1200, 1500x300. Genutzt werden 300x250 und 728x90; Hochformate passen nicht, weil die Seiten keine Seitenleiste haben.
 - **NordVPN-Regeln (Partnerkonto):** keine Pop-ups/-unders, keine Anreize für Klicks, keine Google-Anzeigen auf „NordVPN“, „NordVPN“ nicht im Domainnamen, nichts auf Seiten mit illegalem Filesharing. Nicht als „Filme im Ausland entsperren“ bewerben.
 
 ## Offene Punkte
