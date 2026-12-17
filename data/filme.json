@@ -265098,10 +265098,7 @@
     "plausibelVersion": 4,
     "voteCount": 47,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "gesperrt_de",
-    "nichtVerfuegbarSeit": "2026-12-15"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "n5YbURsDhOk",
@@ -266090,10 +266087,7 @@
     "plausibelVersion": 4,
     "voteCount": 31,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "gesperrt_de",
-    "nichtVerfuegbarSeit": "2026-12-15"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "vWWmdJfr2fw",
@@ -360031,7 +360025,10 @@
     "fsk": "6",
     "voteCount": 10,
     "stimmenStand": "2026-12-02",
-    "slug": "rettet-das-santaland"
+    "slug": "rettet-das-santaland",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-17"
   },
   {
     "videoId": "d7kWLGFXfgE",
@@ -393502,5 +393499,379 @@
     "fsk": null,
     "angabenQuelle": "youtube",
     "slug": "winter-liebe-und-goldene-weihnachten-five-gold-rings"
+  },
+  {
+    "videoId": "u_trWDaBhKU",
+    "youtubeTitle": "Ihre Ferien werden zum blutigen Albtraum: Found Dead - Urlaub in der Hölle (2022) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/u_trWDaBhKU/hqdefault.jpg",
+    "duration": "PT1H22M56S",
+    "publishedAt": "2026-12-17T19:15:32Z",
+    "channelName": "Screamtime",
+    "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA",
+    "tmdbId": 1035705,
+    "title": "Found Dead - Urlaub in der Hölle",
+    "originalTitle": "8 Found Dead",
+    "overview": "Ein erholsamer Urlaub sollte es für Carrie, ihren Freund und ein weiteres Pärchen werden. Doch der Ausflug zu einem abgelegenen Ferienhaus entpuppt sich als wahrer Horrortrip. Als sie dort auf ein älteres Ehepaar treffen, das behauptet, die Hütte ebenfalls gemietet zu haben, merken Carrie und ihr Freund schnell, dass mit ihnen nicht zu spaßen ist. Der Wahnsinn zieht langsam in die kleine Unterkunft ein und das Blutbad beginnt.",
+    "releaseDate": "2023-09-08",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nqRCa65Hw9MLGmXKHnSmwwTtaZP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/itM9IF5H0CASYtYuHc53PWWWgQ8.jpg",
+    "voteAverage": 4.7,
+    "genreIds": [
+      27,
+      53
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 83,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Nancy Linehan Charles",
+      "Alisha Soper",
+      "Laura Buckles",
+      "Jenny Tran",
+      "Tim Simek"
+    ],
+    "director": [
+      "Travis Greene"
+    ],
+    "writer": [
+      "Jonathan Buchanan"
+    ],
+    "fsk": null,
+    "voteCount": 15,
+    "stimmenStand": "2026-12-17",
+    "slug": "found-dead-urlaub-in-der-hoelle"
+  },
+  {
+    "videoId": "JP5BSDxDwT8",
+    "youtubeTitle": "🪽Sophie - Engel des Todes | Horror, Mystery | Ganzer Film Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/JP5BSDxDwT8/hqdefault.jpg",
+    "duration": "PT1H24M41S",
+    "publishedAt": "2026-12-17T14:00:32Z",
+    "channelName": "Filmalarm",
+    "channelId": "UCFOSAYaXLPMdruA2oUpo0yg",
+    "tmdbId": 585358,
+    "title": "Sophie - Engel des Todes",
+    "originalTitle": "Il Carillon",
+    "overview": "In The Music Box verliert die sechsjährige Sophie auf tragische Weise beide Elternteile. Ihre Tante Annabelle übernimmt das Sorgerecht und zieht mit ihr in ein altes viktorianisches Anwesen, in dem die beiden eine seltsame Musikbox entdecken.",
+    "releaseDate": "2018-07-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/h2SEFrLRR2zIUJF6PA8CkuFOWc4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ikQTCv0EftIfU7IPhrMDZ3lUijy.jpg",
+    "voteAverage": 4.333,
+    "genreIds": [
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 134 (Suchbegriff: \"Sophie - Engel des Todes\")",
+    "runtime": 83,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Rachel Daigh",
+      "Antonio Lujak",
+      "Antonella Salvucci",
+      "Cearl Pepper",
+      "Fiona Whitelaw"
+    ],
+    "director": [
+      "John Real"
+    ],
+    "writer": [
+      "Adriana Marzagalli",
+      "John Real"
+    ],
+    "fsk": null,
+    "voteCount": 60,
+    "stimmenStand": "2026-12-17",
+    "slug": "sophie-engel-des-todes"
+  },
+  {
+    "videoId": "3u79eXA8LVc",
+    "youtubeTitle": "Urlaub vom Himmel - Here Comes Mr. Jordan (1941) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/3u79eXA8LVc/hqdefault.jpg",
+    "duration": "PT1H34M15S",
+    "publishedAt": "2026-12-17T15:00:03Z",
+    "channelName": "Comfy Movies",
+    "channelId": "UCMJcQ2tSjxO9ea5h0GWSTVw",
+    "tmdbId": 38914,
+    "title": "Urlaub vom Himmel",
+    "originalTitle": "Here Comes Mr. Jordan",
+    "overview": "Der Boxer Joe Pendleton befindet sich auf dem Weg zu einem Meisterschaftskampf, als er bei einem Flugzeugunglück ums Leben kommt. Eigentlich sollte Joe jedoch bei dem Unfall gar nicht sterben, er wurde versehentlich von einem übereifrigen Engel viel zu früh in den Himmel geholt. Nun muss Mr. Jordan, der Vorgesetzte des Engels, Joe einen neuen Körper suchen und ihm noch eine Chance auf den Titel geben. Auf dem Weg zu seinem neuen Heim trifft Joe eine idealistische junge Frau, zu der er sich sofort hingezogen fühlt und die ihm über das Boxen hinaus einen Grund zum Leben gibt.",
+    "releaseDate": "1941-08-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ojQFKHq3NDy4K2rzlwC3AaNdr0h.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sl0tLI7ThQI6PEho6nNvO2wBgcn.jpg",
+    "voteAverage": 7,
+    "genreIds": [
+      35,
+      14,
+      10749
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Robert Montgomery",
+      "Evelyn Keyes",
+      "Claude Rains",
+      "Rita Johnson",
+      "Edward Everett Horton"
+    ],
+    "director": [
+      "Alexander Hall"
+    ],
+    "writer": [
+      "Sidney Buchman",
+      "Seton I. Miller"
+    ],
+    "fsk": "6",
+    "fskQuelle": "wikidata",
+    "voteCount": 130,
+    "stimmenStand": "2026-12-17",
+    "slug": "urlaub-vom-himmel"
+  },
+  {
+    "videoId": "D2WmIbU1t9U",
+    "youtubeTitle": "Vollmond im September - Dancing at the Harvest Moon (2002) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/D2WmIbU1t9U/hqdefault.jpg",
+    "duration": "PT1H28M42S",
+    "publishedAt": "2026-12-17T17:00:21Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": 108019,
+    "title": "Harvest Moon - Vollmond im September",
+    "originalTitle": "Dancing at the Harvest Moon",
+    "overview": "Nach 25 Jahren Ehe erwischt Maggie Webber ihren Mann mit einer Anderen. Sie stellt ihn zur Rede, und er gesteht, dass er eine Andere liebt. Wie sich herausstellt, ist dies nicht seine erste Affäre. Maggie beschließt, ihn zu verlassen, und sie geht zurück nach Little Bear Lake, wo sie mit 18 ihre erste große Liebe Patrick kennengelernt hat. Sie erfährt, daß Patrick ein Jahr nach ihrer Begegnung geheiratet hat und auch schon vor vielen Jahren gestorben ist. Sein Sohn John ist ihm aber sehr ähnlich. Da das Tanzcafé von damals leersteht, nimmt Maggie eine berufliche Auszeit, um es zu renovieren und neu zu eröffnen. Hierbei kommt sie langsam John, der bei den Arbeiten mit vor Ort ist, immer näher.",
+    "releaseDate": "2002-10-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fmsjRmp6HfXsL1ih3XXH9Te2Lbk.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iqLAJ66gOtJqvXw1F2868y1FfJ9.jpg",
+    "voteAverage": 7,
+    "genreIds": [
+      18,
+      10749,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 121 (Suchbegriff: \"Vollmond im September - Dancing at the Harvest Moon\")",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jacqueline Bisset",
+      "Eric Mabius",
+      "Susan Anspach",
+      "Nan Martin",
+      "Eugene Roche"
+    ],
+    "director": [
+      "Bobby Roth"
+    ],
+    "writer": [
+      "K.C. McKinnon"
+    ],
+    "fsk": null,
+    "voteCount": 7,
+    "stimmenStand": "2026-12-17",
+    "slug": "harvest-moon-vollmond-im-september"
+  },
+  {
+    "videoId": "puEOAP35i00",
+    "youtubeTitle": "LEGENDÄRER ITALOWESTERN – STIRB ODER TÖTE! mit Peter Lee Lawrence! (Westernfilm auf Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/puEOAP35i00/hqdefault.jpg",
+    "duration": "PT1H34M30S",
+    "publishedAt": "2026-12-17T14:30:23Z",
+    "channelName": "Bronco",
+    "channelId": "UCpypMfxKgMf8uxYjlxKwumA",
+    "tmdbId": 128333,
+    "title": "Stirb oder töte",
+    "originalTitle": "Killer calibro 32",
+    "overview": "Seit eine skrupellose Diebesbande regelmäßig die lokale Postkutsche ausraubt, leben die Einwohner von Carson City in Angst. Um die Schurken zur Strecke zu bringen, engagieren sie den gerissenen Auftragskiller Silver (Peter Lee Lawrence), dem es mit einer List sogar gelingt, die Spur der Bande aufzunehmen. Doch schon bald stellt sich heraus, dass sein Plan weitaus gefährlicher ist, als er selbst vermutet hat.",
+    "releaseDate": "1967-04-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aQ7qpOhAWdw5jEw2jqgCg1UmmrV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f6S6PAatjsEDkS3rD48F1Uk8B4n.jpg",
+    "voteAverage": 5.4,
+    "genreIds": [
+      37
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Peter Lee Lawrence",
+      "Hélène Chanel",
+      "Agnès Spaak",
+      "Alberto Dell'Acqua",
+      "Andrea Bosic"
+    ],
+    "director": [
+      "Alfonso Brescia"
+    ],
+    "writer": [
+      "Lorenzo Gicca Palli"
+    ],
+    "fsk": "18",
+    "voteCount": 18,
+    "stimmenStand": "2026-12-17",
+    "slug": "stirb-oder-toete"
+  },
+  {
+    "videoId": "8IL-FPVbC3Y",
+    "youtubeTitle": "Pegasus vs. Chimera (2012) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/8IL-FPVbC3Y/hqdefault.jpg",
+    "duration": "PT1H26M35S",
+    "publishedAt": "2026-12-17T17:00:03Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 132890,
+    "title": "Pegasus vs. Chimera",
+    "originalTitle": "Pegasus vs. Chimera",
+    "overview": "In den düsteren Schatten einer blutigen Schreckensherrschaft entfesselt der skrupellose Tyrann Orthos durch schwarze Magie das Grauen aus den Tiefen der Unterwelt: die gnadenlose Chimäre. Eine Schneise der Verwüstung und des Todes zieht sich durch das einst friedliche Königreich, als die blutrünstige Bestie jeden in Stücke reißt, der sich ihr in den Weg stellt. Angesichts dieses unaufhaltsamen Albtraums verbünden sich eine verzweifelte Kriegerprinzessin und ein unerschrockener Schmied, um den grausamen Mord an ihrem König zu rächen.",
+    "releaseDate": "2012-09-15",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9LdQDcFVacSO1diDq4KWwJ6LvFX.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vwLmerRQ1r2YnqwqMmB3Fhp0PN1.jpg",
+    "voteAverage": 3.6,
+    "genreIds": [
+      14
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Sebastian Roché",
+      "Nazneen Contractor",
+      "Mimi Kuzyk",
+      "Carlo Rota",
+      "Rae Dawn Chong"
+    ],
+    "director": [
+      "John Bradshaw"
+    ],
+    "writer": [
+      "Jeremy Levy",
+      "Angela Mancuso",
+      "Kevin Commins"
+    ],
+    "fsk": null,
+    "voteCount": 10,
+    "stimmenStand": "2026-12-17",
+    "slug": "pegasus-vs-chimera"
+  },
+  {
+    "videoId": "BCFnkOVUEtg",
+    "youtubeTitle": "Birta rettet das Weihnachtsfest (2021) | Ganzer Film [Deutsch]",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/BCFnkOVUEtg/hqdefault.jpg",
+    "duration": "PT1H25M23S",
+    "publishedAt": "2026-12-17T17:00:07Z",
+    "channelName": "daredo TV",
+    "channelId": "UCxXbH7GLYnpfwcmDxoKIN-g",
+    "tmdbId": 885812,
+    "title": "Birta rettet das Weihnachtsfest",
+    "originalTitle": "Birta",
+    "overview": "Birta hört das Telefongespräch ihrer Mutter mit. Sie sagt einer Freundin, dass sie sich wegen ihrer finanziellen Probleme das Weihnachtsfest der Familie nicht leisten kann. Die starke und verantwortungsbewusste Birta beschließt, einen Weg zu finden, Geld zu sammeln, aber es ist nicht so einfach, wenn man erst 11 Jahre alt ist.",
+    "releaseDate": "2021-08-20",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ognlYvlwCdmiSLhW0NZ9hrF9csW.jpg",
+    "backdropUrl": null,
+    "voteAverage": 6,
+    "genreIds": [
+      18,
+      10751
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kristín Erla Pétursdóttir",
+      "Salka Sól Eyfeld",
+      "Margrét Júlía Reynisdóttir",
+      "Ragga Ragnars",
+      "Harald G. Haraldsson"
+    ],
+    "director": [
+      "Bragi Thor Hinriksson"
+    ],
+    "writer": [
+      "Helga Arnardóttir"
+    ],
+    "fsk": null,
+    "voteCount": 1,
+    "stimmenStand": "2026-12-17",
+    "slug": "birta-rettet-das-weihnachtsfest"
+  },
+  {
+    "videoId": "s6jsZ8qcGBU",
+    "youtubeTitle": "Christopher, der Tannenbaum | ganzer Weihnachtsfilm für Kinder auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/s6jsZ8qcGBU/hqdefault.jpg",
+    "duration": "PT48M1S",
+    "publishedAt": "2026-12-16T15:30:37Z",
+    "channelName": "Kixi - Familienfilme",
+    "channelId": "UC4lbM0AqXtucqPY1ses71Sg",
+    "tmdbId": null,
+    "title": "Christopher, der Tannenbaum",
+    "originalTitle": null,
+    "overview": "Im Tannental stehen viele wunderschöne Tannenbäume. Alle haben denselben Wunsch: einmal am Weihnachtsabend ein gemütliches Heim zu schmücken. Unter ihnen wartet auch der kleine Christopher auf sein Glück: Aber keiner will ihn als Christbaum mitnehmen. Die Jahre vergehen. Christopher wird immer größer und bietet mit seinen reichen Ästen den Tieren des Waldes Unterschlupf und Geborgenheit. Eines Tages wird Christopher doch gefällt. Seine beste Freundin, die Eule Huey, hat Angst, dass er zu Brennholz verarbeitet wird, und macht sich bei Eiseskälte auf den Weg, um Hilfe zu suchen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [
+      "Chris Delaney"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_einbettbar",
+    "nichtVerfuegbarSeit": "2026-12-17",
+    "slug": "christopher-der-tannenbaum"
+  },
+  {
+    "videoId": "BC4sLuE5LQU",
+    "youtubeTitle": "Hast du jemals Angst gehabt? (Hai mai avuto paura?) | Die Jagd | Ganzer Film 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/BC4sLuE5LQU/hqdefault.jpg",
+    "duration": "PT1H36M14S",
+    "publishedAt": "2026-12-16T20:00:23Z",
+    "channelName": "Alle Filme Auf Deutsch",
+    "channelId": "UCBRuxT7iCv9fcEo9s2jR_RA",
+    "tmdbId": null,
+    "title": "Hast du jemals Angst gehabt? (Hai mai avuto paura?)",
+    "originalTitle": null,
+    "overview": "Italien, 1813. In einem kleinen Dorf wird immer wieder Vieh getötet, offenbar bei Vollmond. Die Bewohner vermuten ein wildes Tier und sprechen von einer Bestie. Der junge Orazio beobachtet unterdessen seinen älteren Bruder Giacomo, dessen Verhalten ihm zunehmend rätselhaft erscheint. Der Jugendliche rebelliert und sucht die Zuneigung, die ihm in seinem kühlen aristokratischen Elternhaus fehlt. Als erstmals ein Mensch stirbt, kommt ein Jäger aus den Bergen und beginnt, Wald und Dorf zu durchsuchen. Orazio verfolgt eine andere Spur, die ihn zur Vergangenheit seiner Vorfahren führt. Seine Fragen verknüpfen die Sorge um den Bruder mit dem Unbehagen über die eigene Familie. Das Erwachsenwerden erscheint hier als beunruhigende Begegnung mit Fragen, die sich nicht mehr verdrängen lassen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Justin Korovkin",
+      "Lorenzo Ferrante",
+      "Elisa Pierdominici",
+      "Mirko Frezza",
+      "Marta Richeldi"
+    ],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true,
+    "angabenQuelle": "youtube"
   }
 ]

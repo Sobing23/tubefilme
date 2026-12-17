@@ -1,46 +1,58 @@
 [
   {
-    "videoId": "_FsPgWtu6e8",
-    "youtubeTitle": "PACKENDER THRILLER! ⚠️ | Sie kehrte auf die Familienranch zurück, um Rache zu nehmen | Ganzer Film",
-    "suchbegriff": "PACKENDER THRILLER! ⚠️",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Die Abrechnung\" aus der Beschreibung ohne Jahr/Besetzung",
-    "tmdbTopKandidat": {
-      "id": 153641,
-      "title": "Die Abrechnung",
-      "release_date": "1970-01-31"
-    }
+    "videoId": "eFbiQlgBKBM",
+    "youtubeTitle": "Diesen Hexen-Horror muss man gesehen haben: The Witch: Revenge (2024) (HD)",
+    "suchbegriff": "Конотопська відьма",
+    "erwartetesJahr": "2024",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
   },
   {
-    "videoId": "s6jsZ8qcGBU",
-    "youtubeTitle": "Christopher, der Tannenbaum | ganzer Weihnachtsfilm für Kinder auf Deutsch",
-    "suchbegriff": "Christopher, der Tannenbaum",
+    "videoId": "DL0KGs2PsZs",
+    "youtubeTitle": "Ein misslungener Raub wird zur Todesfalle! Filme deutsch komplet 4K",
+    "suchbegriff": "Ein misslungener Raub wird zur Todesfalle! Filme deutsch komplet 4K",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
   },
   {
-    "videoId": "BC4sLuE5LQU",
-    "youtubeTitle": "Hast du jemals Angst gehabt? (Hai mai avuto paura?) | Die Jagd | Ganzer Film 4K",
-    "suchbegriff": "Hast du jemals Angst gehabt?",
+    "videoId": "EqZRkxXgKYU",
+    "youtubeTitle": "Running Hero | 1990 | Actionfilm | Deutsch",
+    "suchbegriff": "Running Hero",
+    "erwartetesJahr": "1990",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "7BnBZ6KTso0",
+    "youtubeTitle": "🔥 SPANNUNG, ACTION UND KRIMINALITÄT in einem Film | The Chaser | Ganzer Film auf Deutsch kostenlos",
+    "suchbegriff": "SPANNUNG, ACTION UND KRIMINALITÄT in einem Film",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Suchbegriff \"Die Jagd\" ohne Jahr/Besetzung -- Rest des Titels (\"hast jemals angst gehabt\") fehlt im Treffer",
+    "grund": "Ein-Wort-Titel \"The Chaser\" aus der Beschreibung ohne Jahr/Besetzung",
     "tmdbTopKandidat": {
-      "id": 103663,
-      "title": "Die Jagd",
-      "release_date": "2012-10-25"
+      "id": 13855,
+      "title": "The Chaser",
+      "release_date": "2008-02-14"
     }
   },
   {
-    "videoId": "M0hvncJKLdM",
-    "youtubeTitle": "😱 SIE WOLLTE NUR IHR BABY BESCHÜTZEN… DOCH DIE GEFAHR KOMMT IMMER NÄHER! | Thriller | Ganzer Film",
-    "suchbegriff": "SIE WOLLTE NUR IHR BABY BESCHÜTZEN… DOCH DIE GEFAHR KOMMT IMMER NÄHER!",
+    "videoId": "aaWkWrOLY0w",
+    "youtubeTitle": "🌊 SIE WERDEN ES NICHT BEREUEN! 🔥 Packende Science-Fiction mit Millionen Klicks | Ganzer Film",
+    "suchbegriff": "SIE WERDEN ES NICHT BEREUEN! 🔥 Packende Science-Fiction mit Millionen Klicks",
     "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 0 min, Video 86 min)",
+    "grund": "Ein-Wort-Titel \"Sunfall\" aus der Beschreibung ohne Jahr/Besetzung",
     "tmdbTopKandidat": {
-      "id": 1312067,
-      "title": "Who's Stalking My Family?",
-      "release_date": "2024-11-07"
+      "id": 1160321,
+      "title": "Sunfall",
+      "release_date": "2024-09-09"
     }
+  },
+  {
+    "videoId": "IJk_yPZtwVw",
+    "youtubeTitle": "Der Advokat des Teufels - The Advocate's Devil (1997) | Ganzer Film auf Deutsch",
+    "suchbegriff": "Der Advokat des Teufels - The Advocate's Devil",
+    "erwartetesJahr": "1997",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
   }
 ]
