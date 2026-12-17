@@ -11982,5 +11982,15 @@
     "title": "Die drei Wahrheiten",
     "tmdbId": 373281,
     "channelName": "CineCult Reloaded"
+  },
+  {
+    "datum": "2026-12-17",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: weder Titel, Originaltitel, Besetzung noch Alternativtitel passen -- wird neu gesucht",
+    "videoId": "eFbiQlgBKBM",
+    "youtubeTitle": "Diesen Hexen-Horror muss man gesehen haben: The Witch: Revenge (2024) (HD)",
+    "title": "রিভেঞ্জ",
+    "tmdbId": 1020199,
+    "channelName": "Screamtime"
   }
 ]

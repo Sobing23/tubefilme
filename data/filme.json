@@ -3909,7 +3909,10 @@
     "plausibelVersion": 4,
     "voteCount": 323,
     "stimmenStand": "2026-12-01",
-    "fskQuelle": "wikidata"
+    "fskQuelle": "wikidata",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-17"
   },
   {
     "videoId": "x-VSbnuK6yQ",
@@ -17216,7 +17219,10 @@
     "runtime": 118,
     "plausibelVersion": 4,
     "voteCount": 193,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-17"
   },
   {
     "videoId": "26Pl0MAmJ2M",
@@ -277361,12 +277367,12 @@
     "fskQuelle": "wikidata"
   },
   {
-    "videoId": "vMUbe-NeK1s",
-    "youtubeTitle": "WESTERN MEISTERWERK - SIE KAMEN NACH CORDURA | WESTERN LEGENDENFILM über Mut und Wahrheit",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/vMUbe-NeK1s/hqdefault.jpg",
+    "videoId": "IVYQRxl8xMg",
+    "youtubeTitle": "Sie kamen nach Cordura | Western Spielfilm | kompletter Film | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/IVYQRxl8xMg/hqdefault.jpg",
     "duration": "PT1H42M35S",
     "publishedAt": "2026-03-30T17:30:00Z",
-    "channelName": "Dzango",
+    "channelName": "Sony Pics at Home DE",
     "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
     "tmdbId": 46884,
     "title": "Sie kamen nach Cordura",
@@ -321774,33 +321780,6 @@
     "overviewQuelle": "youtube"
   },
   {
-    "videoId": "5zNAVeNwqw0",
-    "youtubeTitle": "😱 Sie werden das Ende nicht erwarten! Ein Ex-Polizist jagt einen brutalen Mörder | Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/5zNAVeNwqw0/hqdefault.jpg",
-    "duration": "PT1H51M46S",
-    "publishedAt": "2026-10-29T14:29:56Z",
-    "channelName": "KinoWelt Deutsch",
-    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
-    "tmdbId": null,
-    "title": "The Chaser",
-    "originalTitle": null,
-    "overview": "Ein spannungsgeladener südkoreanischer Krimi, der den Zuschauer in eine Welt voller gefährlicher Geheimnisse, rätselhafter Verschwindenlassen und einer verzweifelten Suche nach der Wahrheit entführt. Im Mittelpunkt steht Jun-ho, ein ehemaliger Ermittler, der heute als Zuhälter arbeitet und mit erheblichen finanziellen Problemen zu kämpfen hat. Vor Kurzem sind mehrere seiner Frauen spurlos verschwunden – und haben ihre Schulden unbeglichen hinterlassen. Zunächst geht er davon aus, dass sie einfach abgehauen sind, doch bald erkennt er ein beunruhigendes Muster: Alle vermissten Frauen hatten sich mit demselben Kunden getroffen. Als Jun-ho erfährt, dass eine seiner Frauen gerade auf dem Weg zu diesem geheimnisvollen Mann ist, beginnt er auf eigene Faust zu ermitteln. Was als routinemäßige Suche nach Vermissten beginnt, entwickelt sich rasch zu einem gefährlichen Wettlauf gegen die Zeit. Jede",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "the-chaser-2",
-    "kopfzeileGeprueft": true
-  },
-  {
     "videoId": "eCSMXvOBV8U",
     "youtubeTitle": "WarHunt - Hexenjäger (ACTION HORROR mit MICKEY ROURKE, ganzer Film Deutsch, Filme Deutsch komplett)",
     "youtubeThumbnail": "https://i.ytimg.com/vi/eCSMXvOBV8U/hqdefault.jpg",
@@ -350668,7 +350647,10 @@
     "fsk": "6",
     "slug": "der-kapitaen",
     "voteCount": 5,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-17"
   },
   {
     "videoId": "Wovh_BFFvm8",
@@ -391934,32 +391916,6 @@
     "slug": "adormidera-festung-des-verrats"
   },
   {
-    "videoId": "PteHPQ9DIdo",
-    "youtubeTitle": "Sieben goldene Männer | Vertrauen hat seinen Preis | Ganzer Film HD",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/PteHPQ9DIdo/hqdefault.jpg",
-    "duration": "PT1H31M12S",
-    "publishedAt": "2026-12-11T18:00:18Z",
-    "channelName": "Deutsch Film Hub",
-    "channelId": "UCMdvU2xCSxMUJKbwq5zEC4Q",
-    "tmdbId": null,
-    "title": "Sieben goldene Männer",
-    "originalTitle": null,
-    "overview": "In Genf bereitet ein internationales Spezialistenteam den Diebstahl von sieben Tonnen Gold aus einer Schweizer Bank vor. Albert, der Professor genannt wird, koordiniert seine Männer über Funk und setzt auf präzise Vorbereitung. Georgia nimmt eine wichtige Stellung in seiner Organisation ein, während die Gruppe unbemerkt zum Tresorraum vordringen muss. Jeder Arbeitsschritt hängt vom nächsten ab, und schon eine kleine Störung kann alles verändern. Menschliche Gier lässt sich dabei weniger leicht berechnen als technische Hindernisse. Mit Rossana Podestà, Philippe Leroy, Gastone Moschin und Gabriele Tinti.",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "sieben-goldene-maenner"
-  },
-  {
     "videoId": "8fkZ2N_X7AE",
     "youtubeTitle": "Zurückgelassen | Adam Sandler | KOMÖDIE | Ganzer Film | Film Komplett auf Deutsch",
     "youtubeThumbnail": "https://i.ytimg.com/vi/8fkZ2N_X7AE/hqdefault.jpg",
@@ -392097,7 +392053,10 @@
     "fsk": null,
     "videoJahr": 1959,
     "angabenQuelle": "youtube",
-    "slug": "heinz-erhardt-natuerlich-die-autofahrer"
+    "slug": "heinz-erhardt-natuerlich-die-autofahrer",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-17"
   },
   {
     "videoId": "oUK83BC75nw",
@@ -393164,42 +393123,8 @@
     "writer": [],
     "fsk": null,
     "overviewQuelle": "youtube",
-    "slug": "bad-connection"
-  },
-  {
-    "videoId": "eFbiQlgBKBM",
-    "youtubeTitle": "Diesen Hexen-Horror muss man gesehen haben: The Witch: Revenge (2024) (HD)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/eFbiQlgBKBM/hqdefault.jpg",
-    "duration": "PT1H31M27S",
-    "publishedAt": "2026-12-15T19:15:40Z",
-    "channelName": "Screamtime",
-    "channelId": "UC2-PuWZmDRDJJRNWfZhxTpA",
-    "tmdbId": null,
-    "title": "Revenge",
-    "originalTitle": null,
-    "overview": "Olena ist eine uralte Hexe aus der ukrainischen Stadt Konotop. Weil sie sich in den sterblichen Andriy verliebt hat, lässt sie ihre übernatürlichen Kräfte hinter sich und hofft auf eine gemeinsame Zukunft mit ihm. Doch mit dem Beginn des Krieges zerbricht ihr Leben: Russische Soldaten besetzen die Stadt und ermorden ihren Verlobten.",
-    "releaseDate": "2024-01-01",
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [
-      "Tetiana Malkova",
-      "Taras Tsimbalyuk",
-      "Olena Khokhlatkina",
-      "Pavel Vishnyakov"
-    ],
-    "director": [
-      "Andriy Kolesnyk"
-    ],
-    "writer": [],
-    "fsk": null,
-    "videoJahr": 2024,
-    "angabenQuelle": "youtube",
-    "slug": "revenge-2"
+    "slug": "bad-connection",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "FyrS9GO2-JI",
@@ -393297,39 +393222,12 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "bei-einbruch-der-dunkelheit"
-  },
-  {
-    "videoId": "aMwCowE37kY",
-    "youtubeTitle": "Die Wahrheit - The Truth (1961) | Ganzer Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/aMwCowE37kY/hqdefault.jpg",
-    "duration": "PT2H7M51S",
-    "publishedAt": "2026-12-13T17:00:00Z",
-    "channelName": "CineCult Reloaded",
-    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
-    "tmdbId": null,
-    "title": "Die Wahrheit - The Truth",
-    "originalTitle": null,
-    "overview": "In einer Pariser Wohnung liegt der gefeierte Dirigent Gilbert Tellier tot in seinem Blut, erschossen aus nächster Nähe, während seine ehemalige Geliebte Dominique Marceau bewusstlos durch ausströmendes Gas dem Tod nur knapp entkommt. Was folgt, ist ein erbarmungsloser Mordprozess, der tief in die Abgründe menschlicher Obsession, Eifersucht und moralischer Vernichtung blickt. In Rückblenden enthüllt Die Wahrheit (La Vérité) das tödliche Psychospiel zwischen der unberechenbaren Dominique und dem Mann, den sie einst ihrer eigenen Schwester entriss. Getrieben von Zurückweisung, Demütigung und verzweifelter Leidenschaft verwandelt sich eine zerstörerische Affäre in ein blutiges Verbrechen, bei dem die Grenze zwischen Affekttat und kaltblütigem Mord verschwimmt. Im klaustrophobischen Gerichtssaal zerreißen Ankläger und Zeugen das Leben der Angeklagten Stück für Stück, während das Schafott als ",
-    "releaseDate": "1961-01-01",
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "videoJahr": 1961,
-    "angabenQuelle": "youtube",
-    "slug": "die-wahrheit-the-truth"
+    "slug": "bei-einbruch-der-dunkelheit",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "TLFzrlz-ZiE",
-    "youtubeTitle": "Wenn eine Schülerin über Leichen geht, um Ballkönigin zu werden! | spannungsreicher Thriller",
+    "youtubeTitle": "Du MUSST diesen Film schauen, wenn du Psycho-Thriller liebst! | Mean Queen",
     "youtubeThumbnail": "https://i.ytimg.com/vi/TLFzrlz-ZiE/hqdefault.jpg",
     "duration": "PT1H27M15S",
     "publishedAt": "2026-12-15T18:00:14Z",
@@ -393352,5 +393250,257 @@
     "writer": [],
     "fsk": null,
     "titelUnsicher": true
+  },
+  {
+    "videoId": "aMwCowE37kY",
+    "youtubeTitle": "Die Wahrheit - The Truth (1961) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/aMwCowE37kY/hqdefault.jpg",
+    "duration": "PT2H7M51S",
+    "publishedAt": "2026-12-13T17:00:00Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 61711,
+    "title": "Die Wahrheit",
+    "originalTitle": "La Vérité",
+    "overview": "Die verführerische Dominique Marceau steht vor Gericht: Sie soll ihren Liebhaber, den Musikstudenten Gilbert, ermordet haben. Schnell wird klar: Der konservative Staats­anwalt will die junge Frau vor allem wegen ihres \"unmoralischen\" Lebenswandels verurteilen. Zeugenaussagen lassen das Bild einer lebens­hungrigen Frau entstehen, die aus der Provinz nach Paris floh und hier vor allem Männerbekanntschaften suchte. Kann Dominiques Verteidiger Guérin das Ruder noch herumreißen?",
+    "releaseDate": "1960-11-02",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/juVLQHyq91hkcVCpibWYlNS0F9a.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/we3XcGn0jgj1tKrsjYCd7P3KLii.jpg",
+    "voteAverage": 7.579,
+    "genreIds": [
+      18,
+      10749
+    ],
+    "matchSource": "wikidata",
+    "matchConfidence": "hoch",
+    "runtime": 127,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Brigitte Bardot",
+      "Sami Frey",
+      "Charles Vanel",
+      "Louis Seigner",
+      "Paul Meurisse"
+    ],
+    "director": [
+      "Henri-Georges Clouzot"
+    ],
+    "writer": [
+      "Simone Drieu",
+      "Henri-Georges Clouzot",
+      "Véra Clouzot"
+    ],
+    "fsk": "18",
+    "voteCount": 221,
+    "stimmenStand": "2026-12-17",
+    "slug": "die-wahrheit"
+  },
+  {
+    "videoId": "MoqPWSTjicw",
+    "youtubeTitle": "EPISCHER FANTASYFILM – DRAGONQUEST: Ein junger Held gegen eine feuerspeiende Bestie (Film Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/MoqPWSTjicw/hqdefault.jpg",
+    "duration": "PT1H46M5S",
+    "publishedAt": "2026-12-16T18:30:37Z",
+    "channelName": "Dzango",
+    "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
+    "tmdbId": 16398,
+    "title": "Dragonquest",
+    "originalTitle": "Dragonquest",
+    "overview": "Wir befinden uns in einem mittelalterlichen Reich, das von dem bösen Zauberer Krill (B. Thompson) und dessen titanischen Feuerdrachen beherrscht wird. Die letzte Hoffnung des unterdrückten Volkes ist der Jüngling Arkadi (D. Arkadi). Die Prophezeiung besagt, dass er eines Tages gegen Krill antreten und dem Reich Frieden bringen wird. Doch Arkadi ist noch weit weg von der Erfüllung der Prophezeiung. Zunächst einmal muss er nämlich eine harte Ausbildung bei einem strengen Meister hinter sich bringen und einige Juwelen finden, die zusammengesetzt ein mächtiges Amulett ergeben. Auf seiner langen und beschwerlichen Reise wird er von einigen Gefährten begleitet, die ihm beistehen wollen.",
+    "releaseDate": "2009-03-31",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6kgPsCrg9su6xod77Z14MAakG83.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uEfN7dVfV3wKZ4ObPgfbaw7TVfp.jpg",
+    "voteAverage": 3.4,
+    "genreIds": [
+      14
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Marc Singer",
+      "Brian Thompson",
+      "Jason Connery",
+      "Daniel Bonjour",
+      "Jennifer Dorogi"
+    ],
+    "director": [
+      "Mark Atkins"
+    ],
+    "writer": [
+      "Brian Brinkman",
+      "Micho Rutare"
+    ],
+    "fsk": null,
+    "voteCount": 31,
+    "stimmenStand": "2026-12-17",
+    "slug": "dragonquest"
+  },
+  {
+    "videoId": "MqqxImTDpJQ",
+    "youtubeTitle": "Plane   Dead – Der Flug in den Tod (2007 | Zombie-Ausbruch an Bord | Ganzer Film | HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/MqqxImTDpJQ/hqdefault.jpg",
+    "duration": "PT1H32M16S",
+    "publishedAt": "2026-12-16T18:15:20Z",
+    "channelName": "ZOMBIEWORLD",
+    "channelId": "UCDD1U4CEvLz6kKuIQwGivdg",
+    "tmdbId": 16126,
+    "title": "Plane Dead: Der Flug in den Tod",
+    "originalTitle": "Flight of the Living Dead",
+    "overview": "Ein Wissenschaftler transportiert seine mit einem üblen Zombie-Virus infizierte Kollegin im Bauch eines normalen Passagierfliegers außer Landes. Unterwegs in einem heftigen Gewittersturm jedoch macht die Dame sich selbständig, überwältigt ihren Bewacher und infiziert Mitfliegende, die ihrerseits rasend vor Blutgier über andere Passagiere herfallen. Während unten am Boden Miltärs den Abschuss der Maschine erwägen, arbeiten die wenigen Überlebenden über den Wolken verzweifelt an einer Gegenstrategie.",
+    "releaseDate": "2007-04-06",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2HvvPprEstcd4LN02j0asGFetT5.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mpUPiSXk8cQsDUk3AygUxFqedjN.jpg",
+    "voteAverage": 4.944,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "David Chisum",
+      "Kristen Kerr",
+      "Richard Tyson",
+      "Kevin J. O'Connor",
+      "Erick Avari"
+    ],
+    "director": [
+      "Scott Thomas"
+    ],
+    "writer": [
+      "Sidney Iwanter",
+      "Scott Thomas",
+      "Mark Onspaugh"
+    ],
+    "fsk": "18",
+    "voteCount": 161,
+    "stimmenStand": "2026-12-17",
+    "slug": "plane-dead-der-flug-in-den-tod"
+  },
+  {
+    "videoId": "OC8QP6KhoS4",
+    "youtubeTitle": "Dirt | 2018 | Kevin Dillon | Actionfilm in voller Länge",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/OC8QP6KhoS4/hqdefault.jpg",
+    "duration": "PT1H41M33S",
+    "publishedAt": "2026-12-16T18:00:20Z",
+    "channelName": "Bigtime",
+    "channelId": "UCMo_16a109pQo75cZOtNObg",
+    "tmdbId": 480823,
+    "title": "Dirt",
+    "originalTitle": "Dirt",
+    "overview": "Der 17-jährige Dez Truss, ist ein geschickter Fahrer und Autodieb, der die volle Verantwortung für seine kleine Schwester trägt. Als er nach einer fulminanten Flucht vor der Polizei festgenommen wird, steht er am Scheideweg seines Lebens. Der fürsorgliche Sergeant Freeman, der in Dez etwas sieht, wendet sich an den ehemaligen Rennchampion Rick Radden, der jetzt sein eigenes Offroad-Rennteam hat. Freeman ist nicht nur der Meinung, dass Dez von der Zusammenarbeit mit dem Radden-Team profitieren würde, sondern er möchte auch, dass Rick und seine Frau Glenda dem Jungen ein Zuhause geben. Widerwillig, aber voller Mitgefühl, nimmt Rick Dez bei sich auf.",
+    "releaseDate": "2018-03-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lWVLxZfPchWNvGHDXZ2TokfMD7K.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/be8kbUlVP90TbjTWfDzNpqfKwlH.jpg",
+    "voteAverage": 6.1,
+    "genreIds": [
+      18,
+      28
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 102,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kevin Dillon",
+      "DeRon Horton",
+      "Christina Moore",
+      "Ntare Guma Mbaho Mwine",
+      "Dominic DeVore"
+    ],
+    "director": [
+      "Alex Ranarivelo"
+    ],
+    "writer": [
+      "John Ducey"
+    ],
+    "fsk": "12",
+    "voteCount": 77,
+    "stimmenStand": "2026-12-17",
+    "slug": "dirt"
+  },
+  {
+    "videoId": "Wb-IQDl02ys",
+    "youtubeTitle": "Die Olsenbande ergibt sich nie - Komödie | 1979 | HD | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Wb-IQDl02ys/hqdefault.jpg",
+    "duration": "PT1H44M59S",
+    "publishedAt": "2026-12-16T14:00:15Z",
+    "channelName": "DEFA Filmwelt",
+    "channelId": "UCSKbHQcEk-42lL--03lbbIw",
+    "tmdbId": 12712,
+    "title": "Die Olsenbande ergibt sich nie",
+    "originalTitle": "Olsen-banden overgiver sig aldrig",
+    "overview": "Neun Monate nach dem letzten missglückten Coup kommt Egon Olsen wieder einmal aus dem Knast. Er hat die Zwangspause genutzt und sich mithilfe eines miteinsitzenden Juristen beachtliches Managerwissen angeeignet. Das will er nun in das letzte Millionensuperding einbringen, um sich und seine treuen Kumpel Benny und Kjeld für alle Zeiten finanziell zu sanieren. Tatsächlich gelingt es Egon, nach einem dreisten Diebstahl gefälschter Unterlagen eines Multikonzerns, als Mehrheitseigner der jungen Olsen-Holding/Olsen-Interest und Olsen-International an illegalen Finanzgeschäften teilzunehmen. Das Ganoventrio schafft es damit bis zur EG-Zentrale nach Brüssel, wo sie so großes Unheil stiften, dass Dänemark in eine Finanzkrise gerät. Ein frecher Tresoreinbruch mit einer ferngesteuerten Spielzeugmaschine sorgt gleich zu Beginn für einen starken Auftakt und zeigt wieder einmal mehr, wie mit schlichten, aber raffinierten Einfällen ausgeklügelte Sicherheitsvorkehrungen ausgehebelt werden.",
+    "releaseDate": "1979-12-26",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yXPibsvHOOCMzblLxlvvRtRLl9K.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uGWxfVncuBII4rqVGRCGuMEnXrG.jpg",
+    "voteAverage": 6.8,
+    "genreIds": [
+      10751,
+      35,
+      80
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 108,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ove Sprogøe",
+      "Morten Grunwald",
+      "Poul Bundgaard",
+      "Kirsten Walther",
+      "Axel Strøbye"
+    ],
+    "director": [
+      "Erik Balling"
+    ],
+    "writer": [
+      "Erik Balling",
+      "Henning Bahs"
+    ],
+    "fsk": "12",
+    "voteCount": 52,
+    "stimmenStand": "2026-12-17",
+    "slug": "die-olsenbande-ergibt-sich-nie"
+  },
+  {
+    "videoId": "OL1WxoxsVig",
+    "youtubeTitle": "Winter, Liebe und goldene Weihnachten - Five Gold Rings | WEIHNACHTSFILM🎄",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/OL1WxoxsVig/hqdefault.jpg",
+    "duration": "PT1H24M",
+    "publishedAt": "2026-12-16T13:00:21Z",
+    "channelName": "myMOVIE",
+    "channelId": "UC3x3L-gXzgPu0AEkkS1vAEw",
+    "tmdbId": null,
+    "title": "Winter, Liebe und goldene Weihnachten - Five Gold Rings",
+    "originalTitle": null,
+    "overview": "Die Malerin Audrey Moss kehrt über die Feiertage in ihre Heimat nach Minnesota zurück. Dort wartet eine letzte Aufgabe ihrer verstorbenen Großmutter auf sie: Innerhalb von neun Tagen soll sie fünf mysteriöse Goldringe an ihre rechtmäßigen Besitzer zurückbringen. Unterstützung bekommt sie von Privatdetektiv Finn O’Sullivan. Zwischen Spurensuche, verschneiten Straßen und Weihnachtsvorbereitungen kommen sich die beiden immer näher. Doch welche Geschichten verbergen sich hinter den Ringen, und kann Audrey ihr Herz für die Liebe öffnen?",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [
+      "Holland Roden",
+      "Nolan Gerard Funk",
+      "Daina Leitold"
+    ],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "slug": "winter-liebe-und-goldene-weihnachten-five-gold-rings"
   }
 ]

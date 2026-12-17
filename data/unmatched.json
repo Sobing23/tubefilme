@@ -1,10 +1,46 @@
 [
   {
-    "videoId": "OL1WxoxsVig",
-    "youtubeTitle": "Winter, Liebe und goldene Weihnachten - Five Gold Rings | WEIHNACHTSFILM🎄",
-    "suchbegriff": "Winter, Liebe und goldene Weihnachten - Five Gold Rings",
+    "videoId": "_FsPgWtu6e8",
+    "youtubeTitle": "PACKENDER THRILLER! ⚠️ | Sie kehrte auf die Familienranch zurück, um Rache zu nehmen | Ganzer Film",
+    "suchbegriff": "PACKENDER THRILLER! ⚠️",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"Die Abrechnung\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 153641,
+      "title": "Die Abrechnung",
+      "release_date": "1970-01-31"
+    }
+  },
+  {
+    "videoId": "s6jsZ8qcGBU",
+    "youtubeTitle": "Christopher, der Tannenbaum | ganzer Weihnachtsfilm für Kinder auf Deutsch",
+    "suchbegriff": "Christopher, der Tannenbaum",
     "erwartetesJahr": null,
     "grund": "kein TMDB-Treffer",
     "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "BC4sLuE5LQU",
+    "youtubeTitle": "Hast du jemals Angst gehabt? (Hai mai avuto paura?) | Die Jagd | Ganzer Film 4K",
+    "suchbegriff": "Hast du jemals Angst gehabt?",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Die Jagd\" ohne Jahr/Besetzung -- Rest des Titels (\"hast jemals angst gehabt\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 103663,
+      "title": "Die Jagd",
+      "release_date": "2012-10-25"
+    }
+  },
+  {
+    "videoId": "M0hvncJKLdM",
+    "youtubeTitle": "😱 SIE WOLLTE NUR IHR BABY BESCHÜTZEN… DOCH DIE GEFAHR KOMMT IMMER NÄHER! | Thriller | Ganzer Film",
+    "suchbegriff": "SIE WOLLTE NUR IHR BABY BESCHÜTZEN… DOCH DIE GEFAHR KOMMT IMMER NÄHER!",
+    "erwartetesJahr": null,
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 0 min, Video 86 min)",
+    "tmdbTopKandidat": {
+      "id": 1312067,
+      "title": "Who's Stalking My Family?",
+      "release_date": "2024-11-07"
+    }
   }
 ]
