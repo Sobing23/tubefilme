@@ -1,6 +1,6 @@
 # tubefilme
 
-> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.645 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 17.12.2026, täglich aktualisiert.
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.650 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 17.12.2026, täglich aktualisiert.
 
 Wichtige Fakten:
 
@@ -47,10 +47,10 @@ Wichtige Fakten:
 - [Filme der 1960er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1960er): 592 Filme
 - [Filme der 1970er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1970er): 653 Filme
 - [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 548 Filme
-- [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 654 Filme
+- [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 655 Filme
 - [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.259 Filme
 - [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.389 Filme
-- [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 851 Filme
+- [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 852 Filme
 
 ## Themen
 
@@ -130,7 +130,7 @@ Wichtige Fakten:
 - [Moviedome](https://www.tubefilme.de/kanal/moviedome): 194 Filme
 - [myMOVIE](https://www.tubefilme.de/kanal/mymovie): 153 Filme
 - [Planet Movies](https://www.tubefilme.de/kanal/planet-movies): 152 Filme
-- [Bigtime](https://www.tubefilme.de/kanal/bigtime): 143 Filme
+- [Bigtime](https://www.tubefilme.de/kanal/bigtime): 144 Filme
 - [Free Films Emotion](https://www.tubefilme.de/kanal/free-films-emotion): 131 Filme
 - [Free Films Action](https://www.tubefilme.de/kanal/free-films-action): 125 Filme
 - [Heimatfilme](https://www.tubefilme.de/kanal/heimatfilme): 119 Filme
@@ -144,9 +144,9 @@ Wichtige Fakten:
 - [Retroflix](https://www.tubefilme.de/kanal/retroflix): 95 Filme
 - [Free Movies Deutschland](https://www.tubefilme.de/kanal/free-movies-deutschland): 94 Filme
 - [Making Legends](https://www.tubefilme.de/kanal/making-legends): 88 Filme
+- [Screamtime](https://www.tubefilme.de/kanal/screamtime): 88 Filme
 - [KinoWelt Deutsch](https://www.tubefilme.de/kanal/kinowelt-deutsch): 87 Filme
-- [Screamtime](https://www.tubefilme.de/kanal/screamtime): 87 Filme
-- [Absolute Action](https://www.tubefilme.de/kanal/absolute-action): 85 Filme
+- [Absolute Action](https://www.tubefilme.de/kanal/absolute-action): 86 Filme
 - [Bulldox](https://www.tubefilme.de/kanal/bulldox): 74 Filme
 - [FFF Kino](https://www.tubefilme.de/kanal/fff-kino): 74 Filme
 - [Heimatkino](https://www.tubefilme.de/kanal/heimatkino): 69 Filme
@@ -165,7 +165,7 @@ Wichtige Fakten:
 - [TV-Klassiker](https://www.tubefilme.de/kanal/tv-klassiker): 41 Filme
 - [KinoWucht](https://www.tubefilme.de/kanal/kinowucht): 39 Filme
 - [Nanoki](https://www.tubefilme.de/kanal/nanoki): 35 Filme
-- [Lichtprojektor](https://www.tubefilme.de/kanal/lichtprojektor): 32 Filme
+- [Lichtprojektor](https://www.tubefilme.de/kanal/lichtprojektor): 34 Filme
 - [Deutsch Film Hub](https://www.tubefilme.de/kanal/deutsch-film-hub): 31 Filme
 - [Unfassbare Filme](https://www.tubefilme.de/kanal/unfassbare-filme): 30 Filme
 - [CiNENET Klassiker](https://www.tubefilme.de/kanal/cinenet-klassiker): 28 Filme
