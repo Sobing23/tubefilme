@@ -2526,7 +2526,7 @@ ${specialBlock(thema)}
 ${reihe("Neu dazugekommen", neu, "/neu")}
 
 <section class="block">
-  <h2>Nach Genre stöbern <a class="mehr" href="/genre" aria-label="Alle ${genres.length} Genres ansehen">alle ${genres.length} ansehen</a></h2>
+  <h2>Nach Genre stöbern <a class="mehr" href="/genre" aria-label="Alle Genres ansehen">alle ansehen</a></h2>
   <div class="genre-raster">
     ${genres.slice(0, 6).map(([name, n]) => `<a class="genre-kachel" href="${genreSeitenLink(name)}"><b>${escapeHtml(name)}</b><span>${zahl(n)} Filme</span></a>`).join("\n    ")}
   </div>
