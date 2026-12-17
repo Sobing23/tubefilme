@@ -23,7 +23,7 @@ import path from "path";
 import crypto from "crypto";
 import { themenZuordnen } from "./lib/themen.js";
 import { listenAuswaehlen } from "./lib/listen.js";
-import { ladeWerbung, aktuelleKampagne, bannerDatei } from "./lib/werbung.js";
+import { ladeWerbung, ladeManifest, aktuelleKampagne, sichereId } from "./lib/werbung.js";
 
 const FILME_PATH = "data/filme.json";
 const WEITERLEITUNGEN_PATH = "data/weiterleitungen.json";
@@ -1074,11 +1074,15 @@ const WERBUNG = (() => {
   const cfg = ladeWerbung();
   const k = aktuelleKampagne(cfg);
   if (!k) return null;
-  const da = (f) => k.banner?.[f] && fsSync.existsSync(bannerDatei(k.banner[f])) ? "/" + bannerDatei(k.banner[f]) : null;
-  const klein = da("300x250");
-  const gross = da("728x90");
+  const manifest = ladeManifest();
+  const da = (platz) => {
+    const m = k.banner?.[platz] && manifest[sichereId(k.banner[platz])];
+    return m && fsSync.existsSync(m.datei) ? { src: "/" + m.datei, b: m.b, h: m.h } : null;
+  };
+  const klein = da("handy");
+  const gross = da("desktop");
   if (!klein && !gross) return null;
-  return { cfg, klein, gross };
+  return { cfg, klein, gross, name: k.name };
 })();
 const OHNE_WERBUNG = new Set(["impressum.html", "datenschutz.html", "404.html"]);
 function seitenArt(pfad) {
@@ -1094,9 +1098,17 @@ function werbeBlock(art) {
   if (!WERBUNG) return "";
   const { cfg, klein, gross } = WERBUNG;
   const href = `${cfg.link}&aff_sub2=${encodeURIComponent(art)}`;
+  // Anzeigebreite: Desktop-Motiv in Originalgröße bis 728 px, Handy-Motiv
+  // bis 360 px (Datei ist doppelt so breit, für scharfe Darstellung)
+  const mass = (x, max) => {
+    const b = Math.min(max, x.b);
+    return `width="${b}" height="${Math.round((x.h * b) / x.b)}"`;
+  };
+  const stil = 'style="display:block;margin:0 auto;max-width:100%;height:auto"';
+  const alt = escapeHtml(cfg.alt || cfg.partner);
   const bild = klein && gross
-    ? `<picture><source media="(min-width:760px)" srcset="${gross}" width="728" height="90"><img src="${klein}" width="300" height="250" loading="lazy" decoding="async" alt="${escapeHtml(cfg.alt || cfg.partner)}" style="display:block;margin:0 auto;max-width:100%;height:auto"></picture>`
-    : `<img src="${klein || gross}" width="${klein ? 300 : 728}" height="${klein ? 250 : 90}" loading="lazy" decoding="async" alt="${escapeHtml(cfg.alt || cfg.partner)}" style="display:block;margin:0 auto;max-width:100%;height:auto">`;
+    ? `<picture><source media="(min-width:760px)" srcset="${gross.src}" ${mass(gross, 728)}><img src="${klein.src}" ${mass(klein, 360)} loading="lazy" decoding="async" alt="${alt}" ${stil}></picture>`
+    : `<img src="${(klein || gross).src}" ${mass(klein || gross, klein ? 360 : 728)} loading="lazy" decoding="async" alt="${alt}" ${stil}>`;
   return `<aside aria-label="Anzeige" style="max-width:760px;margin:40px auto 8px;padding:0 16px;text-align:center"><div style="font-size:12px;color:#9a9a9a;margin-bottom:4px">Anzeige</div><a href="${escapeHtml(href)}" rel="sponsored nofollow noopener" target="_blank">${bild}</a></aside>\n`;
 }
 

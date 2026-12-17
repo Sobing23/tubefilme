@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Werbeplatz (seit 17.12.2026). aktiv=false nimmt alle Banner beim nächsten Scan von allen Seiten. Banner tauschen: in einer Kampagne die Google-Drive-Nummern eintragen (aus dem NordVPN-Ordner 'Promo material' -> Banners; Nummer = Teil der Adresse nach /d/ bzw. data-id). Kampagnen mit von/bis (JJJJ-MM-TT) gelten nur in diesem Zeitraum; es gilt die erste passende, sonst die erste ohne Datum. Der Scan lädt die Bilder selbst (scripts/fetch-werbung.js). link: NordVPN-Tracking-Link, url_id=4 = deutsche Startseite, aff_sub=tubefilme (Seite), aff_sub2 setzt build-site.js je Seitenart.",
+  "_hinweis": "Werbeplatz (seit 17.12.2026). aktiv=false nimmt alle Banner beim nächsten Scan von allen Seiten. Je Kampagne zwei Motive als Google-Drive-Nummer: handy (unter 760 px, beliebiges Format, z. B. 1200x628) und desktop (ab 760 px, z. B. 728x90). Nummer = Teil der Drive-Adresse nach /file/d/. Quelle: NordVPN-Partnerportal -> Promo material -> Banners -> <Kampagne> -> de. Kampagnen mit von/bis (JJJJ-MM-TT, jeweils einschließlich) gelten nur in diesem Zeitraum; es gilt die erste passende, sonst die erste ohne Datum (Rückfall). Der Scan lädt und verkleinert die Bilder selbst (scripts/fetch-werbung.js), auch schon vor Beginn einer Kampagne. link: NordVPN-Tracking-Link, url_id=4 = deutsche Startseite, aff_sub=tubefilme; aff_sub2 setzt build-site.js je Seite und Platz.",
   "aktiv": true,
   "partner": "NordVPN",
   "link": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=81666&url_id=4&aff_sub=tubefilme",
@@ -7,10 +7,19 @@
   "alt": "NordVPN – Sicherheit und Privatsphäre im Netz",
   "kampagnen": [
     {
-      "name": "Generic DE v2",
+      "name": "December Holiday Deal DE (78 % + 3 Monate)",
+      "von": "2026-12-10",
+      "bis": "2027-01-05",
       "banner": {
-        "300x250": "1A_qhgS5FTUrGDrNQzwQVvc4HhoGd0tp2",
-        "728x90": "14slJMPN5xZkpGtmWI6FO9DaxC32I1Yls"
+        "handy": "11jS7rOxD-VmVnwQsv-E8Jstqp12xDJL-",
+        "desktop": "1epu5KL2787sj9-6zbGgoxjdVP9GOwzGk"
+      }
+    },
+    {
+      "name": "Generic DE v2 (Rückfall ohne Aktion)",
+      "banner": {
+        "handy": "1A_qhgS5FTUrGDrNQzwQVvc4HhoGd0tp2",
+        "desktop": "14slJMPN5xZkpGtmWI6FO9DaxC32I1Yls"
       }
     }
   ]

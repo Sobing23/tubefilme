@@ -1,15 +1,21 @@
-// Banner der aktuellen Kampagne aus Google Drive laden (seit 17.12.2026).
+// Banner der Werbe-Kampagnen aus Google Drive laden (seit 17.12.2026).
 //
 //   node scripts/fetch-werbung.js
 //
-// Lädt nur fehlende Dateien nach werbung/<drive-nummer>.jpg. Prüft, dass die
-// Antwort wirklich ein Bild in der erwarteten Größe ist (Drive liefert bei
-// Fehlern eine HTML-Seite mit Status 200). Schlägt etwas fehl, bleibt alles
-// wie es ist und der Scan läuft weiter -- build-site.js zeigt einen Banner
-// nur, wenn die Datei da ist.
+// Lädt für ALLE Kampagnen in config/werbung.json fehlende Motive -- so liegt
+// das Motiv einer kommenden Kampagne schon bereit, wenn ihr Zeitraum beginnt.
+// Jedes Motiv wird geprüft (wirklich ein Bild? Drive liefert bei Fehlern eine
+// HTML-Seite mit Status 200), auf höchstens die doppelte Anzeigebreite
+// verkleinert und als WebP gespeichert: werbung/<drive-nummer>.webp. Maße und
+// Dateiname stehen in werbung/banner.json, das build-site.js liest.
+//
+// sharp (Bildumwandlung) wird nur installiert, wenn wirklich etwas zu laden
+// ist -- normale Scans kostet das nichts. Fehler ändern nichts; der Scan
+// läuft weiter.
 
 import fs from "fs";
-import { ladeWerbung, aktuelleKampagne, bannerDatei, FORMATE, WERBUNG_DIR } from "./lib/werbung.js";
+import { execSync } from "child_process";
+import { ladeWerbung, ladeManifest, sichereId, PLAETZE, WERBUNG_DIR, MANIFEST } from "./lib/werbung.js";
 
 // Breite und Höhe aus JPEG (SOF-Marker) oder PNG lesen
 export function bildGroesse(buf) {
@@ -26,36 +32,64 @@ export function bildGroesse(buf) {
   return null;
 }
 
+async function sharpLaden() {
+  try {
+    return (await import("sharp")).default;
+  } catch {
+    console.log("Werbung: installiere sharp für die Bildumwandlung ...");
+    execSync("npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.33.5", { stdio: "ignore" });
+    return (await import("sharp")).default;
+  }
+}
+
 async function main() {
   const cfg = ladeWerbung();
-  const k = aktuelleKampagne(cfg);
-  if (!k) {
-    console.log("Werbung: keine aktive Kampagne.");
+  if (!cfg.aktiv) {
+    console.log("Werbung: aus.");
+    return;
+  }
+  const manifest = ladeManifest();
+  const offen = [];
+  for (const k of cfg.kampagnen || []) {
+    for (const platz of Object.keys(PLAETZE)) {
+      const id = k.banner?.[platz];
+      if (id && !manifest[sichereId(id)]) offen.push({ k, platz, id: sichereId(id) });
+    }
+  }
+  if (offen.length === 0) {
+    console.log("Werbung: alle Motive vorhanden.");
+    return;
+  }
+  let sharp;
+  try {
+    sharp = await sharpLaden();
+  } catch (e) {
+    console.log(`Werbung: sharp nicht verfügbar (${e.message}) -- nichts geändert.`);
     return;
   }
   fs.mkdirSync(WERBUNG_DIR, { recursive: true });
-  for (const format of FORMATE) {
-    const id = k.banner?.[format];
-    if (!id) continue;
-    const ziel = bannerDatei(id);
-    if (fs.existsSync(ziel)) continue;
-    const [b, h] = format.split("x").map(Number);
+  let neu = 0;
+  for (const { k, platz, id } of offen) {
     try {
       const res = await fetch(`https://drive.usercontent.google.com/download?id=${encodeURIComponent(id)}&export=download`, {
-        signal: AbortSignal.timeout(30000),
+        signal: AbortSignal.timeout(60000),
       });
       const buf = Buffer.from(await res.arrayBuffer());
       const g = bildGroesse(buf);
       if (!res.ok || !g) throw new Error(`kein Bild (HTTP ${res.status}, ${buf.length} Bytes)`);
-      if (g.typ !== "jpg") throw new Error(`erwartet JPEG, erhalten ${g.typ}`);
-      if (g.b !== b || g.h !== h) throw new Error(`Größe ${g.b}x${g.h} statt ${format}`);
-      if (buf.length > 300000) throw new Error(`zu groß (${buf.length} Bytes)`);
-      fs.writeFileSync(ziel, buf);
-      console.log(`Werbung: ${k.name} ${format} geladen (${Math.round(buf.length / 1024)} KB) -> ${ziel}`);
+      if (g.b < 200 || g.h < 40 || g.b > 4000 || g.h > 4000) throw new Error(`ungewöhnliche Größe ${g.b}x${g.h}`);
+      const breite = Math.min(g.b, PLAETZE[platz].maxBreite);
+      const out = await sharp(buf).resize({ width: breite }).webp({ quality: 82 }).toBuffer({ resolveWithObject: true });
+      const datei = `${WERBUNG_DIR}/${id}.webp`;
+      fs.writeFileSync(datei, out.data);
+      manifest[id] = { datei, b: out.info.width, h: out.info.height, original: `${g.b}x${g.h}`, kampagne: k.name };
+      neu++;
+      console.log(`Werbung: ${k.name} (${platz}) ${g.b}x${g.h} ${g.typ} -> ${datei} ${out.info.width}x${out.info.height}, ${Math.round(out.data.length / 1024)} KB`);
     } catch (e) {
-      console.log(`Werbung: ${k.name} ${format} nicht geladen (${e.message}) -- Seiten bleiben wie sie sind.`);
+      console.log(`Werbung: ${k.name} (${platz}) nicht geladen (${e.message}) -- Seiten bleiben wie sie sind.`);
     }
   }
+  if (neu) fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "\n", "utf-8");
 }
 
 main();
