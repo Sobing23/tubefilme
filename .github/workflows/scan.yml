@@ -165,6 +165,11 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: node scripts/repair-unavailable.js
 
+      # Banner der aktuellen Werbe-Kampagne (config/werbung.json) aus Google
+      # Drive holen, falls noch nicht da. Fehler ändern nichts.
+      - name: Werbebanner laden
+        run: node scripts/fetch-werbung.js
+
       - name: Seite bauen (Index, Filmseiten, Sitemap)
         run: node scripts/build-site.js
 
@@ -173,7 +178,7 @@ jobs:
         run: |
           git config user.name "tubefilme-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ film/ genre/ jahrzehnt/ thema/ person/ kanal/ liste/ index.html alle.html quellen.html neu.html 404.html feed.xml impressum.html datenschutz.html sitemap.xml sitemap-videos.xml robots.txt llms.txt vercel.json
+          git add data/ film/ genre/ jahrzehnt/ thema/ person/ kanal/ liste/ index.html alle.html quellen.html neu.html 404.html feed.xml impressum.html datenschutz.html sitemap.xml sitemap-videos.xml robots.txt llms.txt vercel.json werbung/
           if git diff --staged --quiet; then
             echo "Keine Änderungen."
             exit 0

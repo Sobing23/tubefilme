@@ -1028,6 +1028,16 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 
 ---
 
+## Werbung: NordVPN-Partnerbanner (17.12.2026)
+
+Ein als „Anzeige“ gekennzeichnetes Banner vor dem Fuß jeder Seite (auf Filmseiten unter „Ähnliche Filme“, weit weg vom Player). Nicht auf Impressum, Datenschutz, 404 und /alle.
+
+- **Konfiguration:** `config/werbung.json` – `aktiv` (false nimmt alle Banner beim nächsten Scan weg), Tracking-Link (`url_id=4` = deutsche NordVPN-Startseite, `aff_sub=tubefilme`; `aff_sub2` setzt build-site.js je Seitenart: start, film, genre, thema, person, kanal, liste, jahrzehnt, neu, quellen), Kampagnen mit Google-Drive-Nummern je Format und optional `von`/`bis` (die erste passende gilt, sonst die erste ohne Datum).
+- **Banner tauschen:** neue Drive-Nummern aus dem NordVPN-Ordner „Promo material → Banners“ eintragen (z. B. Generic/de/v2 oder eine Saisonkampagne mit Zeitraum). `scripts/fetch-werbung.js` (Scan-Schritt vor build-site.js) lädt fehlende Bilder nach `werbung/<nummer>.jpg` und prüft Format, Größe und höchstens 300 KB; Fehler ändern nichts.
+- **Warum kein Ad-Tag (JavaScript/iFrame) von NordVPN:** Die Ad-Gruppen im Partnerkonto waren am 17.12.2026 leer (Global 728x90) oder enthielten nur „inaktive Angebotsdateien“; dem Angebot NordVPN sind im Partnersystem keine Werbemittel zugeordnet. Ein Ad-Tag lädt außerdem ein Skript/iFrame von go.nordvpn.com bei jedem Seitenaufruf (Einwilligung nötig, PageSpeed). Das eigene Bild lädt nichts Fremdes; Daten gehen erst beim Klick an NordVPN.
+- **Technik:** `<picture>` – Handy 300x250, ab 760 px 728x90, nur das passende Format wird geladen, `loading="lazy"`, feste Maße (kein Springen). `rel="sponsored nofollow noopener"`. Datenschutzerklärung Abschnitt 6 enthält einen Absatz zu Partnerlinks, solange Werbung aktiv ist.
+- **NordVPN-Regeln (Partnerkonto):** keine Pop-ups/-unders, keine Anreize für Klicks, keine Google-Anzeigen auf „NordVPN“, „NordVPN“ nicht im Domainnamen, nichts auf Seiten mit illegalem Filesharing. Nicht als „Filme im Ausland entsperren“ bewerben.
+
 ## Offene Punkte
 
 (Stand 10.12.2026: erledigt und gestrichen sind „Fury“-Serienzusammenschnitte – kein Video mit `SxxEyy` mehr im Bestand – und „Jugend-Zeit“ – nicht mehr im Bestand.)

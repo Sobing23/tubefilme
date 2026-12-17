@@ -23,6 +23,7 @@ import path from "path";
 import crypto from "crypto";
 import { themenZuordnen } from "./lib/themen.js";
 import { listenAuswaehlen } from "./lib/listen.js";
+import { ladeWerbung, aktuelleKampagne, bannerDatei } from "./lib/werbung.js";
 
 const FILME_PATH = "data/filme.json";
 const WEITERLEITUNGEN_PATH = "data/weiterleitungen.json";
@@ -1063,8 +1064,42 @@ function mitVorschaubild(pfad, inhalt) {
   return zusatz ? inhalt.replace("</head>", zusatz + "</head>") : inhalt;
 }
 
+// Werbeplatz (seit 17.12.2026, Regeln in scripts/lib/werbung.js): ein Banner
+// vor dem Fuß jeder Seite -- auf Filmseiten also unter "Ähnliche Filme", weit
+// weg vom Player. Eigene Bilddatei statt Ad-Tag: kein fremdes Skript, nichts
+// geht beim Seitenaufruf an NordVPN, erst beim Klick. <picture> lädt nur das
+// passende Format (Handy 300x250, ab 760 px 728x90), und erst beim Scrollen.
+// Ohne Datei (Download fehlgeschlagen) oder mit aktiv=false: kein Banner.
+const WERBUNG = (() => {
+  const cfg = ladeWerbung();
+  const k = aktuelleKampagne(cfg);
+  if (!k) return null;
+  const da = (f) => k.banner?.[f] && fsSync.existsSync(bannerDatei(k.banner[f])) ? "/" + bannerDatei(k.banner[f]) : null;
+  const klein = da("300x250");
+  const gross = da("728x90");
+  if (!klein && !gross) return null;
+  return { cfg, klein, gross };
+})();
+const OHNE_WERBUNG = new Set(["impressum.html", "datenschutz.html", "404.html"]);
+function seitenArt(pfad) {
+  const teil = pfad.split(/[\\/]/)[0];
+  if (pfad === "index.html") return "start";
+  return teil.replace(/\.html$/, "");
+}
+function mitWerbung(pfad, inhalt) {
+  if (!WERBUNG || !pfad.endsWith(".html") || OHNE_WERBUNG.has(pfad) || !inhalt.includes("<footer>")) return inhalt;
+  const { cfg, klein, gross } = WERBUNG;
+  const href = `${cfg.link}&aff_sub2=${encodeURIComponent(seitenArt(pfad))}`;
+  const bild = klein && gross
+    ? `<picture><source media="(min-width:760px)" srcset="${gross}" width="728" height="90"><img src="${klein}" width="300" height="250" loading="lazy" decoding="async" alt="${escapeHtml(cfg.alt || cfg.partner)}" style="display:block;margin:0 auto;max-width:100%;height:auto"></picture>`
+    : `<img src="${klein || gross}" width="${klein ? 300 : 728}" height="${klein ? 250 : 90}" loading="lazy" decoding="async" alt="${escapeHtml(cfg.alt || cfg.partner)}" style="display:block;margin:0 auto;max-width:100%;height:auto">`;
+  const block = `<aside aria-label="Anzeige" style="max-width:760px;margin:40px auto 8px;padding:0 16px;text-align:center"><div style="font-size:12px;color:#9a9a9a;margin-bottom:4px">Anzeige</div><a href="${escapeHtml(href)}" rel="sponsored nofollow noopener" target="_blank">${bild}</a></aside>\n`;
+  const i = inhalt.lastIndexOf("<footer>");
+  return inhalt.slice(0, i) + block + inhalt.slice(i);
+}
+
 async function schreibeWennGeaendert(pfad, roh) {
-  const inhalt = mitVorschaubild(pfad, roh);
+  const inhalt = mitWerbung(pfad, mitVorschaubild(pfad, roh));
   try {
     const alt = await fs.readFile(pfad, "utf-8");
     if (alt === inhalt) return false;
@@ -1637,7 +1672,8 @@ function datenschutzSeite() {
 <p>Die Merkliste wird nur in deinem Browser gespeichert (localStorage), nicht auf unserem Server. Gespeichert werden die Kennungen der gemerkten Filme. Das ist für die von dir gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst die Merkliste jederzeit löschen, indem du die Herzen wieder abwählst oder die Websitedaten in deinem Browser löschst.</p>
 
 <h2>6. Keine Cookies, keine Analyse</h2>
-<p>tubefilme.de setzt selbst keine Cookies und nutzt keine Analyse-, Werbe- oder Tracking-Dienste. Schriftarten und Programmbibliotheken werden von unserem eigenen Server geladen.</p>
+<p>tubefilme.de setzt selbst keine Cookies und nutzt keine Analyse- oder Tracking-Dienste. Schriftarten, Programmbibliotheken und Werbebanner werden von unserem eigenen Server geladen.</p>
+${WERBUNG ? `<p><strong>Werbung (Partnerlinks):</strong> Auf vielen Seiten steht ein als „Anzeige“ gekennzeichnetes Banner von ${escapeHtml(WERBUNG.cfg.partner)}. Das Bild liegt auf unserem Server; beim Aufruf der Seite werden keine Daten an ${escapeHtml(WERBUNG.cfg.partner)} übertragen. Erst wenn du auf das Banner klickst, wirst du über einen Partnerlink zu ${escapeHtml(WERBUNG.cfg.partner)} weitergeleitet. Dabei erfährt der Anbieter, dass du von tubefilme.de kommst, und kann auf seiner Seite Cookies setzen, um einen späteren Kauf uns zuzuordnen; wir erhalten dann eine Provision, aber keine Daten über dich. Für die Verarbeitung auf den Seiten des Anbieters gilt dessen Datenschutzerklärung.</p>` : ""}
 
 <h2>7. Kontakt per E-Mail</h2>
 <p>Schreibst du uns eine E-Mail, verarbeiten wir deine Angaben, um die Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO), und löschen sie, wenn sie nicht mehr gebraucht werden.</p>
