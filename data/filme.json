@@ -162930,7 +162930,8 @@
     "writer": [],
     "fsk": null,
     "slug": "running-hero",
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "videoJahr": 1990
   },
   {
     "videoId": "eSSCXyJb2q0",
@@ -393930,7 +393931,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "titelUnsicher": true
+    "titelUnsicher": true,
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "7BnBZ6KTso0",
@@ -393956,7 +393958,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "the-chaser-2"
+    "slug": "the-chaser-2",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "aaWkWrOLY0w",
@@ -393982,7 +393985,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "sunfall"
+    "slug": "sunfall",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "IJk_yPZtwVw",
@@ -393992,24 +393996,39 @@
     "publishedAt": "2026-12-17T17:00:35Z",
     "channelName": "Absolute Action",
     "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
-    "tmdbId": null,
-    "title": "Der Advokat des Teufels - The Advocate's Devil",
-    "originalTitle": null,
+    "tmdbId": 301303,
+    "title": "The Advocate's Devil",
+    "originalTitle": "The Advocate's Devil",
     "overview": "Der erfolgshungrige Strafverteidiger Abe Ringel wittert seine große Chance, als er die Verteidigung des gefeierten Basketball-Superstars Joe Campbell übernimmt, der wegen Vergewaltigung vor Gericht steht. Mit eiskalter Taktik und juristischer Raffinesse boxt Abe den prominenten Mandanten frei. Doch hinter der sauberen Fassade des Profisportlers lauert ein gefährliches Geheimnis: Kurz nach dem Freispruch stößt Abe auf unumstößliche Beweise dafür, dass Campbell ein skrupelloser Wiederholungstäter ist. Das tödliche Katz-und-Maus-Spiel wird plötzlich bitterer Ernst, als der Basketballstar Abes eigene Teenager-Tochter Emma unter einem Vorwand in ein abgelegenes Hotelzimmer lockt. Für den Anwalt beginnt ein kompromissloser Kampf ums Überleben seiner Tochter, bei dem das Gesetz keine Rolle mehr spielt.",
-    "releaseDate": "1997-01-01",
-    "posterUrl": null,
+    "releaseDate": "1997-10-05",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/WyFU24aeaeCGqCguJ9t8qnejD4.jpg",
     "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
+    "voteAverage": 5.9,
+    "genreIds": [
+      80,
+      18,
+      27,
+      10770
+    ],
+    "matchSource": "wikidata",
+    "matchConfidence": "hoch",
+    "runtime": 89,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ken Olin",
+      "Mariska Hargitay",
+      "Gina Philips",
+      "Wendell Pierce",
+      "Jessica Tuck"
+    ],
+    "director": [
+      "Jeff Bleckner"
+    ],
     "writer": [],
     "fsk": null,
-    "videoJahr": 1997,
-    "angabenQuelle": "youtube",
-    "slug": "der-advokat-des-teufels-the-advocate-s-devil"
+    "voteCount": 9,
+    "stimmenStand": "2026-12-17",
+    "slug": "the-advocate-s-devil"
   }
 ]
