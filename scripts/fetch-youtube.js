@@ -202,6 +202,51 @@ async function processChannel(channel, state) {
   return anzahlNeu;
 }
 
+// Laufzeit nachtragen (seit 18.12.2026). Geplante Veröffentlichungen und
+// Premieren stehen schon in der Uploads-Liste, bevor sie freigeschaltet sind;
+// videos.list liefert dann keine Laufzeit (oder "P0D"). Der inkrementelle Scan
+// sieht ein Video aber nur einmal -- ohne Nachtrag blieb es für immer als
+// "zu kurz (0 Min)" in excluded.json (Fall: "In den Straßen der Bronx",
+// Free Films Action, 16.12.2026; insgesamt 946 Videos ohne Laufzeit).
+// Darum fragt jeder Scan die Laufzeit aller Videos ohne Laufzeit erneut ab:
+// 1 Kontingent-Einheit je 50 Videos (rund 20 Einheiten). Gelöschte oder
+// private Videos bleiben ohne Laufzeit und werden beim nächsten Mal wieder
+// gefragt; filter-movies.js nimmt nachgetragene Filme beim selben Lauf auf.
+async function dauernNachtragen(channels) {
+  const ohne = (v) => !v.duration || v.duration === "P0D";
+  const dateien = [];
+  for (const c of channels) {
+    if (!c.channelId) continue;
+    const pfad = path.join(RAW_DIR, `${c.channelId}.json`);
+    const videos = await loadJson(pfad, []);
+    if (videos.some(ohne)) dateien.push({ pfad, videos });
+  }
+  const ids = dateien.flatMap((d) => d.videos.filter(ohne).map((v) => v.videoId));
+  if (ids.length === 0) return;
+  let dauern;
+  try {
+    dauern = await fetchDurations([...new Set(ids)]);
+  } catch (err) {
+    console.log(`Laufzeit-Nachtrag fehlgeschlagen (${err.message}) -- nächster Scan versucht es erneut.`);
+    return;
+  }
+  let nachgetragen = 0;
+  for (const d of dateien) {
+    let geaendert = false;
+    for (const v of d.videos) {
+      const neu = dauern[v.videoId];
+      if (ohne(v) && neu && neu !== "P0D") {
+        v.duration = neu;
+        geaendert = true;
+        nachgetragen++;
+        console.log(`   Laufzeit nachgetragen: ${v.channelName} | ${v.title.slice(0, 80)} (${neu})`);
+      }
+    }
+    if (geaendert) await fs.writeFile(d.pfad, JSON.stringify(d.videos, null, 2), "utf-8");
+  }
+  console.log(`Laufzeit-Nachtrag: ${ids.length} Videos ohne Laufzeit geprüft, ${nachgetragen} nachgetragen.`);
+}
+
 async function main() {
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, "utf-8"));
   const channels = config.channels.filter(
@@ -227,6 +272,8 @@ async function main() {
   await fs.writeFile(STATE_PATH, JSON.stringify(state, null, 2), "utf-8");
 
   console.log(`\nFertig. ${total} neue Videos über ${channels.length} Kanal/Kanäle.`);
+
+  await dauernNachtragen(channels);
 }
 
 main();

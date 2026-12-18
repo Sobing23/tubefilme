@@ -1028,6 +1028,10 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 
 ---
 
+## Laufzeit-Nachtrag für geplante Videos (18.12.2026)
+
+„In den Straßen der Bronx“ (Free Films Action) fehlte: Das Video stand als geplante Veröffentlichung schon in der Uploads-Liste, YouTube lieferte noch keine Laufzeit, filter-movies.js sortierte es als „zu kurz (0 Min)“ aus – und der inkrementelle Scan sah es nie wieder. Seitdem fragt `dauernNachtragen()` in fetch-youtube.js bei jedem Scan die Laufzeit aller Videos in `data/raw/` ohne Laufzeit (oder `P0D`, Premiere) erneut ab; am 18.12.2026 betraf das 24 Videos (1 Kontingent-Einheit je 50). Nachgetragene Filme nimmt filter-movies.js im selben Lauf auf.
+
 ## Startseite aufgeräumt (17.12.2026)
 
 „Nach Genre stöbern“ zeigt 6 Genres und „alle ansehen“ (→ /genre; ohne Zahl, „alle 18“ las sich wie eine Altersangabe) statt 10 plus Aufklappknopf. Die vier Abschnitte Jahrzehnte, Bestenlisten, Themen und „Schauspieler mit den meisten Filmen“ (zusammen rund 90 Links) sind ersetzt durch einen Block „Mehr entdecken“ mit vier Kacheln (Jahrzehnte → /genre#jahrzehnte, Bestenlisten → /liste, Themen → /genre#themen, Schauspieler & Regie → /person). Die Einzel-Links stehen weiter auf /genre, /liste und /person.
