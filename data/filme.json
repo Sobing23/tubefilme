@@ -394304,5 +394304,47 @@
     "voteCount": 38,
     "stimmenStand": "2026-12-18",
     "slug": "eine-franzoesische-frau"
+  },
+  {
+    "videoId": "D516uJUk1GM",
+    "youtubeTitle": "Nightcrawler mit Jake Gyllenhaal als Jäger in der Nacht – Ganzer Actionfilm auf Deutsch kostenlos",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/D516uJUk1GM/hqdefault.jpg",
+    "duration": "PT1H58M2S",
+    "publishedAt": "2026-11-11T15:25:13Z",
+    "channelName": "Free Films Action",
+    "channelId": "UC40R8fSroyRd52QDEBf4Mqw",
+    "tmdbId": 242582,
+    "title": "Nightcrawler - Jede Nacht hat ihren Preis",
+    "originalTitle": "Nightcrawler",
+    "overview": "Lou Bloom hat seine ganz eigene Vorstellung vom American Dream – er ist überzeugt, dass die guten Dinge nur zu denen kommen, die sich ehrgeizig den Arsch abrackern. Seinem Motto nach kann man nur die Lotterie gewinnen, wenn man Geld für einen Lottoschein hat. Doch bei Lou will es mit dem Traumjob nicht so richtig klappen, weswegen er sich als Gauner mit kleinen Diebstählen über Wasser hält. Nach einer intensiven erfolglosen Jobsuche ist er so verzweifelt, dass er, bewaffnet mit einer Kamera, als freier Mitarbeiter Bilder von Unfällen, Verbrechen, Mord an einen lokalen TV-Sender verkauft. Nachdem seine Beiträge als Kameramann bei der Chefredakteurin Nina gut ankommen, stürzt er sich immer weiter in die Unterwelt von L.A. auf der Suche nach sensationellem und schonungslosem Bildmaterial, bei dem niemand wegsehen kann.",
+    "releaseDate": "2014-10-23",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mS31LPorjccfhz0vugcokkSXGQg.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
+    "voteAverage": 7.708,
+    "genreIds": [
+      80,
+      18,
+      53
+    ],
+    "matchSource": "manuell",
+    "matchConfidence": "hoch",
+    "runtime": 118,
+    "cast": [
+      "Jake Gyllenhaal",
+      "Rene Russo",
+      "Riz Ahmed",
+      "Bill Paxton",
+      "Kevin Rahm"
+    ],
+    "director": [
+      "Dan Gilroy"
+    ],
+    "writer": [
+      "Dan Gilroy"
+    ],
+    "fsk": "16",
+    "voteCount": 12406,
+    "stimmenStand": "2026-12-18",
+    "slug": "nightcrawler-jede-nacht-hat-ihren-preis"
   }
 ]
