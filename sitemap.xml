@@ -112,8 +112,8 @@
   <url><loc>https://www.tubefilme.de/kanal/alle-filme-auf-deutsch</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/fabella</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/boxoffice</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/kanal/cinecult-reloaded</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/wocomomovies</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/cinecult-reloaded</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/comfy-movies</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/movies-select</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/retroflix</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -139,8 +139,8 @@
   <url><loc>https://www.tubefilme.de/kanal/hakunan</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/tv-klassiker</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/kinowucht</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/kanal/nanoki</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/lichtprojektor</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/kanal/nanoki</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/deutsch-film-hub</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/unfassbare-filme</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/kanal/cinenet-klassiker</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -519,6 +519,7 @@
   <url><loc>https://www.tubefilme.de/person/sergio-corbucci</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/stacy-keach</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/ted-levine</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.tubefilme.de/person/thomas-heinze</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/timothy-bottoms</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/tobin-bell</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/tom-berenger</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -678,7 +679,6 @@
   <url><loc>https://www.tubefilme.de/person/stephane-audran</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/stephen-dorff</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/steven-r-monroe</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/person/thomas-heinze</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/thomas-jane</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/thomas-mitchell</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/ti-lung</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -873,7 +873,6 @@
   <url><loc>https://www.tubefilme.de/person/mickey-rooney</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/mischa-barton</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/morgan-freeman</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/person/nastassja-kinski</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/natalie-brown</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/nicole-kidman</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/olivia-williams</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -885,7 +884,6 @@
   <url><loc>https://www.tubefilme.de/person/peter-fonda</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/rachel-lee-goldenberg</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/ralph-richardson</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.tubefilme.de/person/randy-quaid</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/ray-milland</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/reiner-schoene</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.tubefilme.de/person/renate-blume</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
@@ -5359,7 +5357,6 @@
   <url><loc>https://www.tubefilme.de/film/julias-unheimliche-wiederkehr</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/fear-and-desire</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/mein-schulfreund</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.tubefilme.de/film/tod-aus-dem-all</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/geduldige-liebe</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/the-lodgers-zum-leben-verdammt</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/boy-eats-girl</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
@@ -9608,4 +9605,6 @@
   <url><loc>https://www.tubefilme.de/film/the-red-corvette</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/eine-franzoesische-frau</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.tubefilme.de/film/nightcrawler-jede-nacht-hat-ihren-preis</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.tubefilme.de/film/old-flames-never-die</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.tubefilme.de/film/charleys-tante-2</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
 </urlset>

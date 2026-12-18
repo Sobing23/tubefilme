@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YouTube-Filme kostenlos: 8.655 ganze Filme auf Deutsch | tubefilme</title>
-<meta name="description" content="Kostenlose YouTube-Filme auf Deutsch: 8.655 ganze Spielfilme, legal auf YouTube, nach Genre, FSK und Jahrzehnt sortiert – ohne Konto, ohne Abo, täglich neue Filme.">
+<title>YouTube-Filme kostenlos: 8.656 ganze Filme auf Deutsch | tubefilme</title>
+<meta name="description" content="Kostenlose YouTube-Filme auf Deutsch: 8.656 ganze Spielfilme, legal auf YouTube, nach Genre, FSK und Jahrzehnt sortiert – ohne Konto, ohne Abo, täglich neue Filme.">
 <link rel="canonical" href="https://www.tubefilme.de/">
 <link rel="alternate" type="application/rss+xml" title="tubefilme: neue Filme" href="https://www.tubefilme.de/feed.xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Kostenlose YouTube-Filme: 8.655 ganze Filme auf Deutsch">
+<meta property="og:title" content="Kostenlose YouTube-Filme: 8.656 ganze Filme auf Deutsch">
 <meta property="og:image" content="https://www.tubefilme.de/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:description" content="Kostenlose YouTube-Filme auf Deutsch: 8.655 ganze Spielfilme, legal auf YouTube, nach Genre, FSK und Jahrzehnt sortiert – ohne Konto, ohne Abo, täglich neue Filme.">
+<meta property="og:description" content="Kostenlose YouTube-Filme auf Deutsch: 8.656 ganze Spielfilme, legal auf YouTube, nach Genre, FSK und Jahrzehnt sortiert – ohne Konto, ohne Abo, täglich neue Filme.">
 <meta property="og:url" content="https://www.tubefilme.de/">
 <link rel="preconnect" href="https://image.tmdb.org">
 <!-- Google Search Console: Bestätigung der Property https://www.tubefilme.de/ (01.12.2026) -- nicht entfernen -->
@@ -110,11 +110,12 @@ main.kategorie{max-width:1400px}
 .jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
 .jahrzehnte a:hover{border-color:var(--accent)}
 @media(max-width:640px){.raster{grid-template-columns:repeat(3,1fr);gap:16px 10px}.raster .kachel-titel{font-size:12px}}
-.frei{margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.frei{margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-dim);font-weight:600}
 .player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;cursor:pointer}
 .player img{width:100%;height:100%;object-fit:cover;display:block}
 .player .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35)}
-.player .play svg{width:68px;height:48px}
+.player .play svg{width:72px;height:72px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5));transition:transform .15s}
+.player .play:hover svg,.player .play:focus-visible svg{transform:scale(1.08)}
 .player iframe{width:100%;height:100%;border:0;display:block}
 .hinweis{background:#2a1f1c;border:1px solid #5c3a33;border-radius:8px;padding:18px 20px}
 .hinweis strong{color:#e5533c;display:block;margin-bottom:6px}
@@ -171,7 +172,7 @@ footer .fuss-nav a,footer .recht a{color:inherit}
 main#inhalt{max-width:none;margin:0;padding:0}
 .special{max-width:1400px;margin:0 auto;padding:18px 20px 4px}
 .special-kopf{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
-.special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-dim);font-weight:600}
 .special h2{font-size:22px;margin:2px 0 0;line-height:1.2}
 .special-kopf p{margin:2px 0 0;color:var(--text-dim);font-size:14px}
 .special-alle{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap;display:inline-block;padding:6px 0}
@@ -244,6 +245,25 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .genre-kachel:hover{border-color:var(--accent);transform:translateY(-2px)}
 .genre-kachel b{font-size:15px;font-weight:600}
 .genre-kachel span{font-size:12px;color:var(--text-dim)}
+/* Unterzeile unter der Überschrift (seit 18.12.2026) */
+.vorteile{list-style:none;padding:0;margin:4px 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:600}
+.vorteile li::before{content:"✓ ";color:var(--text-dim)}
+/* Filmfinder (seit 18.12.2026) */
+.finder fieldset{border:0;padding:0;margin:0 0 12px}
+.finder legend{font-size:13px;color:var(--text-dim);margin-bottom:6px}
+.finder .wahl{display:flex;flex-wrap:wrap;gap:8px}
+.finder label{cursor:pointer}
+.finder input{position:absolute;opacity:0;pointer-events:none}
+.finder label span{display:inline-block;padding:9px 14px;border-radius:999px;background:#1e1e1e;border:1px solid #2a2a2a;font-size:14px}
+.finder input:checked+span{background:#f2f2f2;color:#121212;border-color:#f2f2f2;font-weight:600}
+.finder input:focus-visible+span{outline:2px solid #f2f2f2;outline-offset:2px}
+.finder-los{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:11px 20px;font-size:15px;font-weight:600;cursor:pointer;margin-top:4px}
+.finder-los:hover{filter:brightness(1.1)}
+.finder-ergebnis{display:grid;grid-template-columns:repeat(3,minmax(0,160px));gap:12px;margin-top:16px}
+.finder-ergebnis a{color:var(--text);text-decoration:none;font-size:14px}
+.finder-ergebnis img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;display:block;margin-bottom:6px;background:#1e1e1e}
+.finder-ergebnis small{display:block;color:var(--text-dim);font-size:12px}
+.finder-hinweis{color:var(--text-dim);font-size:14px;margin-top:12px}
 .jahrzehnte{display:flex;flex-wrap:wrap;gap:8px}
 .jahrzehnte a{display:inline-flex;align-items:baseline;gap:6px;padding:9px 14px;border-radius:999px;background:#1c1c1c;border:1px solid #2e2e2e;color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
 .jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
@@ -377,13 +397,22 @@ main#inhalt{max-width:none;margin:0;padding:0}
 
 <section class="text">
   <h1>Kostenlose YouTube-Filme: ganze Filme auf Deutsch an einem Ort</h1>
-  <p>tubefilme ist das Verzeichnis für <strong>kostenlose YouTube-Filme auf Deutsch</strong>: 8.655 Spielfilme in voller Länge, die auf YouTube frei und mit deutschem Ton zu sehen sind – Komödien, Krimis, Western, Familienfilme und Klassiker von den 1910er-Jahren bis heute. Die Filme stammen von YouTube-Kanälen, die sie selbst frei anbieten, häufig von Filmverleihern und Rechteinhabern. Wir zeigen sie übersichtlich, mit Inhaltsangabe, Besetzung und Altersfreigabe.</p>
+  <ul class="vorteile" aria-label="Das Wichtigste in Kürze"><li>8.656 Filme in voller Länge</li><li>kostenlos, ohne Anmeldung</li><li>legal, direkt von den Rechteinhabern</li></ul>
+  <p>tubefilme ist das Verzeichnis für <strong>kostenlose YouTube-Filme auf Deutsch</strong>: 8.656 Spielfilme in voller Länge, die auf YouTube frei und mit deutschem Ton zu sehen sind – Komödien, Krimis, Western, Familienfilme und Klassiker von den 1910er-Jahren bis heute. Die Filme stammen von YouTube-Kanälen, die sie selbst frei anbieten, häufig von Filmverleihern und Rechteinhabern. Wir zeigen sie übersichtlich, mit Inhaltsangabe, Besetzung und Altersfreigabe.</p>
   <p>Du brauchst <strong>kein Konto und kein Abo</strong>. Such nach Titel, Schauspieler oder Regie, filtere nach Genre, FSK und Jahrzehnt, setz Filme auf deine Merkliste oder lass dir per Würfel etwas vorschlagen. Jeden Tag kommen neue Filme dazu; Filme, die bei YouTube verschwinden, ersetzen wir nach Möglichkeit automatisch durch einen anderen Upload.</p>
 </section>
 
 <section class="reihe">
     <h2>Neu dazugekommen <a class="mehr" href="/neu" aria-label="Neu dazugekommen: alle ansehen">alle ansehen</a></h2>
-    <div class="reihe-strip"><a class="kachel" href="/film/in-den-strassen-der-bronx">
+    <div class="reihe-strip"><a class="kachel" href="/film/old-flames-never-die">
+    <img src="https://image.tmdb.org/t/p/w185/da4DN2hkvy7QQC2MXv3TaPCQAHG.jpg" srcset="https://image.tmdb.org/t/p/w185/da4DN2hkvy7QQC2MXv3TaPCQAHG.jpg 185w, https://image.tmdb.org/t/p/w342/da4DN2hkvy7QQC2MXv3TaPCQAHG.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="">
+    <span class="kachel-titel">Old Flames Never Die</span>
+    <span class="kachel-jahr">2022</span>
+  </a><a class="kachel" href="/film/charleys-tante-2">
+    <img src="https://image.tmdb.org/t/p/w185/zeghBtWMmHx5JeGEhju5ZnUN0Ys.jpg" srcset="https://image.tmdb.org/t/p/w185/zeghBtWMmHx5JeGEhju5ZnUN0Ys.jpg 185w, https://image.tmdb.org/t/p/w342/zeghBtWMmHx5JeGEhju5ZnUN0Ys.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="">
+    <span class="kachel-titel">Charleys Tante</span>
+    <span class="kachel-jahr">1996</span>
+  </a><a class="kachel" href="/film/in-den-strassen-der-bronx">
     <img src="https://image.tmdb.org/t/p/w185/yXlMVIu23grCnVCKW8ubd6CRhqv.jpg" srcset="https://image.tmdb.org/t/p/w185/yXlMVIu23grCnVCKW8ubd6CRhqv.jpg 185w, https://image.tmdb.org/t/p/w342/yXlMVIu23grCnVCKW8ubd6CRhqv.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="">
     <span class="kachel-titel">In den Straßen der Bronx</span>
     <span class="kachel-jahr">1993</span>
@@ -423,28 +452,43 @@ main#inhalt{max-width:none;margin:0;padding:0}
     <img src="https://image.tmdb.org/t/p/w185/fmsjRmp6HfXsL1ih3XXH9Te2Lbk.jpg" srcset="https://image.tmdb.org/t/p/w185/fmsjRmp6HfXsL1ih3XXH9Te2Lbk.jpg 185w, https://image.tmdb.org/t/p/w342/fmsjRmp6HfXsL1ih3XXH9Te2Lbk.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="">
     <span class="kachel-titel">Harvest Moon - Vollmond im September</span>
     <span class="kachel-jahr">2002</span>
-  </a><a class="kachel" href="/film/birta-rettet-das-weihnachtsfest">
-    <img src="https://image.tmdb.org/t/p/w185/ognlYvlwCdmiSLhW0NZ9hrF9csW.jpg" srcset="https://image.tmdb.org/t/p/w185/ognlYvlwCdmiSLhW0NZ9hrF9csW.jpg 185w, https://image.tmdb.org/t/p/w342/ognlYvlwCdmiSLhW0NZ9hrF9csW.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="">
-    <span class="kachel-titel">Birta rettet das Weihnachtsfest</span>
-    <span class="kachel-jahr">2021</span>
-  </a><a class="kachel" href="/film/pegasus-vs-chimera">
-    <img src="https://image.tmdb.org/t/p/w185/9LdQDcFVacSO1diDq4KWwJ6LvFX.jpg" srcset="https://image.tmdb.org/t/p/w185/9LdQDcFVacSO1diDq4KWwJ6LvFX.jpg 185w, https://image.tmdb.org/t/p/w342/9LdQDcFVacSO1diDq4KWwJ6LvFX.jpg 342w" sizes="(max-width:640px) 108px, 132px" width="132" height="198" loading="lazy" decoding="async" alt="">
-    <span class="kachel-titel">Pegasus vs. Chimera</span>
-    <span class="kachel-jahr">2012</span>
   </a></div>
   </section>
 
 <section class="block">
   <h2>Nach Genre stöbern <a class="mehr" href="/genre" aria-label="Alle Genres ansehen">alle ansehen</a></h2>
   <div class="genre-raster">
-    <a class="genre-kachel" href="/genre/dramen"><b>Drama</b><span>2.907 Filme</span></a>
-    <a class="genre-kachel" href="/genre/komoedien"><b>Komödie</b><span>1.804 Filme</span></a>
-    <a class="genre-kachel" href="/genre/thriller"><b>Thriller</b><span>1.683 Filme</span></a>
+    <a class="genre-kachel" href="/genre/dramen"><b>Drama</b><span>2.908 Filme</span></a>
+    <a class="genre-kachel" href="/genre/komoedien"><b>Komödie</b><span>1.805 Filme</span></a>
+    <a class="genre-kachel" href="/genre/thriller"><b>Thriller</b><span>1.684 Filme</span></a>
     <a class="genre-kachel" href="/genre/actionfilme"><b>Action</b><span>1.532 Filme</span></a>
-    <a class="genre-kachel" href="/genre/horrorfilme"><b>Horror</b><span>1.347 Filme</span></a>
+    <a class="genre-kachel" href="/genre/horrorfilme"><b>Horror</b><span>1.346 Filme</span></a>
     <a class="genre-kachel" href="/genre/liebesfilme"><b>Romantik</b><span>1.040 Filme</span></a>
   </div>
 </section>
+
+<section class="block finder" aria-labelledby="finder-titel">
+  <h2 id="finder-titel">Was schauen wir heute?</h2>
+  <form id="finder" onsubmit="return false">
+    <fieldset><legend>Worauf hast du Lust?</legend><div class="wahl"><label><input type="radio" name="stimmung" value="spannung" checked><span>Spannung</span></label><label><input type="radio" name="stimmung" value="lachen"><span>Lachen</span></label><label><input type="radio" name="stimmung" value="gefuehl"><span>Gefühl</span></label><label><input type="radio" name="stimmung" value="gaensehaut"><span>Gänsehaut</span></label><label><input type="radio" name="stimmung" value="abenteuer"><span>Abenteuer</span></label></div></fieldset>
+    <fieldset><legend>Wie viel Zeit hast du?</legend><div class="wahl"><label><input type="radio" name="zeit" value="kurz"><span>unter 1,5 Std.</span></label><label><input type="radio" name="zeit" value="mittel"><span>1,5 bis 2 Std.</span></label><label><input type="radio" name="zeit" value="egal" checked><span>egal</span></label></div></fieldset>
+    <fieldset><legend>Wer schaut mit?</legend><div class="wahl"><label><input type="radio" name="runde" value="allein" checked><span>allein oder zu zweit</span></label><label><input type="radio" name="runde" value="familie"><span>mit Kindern</span></label></div></fieldset>
+    <button type="submit" class="finder-los">3 Filme vorschlagen</button>
+  </form>
+  <div class="finder-ergebnis" id="finder-ergebnis" aria-live="polite"></div>
+</section>
+<script>
+(function(){var f=document.getElementById("finder"),out=document.getElementById("finder-ergebnis"),daten=null,zuletzt="";
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function zeigen(){var k=["stimmung","zeit","runde"].map(function(n){return f.elements[n].value}).join("-"),pool=(daten[k]||[]).slice();
+if(pool.length===0){out.innerHTML='<p class="finder-hinweis" style="grid-column:1/-1">Dazu haben wir gerade keinen passenden Film. Probier eine andere Auswahl.</p>';return}
+var wahl=[];while(wahl.length<3&&pool.length){var i=Math.floor(Math.random()*pool.length);var x=pool.splice(i,1)[0];if(pool.length>=3&&zuletzt.indexOf("|"+x[0]+"|")>=0&&wahl.length<3){continue}wahl.push(x)}
+zuletzt="|"+wahl.map(function(x){return x[0]}).join("|")+"|";
+out.innerHTML=wahl.map(function(x){return '<a href="/film/'+esc(x[0])+'"><img src="'+esc(x[3])+'" width="160" height="240" alt="" loading="lazy">'+esc(x[1])+'<small>'+esc(x[2])+'</small></a>'}).join("");
+f.querySelector(".finder-los").textContent="Andere Vorschläge"}
+f.addEventListener("submit",function(){if(daten){zeigen();return}fetch("/filmfinder.json").then(function(r){return r.json()}).then(function(d){daten=d;zeigen()}).catch(function(){out.innerHTML='<p class="finder-hinweis">Vorschläge konnten nicht geladen werden.</p>'})});
+f.addEventListener("change",function(){f.querySelector(".finder-los").textContent="3 Filme vorschlagen";zuletzt=""});})();
+</script>
 
 <section class="reihe">
   <h2>Top 10 nach Bewertung <a class="mehr" href="/alle?sort=bewertung" aria-label="Top 10 nach Bewertung: alle ansehen">alle ansehen</a></h2>
@@ -509,7 +553,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
     <a class="genre-kachel" href="/genre#jahrzehnte"><b>Jahrzehnte</b><span>12 Jahrzehnte</span></a>
     <a class="genre-kachel" href="/liste"><b>Bestenlisten</b><span>26 Listen</span></a>
     <a class="genre-kachel" href="/genre#themen"><b>Themen</b><span>27 Themen</span></a>
-    <a class="genre-kachel" href="/person"><b>Schauspieler &amp; Regie</b><span>785 Personen</span></a>
+    <a class="genre-kachel" href="/person"><b>Schauspieler &amp; Regie</b><span>783 Personen</span></a>
   </div>
   <p class="quellen-hinweis">Alle Filme stammen aus 84 geprüften YouTube-Kanälen – die größten sind <a href="/kanal/netzkino">Netzkino</a>, <a href="/kanal/cinenet-deutschland">CiNENET Deutschland</a>, <a href="/kanal/weloadtv">weloadtv</a> und <a href="/kanal/grjngo-westernfilme">Grjngo Westernfilme</a>. <a href="/quellen">Welche Kanäle sind legal?</a></p>
 </section>
@@ -580,7 +624,7 @@ main#inhalt{max-width:none;margin:0;padding:0}
 
 <aside aria-label="Anzeige" style="max-width:1032px;margin:40px auto 8px;padding:0 16px;text-align:center"><div style="font-size:12px;color:#9a9a9a;margin-bottom:4px">Anzeige</div><a href="https://go.nordvpn.net/aff_c?offer_id=15&amp;aff_id=81666&amp;url_id=4&amp;aff_sub=tubefilme&amp;aff_sub2=start" rel="sponsored nofollow noopener" target="_blank"><picture><source media="(min-width:1200px)" srcset="/werbung/14uDvGQpVEL2tUSR8AhShorSrK6Bhm9pI.webp" width="1000" height="200"><source media="(min-width:760px)" srcset="/werbung/1epu5KL2787sj9-6zbGgoxjdVP9GOwzGk.webp" width="728" height="90"><img src="/werbung/11jS7rOxD-VmVnwQsv-E8Jstqp12xDJL-.webp" width="360" height="189" loading="lazy" decoding="async" alt="NordVPN – Sicherheit und Privatsphäre im Netz" style="display:block;margin:0 auto;max-width:100%;height:auto"></picture></a></aside>
 <footer>
-  <span><a href="/alle">Alle 8.655 Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: 18.12.2026, täglich aktualisiert</span>
+  <span><a href="/alle">Alle 8.656 Filme durchsuchen</a> -- Wiedergabe über YouTube -- Stand: 18.12.2026, täglich aktualisiert</span>
   <span class="fuss-nav"><a href="/neu">Neu</a> · <a href="/liste">Bestenlisten</a> · <a href="/genre">Genres</a> · <a href="/genre#themen">Themen</a> · <a href="/person">Schauspieler &amp; Regie</a> · <a href="/quellen">Quellen</a></span><span class="anzeige-text">Anzeige: <a href="https://go.nordvpn.net/aff_c?offer_id=15&amp;aff_id=81666&amp;url_id=4&amp;aff_sub=tubefilme&amp;aff_sub2=start-text" rel="sponsored nofollow noopener" target="_blank" style="color:inherit">NordVPN – Online-Schutz für alle Geräte</a></span><span class="recht"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </footer>
 </body>
