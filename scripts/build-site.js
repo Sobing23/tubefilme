@@ -1081,8 +1081,9 @@ const WERBUNG = (() => {
   };
   const klein = da("handy");
   const gross = da("desktop");
+  const breit = da("breit");
   if (!klein && !gross) return null;
-  return { cfg, klein, gross, name: k.name };
+  return { cfg, klein, gross, breit, name: k.name };
 })();
 const OHNE_WERBUNG = new Set(["impressum.html", "datenschutz.html", "404.html"]);
 function seitenArt(pfad) {
@@ -1096,7 +1097,7 @@ function seitenArt(pfad) {
 // "genre-mitte"); der Platz vor dem Fuß kommt über mitWerbung() dazu.
 function werbeBlock(art) {
   if (!WERBUNG) return "";
-  const { cfg, klein, gross } = WERBUNG;
+  const { cfg, klein, gross, breit } = WERBUNG;
   const href = `${cfg.link}&aff_sub2=${encodeURIComponent(art)}`;
   // Anzeigebreite: Desktop-Motiv in Originalgröße bis 728 px, Handy-Motiv
   // bis 360 px (Datei ist doppelt so breit, für scharfe Darstellung)
@@ -1107,9 +1108,9 @@ function werbeBlock(art) {
   const stil = 'style="display:block;margin:0 auto;max-width:100%;height:auto"';
   const alt = escapeHtml(cfg.alt || cfg.partner);
   const bild = klein && gross
-    ? `<picture><source media="(min-width:760px)" srcset="${gross.src}" ${mass(gross, 728)}><img src="${klein.src}" ${mass(klein, 360)} loading="lazy" decoding="async" alt="${alt}" ${stil}></picture>`
+    ? `<picture>${breit ? `<source media="(min-width:1200px)" srcset="${breit.src}" ${mass(breit, 1000)}>` : ""}<source media="(min-width:760px)" srcset="${gross.src}" ${mass(gross, 728)}><img src="${klein.src}" ${mass(klein, 360)} loading="lazy" decoding="async" alt="${alt}" ${stil}></picture>`
     : `<img src="${(klein || gross).src}" ${mass(klein || gross, klein ? 360 : 728)} loading="lazy" decoding="async" alt="${alt}" ${stil}>`;
-  return `<aside aria-label="Anzeige" style="max-width:760px;margin:40px auto 8px;padding:0 16px;text-align:center"><div style="font-size:12px;color:#9a9a9a;margin-bottom:4px">Anzeige</div><a href="${escapeHtml(href)}" rel="sponsored nofollow noopener" target="_blank">${bild}</a></aside>\n`;
+  return `<aside aria-label="Anzeige" style="max-width:${breit ? 1032 : 760}px;margin:40px auto 8px;padding:0 16px;text-align:center"><div style="font-size:12px;color:#9a9a9a;margin-bottom:4px">Anzeige</div><a href="${escapeHtml(href)}" rel="sponsored nofollow noopener" target="_blank">${bild}</a></aside>\n`;
 }
 
 function mitWerbung(pfad, inhalt) {
