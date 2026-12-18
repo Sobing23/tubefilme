@@ -43252,19 +43252,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.tubefilme.de/film/hinterhalt</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/gsDN3CxFWDs/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Hinterhalt – ganzer Film auf Deutsch</video:title>
-      <video:description>Als Joe seinen Vater bei einem Betrug verliert, kontaktiert er dessen Zwillingsbruder Lou, der einen großen Betrug plant. Lous Helfer fühlt sich von Joe bedroht. Wer betrügt hier wen?</video:description>
-      <video:player_loc>https://www.youtube.com/embed/gsDN3CxFWDs</video:player_loc>
-      <video:duration>5372</video:duration>
-      <video:publication_date>2026-03-28T16:00:53Z</video:publication_date>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
     <loc>https://www.tubefilme.de/film/ein-gebrochener-soldat</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/9K0Vlfv6H6k/hqdefault.jpg</video:thumbnail_loc>
@@ -43858,19 +43845,6 @@
       <video:player_loc>https://www.youtube.com/embed/rEUEogWDyj0</video:player_loc>
       <video:duration>5291</video:duration>
       <video:publication_date>2025-02-23T16:00:50Z</video:publication_date>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.tubefilme.de/film/kampf-bis-zum-tod</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/qTNQbAPO3C4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Kampf bis zum Tod – ganzer Film auf Deutsch</video:title>
-      <video:description>Ein flüchtiger Ex-Boxer findet Unterschlupf bei einer mysteriösen Witwe, wird aber in eine gefährliche Entführung verwickelt, die ihn zwingt, zwischen Liebe, Loyalität und seinem Gewissen zu wählen.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/qTNQbAPO3C4</video:player_loc>
-      <video:duration>6420</video:duration>
-      <video:publication_date>2025-02-22T16:00:54Z</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
       <video:live>no</video:live>
     </video:video>

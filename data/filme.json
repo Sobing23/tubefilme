@@ -160082,7 +160082,10 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "hinterhalt"
+    "slug": "hinterhalt",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-18"
   },
   {
     "videoId": "9K0Vlfv6H6k",
@@ -161420,7 +161423,10 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "kampf-bis-zum-tod"
+    "slug": "kampf-bis-zum-tod",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-18"
   },
   {
     "videoId": "bxnIo9Us3Os",
