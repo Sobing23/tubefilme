@@ -128,11 +128,12 @@ main.kategorie{max-width:1400px}
 .jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
 .jahrzehnte a:hover{border-color:var(--accent)}
 @media(max-width:640px){.raster{grid-template-columns:repeat(3,1fr);gap:16px 10px}.raster .kachel-titel{font-size:12px}}
-.frei{margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.frei{margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-dim);font-weight:600}
 .player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;cursor:pointer}
 .player img{width:100%;height:100%;object-fit:cover;display:block}
 .player .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35)}
-.player .play svg{width:68px;height:48px}
+.player .play svg{width:72px;height:72px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5));transition:transform .15s}
+.player .play:hover svg,.player .play:focus-visible svg{transform:scale(1.08)}
 .player iframe{width:100%;height:100%;border:0;display:block}
 .hinweis{background:#2a1f1c;border:1px solid #5c3a33;border-radius:8px;padding:18px 20px}
 .hinweis strong{color:#e5533c;display:block;margin-bottom:6px}
@@ -930,7 +931,7 @@ ${kopfbereich()}
   </div>` : `<div class="player" id="player" data-video="${escapeHtml(m.videoId)}">
     ${poster ? `<img src="${escapeHtml(poster)}" alt="" ${m.posterUrl ? "" : ytRueckfall(m.videoId)}>` : ""}
     <div class="play" role="button" tabindex="0" aria-label="Film abspielen">
-      <svg viewBox="0 0 68 48"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .7 34 .7 34 .7s-22 0-26.9 1.3A8 8 0 0 0 1.5 7.7C0 12.6 0 24 0 24s0 11.4 1.5 16.3a8 8 0 0 0 5.6 5.7C12 47.3 34 47.3 34 47.3s22 0 26.9-1.3a8 8 0 0 0 5.6-5.7C68 35.4 68 24 68 24s0-11.4-1.5-16.3z"/><path fill="#fff" d="M45 24 27 14v20z"/></svg>
+      <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#e5533c"/><path fill="#fff" d="M29 22v28l22-14z"/></svg>
     </div>
   </div>`}
 
@@ -2271,6 +2272,80 @@ ${kopfbereich()}
 `;
 }
 
+// Filmfinder (seit 18.12.2026): drei Fragen -> drei Filme. Die Auswahl je
+// Kombination (5 Stimmungen x 3 Längen x 2 Runden) wird beim Bau als
+// /filmfinder.json geschrieben und erst beim ersten Klick geladen; jede
+// Runde zieht zufällig 3 aus den 24 bekanntesten passenden Filmen mit
+// gewichteter Note ab 6,2.
+const FINDER_STIMMUNG = {
+  spannung: { name: "Spannung", genres: [53, 80, 28, 9648] },
+  lachen: { name: "Lachen", genres: [35] },
+  gefuehl: { name: "Gefühl", genres: [18, 10749] },
+  gaensehaut: { name: "Gänsehaut", genres: [27] },
+  abenteuer: { name: "Abenteuer", genres: [12, 37, 14, 878, 10752] },
+};
+const FINDER_ZEIT = { kurz: "unter 1,5 Std.", mittel: "1,5 bis 2 Std.", egal: "egal" };
+const FINDER_RUNDE = { allein: "allein oder zu zweit", familie: "mit Kindern" };
+
+function filmfinderDaten(filme) {
+  const basis = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher && m.posterUrl && m.slug && m.tmdbId && (m.voteCount || 0) >= 20);
+  const out = {};
+  for (const [sk, st] of Object.entries(FINDER_STIMMUNG))
+    for (const zk of Object.keys(FINDER_ZEIT))
+      for (const rk of Object.keys(FINDER_RUNDE)) {
+        const pool = basis
+          .filter((m) => (m.genreIds || []).some((g) => st.genres.includes(g)))
+          .filter((m) => {
+            const min = minutenVon(m);
+            if (zk === "kurz") return min > 0 && min < 90;
+            if (zk === "mittel") return min >= 90 && min <= 120;
+            return true;
+          })
+          .filter((m) => {
+            if (rk !== "familie") return true;
+            const fsk = parseInt(String(m.fsk ?? "").replace(/\D/g, ""), 10);
+            return !Number.isNaN(fsk) && fsk <= 6 && !(m.genreIds || []).includes(27);
+          })
+          // Bekannte, gut bewertete Filme statt nur der bestbewerteten: nach
+          // Bewertung allein kamen bei "Lachen" fast nur Stummfilme der 1920er
+          .filter((m) => gewichteteNote(m) >= 6.2)
+          .sort((a, b) => (b.voteCount || 0) - (a.voteCount || 0))
+          .slice(0, 24)
+          .map((m) => [m.slug, m.title, jahrVon(m), tmdbGroesse(m.posterUrl, 185)]);
+        out[`${sk}-${zk}-${rk}`] = pool;
+      }
+  return out;
+}
+
+function filmfinderBlock() {
+  const gruppe = (name, legende, werte, erster) =>
+    `<fieldset><legend>${legende}</legend><div class="wahl">${Object.entries(werte)
+      .map(([k, v], i) => `<label><input type="radio" name="${name}" value="${k}"${i === erster ? " checked" : ""}><span>${escapeHtml(typeof v === "string" ? v : v.name)}</span></label>`)
+      .join("")}</div></fieldset>`;
+  return `<section class="block finder" aria-labelledby="finder-titel">
+  <h2 id="finder-titel">Was schauen wir heute?</h2>
+  <form id="finder" onsubmit="return false">
+    ${gruppe("stimmung", "Worauf hast du Lust?", FINDER_STIMMUNG, 0)}
+    ${gruppe("zeit", "Wie viel Zeit hast du?", FINDER_ZEIT, 2)}
+    ${gruppe("runde", "Wer schaut mit?", FINDER_RUNDE, 0)}
+    <button type="submit" class="finder-los">3 Filme vorschlagen</button>
+  </form>
+  <div class="finder-ergebnis" id="finder-ergebnis" aria-live="polite"></div>
+</section>
+<script>
+(function(){var f=document.getElementById("finder"),out=document.getElementById("finder-ergebnis"),daten=null,zuletzt="";
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function zeigen(){var k=["stimmung","zeit","runde"].map(function(n){return f.elements[n].value}).join("-"),pool=(daten[k]||[]).slice();
+if(pool.length===0){out.innerHTML='<p class="finder-hinweis" style="grid-column:1/-1">Dazu haben wir gerade keinen passenden Film. Probier eine andere Auswahl.</p>';return}
+var wahl=[];while(wahl.length<3&&pool.length){var i=Math.floor(Math.random()*pool.length);var x=pool.splice(i,1)[0];if(pool.length>=3&&zuletzt.indexOf("|"+x[0]+"|")>=0&&wahl.length<3){continue}wahl.push(x)}
+zuletzt="|"+wahl.map(function(x){return x[0]}).join("|")+"|";
+out.innerHTML=wahl.map(function(x){return '<a href="/film/'+esc(x[0])+'"><img src="'+esc(x[3])+'" width="160" height="240" alt="" loading="lazy">'+esc(x[1])+'<small>'+esc(x[2])+'</small></a>'}).join("");
+f.querySelector(".finder-los").textContent="Andere Vorschläge"}
+f.addEventListener("submit",function(){if(daten){zeigen();return}fetch("/filmfinder.json").then(function(r){return r.json()}).then(function(d){daten=d;zeigen()}).catch(function(){out.innerHTML='<p class="finder-hinweis">Vorschläge konnten nicht geladen werden.</p>'})});
+f.addEventListener("change",function(){f.querySelector(".finder-los").textContent="3 Filme vorschlagen";zuletzt=""});})();
+</script>`;
+}
+
 function baueStartseite(filme, thema = null) {
   // Nur abspielbare Filme mit echtem Titel
   const verfuegbar = filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher);
@@ -2400,7 +2475,7 @@ ${ICON_KOPF}
 main#inhalt{max-width:none;margin:0;padding:0}
 .special{max-width:1400px;margin:0 auto;padding:18px 20px 4px}
 .special-kopf{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
-.special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.special-monat{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-dim);font-weight:600}
 .special h2{font-size:22px;margin:2px 0 0;line-height:1.2}
 .special-kopf p{margin:2px 0 0;color:var(--text-dim);font-size:14px}
 .special-alle{color:var(--text-dim);text-decoration:none;font-size:14px;white-space:nowrap;display:inline-block;padding:6px 0}
@@ -2473,6 +2548,25 @@ main#inhalt{max-width:none;margin:0;padding:0}
 .genre-kachel:hover{border-color:var(--accent);transform:translateY(-2px)}
 .genre-kachel b{font-size:15px;font-weight:600}
 .genre-kachel span{font-size:12px;color:var(--text-dim)}
+/* Unterzeile unter der Überschrift (seit 18.12.2026) */
+.vorteile{list-style:none;padding:0;margin:4px 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:600}
+.vorteile li::before{content:"✓ ";color:var(--text-dim)}
+/* Filmfinder (seit 18.12.2026) */
+.finder fieldset{border:0;padding:0;margin:0 0 12px}
+.finder legend{font-size:13px;color:var(--text-dim);margin-bottom:6px}
+.finder .wahl{display:flex;flex-wrap:wrap;gap:8px}
+.finder label{cursor:pointer}
+.finder input{position:absolute;opacity:0;pointer-events:none}
+.finder label span{display:inline-block;padding:9px 14px;border-radius:999px;background:#1e1e1e;border:1px solid #2a2a2a;font-size:14px}
+.finder input:checked+span{background:#f2f2f2;color:#121212;border-color:#f2f2f2;font-weight:600}
+.finder input:focus-visible+span{outline:2px solid #f2f2f2;outline-offset:2px}
+.finder-los{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:11px 20px;font-size:15px;font-weight:600;cursor:pointer;margin-top:4px}
+.finder-los:hover{filter:brightness(1.1)}
+.finder-ergebnis{display:grid;grid-template-columns:repeat(3,minmax(0,160px));gap:12px;margin-top:16px}
+.finder-ergebnis a{color:var(--text);text-decoration:none;font-size:14px}
+.finder-ergebnis img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;display:block;margin-bottom:6px;background:#1e1e1e}
+.finder-ergebnis small{display:block;color:var(--text-dim);font-size:12px}
+.finder-hinweis{color:var(--text-dim);font-size:14px;margin-top:12px}
 .jahrzehnte{display:flex;flex-wrap:wrap;gap:8px}
 .jahrzehnte a{display:inline-flex;align-items:baseline;gap:6px;padding:9px 14px;border-radius:999px;background:#1c1c1c;border:1px solid #2e2e2e;color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
 .jahrzehnte a span{font-size:12px;color:var(--text-dim);font-weight:normal}
@@ -2520,6 +2614,7 @@ ${specialBlock(thema)}
 
 <section class="text">
   <h1>Kostenlose YouTube-Filme: ganze Filme auf Deutsch an einem Ort</h1>
+  <ul class="vorteile" aria-label="Das Wichtigste in Kürze"><li>${anzahl} Filme in voller Länge</li><li>kostenlos, ohne Anmeldung</li><li>legal, direkt von den Rechteinhabern</li></ul>
   <p>tubefilme ist das Verzeichnis für <strong>kostenlose YouTube-Filme auf Deutsch</strong>: ${anzahl} Spielfilme in voller Länge, die auf YouTube frei und mit deutschem Ton zu sehen sind – Komödien, Krimis, Western, Familienfilme und Klassiker von den ${erstesJahrzehnt}er-Jahren bis heute. Die Filme stammen von YouTube-Kanälen, die sie selbst frei anbieten, häufig von Filmverleihern und Rechteinhabern. Wir zeigen sie übersichtlich, mit Inhaltsangabe, Besetzung und Altersfreigabe.</p>
   <p>Du brauchst <strong>kein Konto und kein Abo</strong>. Such nach Titel, Schauspieler oder Regie, filtere nach Genre, FSK und Jahrzehnt, setz Filme auf deine Merkliste oder lass dir per Würfel etwas vorschlagen. Jeden Tag kommen neue Filme dazu; Filme, die bei YouTube verschwinden, ersetzen wir nach Möglichkeit automatisch durch einen anderen Upload.</p>
 </section>
@@ -2532,6 +2627,8 @@ ${reihe("Neu dazugekommen", neu, "/neu")}
     ${genres.slice(0, 6).map(([name, n]) => `<a class="genre-kachel" href="${genreSeitenLink(name)}"><b>${escapeHtml(name)}</b><span>${zahl(n)} Filme</span></a>`).join("\n    ")}
   </div>
 </section>
+
+${filmfinderBlock()}
 
 ${
   top10.length === 10
@@ -2783,6 +2880,7 @@ async function main() {
 
   // 3b. Startseite als fertiges HTML
   await schreibeWennGeaendert("index.html", baueStartseite(filme, thema));
+  await schreibeWennGeaendert("filmfinder.json", JSON.stringify(filmfinderDaten(filme)));
 
   // 3c. Kategorieseiten (/genre/..., /jahrzehnt/..., /thema/...); nicht mehr
   // benötigte Seiten fallen weg

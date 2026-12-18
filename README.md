@@ -1028,6 +1028,12 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 
 ---
 
+## Design nach 60/30/10, Unterzeile, Filmfinder (18.12.2026)
+
+- **Farben (60/30/10):** 60 % Hintergrund #121212, 30 % Struktur (Kacheln #1e1e1e, Text), 10 % Akzent #e5533c – der Akzent nur noch für Handlungen und das Logo. Der Abspielknopf war ein Nachbau des YouTube-Knopfs in YouTube-Rot (#f00) und konkurrierte mit dem Akzent und dem roten Knopf im NordVPN-Banner; jetzt ein Kreis im Akzent mit weißem Dreieck (größer, Schatten). Die Etiketten „FREI“ und Monat (Special) sind grau statt im Akzent. Bewusst nicht übernommen: NordVPN-Farben für die ganze Seite (Werbung soll erkennbar Werbung bleiben, eigene Marke bleibt).
+- **Unterzeile (Spiegeltest):** Unter der Startseiten-Überschrift drei Punkte – Filmzahl, „kostenlos, ohne Anmeldung“, „legal, direkt von den Rechteinhabern“. Stand vorher nur im Fließtext und in den Fragen.
+- **Filmfinder „Was schauen wir heute?“** (Startseite nach den Genres): Stimmung (Spannung, Lachen, Gefühl, Gänsehaut, Abenteuer → Genre-Gruppen), Zeit (unter 90 / 90–120 Min / egal), Runde (allein / mit Kindern = FSK ≤ 6, kein Horror). `filmfinderDaten()` schreibt `/filmfinder.json` (30 Kombinationen à 24 Filme, rund 80 KB), geladen erst beim ersten Klick; je Klick 3 zufällige, möglichst andere als zuvor. Auswahl: bekannteste Filme (Stimmenzahl) mit gewichteter Note ≥ 6,2 – nach Note allein kamen bei „Lachen“ fast nur Stummfilme. „Gänsehaut“ + „mit Kindern“ hat keine Treffer und zeigt einen Hinweis.
+
 ## Laufzeit-Nachtrag für geplante Videos (18.12.2026)
 
 „In den Straßen der Bronx“ (Free Films Action) fehlte: Das Video stand als geplante Veröffentlichung schon in der Uploads-Liste, YouTube lieferte noch keine Laufzeit, filter-movies.js sortierte es als „zu kurz (0 Min)“ aus – und der inkrementelle Scan sah es nie wieder. Seitdem fragt `dauernNachtragen()` in fetch-youtube.js bei jedem Scan die Laufzeit aller Videos in `data/raw/` ohne Laufzeit (oder `P0D`, Premiere) erneut ab; am 18.12.2026 betraf das 24 Videos (1 Kontingent-Einheit je 50). Nachgetragene Filme nimmt filter-movies.js im selben Lauf auf.
