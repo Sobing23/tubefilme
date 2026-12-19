@@ -1,6 +1,6 @@
 # tubefilme
 
-> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.656 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 18.12.2026, täglich aktualisiert.
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.663 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 19.12.2026, täglich aktualisiert.
 
 Wichtige Fakten:
 
@@ -18,22 +18,22 @@ Wichtige Fakten:
 
 ## Genres
 
-- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.908 Filme
-- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.805 Filme
-- [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.684 Filme
-- [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.532 Filme
+- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.910 Filme
+- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.806 Filme
+- [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.686 Filme
+- [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.535 Filme
 - [Horrorfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/horrorfilme): 1.346 Filme
 - [Liebesfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/liebesfilme): 1.040 Filme
-- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 818 Filme
-- [Krimis kostenlos auf YouTube](https://www.tubefilme.de/genre/krimis): 796 Filme
-- [Abenteuerfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/abenteuerfilme): 788 Filme
+- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 819 Filme
+- [Krimis kostenlos auf YouTube](https://www.tubefilme.de/genre/krimis): 797 Filme
+- [Abenteuerfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/abenteuerfilme): 789 Filme
 - [Western kostenlos auf YouTube](https://www.tubefilme.de/genre/western): 623 Filme
-- [Science-Fiction-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/science-fiction-filme): 619 Filme
-- [Familienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/familienfilme): 602 Filme
-- [Fantasyfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/fantasyfilme): 465 Filme
+- [Science-Fiction-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/science-fiction-filme): 620 Filme
+- [Familienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/familienfilme): 603 Filme
+- [Fantasyfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/fantasyfilme): 466 Filme
 - [Mysteryfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/mysteryfilme): 455 Filme
-- [Kriegsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/kriegsfilme): 320 Filme
-- [Historienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/historienfilme): 273 Filme
+- [Kriegsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/kriegsfilme): 321 Filme
+- [Historienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/historienfilme): 274 Filme
 - [Musikfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/musikfilme): 139 Filme
 - [Animationsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/animationsfilme): 136 Filme
 
@@ -43,13 +43,13 @@ Wichtige Fakten:
 - [Filme der 1920er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1920er): 56 Filme
 - [Filme der 1930er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1930er): 189 Filme
 - [Filme der 1940er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1940er): 151 Filme
-- [Filme der 1950er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1950er): 467 Filme
+- [Filme der 1950er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1950er): 469 Filme
 - [Filme der 1960er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1960er): 592 Filme
 - [Filme der 1970er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1970er): 653 Filme
 - [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 548 Filme
-- [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 660 Filme
-- [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.258 Filme
-- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.393 Filme
+- [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 662 Filme
+- [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.259 Filme
+- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.394 Filme
 - [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 853 Filme
 
 ## Themen
@@ -79,7 +79,7 @@ Wichtige Fakten:
 - [Weltraumfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weltraumfilme): 59 Filme
 - [Zeitreisefilme kostenlos auf YouTube](https://www.tubefilme.de/thema/zeitreisefilme): 23 Filme
 - [Endzeitfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/endzeitfilme): 33 Filme
-- [Filme über den Zweiten Weltkrieg kostenlos auf YouTube](https://www.tubefilme.de/thema/filme-ueber-den-zweiten-weltkrieg): 167 Filme
+- [Filme über den Zweiten Weltkrieg kostenlos auf YouTube](https://www.tubefilme.de/thema/filme-ueber-den-zweiten-weltkrieg): 168 Filme
 - [Mafia- und Gangsterfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/mafia-und-gangsterfilme): 205 Filme
 - [Ritter- und Wikingerfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/ritter-und-wikingerfilme): 42 Filme
 - [Musikfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/musikfilme): 136 Filme
@@ -118,7 +118,7 @@ Wichtige Fakten:
 
 - [Welche YouTube-Kanäle sind legal? Alle Quellen mit Rechteinhaber](https://www.tubefilme.de/quellen)
 - [Netzkino](https://www.tubefilme.de/kanal/netzkino): 1.675 Filme
-- [CiNENET Deutschland](https://www.tubefilme.de/kanal/cinenet-deutschland): 924 Filme
+- [CiNENET Deutschland](https://www.tubefilme.de/kanal/cinenet-deutschland): 925 Filme
 - [weloadtv](https://www.tubefilme.de/kanal/weloadtv): 578 Filme
 - [Grjngo Westernfilme](https://www.tubefilme.de/kanal/grjngo-westernfilme): 272 Filme
 - [CinemaLegenden](https://www.tubefilme.de/kanal/cinemalegenden): 246 Filme
@@ -137,16 +137,16 @@ Wichtige Fakten:
 - [Alle Filme Auf Deutsch](https://www.tubefilme.de/kanal/alle-filme-auf-deutsch): 118 Filme
 - [FABELLA](https://www.tubefilme.de/kanal/fabella): 109 Filme
 - [Boxoffice](https://www.tubefilme.de/kanal/boxoffice): 99 Filme
+- [CineCult Reloaded](https://www.tubefilme.de/kanal/cinecult-reloaded): 99 Filme
 - [wocomoMOVIES](https://www.tubefilme.de/kanal/wocomomovies): 99 Filme
-- [CineCult Reloaded](https://www.tubefilme.de/kanal/cinecult-reloaded): 98 Filme
 - [Comfy Movies](https://www.tubefilme.de/kanal/comfy-movies): 96 Filme
 - [Movies Select](https://www.tubefilme.de/kanal/movies-select): 96 Filme
 - [Retroflix](https://www.tubefilme.de/kanal/retroflix): 95 Filme
 - [Free Movies Deutschland](https://www.tubefilme.de/kanal/free-movies-deutschland): 94 Filme
-- [Making Legends](https://www.tubefilme.de/kanal/making-legends): 88 Filme
+- [Making Legends](https://www.tubefilme.de/kanal/making-legends): 89 Filme
 - [Screamtime](https://www.tubefilme.de/kanal/screamtime): 88 Filme
+- [Absolute Action](https://www.tubefilme.de/kanal/absolute-action): 87 Filme
 - [KinoWelt Deutsch](https://www.tubefilme.de/kanal/kinowelt-deutsch): 87 Filme
-- [Absolute Action](https://www.tubefilme.de/kanal/absolute-action): 86 Filme
 - [Bulldox](https://www.tubefilme.de/kanal/bulldox): 74 Filme
 - [FFF Kino](https://www.tubefilme.de/kanal/fff-kino): 74 Filme
 - [Heimatkino](https://www.tubefilme.de/kanal/heimatkino): 69 Filme
@@ -181,18 +181,18 @@ Wichtige Fakten:
 - [TitanumX](https://www.tubefilme.de/kanal/titanumx): 22 Filme
 - [Westernfilme auf Deutsch](https://www.tubefilme.de/kanal/westernfilme-auf-deutsch): 22 Filme
 - [Adrenalin](https://www.tubefilme.de/kanal/adrenalin): 21 Filme
-- [Kinohof](https://www.tubefilme.de/kanal/kinohof): 18 Filme
+- [Kinohof](https://www.tubefilme.de/kanal/kinohof): 19 Filme
+- [Pandastorm Pictures](https://www.tubefilme.de/kanal/pandastorm-pictures): 16 Filme
 - [Rashland](https://www.tubefilme.de/kanal/rashland): 16 Filme
 - [Stream Hier](https://www.tubefilme.de/kanal/stream-hier): 16 Filme
 - [Lighthouse Film](https://www.tubefilme.de/kanal/lighthouse-film): 15 Filme
-- [Pandastorm Pictures](https://www.tubefilme.de/kanal/pandastorm-pictures): 15 Filme
 - [Stash auf Deutsch](https://www.tubefilme.de/kanal/stash-auf-deutsch): 15 Filme
 - [Weihnachtskino](https://www.tubefilme.de/kanal/weihnachtskino): 15 Filme
 - [Starkino](https://www.tubefilme.de/kanal/starkino): 14 Filme
 - [CrimeStar](https://www.tubefilme.de/kanal/crimestar): 12 Filme
 - [Filmhof Welt](https://www.tubefilme.de/kanal/filmhof-welt): 12 Filme
+- [Mockbuster](https://www.tubefilme.de/kanal/mockbuster): 12 Filme
 - [Glaubensfilme](https://www.tubefilme.de/kanal/glaubensfilme): 11 Filme
-- [Mockbuster](https://www.tubefilme.de/kanal/mockbuster): 11 Filme
 
 ## Schauspieler und Regie
 
@@ -368,6 +368,7 @@ Wichtige Fakten:
 - [Ida Galli](https://www.tubefilme.de/person/ida-galli): 10 Filme
 - [Jason London](https://www.tubefilme.de/person/jason-london): 10 Filme
 - [Jeff Bridges](https://www.tubefilme.de/person/jeff-bridges): 10 Filme
+- [Jim Wynorski](https://www.tubefilme.de/person/jim-wynorski): 10 Filme
 - [John Malkovich](https://www.tubefilme.de/person/john-malkovich): 10 Filme
 - [Kim Coates](https://www.tubefilme.de/person/kim-coates): 10 Filme
 - [Leigh Scott](https://www.tubefilme.de/person/leigh-scott): 10 Filme
@@ -438,7 +439,6 @@ Wichtige Fakten:
 - [Jack Lemmon](https://www.tubefilme.de/person/jack-lemmon): 9 Filme
 - [Jack Nicholson](https://www.tubefilme.de/person/jack-nicholson): 9 Filme
 - [Jeff Cameron](https://www.tubefilme.de/person/jeff-cameron): 9 Filme
-- [Jim Wynorski](https://www.tubefilme.de/person/jim-wynorski): 9 Filme
 - [John Bradshaw](https://www.tubefilme.de/person/john-bradshaw): 9 Filme
 - [John Carradine](https://www.tubefilme.de/person/john-carradine): 9 Filme
 - [John Travolta](https://www.tubefilme.de/person/john-travolta): 9 Filme
@@ -460,6 +460,7 @@ Wichtige Fakten:
 - [Olivier Gruner](https://www.tubefilme.de/person/olivier-gruner): 9 Filme
 - [Paul Dahlke](https://www.tubefilme.de/person/paul-dahlke): 9 Filme
 - [Peter Cushing](https://www.tubefilme.de/person/peter-cushing): 9 Filme
+- [Phil Karlson](https://www.tubefilme.de/person/phil-karlson): 9 Filme
 - [Raf Baldassarre](https://www.tubefilme.de/person/raf-baldassarre): 9 Filme
 - [Ray Wise](https://www.tubefilme.de/person/ray-wise): 9 Filme
 - [Rolf Losansky](https://www.tubefilme.de/person/rolf-losansky): 9 Filme
@@ -492,6 +493,7 @@ Wichtige Fakten:
 - [Danielle Scott](https://www.tubefilme.de/person/danielle-scott): 8 Filme
 - [Dermot Mulroney](https://www.tubefilme.de/person/dermot-mulroney): 8 Filme
 - [Don McBrearty](https://www.tubefilme.de/person/don-mcbrearty): 8 Filme
+- [Donna Reed](https://www.tubefilme.de/person/donna-reed): 8 Filme
 - [Elliott Gould](https://www.tubefilme.de/person/elliott-gould): 8 Filme
 - [Ernst Fritz Fürbringer](https://www.tubefilme.de/person/ernst-fritz-fuerbringer): 8 Filme
 - [Eva Habermann](https://www.tubefilme.de/person/eva-habermann): 8 Filme
@@ -534,7 +536,6 @@ Wichtige Fakten:
 - [Mickey Rourke](https://www.tubefilme.de/person/mickey-rourke): 8 Filme
 - [Paul Richter](https://www.tubefilme.de/person/paul-richter): 8 Filme
 - [Paul Ziller](https://www.tubefilme.de/person/paul-ziller): 8 Filme
-- [Phil Karlson](https://www.tubefilme.de/person/phil-karlson): 8 Filme
 - [Renée Stobrawa](https://www.tubefilme.de/person/renee-stobrawa): 8 Filme
 - [Rhett Giles](https://www.tubefilme.de/person/rhett-giles): 8 Filme
 - [Rik Battaglia](https://www.tubefilme.de/person/rik-battaglia): 8 Filme
@@ -602,7 +603,6 @@ Wichtige Fakten:
 - [Dean Jagger](https://www.tubefilme.de/person/dean-jagger): 7 Filme
 - [Dietmar Schönherr](https://www.tubefilme.de/person/dietmar-schoenherr): 7 Filme
 - [Dominique Swain](https://www.tubefilme.de/person/dominique-swain): 7 Filme
-- [Donna Reed](https://www.tubefilme.de/person/donna-reed): 7 Filme
 - [Donnie Yen](https://www.tubefilme.de/person/donnie-yen): 7 Filme
 - [Douglas Fairbanks](https://www.tubefilme.de/person/douglas-fairbanks): 7 Filme
 - [Dylan Vox](https://www.tubefilme.de/person/dylan-vox): 7 Filme
@@ -668,6 +668,7 @@ Wichtige Fakten:
 - [Mario Van Peebles](https://www.tubefilme.de/person/mario-van-peebles): 7 Filme
 - [Marita Böhme](https://www.tubefilme.de/person/marita-boehme): 7 Filme
 - [Mark Damon](https://www.tubefilme.de/person/mark-damon): 7 Filme
+- [Martin Kove](https://www.tubefilme.de/person/martin-kove): 7 Filme
 - [Martin Sheen](https://www.tubefilme.de/person/martin-sheen): 7 Filme
 - [Martina Gedeck](https://www.tubefilme.de/person/martina-gedeck): 7 Filme
 - [Matthew Lillard](https://www.tubefilme.de/person/matthew-lillard): 7 Filme
@@ -885,12 +886,12 @@ Wichtige Fakten:
 - [Mady Rahl](https://www.tubefilme.de/person/mady-rahl): 6 Filme
 - [Margot Kidder](https://www.tubefilme.de/person/margot-kidder): 6 Filme
 - [Mark Sheppard](https://www.tubefilme.de/person/mark-sheppard): 6 Filme
-- [Martin Kove](https://www.tubefilme.de/person/martin-kove): 6 Filme
 - [Matt Dillon](https://www.tubefilme.de/person/matt-dillon): 6 Filme
 - [Maurizio Lucidi](https://www.tubefilme.de/person/maurizio-lucidi): 6 Filme
 - [Max Terhune](https://www.tubefilme.de/person/max-terhune): 6 Filme
 - [Maximilian Elfeldt](https://www.tubefilme.de/person/maximilian-elfeldt): 6 Filme
 - [Maxwell Caulfield](https://www.tubefilme.de/person/maxwell-caulfield): 6 Filme
+- [Meg Foster](https://www.tubefilme.de/person/meg-foster): 6 Filme
 - [Meg Ryan](https://www.tubefilme.de/person/meg-ryan): 6 Filme
 - [Michael Biehn](https://www.tubefilme.de/person/michael-biehn): 6 Filme
 - [Michael Caine](https://www.tubefilme.de/person/michael-caine): 6 Filme
