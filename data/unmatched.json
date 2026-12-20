@@ -1,38 +1,54 @@
 [
   {
-    "videoId": "oz6kWKaw6UM",
-    "youtubeTitle": "SPANNENDER FILM! 🎬 Mit ihrem Baby auf dem Arm sucht sie Schutz vor einem brutalen Farmer | Ganzer",
-    "suchbegriff": "SPANNENDER FILM! 🎬 Mit ihrem Baby auf dem Arm sucht sie Schutz vor einem brutalen Farmer",
+    "videoId": "w133C1Ch9EQ",
+    "youtubeTitle": "Bei diesem THRILLERFILM wird selbst die eigene Familie unheimlich | AUF DEUTSCH",
+    "suchbegriff": "Bei diesem THRILLERFILM wird selbst die eigene Familie unheimlich",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"On the Borderline\" aus der Beschreibung ohne Jahr/Besetzung",
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 0 min, Video 88 min)",
     "tmdbTopKandidat": {
-      "id": 129187,
-      "title": "Borderline - Kein Weg zurück",
-      "release_date": "2001-10-23"
+      "id": 1339856,
+      "title": "Stepmom from Hell",
+      "release_date": "2024-08-08"
     }
   },
   {
-    "videoId": "__YfoKehUo8",
-    "youtubeTitle": "🕰️ Eine ZEITREISE, die sein ganzes Leben verändert! Filme deutsch komplet 4K",
-    "suchbegriff": "Eine ZEITREISE, die sein ganzes Leben verändert! Filme deutsch komplet 4K",
+    "videoId": "V7Xk9zhkmAs",
+    "youtubeTitle": "Ein Engel zu Weihnachten (Der Engel von nebenan) | ganzer Weihnachtsfilm auf Deutsch",
+    "suchbegriff": "Ein Engel zu Weihnachten",
     "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Future\" aus der Beschreibung ohne Jahr/Besetzung",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "ysHpz2xyix4",
+    "youtubeTitle": "🔥 Sie kämpfte für die FREIHEIT… doch ihre Verbündeten verrieten sie! | Thriller auf Deutsch",
+    "suchbegriff": "Sie kämpfte für die FREIHEIT… doch ihre Verbündeten verrieten sie!",
+    "erwartetesJahr": null,
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 110 min, Video 100 min)",
     "tmdbTopKandidat": {
-      "id": 105,
-      "title": "Zurück in die Zukunft",
-      "release_date": "1985-07-03"
+      "id": 15414,
+      "title": "Land of the Blind",
+      "release_date": "2006-05-01"
     }
   },
   {
-    "videoId": "Oqi8_IV9nTg",
-    "youtubeTitle": "Er verliert seine Familie und gerät selbst unter Verdacht! | Spannender Krimi-Thriller auf Deutsch",
-    "suchbegriff": "Er verliert seine Familie und gerät selbst unter Verdacht!",
+    "videoId": "EFBtLBWjo74",
+    "youtubeTitle": "👹Krampus Unleashed - Gut oder Böse, er wird dich kriegen | Weihnachtshorror | Ganzer Film Deutsch",
+    "suchbegriff": "Krampus Unleashed - Gut oder Böse, er wird dich kriegen",
     "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung (\"A Young Father's Nightmare\") nicht exakt und vollständig bei TMDB, ohne Jahr/Besetzung",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "zHMW9J-EE-M",
+    "youtubeTitle": "Wenn das Herz lauter schlägt als die Vernunft – Eine dramatische Romanze | Lilly Schönauer",
+    "suchbegriff": "Wenn das Herz lauter schlägt als die Vernunft – Eine dramatische Romanze",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 66) ohne Bestätigung durch Titel, Jahr oder Besetzung",
     "tmdbTopKandidat": {
-      "id": 1550330,
-      "title": "Girlfriend Missing",
-      "release_date": "2025-10-07"
+      "id": 494300,
+      "title": "Lilly Schönauer - Weiberhaushalt",
+      "release_date": "2013-12-23"
     }
   }
 ]

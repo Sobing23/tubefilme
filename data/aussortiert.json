@@ -11992,5 +11992,15 @@
     "title": "রিভেঞ্জ",
     "tmdbId": 1020199,
     "channelName": "Screamtime"
+  },
+  {
+    "datum": "2026-12-20",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 115 min, Video 71 min) -- wird neu gesucht",
+    "videoId": "c_ZjRHKHhu4",
+    "youtubeTitle": "Fantastic Journey - The Fantastic Journey (1977) | Ganze Pilotfolge auf Deutsch",
+    "title": "The Fantastic Journey",
+    "tmdbId": 1409435,
+    "channelName": "CineCult Reloaded"
   }
 ]

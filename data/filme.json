@@ -166571,7 +166571,7 @@
     "fsk": null,
     "slug": "the-secret-life-of-college-escorts",
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-10-13",
     "kopfzeileGeprueft": true
   },
@@ -166601,7 +166601,7 @@
     "fsk": null,
     "slug": "mommy-s-cheating-scandal",
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-10-13",
     "kopfzeileGeprueft": true
   },
@@ -303348,7 +303348,7 @@
     ],
     "fsk": null,
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "slug": "jedini-izlaz",
     "runtime": 85,
     "plausibel": "titel",
@@ -394720,10 +394720,642 @@
     "publishedAt": "2026-12-18T12:40:19Z",
     "channelName": "Kinohof",
     "channelId": "UCjFQ9Wpx1Oj607QRtWgUDKQ",
-    "tmdbId": null,
+    "tmdbId": 261327,
     "title": "Die Hebamme",
+    "originalTitle": "Die Hebamme",
+    "overview": "Nach dem Tod ihrer Mutter, möchte Gesa die ebenfalls den Beruf der Hebamme erlernen. Doch weil die Stadthebamme sie abweist, muss sie im städtischen Gebärhaus bei Professor Kilian in die Lehre gehen. Der missbraucht die dort untergebrachten ledigen Schwangeren aber vor allem für seine Studienzwecke.",
+    "releaseDate": "2014-03-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cVLbMsWsqb4EMoSvymJLFA5n9Gu.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7s0ahcnecN1X4uIQ0uyiHwLmnpW.jpg",
+    "voteAverage": 6.5,
+    "genreIds": [
+      10770,
+      18
+    ],
+    "matchSource": "wikidata",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Josefine Preuß",
+      "Andreas Pietschmann",
+      "Lisa Maria Potthoff",
+      "Axel Milberg",
+      "Vladimir Burlakov"
+    ],
+    "director": [
+      "Hannu Salonen"
+    ],
+    "writer": [
+      "Thorsten Wettcke",
+      "Kerstin Cantz"
+    ],
+    "fsk": "12",
+    "voteCount": 17,
+    "stimmenStand": "2026-12-20",
+    "slug": "die-hebamme"
+  },
+  {
+    "videoId": "4V4MtGMxzFs",
+    "youtubeTitle": "Ein Cowboy zu Weihnachten | CA (2023) | Weihnachtsfilm",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/4V4MtGMxzFs/hqdefault.jpg",
+    "duration": "PT1H21M29S",
+    "publishedAt": "2026-12-19T14:00:32Z",
+    "channelName": "Himmlisches Kino",
+    "channelId": "UC1l_Jg95Dxb7jHiWVRt1J0Q",
+    "tmdbId": 1195473,
+    "title": "Ein Cowboy zu Weihnachten",
+    "originalTitle": "A Cowboy Christmas Romance",
+    "overview": "Ella Wade, eine ehrgeizige Marketing-Managerin bei einem führenden Unternehmen in New York, wird zu ihrem letzten Auftrag auf eine abgelegene Ranch in Kanada geschickt. In der Hoffnung, einem hochrangigen CEO, der im Urlaub ist, ihren Marketingplan vorzustellen, kommt sie zwar voll auf das Geschäft vorbereitet an, ist jedoch schlecht gerüstet für die Rauheit und den rustikalen Charme des Landes.",
+    "releaseDate": "2023-12-09",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oVwm9sXk340Qi5YXcJGPO1Sw08J.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jSqyk3HOmQRoKKrvUGzsYxJanoV.jpg",
+    "voteAverage": 7.3,
+    "genreIds": [
+      10749,
+      35,
+      18,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 85,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jana Kramer",
+      "Adam Senn",
+      "Mary-Margaret Humes",
+      "Bruce Thomas",
+      "Max Ehrich"
+    ],
+    "director": [
+      "Jake Helgren"
+    ],
+    "writer": [
+      "Sarah Drew"
+    ],
+    "fsk": null,
+    "voteCount": 18,
+    "stimmenStand": "2026-12-20",
+    "slug": "ein-cowboy-zu-weihnachten-2"
+  },
+  {
+    "videoId": "hkNCEaGmV3o",
+    "youtubeTitle": "A European Christmas - Weihnachten ohne Drehbuch | WEIHNACHTSFILM🎄",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/hkNCEaGmV3o/hqdefault.jpg",
+    "duration": "PT1H31M31S",
+    "publishedAt": "2026-12-19T13:00:22Z",
+    "channelName": "myMOVIE",
+    "channelId": "UC3x3L-gXzgPu0AEkkS1vAEw",
+    "tmdbId": 1377331,
+    "title": "A European Christmas - Weihnachten ohne Drehbuch",
+    "originalTitle": "A European Christmas",
+    "overview": "Als Ivy, Regisseurin von Weihnaschtsfilmen, einen weiteren „herzlosen“ Flop landet, macht sie sich auf die Suche nach dem Star ihres ersten großen Erfolgs und findet ihn im verschneiten Serbien. Obwohl er sich zunächst weigert zurückzukehren, zeigt er ihr die Wunder des serbischen Weihnachtsfestes.",
+    "releaseDate": "2024-11-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cPZHiLeNEKyNeplO6954rwoTi44.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2EqnhX9pbeURM3yo2MMH4zPqWdZ.jpg",
+    "voteAverage": 6,
+    "genreIds": [
+      35,
+      10749,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 121 (Suchbegriff: \"A European Christmas - Weihnachten ohne Drehbuch\")",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Philip Boyd",
+      "Caprice Bourret",
+      "Victoria Ekanoye",
+      "Duncan James",
+      "Natasha Christensen"
+    ],
+    "director": [
+      "Ryan Dewar"
+    ],
+    "writer": [
+      "Rachel Flynn",
+      "Ryan Dewar"
+    ],
+    "fsk": null,
+    "voteCount": 9,
+    "stimmenStand": "2026-12-20",
+    "slug": "a-european-christmas-weihnachten-ohne-drehbuch"
+  },
+  {
+    "videoId": "hw7BlTEPjVg",
+    "youtubeTitle": "Izzy gegen die Weihnachtsräuber (FAMILIENFILM ganzer Film Deutsch, Abenteuer Filme Deutsch komplett)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/hw7BlTEPjVg/hqdefault.jpg",
+    "duration": "PT1H23M5S",
+    "publishedAt": "2026-12-19T14:00:23Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 566494,
+    "title": "Izzy gegen die Weihnachtsräuber",
+    "originalTitle": "Christmas Break-In",
+    "overview": "Kurz vor den Weihnachtsferien bleibt Izzy alleine in ihrer Schule zurück, gefangen in einem Schneesturm. Als drei Räuber versuchen in die Schule einzubrechen und den Schuldirektor entführen, ist Izzy die einzige, die die Situation retten kann. Izzys Eltern haben wieder einmal vergessen, sie von der Schule abzuholen. Durch einen Schneesturm hängt die Neunjährige dort allein fest — bis Diebe auftauchen… Hemmungsloses Overacting trifft auf öde Story, der es an innovativen Ideen, Herz und Action fehlt.",
+    "releaseDate": "2018-12-27",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/a0f7Apd0kWLwQVNSdNZRT4UIblQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7K7NYB5ipD2FV0j80er4U0jqLLw.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      10751
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Lexi Giovagnoli",
+      "Denise Richards",
+      "Katrina Begin",
+      "Ali Daniels",
+      "Sean O'Bryan"
+    ],
+    "director": [
+      "Michael Kampa"
+    ],
+    "writer": [
+      "Spanky Dustin Ward"
+    ],
+    "fsk": "6",
+    "voteCount": 62,
+    "stimmenStand": "2026-12-20",
+    "slug": "izzy-gegen-die-weihnachtsraeuber"
+  },
+  {
+    "videoId": "afJHZzybiY8",
+    "youtubeTitle": "The Christmas Sitters – Chaos unterm Weihnachtsbaum 🎄 | ROMANTISCHER WEIHNACHTSFILM auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/afJHZzybiY8/hqdefault.jpg",
+    "duration": "PT1H29M24S",
+    "publishedAt": "2026-12-19T12:00:28Z",
+    "channelName": "Weihnachtskino",
+    "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+    "tmdbId": 748901,
+    "title": "The Christmas Sitters - Chaos unterm Weihnachtsbaum",
+    "originalTitle": "The Christmas Sitters",
+    "overview": "Eine Woche vor Weihnachten gehen die Reisepläne von Noras besten Freunden schief und sie wird gebeten, auf deren zwei Kinder aufzupassen. Nora nimmt die Aufgabe dankend an - irgendetwas, dass sie von ihrer kürzlichen Trennung ablenkt. Doch als plötzlich auch der Halbbruder des Vaters auftaucht, um auf die Kinder aufzupassen, ist das Chaos perfekt!",
+    "releaseDate": "2020-12-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/imef6kqfaRIE0Pd26pOZTDLua6u.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5sxVdtV101aCsxQE3iYWQBPwFMI.jpg",
+    "voteAverage": 6,
+    "genreIds": [
+      35,
+      10749,
+      10770
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 80,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tristin Mays",
+      "Nathan Owens",
+      "Glozell Green",
+      "Melissa Ordway",
+      "Justin Gaston"
+    ],
+    "director": [
+      "Dylan Vox"
+    ],
+    "writer": [
+      "Sam Jackson",
+      "Anna Rasmussen"
+    ],
+    "fsk": null,
+    "voteCount": 16,
+    "stimmenStand": "2026-12-20",
+    "slug": "the-christmas-sitters-chaos-unterm-weihnachtsbaum"
+  },
+  {
+    "videoId": "eF6zwgKjF58",
+    "youtubeTitle": "Gejagt bis in den Tod | 4K | Val Kilmer | Billy the Kid | Western | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/eF6zwgKjF58/hqdefault.jpg",
+    "duration": "PT1H31M5S",
+    "publishedAt": "2026-12-19T18:00:20Z",
+    "channelName": "Grjngo Westernfilme",
+    "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
+    "tmdbId": 291385,
+    "title": "Gejagt bis in den Tod",
+    "originalTitle": "Billy the Kid",
+    "overview": "Eine der großen Legenden des Wilden Westens, erneut filmisch aufbereitet: Die erbitterte Feindschaft zwischen dem als Mörder gesuchten Billy the Kid und seinem alten Freund Pat Garrett, der ihn als Sheriff jagt.",
+    "releaseDate": "1989-05-10",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4X69ZORXruvF7QgxWawiANXLlQ2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qrrNXUz48UErPy9zkoVGB7tbg7D.jpg",
+    "voteAverage": 6.917,
+    "genreIds": [
+      36,
+      37,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 96,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Val Kilmer",
+      "Duncan Regehr",
+      "Julie Carmen",
+      "René Auberjonois",
+      "Wilford Brimley"
+    ],
+    "director": [
+      "William A. Graham"
+    ],
+    "writer": [
+      "Gore Vidal"
+    ],
+    "fsk": null,
+    "voteCount": 18,
+    "stimmenStand": "2026-12-20",
+    "slug": "gejagt-bis-in-den-tod"
+  },
+  {
+    "videoId": "JXjMM030-pA",
+    "youtubeTitle": "Solo Sunny - Drama / Musik (1979) DEFA",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/JXjMM030-pA/hqdefault.jpg",
+    "duration": "PT1H45M6S",
+    "publishedAt": "2026-12-19T14:00:32Z",
+    "channelName": "DEFA Filmwelt",
+    "channelId": "UCSKbHQcEk-42lL--03lbbIw",
+    "tmdbId": 1906,
+    "title": "Solo Sunny",
+    "originalTitle": "Solo Sunny",
+    "overview": "Sunny ist eine Schlagersängerin, die mit ihre Band durch Dörfer und Kleinstädte tingelt. Sie sehnt sich nach Glück und Anerkennung als Persönlichkeit. Der Taxifahrer Harry himmelt sie an, doch seine Lebensmaxime, \"schnelle Mark\", ist nicht die ihre. In den Philosophen Ralph verliebt sie sich, wird aber von ihm betrogen. Während der Tourneen muss sie sich ständig den Nachstellungen des Musikers Norbert erwehren. Nach einer handgreiflichen Auseinandersetzung mit ihm und einem Streit mit dem widerlich-dummen Conferencier Benno Bohne, der sie auf der Bühne beleidigt, fliegt sie aus der Band. Deprimiert durch den Rausschmiss und enttäuscht von Ralph betrinkt sie sich, nimmt Schlaftabletten und landet im Krankenhaus. Ihre Freundin Christine kümmert sich liebevoll um sie. Sunny schöpft neuen Lebensmut, und eines Tages bewirbt sie sich wieder - bei einer Band, die in einem Hinterhaus am Prenzlauer Berg probt...",
+    "releaseDate": "1980-01-18",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uQpdnNcCifEU7tbwqhEZi64zAvZ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2qdZSWyiJlMRsIn5kppiumz0fFy.jpg",
+    "voteAverage": 6.4,
+    "genreIds": [
+      18,
+      10402
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Renate Krößner",
+      "Fred Düren",
+      "Ursula Braun",
+      "Heide Kipp",
+      "Dieter Montag"
+    ],
+    "director": [
+      "Konrad Wolf"
+    ],
+    "writer": [
+      "Wolfgang Kohlhaase",
+      "Konrad Wolf"
+    ],
+    "fsk": "12",
+    "fskQuelle": "wikidata",
+    "voteCount": 45,
+    "stimmenStand": "2026-12-20",
+    "slug": "solo-sunny"
+  },
+  {
+    "videoId": "JHM34dnkngU",
+    "youtubeTitle": "Das Spinnennest | 1943 | Sherlock Holmes Klassiker |",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/JHM34dnkngU/hqdefault.jpg",
+    "duration": "PT59M13S",
+    "publishedAt": "2026-12-19T18:00:33Z",
+    "channelName": "Artflix",
+    "channelId": "UCUVH79pnWVC6aL1_uAB3ylQ",
+    "tmdbId": 2443,
+    "title": "Das Spinnennest",
+    "originalTitle": "The Spider Woman",
+    "overview": "Eine Reihe mysteriöser Selbstmorde erregt die Aufmerksamkeit Englands und somit auch die des Meisterdetektives Sherlock Holmes. Alle Todesopfer hatten eines gemeinsam - sie waren leidenschaftliche Spieler. Holmes sucht getarnt als indischer Offizier das Spielcasino auf und trifft dort auf eine geheimnisvolle Dame, die den glücklosen Spielern gern finanziell unter die Arme greift. Als Adrea Spedding auch Holmes Geld anbietet, geht er darauf ein und schon kriecht eines Nachts eine riesige Spinne in sein Schlafzimmer. Holmes kann dem Anschlag entgehen und untersucht dabei die getötete Spinne. Die Untersuchung ergibt, dass das Gift tödlich ist und die Opfer in den Wahnsinn treibt. Den Menschen bleibt meist nur der Freitod. Der nächste Mordanschlag auf Holmes soll vor den Augen seines Freundes Dr. Watson geschehen und vielleicht soll dieser sogar den Finger am Abzug haben, und das Schicksal Holmes' selbst besiegeln.",
+    "releaseDate": "1943-12-10",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/q2BG5ITlGn9TKvMa9bmeUncVy9q.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jKAlYhPdKlLADl6zNG6ao0vMCcM.jpg",
+    "voteAverage": 6.982,
+    "genreIds": [
+      9648,
+      80,
+      53
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 63,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Basil Rathbone",
+      "Nigel Bruce",
+      "Gale Sondergaard",
+      "Dennis Hoey",
+      "Vernon Downing"
+    ],
+    "director": [
+      "Roy William Neill"
+    ],
+    "writer": [
+      "Bertram Millhauser",
+      "Arthur Conan Doyle"
+    ],
+    "fsk": "6",
+    "voteCount": 113,
+    "stimmenStand": "2026-12-20",
+    "slug": "das-spinnennest"
+  },
+  {
+    "videoId": "8ZLhdV-o7O8",
+    "youtubeTitle": "Schlafzimmerstreit - The Pumpkin Eater (1964) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/8ZLhdV-o7O8/hqdefault.jpg",
+    "duration": "PT1H50M2S",
+    "publishedAt": "2026-12-19T17:00:12Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": 69557,
+    "title": "Schlafzimmerstreit",
+    "originalTitle": "The Pumpkin Eater",
+    "overview": "In dem britischen Gesellschaftsdrama aus dem Jahr 1964 kämpft Jo Armitage (Anne Bancroft) um den Erhalt ihrer dritten Ehe mit dem aufstrebenden Drehbuchautor Jake (Peter Finch), während ihre Großfamilie und ihre innere Stabilität zunehmend unter Druck geraten. Als Jakes beruflicher Erfolg wächst, häufen sich die Anzeichen für seine Untreue, was Jo in eine tiefe Depression und schließlich in einen öffentlichen Nervenzusammenbruch stürzt.",
+    "releaseDate": "1964-07-16",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5llEDfwte6SnAd2grP065N95yeo.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jxyLXwFaccE8XzhF62HauyXJi14.jpg",
+    "voteAverage": 6.6,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 110,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Anne Bancroft",
+      "Peter Finch",
+      "James Mason",
+      "Janine Gray",
+      "Cedric Hardwicke"
+    ],
+    "director": [
+      "Jack Clayton"
+    ],
+    "writer": [
+      "Harold Pinter"
+    ],
+    "fsk": null,
+    "voteCount": 54,
+    "stimmenStand": "2026-12-20",
+    "slug": "schlafzimmerstreit"
+  },
+  {
+    "videoId": "_UfmW4iGiDM",
+    "youtubeTitle": "Ground Control – Panik im Tower (1998) | Kiefer Sutherland im Katastrophen-Thriller | ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/_UfmW4iGiDM/hqdefault.jpg",
+    "duration": "PT1H33M33S",
+    "publishedAt": "2026-12-19T08:00:15Z",
+    "channelName": "Planet Movies",
+    "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw",
+    "tmdbId": 54940,
+    "title": "Kollisionskurs - Panik im Tower",
+    "originalTitle": "Ground Control",
+    "overview": "Den Chicagoer Fluglotsen Jack Harris plagen Alpträume voller Schuldgefühle wegen eines Flugzeugabsturzes der Transair, bei dem alle 174 Insassen ums Leben kamen. Daraufhin gibt er seinen Beruf auf und entwirft stattdessen nun Software für Fluglotsen-Spiele. Fünf Jahre später bittet ihn sein ehemaliger Kollege T.C. Bryant in Phoenix zum Jahreswechsel verzweifelt um einen Kurzzeiteinsatz im Tower. Bald sieht sich Jack Harris wieder seinen Ängsten ausgesetzt.......",
+    "releaseDate": "1998-08-26",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kub1fmuz61ZjXzS0Wui7beNP3pU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6gbL6HZJybbSdGgcBIG5pciu258.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      28,
+      18,
+      53
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kiefer Sutherland",
+      "Kristy Swanson",
+      "Robert Sean Leonard",
+      "Kelly McGillis",
+      "Margaret Cho"
+    ],
+    "director": [
+      "Richard Howard"
+    ],
+    "writer": [
+      "Mark Shepherd",
+      "Robert Moreland",
+      "Talaat Captan"
+    ],
+    "fsk": "12",
+    "fskQuelle": "wikidata",
+    "voteCount": 80,
+    "stimmenStand": "2026-12-20",
+    "slug": "kollisionskurs-panik-im-tower"
+  },
+  {
+    "videoId": "gjphrupBMII",
+    "youtubeTitle": "Mami küsst den Weihnachtsmann (2001) [Komödie] | Weihnachtliche Affäre | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gjphrupBMII/hqdefault.jpg",
+    "duration": "PT1H27M58S",
+    "publishedAt": "2026-12-19T17:00:30Z",
+    "channelName": "CiNENET Deutschland",
+    "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
+    "tmdbId": 36427,
+    "title": "Die Weihnachtsmann-Affäre",
+    "originalTitle": "I Saw Mommy Kissing Santa Claus",
+    "overview": "Als der kleine Justin sieht, wie seine Mutter den Weihnachtsmann küsst, ist er fassungslos. Was soll er davon halten - ist die Ehe seiner Eltern in Gefahr? Von nun an hat Justin nur noch ein Ziel: Er will den Weihnachtsmann als Nebenbuhler seines Vaters ausschalten. Was er dabei aber nicht weiß ist, daß es sein Vater war, den seine Mutter - im Weihnachtsmannkostüm - geküsst hat ...",
+    "releaseDate": "2002-10-23",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qCxtIHFVNnHMFC2qh9ffqWXXwPT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6hBomedYF2lEzHbfKE4k81CkDdd.jpg",
+    "voteAverage": 5.7,
+    "genreIds": [
+      35,
+      10751
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 100,
+    "plausibel": "besetzung",
+    "plausibelVersion": 4,
+    "cast": [
+      "Connie Sellecca",
+      "Corbin Bernsen",
+      "Cole Sprouse",
+      "Dylan Sprouse",
+      "Eric Jacobs"
+    ],
+    "director": [
+      "John Shepphird"
+    ],
+    "writer": [
+      "Randy Vampotic",
+      "Mike Sorrentino"
+    ],
+    "fsk": "6",
+    "voteCount": 39,
+    "stimmenStand": "2026-12-20",
+    "slug": "die-weihnachtsmann-affaere"
+  },
+  {
+    "videoId": "zrk9ggDoAY0",
+    "youtubeTitle": "Cop unter Verdacht - Blood Crime (2002) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/zrk9ggDoAY0/hqdefault.jpg",
+    "duration": "PT1H28M29S",
+    "publishedAt": "2026-12-19T17:00:16Z",
+    "channelName": "Absolute Action",
+    "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
+    "tmdbId": 62709,
+    "title": "Blood Crime - Cop unter Verdacht",
+    "originalTitle": "Blood Crime",
+    "overview": "Ausgebrannt und Grosstadtmüde will sich der Seattle-Detective Daniel Pruitt mit seiner hübschen Frau Jessica aufs Land zurückziehen. Doch was als romantische Reise beginnt, wird schnell zu einem blutigen Alptraum. Während Pruitt nach einer Liebesnacht in der Wildnis einkaufen geht, wird Jessica von einem Unbekannten überfallen. Auf dem Weg zum Krankenhaus werden die Pruitts in einen Unfall mit einem LKW-Fahrer verwickelt. Jessica glaubt, in dem jungen Trucker ihren Peiniger zu erkennen. Daniel schlägt den Mann zusammen und lässt ihn bewusstlos in seinem Wagen zurück. Der Trucker wird am kommenden Morgen tot aufgefunden und entpuppt sich als Bobby, der missratene Sohn des Sheriffs, Morgan McKenna. Gemeinsam versuchen der Detective und der Sheriff Bobbys Mörder zu finden, doch bald schon gerät Pruitt selbst unter Verdacht. Wenn er nicht schnell den wahren Killer findet, wird ihn die Rache des rasenden Vaters treffen...",
+    "releaseDate": "2002-09-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4eiAgGHPy55Qmlv8ZHIjJiUxRl8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jK0gnw81AWzpPM9IBXGAXoiYbg4.jpg",
+    "voteAverage": 5.5,
+    "genreIds": [
+      9648,
+      53,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 128 (Suchbegriff: \"Cop unter Verdacht - Blood Crime\")",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "James Caan",
+      "Johnathon Schaech",
+      "Lisa Lackey",
+      "David Field",
+      "Paul Glover"
+    ],
+    "director": [
+      "William A. Graham"
+    ],
+    "writer": [
+      "Mark Lawrence Miller",
+      "Preston A. Whitmore II"
+    ],
+    "fsk": "18",
+    "voteCount": 13,
+    "stimmenStand": "2026-12-20",
+    "slug": "blood-crime-cop-unter-verdacht"
+  },
+  {
+    "videoId": "bSo3BnQraqY",
+    "youtubeTitle": "🔥 Ein Verbrechersyndikat hielt sie zwei Jahre gefangen, doch sie ENTKAM! | Actionfilm auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/bSo3BnQraqY/hqdefault.jpg",
+    "duration": "PT1H24M14S",
+    "publishedAt": "2026-12-19T15:00:22Z",
+    "channelName": "KinoWelt Deutsch",
+    "channelId": "UCy5ahYyXTmSoetwtNXibbCQ",
+    "tmdbId": 1070463,
+    "title": "Escapee",
+    "originalTitle": "Escapee",
+    "overview": "Zwei Jahre nach ihrem mysteriösen Verschwinden kehrt Casey Roberts überraschend nach Hause zurück. Während ihre Familie versucht, die verlorene Zeit nachzuholen, kommen immer mehr Geheimnisse ans Licht. Was ist damals wirklich geschehen? Auf der Suche nach Antworten muss Casey sich ihrer Vergangenheit stellen und herausfinden, wem sie noch vertrauen kann. Drama • Thriller • Action • Mystery • Krimi Fokus auf Story und Stimmung",
+    "releaseDate": "2023-10-31",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3jccactKCyZVo4wDjhL8hQLZYYD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/13l1youpuUKqGktBFKrIdhSVbhD.jpg",
+    "voteAverage": 2.7,
+    "genreIds": [
+      28
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 94,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Chrissie Wunna",
+      "Dominique Lubin",
+      "Simon Ellis",
+      "Sean Patrick Brooks",
+      "Tyrone Reid"
+    ],
+    "director": [
+      "Louisa Warren"
+    ],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 3,
+    "stimmenStand": "2026-12-20",
+    "slug": "escapee"
+  },
+  {
+    "videoId": "oz6kWKaw6UM",
+    "youtubeTitle": "SPANNENDER FILM! 🎬 Mit ihrem Baby auf dem Arm sucht sie Schutz vor einem brutalen Farmer | Ganzer",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/oz6kWKaw6UM/hqdefault.jpg",
+    "duration": "PT1H29M49S",
+    "publishedAt": "2026-12-18T19:12:17Z",
+    "channelName": "NEORA",
+    "channelId": "UC2MtVsxZ4v7mnC7W_WHeR4w",
+    "tmdbId": null,
+    "title": "On the Borderline",
     "originalTitle": null,
-    "overview": "\"Die Hebamme\" – In einer Zeit, in der sich die medizinische Versorgung noch entwickelt, übernehmen Hebammen eine wichtige Aufgabe im Alltag vieler Familien. Mit Erfahrung, Einfühlungsvermögen und großem Engagement begleiten sie Menschen in besonderen Lebensmomenten. Dabei begegnen sie unterschiedlichen Erwartungen und setzen sich mit viel Geduld für Vertrauen und Verständnis ein",
+    "overview": "Luke und Nikki, ein junges Paar mit einem Baby, verlassen Detroit auf der Suche nach einem besseren Leben und einem neuen Job in Kalifornien. Ihr Traum endet in einer kleinen texanischen Stadt nahe der mexikanischen Grenze, wo der skrupellose und moralisch verkommene Tankstellenbesitzer Dean ihnen ihre gesamten Ersparnisse stiehlt. Mittellos und unter Zeitdruck geraten sie in eine ausweglose Situation. Nikki muss als Kellnerin arbeiten, und Luke, der schnell Geld verdienen will, lässt sich auf einen gefährlichen Deal mit Dean ein, der mexikanische Arbeiter über die Grenze schmuggelt. Jeder nächtliche Ausflug bringt Luke in ernste Konflikte mit dem Gesetz und in einen inneren Konflikt, während er allmählich die Grenze zwischen Gut und Böse verliert. Gleichzeitig entwickelt Dean ein gefährliches Interesse an Nikki, das nicht nur ihre Pläne, sondern auch die Sicherheit ihrer Familie gefährd",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "on-the-borderline"
+  },
+  {
+    "videoId": "__YfoKehUo8",
+    "youtubeTitle": "🕰️ Eine ZEITREISE, die sein ganzes Leben verändert! Filme deutsch komplet 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/__YfoKehUo8/hqdefault.jpg",
+    "duration": "PT1H24M21S",
+    "publishedAt": "2026-12-18T16:46:12Z",
+    "channelName": "KinoWucht",
+    "channelId": "UCCYMsl9VC3BR6M-iv5feZkg",
+    "tmdbId": null,
+    "title": "Future",
+    "originalTitle": null,
+    "overview": "Der Fremde bietet ihm eine einzigartige Chance: in die Vergangenheit zurückzukehren, seine Fehler zu korrigieren und ein neues Leben zu beginnen. Doch dieses verlockende Angebot hat einen entscheidenden Haken, der alles verändern könnte. Eine unglaubliche Zeitreise voller unerwarteter Entdeckungen, absurder Situationen und schwieriger Entscheidungen beginnt.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "slug": "future"
+  },
+  {
+    "videoId": "Oqi8_IV9nTg",
+    "youtubeTitle": "Er verliert seine Familie und gerät selbst unter Verdacht! | Spannender Krimi-Thriller auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Oqi8_IV9nTg/hqdefault.jpg",
+    "duration": "PT1H27M46S",
+    "publishedAt": "2026-12-18T20:16:43Z",
+    "channelName": "Unfassbare Filme",
+    "channelId": "UCxjFB79ChibMp-hr1vlK7sg",
+    "tmdbId": null,
+    "title": "A Young Father's Nightmare",
+    "originalTitle": null,
+    "overview": "Ein junger Mann muss seine Unschuld beweisen, als seine Verlobte und sein kleiner Sohn verschwinden. Während sich unerklärliche Beweise gegen ihn häufen, beginnt er zu begreifen, dass jemand versucht, ihm etwas anzuhängen. Tauche ein in eine Welt voller Spannung, Emotionen und unvergesslicher Geschichten. Entdecke fesselnde Storys, starke Charaktere und bewegende Momente. Egal ob du deutsche Filme, Hollywood-Blockbuster oder versteckte Indie-Perlen suchst – hier erlebst du echtes Kino-Feeling direkt zu Hause. Genieße intensive Action, überraschende Wendungen und tiefgehende Emotionen.",
     "releaseDate": null,
     "posterUrl": null,
     "backdropUrl": null,
@@ -394737,6 +395369,6 @@
     "writer": [],
     "fsk": null,
     "overviewQuelle": "youtube",
-    "slug": "die-hebamme"
+    "slug": "a-young-father-s-nightmare"
   }
 ]
