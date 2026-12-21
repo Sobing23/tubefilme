@@ -2675,7 +2675,7 @@
   },
   {
     "von": "sie-flohen-fuer-ein-besseres-leben-doch-verloren-das-wertvol",
-    "zielVideoId": "jxi3pCEq76Y",
+    "zielVideoId": "P6n-xTD9uZA",
     "zielSlug": "a-different-sun",
     "seit": "2026-11-25",
     "grund": "Titel geändert"
@@ -2755,6 +2755,13 @@
     "zielVideoId": "v6AEa28hQg4",
     "zielSlug": "13-4",
     "seit": "2026-12-10",
+    "grund": "zusammengeführt"
+  },
+  {
+    "von": "the-adventures-of-jurassic-pet-return-to-the-wild",
+    "zielVideoId": "IfNVEQVjt-s",
+    "zielSlug": "the-adventures-of-jurassic-pet-return-to-the-wild-3",
+    "seit": "2026-12-21",
     "grund": "zusammengeführt"
   }
 ]

@@ -12002,5 +12002,75 @@
     "title": "The Fantastic Journey",
     "tmdbId": 1409435,
     "channelName": "CineCult Reloaded"
+  },
+  {
+    "datum": "2026-12-21",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: länger als 150 Min (175 Min, Zusammenschnitt)",
+    "videoId": "v1RGyU_BUjI",
+    "youtubeTitle": "Lilly Schönauer: Verworrene Gefühle & Familiengeheimnisse",
+    "title": "Lilly Schönauer: Verworrene Gefühle & Familiengeheimnisse",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-21",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: länger als 150 Min (195 Min, Zusammenschnitt)",
+    "videoId": "tKlb2XGasMw",
+    "youtubeTitle": "Heidi, Sissi & König Ludwig II. | Die unvergesslichen Schätze des deutschen TVs",
+    "title": "Heidi, Sissi & König Ludwig II.",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-21",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: Ausschlussmuster im Titel",
+    "videoId": "mjXPV9J_134",
+    "youtubeTitle": "Regeln gegen Fantasie: Die echten Silver Girls auf der Zerreißprobe",
+    "title": "Regeln gegen Fantasie: Die echten Silver Girls auf der Zerreißprobe",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-21",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: länger als 150 Min (264 Min, Zusammenschnitt)",
+    "videoId": "82XXjcf0vx4",
+    "youtubeTitle": "Ein Herz entscheidet sich neu | Lilly Schönauer Liebeskompilation",
+    "title": "Ein Herz entscheidet sich neu",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-21",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: Ausschlussmuster im Titel",
+    "videoId": "UumAjKyRDOQ",
+    "youtubeTitle": "Die verbotene Liebe gegen das bayerische Königshaus: Sissis kleine Schwester",
+    "title": "Die verbotene Liebe gegen das bayerische Königshaus: Sissis kleine Schwester",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-21",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: Ausschlussmuster im Titel",
+    "videoId": "cLmColT9qfk",
+    "youtubeTitle": "Die VERRÜCKTESTE Senioren-WG: Die \"Silver Girls\" im WG-Experiment",
+    "title": "Silver Girls",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-21",
+    "quelle": "filme.json",
+    "grund": "Kanalregel: länger als 150 Min (175 Min, Zusammenschnitt)",
+    "videoId": "Z0YqWaPDQwo",
+    "youtubeTitle": "Doppeltes Herzklopfen: 2x Lilly Schönauer",
+    "title": "Doppeltes Herzklopfen: 2x Lilly Schönauer",
+    "tmdbId": null,
+    "channelName": "Retrospective Deutschland"
   }
 ]

@@ -1,94 +1,14 @@
 [
   {
-    "videoId": "KLi4Cfi5k2A",
-    "youtubeTitle": "Dieser LIEBESFILM lässt dich wieder an echte Gefühle glauben | AUF DEUTSCH",
-    "suchbegriff": "Dieser LIEBESFILM lässt dich wieder an echte Gefühle glauben",
+    "videoId": "WFEoaYn9tio",
+    "youtubeTitle": "🎅Krampus: The Christmas Devil | Weihnachtshorror | Ganzer Film Deutsch",
+    "suchbegriff": "Krampus: The Christmas Devil",
     "erwartetesJahr": null,
-    "grund": "Schwache Übereinstimmung (Wert 66) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "grund": "Ein-Wort-Suchbegriff \"Krampus\" ohne Jahr/Besetzung -- Rest des Titels (\"christmas devil\") fehlt im Treffer",
     "tmdbTopKandidat": {
-      "id": 336492,
-      "title": "Willkommen auf Deutsch",
-      "release_date": "2014-10-28"
-    }
-  },
-  {
-    "videoId": "hI9ftPr6H1c",
-    "youtubeTitle": "Ihr sucht einen Film für heute Abend? Wir empfehlen diesen! | Schmutziges Erbe | Ganzer Thriller",
-    "suchbegriff": "Ihr sucht einen Film für heute Abend? Wir empfehlen diesen!",
-    "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 110 min, Video 88 min)",
-    "tmdbTopKandidat": {
-      "id": 173093,
-      "title": "Schmutziges Erbe",
-      "release_date": "2000-12-31"
-    }
-  },
-  {
-    "videoId": "NyhhlpyyomQ",
-    "youtubeTitle": "💣 Ein missglückter Raub wird zur TÖDLICHEN FALLE! GELD, VERRAT und ein gefährlicher Plan!",
-    "suchbegriff": "Ein missglückter Raub wird zur TÖDLICHEN FALLE! GELD, VERRAT und ein gefährlicher Plan!",
-    "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 0 min, Video 89 min)",
-    "tmdbTopKandidat": {
-      "id": 1254132,
-      "title": "Bad Brother",
-      "release_date": "2020-04-04"
-    }
-  },
-  {
-    "videoId": "zyJc0s8CaW0",
-    "youtubeTitle": "🍿🐶 Bei Dieser Lustigen Familienkomödie Können Sie Das Lachen Kaum Zügeln! | Ganzer Film auf Deutsch",
-    "suchbegriff": "Bei Dieser Lustigen Familienkomödie Können Sie Das Lachen Kaum Zügeln!",
-    "erwartetesJahr": null,
-    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 0 min, Video 92 min)",
-    "tmdbTopKandidat": {
-      "id": 212799,
-      "title": "Herr Bello",
-      "release_date": "2007-11-10"
-    }
-  },
-  {
-    "videoId": "lt__EkPFcHA",
-    "youtubeTitle": "Jesus von Nazareth Teil 4: Tod und Auferstehung (1977) [Drama] | Ganzer Film auf Deutsch",
-    "suchbegriff": "Jesus von Nazareth Teil 4: Tod und Auferstehung",
-    "erwartetesJahr": "1977",
-    "grund": "kein TMDB-Treffer",
-    "tmdbTopKandidat": null
-  },
-  {
-    "videoId": "RNtD8Rp72EU",
-    "youtubeTitle": "😱🔪Eine Gruppe von Freunden gerät in die Hände von Psychopathen, die im Wald Jagd auf sie machen | HD",
-    "suchbegriff": "Eine Gruppe von Freunden gerät in die Hände von Psychopathen, die im Wald Jagd auf sie machen",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Smile\" aus der Beschreibung ohne Jahr/Besetzung",
-    "tmdbTopKandidat": {
-      "id": 882598,
-      "title": "Smile - Siehst du es auch?",
-      "release_date": "2022-09-23"
-    }
-  },
-  {
-    "videoId": "c_ZjRHKHhu4",
-    "youtubeTitle": "Fantastic Journey - The Fantastic Journey (1977) | Ganze Pilotfolge auf Deutsch",
-    "suchbegriff": "Fantastic Journey - The Fantastic Journey",
-    "erwartetesJahr": "1977",
-    "grund": "Kein ausreichend plausibler Treffer (bester Wert 27)",
-    "tmdbTopKandidat": {
-      "id": 2161,
-      "title": "Die Phantastische Reise",
-      "release_date": "1966-08-24"
-    }
-  },
-  {
-    "videoId": "jU0Um9w_swI",
-    "youtubeTitle": "Eine Studentin entlarvt im ALLEINGANG ein VERBRECHERNETZWERK! Trafficking | Ganzer Film auf Deutsch",
-    "suchbegriff": "Eine Studentin entlarvt im ALLEINGANG ein VERBRECHERNETZWERK! Trafficking",
-    "erwartetesJahr": null,
-    "grund": "Ein-Wort-Titel \"Trafficking\" aus der Beschreibung ohne Jahr/Besetzung",
-    "tmdbTopKandidat": {
-      "id": 1117379,
-      "title": "Taken: Requiem",
-      "release_date": "2023-04-24"
+      "id": 287903,
+      "title": "Krampus",
+      "release_date": "2015-11-26"
     }
   }
 ]

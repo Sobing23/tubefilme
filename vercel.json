@@ -1059,7 +1059,7 @@
     },
     {
       "source": "/film/the-adventures-of-jurassic-pet-return-to-the-wild-2",
-      "destination": "/film/the-adventures-of-jurassic-pet-return-to-the-wild",
+      "destination": "/film/the-adventures-of-jurassic-pet-return-to-the-wild-3",
       "permanent": true
     },
     {
@@ -1725,6 +1725,11 @@
     {
       "source": "/film/13-3",
       "destination": "/film/13-4",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-adventures-of-jurassic-pet-return-to-the-wild",
+      "destination": "/film/the-adventures-of-jurassic-pet-return-to-the-wild-3",
       "permanent": true
     }
   ]
