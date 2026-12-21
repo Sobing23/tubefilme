@@ -350608,9 +350608,9 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "sGDoKh10XgU",
-    "youtubeTitle": "Der Kapitän (1971) mit Heinz Rühmann – Maritime Filmkomödie voller Humor",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/sGDoKh10XgU/hqdefault.jpg",
+    "videoId": "AMzq0P2NT3s",
+    "youtubeTitle": "Der Kapitän (1971) mit Heinz Rühmann | Ganzer Film auf Deutsch | Filmkomödie voller Humor",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/AMzq0P2NT3s/hqdefault.jpg",
     "duration": "PT1H28M26S",
     "publishedAt": "2026-11-14T11:34:54Z",
     "channelName": "All Time Classic Movies",
@@ -350648,10 +350648,7 @@
     "fsk": "6",
     "slug": "der-kapitaen",
     "voteCount": 5,
-    "stimmenStand": "2026-12-01",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-12-17"
+    "stimmenStand": "2026-12-01"
   },
   {
     "videoId": "Wovh_BFFvm8",
@@ -362646,9 +362643,9 @@
     "slug": "zucker-eine-wirklich-suesse-katastrophe"
   },
   {
-    "videoId": "Eh-O_GBLLnE",
-    "youtubeTitle": "DIESER Film THRILLER Wird Sie NERVÖS Machen🎬Ein brutaler Farmer versucht, ihm die Frau auszuspannen",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/Eh-O_GBLLnE/hqdefault.jpg",
+    "videoId": "oz6kWKaw6UM",
+    "youtubeTitle": "SPANNENDER FILM! 🎬 Mit ihrem Baby auf dem Arm sucht sie Schutz vor einem brutalen Farmer | Ganzer",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/oz6kWKaw6UM/hqdefault.jpg",
     "duration": "PT1H29M59S",
     "publishedAt": "2026-07-29T17:25:34Z",
     "channelName": "NEORA",
@@ -362683,10 +362680,7 @@
     "fsk": null,
     "voteCount": 4,
     "stimmenStand": "2026-12-03",
-    "slug": "borderline-kein-weg-zurueck",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-12-04"
+    "slug": "borderline-kein-weg-zurueck"
   },
   {
     "videoId": "sSOhzE4H-XU",
@@ -395293,32 +395287,6 @@
     "slug": "escapee"
   },
   {
-    "videoId": "oz6kWKaw6UM",
-    "youtubeTitle": "SPANNENDER FILM! 🎬 Mit ihrem Baby auf dem Arm sucht sie Schutz vor einem brutalen Farmer | Ganzer",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/oz6kWKaw6UM/hqdefault.jpg",
-    "duration": "PT1H29M49S",
-    "publishedAt": "2026-12-18T19:12:17Z",
-    "channelName": "NEORA",
-    "channelId": "UC2MtVsxZ4v7mnC7W_WHeR4w",
-    "tmdbId": null,
-    "title": "On the Borderline",
-    "originalTitle": null,
-    "overview": "Luke und Nikki, ein junges Paar mit einem Baby, verlassen Detroit auf der Suche nach einem besseren Leben und einem neuen Job in Kalifornien. Ihr Traum endet in einer kleinen texanischen Stadt nahe der mexikanischen Grenze, wo der skrupellose und moralisch verkommene Tankstellenbesitzer Dean ihnen ihre gesamten Ersparnisse stiehlt. Mittellos und unter Zeitdruck geraten sie in eine ausweglose Situation. Nikki muss als Kellnerin arbeiten, und Luke, der schnell Geld verdienen will, lässt sich auf einen gefährlichen Deal mit Dean ein, der mexikanische Arbeiter über die Grenze schmuggelt. Jeder nächtliche Ausflug bringt Luke in ernste Konflikte mit dem Gesetz und in einen inneren Konflikt, während er allmählich die Grenze zwischen Gut und Böse verliert. Gleichzeitig entwickelt Dean ein gefährliches Interesse an Nikki, das nicht nur ihre Pläne, sondern auch die Sicherheit ihrer Familie gefährd",
-    "releaseDate": null,
-    "posterUrl": null,
-    "backdropUrl": null,
-    "voteAverage": null,
-    "genreIds": [],
-    "matchSource": "youtube",
-    "matchConfidence": "youtube",
-    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
-    "cast": [],
-    "director": [],
-    "writer": [],
-    "fsk": null,
-    "slug": "on-the-borderline"
-  },
-  {
     "videoId": "__YfoKehUo8",
     "youtubeTitle": "🕰️ Eine ZEITREISE, die sein ganzes Leben verändert! Filme deutsch komplet 4K",
     "youtubeThumbnail": "https://i.ytimg.com/vi/__YfoKehUo8/hqdefault.jpg",
@@ -395342,7 +395310,8 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "future"
+    "slug": "future",
+    "kopfzeileGeprueft": true
   },
   {
     "videoId": "Oqi8_IV9nTg",
@@ -395369,6 +395338,653 @@
     "writer": [],
     "fsk": null,
     "overviewQuelle": "youtube",
-    "slug": "a-young-father-s-nightmare"
+    "slug": "a-young-father-s-nightmare",
+    "kopfzeileGeprueft": true
+  },
+  {
+    "videoId": "NBb0IeP8vO0",
+    "youtubeTitle": "Jingle All The Way To Love - Ein Geschenk des Schicksals | WEIHNACHTSFILM🎄",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/NBb0IeP8vO0/hqdefault.jpg",
+    "duration": "PT1H27M57S",
+    "publishedAt": "2026-12-20T13:00:03Z",
+    "channelName": "myMOVIE",
+    "channelId": "UC3x3L-gXzgPu0AEkkS1vAEw",
+    "tmdbId": 1386531,
+    "title": "Ein Geschenk des Schicksals",
+    "originalTitle": "Jingle All the Way to Love",
+    "overview": "Jahre nachdem ihr ein Unbekannter zu Weihnachten ein Glück bringendes Schlittenglöckchen geschenkt hat, erzählt die Anwältin Andi ihre Geschichte in einer weihnachtlichen Radiosendung. Gemeinsam mit dem Moderator Jake und festlich gestimmten Anrufern begibt sie sich auf eine freudvolle Suche nach ihrer verlorenen Weihnachtsliebe.",
+    "releaseDate": "2024-11-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fgEGul8dN5rLH4viCZqHrlj4JGT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/30fPsopmDhTCHqrBbtlDrNM43VF.jpg",
+    "voteAverage": 4.2,
+    "genreIds": [
+      10749,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 121 (Suchbegriff: \"Jingle All The Way To Love\")",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Erin Agostino",
+      "Romaine Waite",
+      "Connie Manfredi",
+      "Richard Waugh",
+      "Delia Lisette Chambers"
+    ],
+    "director": [
+      "Graeme Campbell"
+    ],
+    "writer": [
+      "Courtney Cilman"
+    ],
+    "fsk": null,
+    "voteCount": 6,
+    "stimmenStand": "2026-12-21",
+    "slug": "ein-geschenk-des-schicksals"
+  },
+  {
+    "videoId": "S9altwKRroU",
+    "youtubeTitle": "Trigger Point | Drama, Thriller, Ganzer Film auf deutsch und in HD (2015)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/S9altwKRroU/hqdefault.jpg",
+    "duration": "PT1H30M37S",
+    "publishedAt": "2026-12-20T17:00:03Z",
+    "channelName": "alleskino",
+    "channelId": "UCH1uuaw1vhBd3DN7i75W2Kg",
+    "tmdbId": 371801,
+    "title": "Trigger Point",
+    "originalTitle": "Trigger Point",
+    "overview": "Temporeicher Politthriller im College-Milieu: Callie schließt sich einer studentischen Aktivistengruppe an. Ziel ihrer Kampagnen ist der skrupellose Konzern Sterling Exton, der auch für den Jobverlust von Callies Vater verantwortlich ist. Doch als die Aktionen immer gewalttätiger werden, bringt sich Callie selbst in Gefahr.",
+    "releaseDate": "2015-12-09",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sqV4IeIye6E0ZWB34FGY7g6cM4C.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/n9DRy1czOjJWroHG887SnLHGFEc.jpg",
+    "voteAverage": 4.8,
+    "genreIds": [
+      53,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 87,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jordan Hinson",
+      "Yani Gellman",
+      "Alexandra MacDonald",
+      "Daniel Rindress-Kay",
+      "Alain Goulem"
+    ],
+    "director": [
+      "Philippe Gagnon"
+    ],
+    "writer": [
+      "J.B. White"
+    ],
+    "fsk": "12",
+    "voteCount": 17,
+    "stimmenStand": "2026-12-21",
+    "slug": "trigger-point-2"
+  },
+  {
+    "videoId": "MTc7p-otNCI",
+    "youtubeTitle": "Krampus: The Return (2022) [Horror] [Thriller] | Weihnachtshorror | Filme Deutsch komplett",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/MTc7p-otNCI/hqdefault.jpg",
+    "duration": "PT1H13M30S",
+    "publishedAt": "2026-12-20T17:00:30Z",
+    "channelName": "CiNENET Horror",
+    "channelId": "UCLmv5drwO_65blU_SsqqxWQ",
+    "tmdbId": 985102,
+    "title": "Krampus: The Return",
+    "originalTitle": "Krampus: The Return",
+    "overview": "Lisa lässt das Schicksal ihres Bruders keine Ruhe. Was damals geschah, wurde nie richtig erklärt, und die Fragen sind mit den Jahren nur lauter geworden. Gemeinsam mit ihren Freunden kehrt sie dorthin zurück, wo alles begann, um endlich Antworten zu finden. Doch je tiefer die Gruppe gräbt, desto deutlicher zeigt sich, dass hier kein Mensch am Werk war. Alles führt zu einer Gestalt, die viele für ein Märchen halten: dem Krampus, dem Dämon der Weihnacht. Er ist nie wirklich verschwunden, und er hat bemerkt, dass jemand nach ihm sucht.",
+    "releaseDate": "2022-08-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tU6W3mjDZE1gJkNjVAF8qTSySCP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uhweHEPyKRYItSHNrrOSGhpeDdD.jpg",
+    "voteAverage": 6.5,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 79,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Amber Doig-Thorne",
+      "Natasha Rose Mills",
+      "Dan Robins",
+      "Stephen Staley",
+      "Charlie Esquér"
+    ],
+    "director": [
+      "David Gregory"
+    ],
+    "writer": [
+      "Ben Daly"
+    ],
+    "fsk": null,
+    "voteCount": 35,
+    "stimmenStand": "2026-12-21",
+    "slug": "krampus-the-return"
+  },
+  {
+    "videoId": "Mb56sH2XTd8",
+    "youtubeTitle": "Die Goldsucher von Arkansas | 4K | Brad Harris | Western | Horst Frank | Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Mb56sH2XTd8/hqdefault.jpg",
+    "duration": "PT1H38M12S",
+    "publishedAt": "2026-12-20T18:00:04Z",
+    "channelName": "Grjngo Westernfilme",
+    "channelId": "UCOoN2oMOjSYbj8MqJqoG9Yw",
+    "tmdbId": 205530,
+    "title": "Die Goldsucher von Arkansas",
+    "originalTitle": "Die Goldsucher von Arkansas",
+    "overview": "Im Saloon von Marble City taucht ein Indianer auf, der seinen Whiskey mit einem Beutel Goldnuggets bezahlt. Dies zieht natürlich sofort die Neugier der anderen Barbesucher auf sich, doch der Indianer wird getötet, bevor er den Fundort preisgeben kann. Damit ist die Jagd auf das Gold eröffnet und zieht neben einem ganzen Treck Goldsucher auch den zwielichtigen Matt Ellis in die Stadt. Neben den Scharmützeln untereinander haben die Bewohner der Stadt und die Goldgräber auch noch mit den Cherokee-Indiandern zu kämpfen, die sich von den Goldsuchern bedroht fühlen, denn auf ihrem Stammesgebiet liegt die Bonanza.",
+    "releaseDate": "1964-11-19",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iWrqXoQPmGHyJX9OUJo8z3lbEc2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rRGsfz08wuJpBcbgBMTipZk5NkW.jpg",
+    "voteAverage": 5,
+    "genreIds": [
+      37
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Zuordnungswert 121 (Suchbegriff: \"Die Goldsucher von Arkansas\")",
+    "runtime": 105,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Brad Harris",
+      "Horst Frank",
+      "Ralf Wolter",
+      "Mario Adorf",
+      "Dorothee Parker"
+    ],
+    "director": [
+      "Paul Martin"
+    ],
+    "writer": [
+      "Herbert Reinecker",
+      "Werner P. Zibaso",
+      "Hans Billian"
+    ],
+    "fsk": "12",
+    "voteCount": 6,
+    "stimmenStand": "2026-12-21",
+    "slug": "die-goldsucher-von-arkansas"
+  },
+  {
+    "videoId": "EJm7QNMP-Ho",
+    "youtubeTitle": "Fanfaren der Liebe | 1951 | HeimatfilmeTV",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/EJm7QNMP-Ho/hqdefault.jpg",
+    "duration": "PT1H26M52S",
+    "publishedAt": "2026-12-20T14:45:24Z",
+    "channelName": "Heimatfilme",
+    "channelId": "UCV8yejshmlsns86C-ZeO16Q",
+    "tmdbId": 262141,
+    "title": "Fanfaren der Liebe",
+    "originalTitle": "Fanfaren der Liebe",
+    "overview": "Die Musiker Hans und Peter suchen in den verschiedensten Verkleidungen nach einem Engagemen. Aber nur eine Damenkapelle sucht Musiker, also verkleiden sie sich und nennen sich Hansi und Petra",
+    "releaseDate": "1951-09-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/simcONMiRzRowB45OMWuVAyIzil.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5,
+    "genreIds": [
+      35,
+      10402
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 91,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Dieter Borsche",
+      "Inge Egger",
+      "Grethe Weiser",
+      "Georg Thomalla",
+      "Oskar Sima"
+    ],
+    "director": [
+      "Kurt Hoffmann"
+    ],
+    "writer": [
+      "Robert Thoeren",
+      "Heinz Pauck",
+      "Michael Logan"
+    ],
+    "fsk": null,
+    "voteCount": 4,
+    "stimmenStand": "2026-12-21",
+    "slug": "fanfaren-der-liebe"
+  },
+  {
+    "videoId": "lG1id5HwDU8",
+    "youtubeTitle": "Der Gehetzte - The Juggler (1953) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/lG1id5HwDU8/hqdefault.jpg",
+    "duration": "PT1H21M55S",
+    "publishedAt": "2026-12-20T17:00:32Z",
+    "channelName": "Making Legends",
+    "channelId": "UCVebThBZkwkV6EKRae-Noqg",
+    "tmdbId": 283329,
+    "title": "Der Gehetzte",
+    "originalTitle": "The Juggler",
+    "overview": "Nachdem Hans den Holocaust überlebt hat, wird er in den neu gegründeten Staat Israel umgesiedelt. Doch er wird von schrecklichen Erinnerungen an die Zeit im Konzentrationslager heimgesucht, in dem seine Familie ermordet wurde. Psychische Traumata und Schuldgefühle überwältigen ihn und er hat Mühe, sich an sein neues Leben zu gewöhnen.",
+    "releaseDate": "1953-05-11",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/t44KAiUVHCesXRVUri62NCHXML9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nvOO9ApUxYcjemBsZvXKiBljZA9.jpg",
+    "voteAverage": 6.7,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 84,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Kirk Douglas",
+      "Paul Stewart",
+      "Milly Vitale",
+      "Joseph Walsh",
+      "Alf Kjellin"
+    ],
+    "director": [
+      "Edward Dmytryk"
+    ],
+    "writer": [
+      "Michael Blankfort"
+    ],
+    "fsk": "12",
+    "voteCount": 13,
+    "stimmenStand": "2026-12-21",
+    "slug": "der-gehetzte"
+  },
+  {
+    "videoId": "Ar40fs3EJcY",
+    "youtubeTitle": "Der Mann, der nicht nein sagen konnte (1958) | Heinz Rühmann & Hannelore Schroth | Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Ar40fs3EJcY/hqdefault.jpg",
+    "duration": "PT1H27M29S",
+    "publishedAt": "2026-12-20T09:50:37Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 206093,
+    "title": "Der Mann, der nicht nein sagen konnte",
+    "originalTitle": "Der Mann, der nicht nein sagen konnte",
+    "overview": "Der kinderlos verheiratete Vertreter Thomas Träumer ist ein ebenso ehrbarer wie gutherziger Kleinbürger. Da er nicht nein sagen kann, wird ihm die Obhut eines kleinen Hundes förmlich aufgeschwätzt. Durch den niedlichen kleinen Hund gerät er in Kontakt zu drei Mädchen, die gar nicht so harmlos sind, wie sie aussehen: Zwei der jungen Damen sind aus einer Fürsorgeanstalt entflohen und auf der Flucht vor der Polizei. Durch seine Gutherzigkeit bringt Thomas Träumer es nicht übers Herz, die reizenden Mädchen der Polizei auszuliefern. Vielmehr bietet er ihnen Unterschlupf und versteckt sie. Durch dies gutmütige Hilfestellung gerät Träumer schließlich unter Verdacht der Fluchtbegünstigung und sittlichen Verfehlung.",
+    "releaseDate": "1958-09-03",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/o8ZUbT9wqgdlLqUZoKEZ1tlD3lQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4oTGV71kCAbKjU519rfAqVNRDZX.jpg",
+    "voteAverage": 9,
+    "genreIds": [
+      35
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Heinz Rühmann",
+      "Hannelore Schroth",
+      "Siegfried Lowitz",
+      "Ursula Heyer",
+      "Renate Ewert"
+    ],
+    "director": [
+      "Kurt Früh"
+    ],
+    "writer": [
+      "Max Colpet",
+      "Hans Jacoby"
+    ],
+    "fsk": "0",
+    "voteCount": 1,
+    "stimmenStand": "2026-12-21",
+    "slug": "der-mann-der-nicht-nein-sagen-konnte"
+  },
+  {
+    "videoId": "WunZElERqtg",
+    "youtubeTitle": "Die kluge Bauerntochter (1971) | Ganzer Film auf Deutsch | Märchenklassiker der Brüder Grimm | BRD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/WunZElERqtg/hqdefault.jpg",
+    "duration": "PT26M46S",
+    "publishedAt": "2026-12-20T09:33:26Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 283675,
+    "title": "Die kluge Bauerntochter",
+    "originalTitle": "Die kluge Bauerntochter",
+    "overview": "Es war einmal eine kluge Bauerntochter, die mit ihrem Vater in großer Armut lebte. Als der Bauer eines Tages einen Mörser aus purem Gold auf seinem Feld findet, will er ihn entgegen dem weisen Rat seiner Tochter zum König bringen. Wie von ihr vorausgesagt, verlangt dieser den dazugehörigen Stößel, doch da der arme Bauer nichts davon weiß, wird er alsbald in den Kerker geworfen. Doch seine kluge Tochter weiß Rat: Jedes Rätsel des Königs löst sie mit Verstand und Gewitztheit und erwirkt so die Freiheit ihres Vaters, bevor sie selbst zur Königin wird. Als ihre Klugheit dem König bald unbequem wird, muss sich zeigen, ob ihre Liebe auch eine letzte Prüfung besteht! Von Ullstein AV für den Vertrieb über den damaligen Foto-Quelle Katalog produzierter Märchenfilm.",
+    "releaseDate": "1971-08-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/33lMmvKwyNNb5fez5QdqPmYxO1w.jpg",
+    "backdropUrl": null,
+    "voteAverage": 7.7,
+    "genreIds": [
+      10751
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Susanne Beck",
+      "Heinz Trixner",
+      "Günther Jerschke"
+    ],
+    "director": [
+      "Rudolf Jugert"
+    ],
+    "writer": [
+      "Heinz Bothe-Pelzer"
+    ],
+    "fsk": null,
+    "voteCount": 3,
+    "stimmenStand": "2026-12-21",
+    "slug": "die-kluge-bauerntochter-2"
+  },
+  {
+    "videoId": "5Nv_8tcVBGE",
+    "youtubeTitle": "Allerleirauh (1971) | Ganzer Film auf Deutsch | Märchenklassiker der Brüder Grimm | BRD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/5Nv_8tcVBGE/hqdefault.jpg",
+    "duration": "PT19M23S",
+    "publishedAt": "2026-12-20T09:33:20Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 1005146,
+    "title": "Allerleirauh",
+    "originalTitle": "Allerleirauh",
+    "overview": "Es war einmal ein König, der nach dem Tod seiner Gemahlin in tiefer Trauer lebte. Als seine Räte ihn zu einer neuen Heirat drängen, lässt er im ganzen Land nach einer Frau suchen, die an Schönheit seiner verstorbenen Königin gleicht. Eine junge Frau wird vor ihn gebracht, doch will sie erst seine Braut werden, wenn er ihr drei kostbare Kleider schenkt: eines so golden wie die Sonne, eines so silbern wie der Mond und eines so glänzend wie die Sterne. Als der König diese unmöglichen Aufgaben erfüllt, verlangt sie jedoch ein letztes Geschenk: ein Gewand aus tausenderlei Pelz! Doch kaum ist auch dieser Wunsch erfüllt, verbirgt sie sich mit dem Pelzmantel, unerkannt für die Welt und den König, als seine Küchenmagd. Dann stellt sie seine Liebe auf eine letzte Probe! Von Ullstein AV für den Vertrieb über den damaligen Foto-Quelle Katalog produzierter Märchenfilm.",
+    "releaseDate": "1971-08-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lRzfsHsiYhpQPpuB53yC3NZ4pXn.jpg",
+    "backdropUrl": null,
+    "voteAverage": 9,
+    "genreIds": [],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Maresa Hörbiger",
+      "Wolfgang Düring",
+      "Hans Wyprächtiger"
+    ],
+    "director": [
+      "Rudolf Jugert"
+    ],
+    "writer": [
+      "Heinz Bothe-Pelzer"
+    ],
+    "fsk": null,
+    "voteCount": 2,
+    "stimmenStand": "2026-12-21",
+    "slug": "allerleirauh"
+  },
+  {
+    "videoId": "gLgJlN6cE9o",
+    "youtubeTitle": "Sie haben Knut | Ganzer Spielfilm mit Alexandra Neldel, Devid Striesow & Anneke Kim Sarnau",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/gLgJlN6cE9o/hqdefault.jpg",
+    "duration": "PT1H47M21S",
+    "publishedAt": "2026-12-20T16:00:32Z",
+    "channelName": "wocomoMOVIES",
+    "channelId": "UClVQAVNmaAZeEOXpOOe0OKw",
+    "tmdbId": 266939,
+    "title": "Sie haben Knut",
+    "originalTitle": "Sie haben Knut",
+    "overview": "Sie haben Knut ist ein deutscher Spielfilm von 2003 unter der Regie von Stefan Krohmer.",
+    "releaseDate": "2003-05-17",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4BUoZiZlK3QZptEvJBV2NMMJnBV.jpg",
+    "backdropUrl": null,
+    "voteAverage": 3.8,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 107,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Valerie Koch",
+      "Hans-Jochen Wagner",
+      "Pit Bukowski",
+      "Alexandra Neldel",
+      "Ingo Haeb"
+    ],
+    "director": [
+      "Stefan Krohmer"
+    ],
+    "writer": [
+      "Daniel Nocke"
+    ],
+    "fsk": "6",
+    "fskQuelle": "wikidata",
+    "voteCount": 5,
+    "stimmenStand": "2026-12-21",
+    "slug": "sie-haben-knut"
+  },
+  {
+    "videoId": "Zeux_u30HpI",
+    "youtubeTitle": "🔥 Krieg der Verbrecherclans! Drei Leibwächter müssen den MAFIABOSS um jeden Preis schützen | Film HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Zeux_u30HpI/hqdefault.jpg",
+    "duration": "PT1H32M18S",
+    "publishedAt": "2026-12-20T14:15:52Z",
+    "channelName": "Lichtprojektor",
+    "channelId": "UCmxqkfX9mlB9g8e0aGg94wA",
+    "tmdbId": 972882,
+    "title": "Protection Detail",
+    "originalTitle": "Protection Detail",
+    "overview": "Ein packender Krimi, in dem Gefahr, Intrigen und Machtkämpfe zu einer spannungsgeladenen Geschichte um Loyalität, Ehre und Überleben verwoben sind. Nach einem gescheiterten Attentat des Anführers einer rivalisierenden Bande überlebt Onkel Wu, der Anführer der chinesischen Triade, wie durch ein Wunder. Da sein Leben ständig bedroht ist, heuert sein engster Vertrauter Benny drei erfahrene Leibwächter an, die seinen Schützling rund um die Uhr beschützen sollen. Die neuen Leibwächter beweisen schnell ihre Professionalität und wehren einen weiteren Angriff von Auftragskillern ab.",
+    "releaseDate": "2022-05-23",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9h4vpJMTS7CHdeIbteeYvodBlCC.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5.2,
+    "genreIds": [
+      80,
+      28,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "mittel",
+    "hinweis": "Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 93 min) · Zuordnungswert 98 (Suchbegriff: \"PROTECTION DETAIL\")",
+    "runtime": 93,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Boynton Paek",
+      "Michael Nosé",
+      "Thomas Nguyen",
+      "Alex Hsu",
+      "Dennis Yen"
+    ],
+    "director": [
+      "Michael Fredianelli"
+    ],
+    "writer": [
+      "Michael Fredianelli"
+    ],
+    "fsk": null,
+    "voteCount": 4,
+    "stimmenStand": "2026-12-21",
+    "slug": "protection-detail"
+  },
+  {
+    "videoId": "x-Nw-PKG1VQ",
+    "youtubeTitle": "Asphaltgeier - The Case Against Brooklyn (1958) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/x-Nw-PKG1VQ/hqdefault.jpg",
+    "duration": "PT1H20M58S",
+    "publishedAt": "2026-12-20T17:00:34Z",
+    "channelName": "Absolute Action",
+    "channelId": "UCrBwO_Xs9GjU5kdDV09Uujw",
+    "tmdbId": 44873,
+    "title": "Asphaltgeier",
+    "originalTitle": "The Case Against Brooklyn",
+    "overview": "Cop Pete Harris (Darren McGavin) wird Undercover auf ein Buchmacher Syndikat angesetzt. Auch Kollegen sind in die kriminellen Machenschaften verstrickt. Die hängen Pete einen Mord an und lassen ihn verhaften. Pete bricht aus dem Knast aus, um das Syndikat ihm Alleingang auszuheben.",
+    "releaseDate": "1958-06-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/euHrb38Sw8Mcs1VohQS76zwsDND.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hw2GilH6dzCu0BoqN6Y9lVFqMaO.jpg",
+    "voteAverage": 6.1,
+    "genreIds": [
+      80,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 82,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Darren McGavin",
+      "Margaret Hayes",
+      "Warren Stevens",
+      "Peggy McCay",
+      "Tol Avery"
+    ],
+    "director": [
+      "Paul Wendkos"
+    ],
+    "writer": [
+      "Bernard Gordon"
+    ],
+    "fsk": null,
+    "voteCount": 14,
+    "stimmenStand": "2026-12-21",
+    "slug": "asphaltgeier"
+  },
+  {
+    "videoId": "efzcpcBeRIg",
+    "youtubeTitle": "Feinde von gestern - Yesterday’s Enemy (1960) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/efzcpcBeRIg/hqdefault.jpg",
+    "duration": "PT1H34M51S",
+    "publishedAt": "2026-12-20T17:00:02Z",
+    "channelName": "CineCult Reloaded",
+    "channelId": "UCwwiMLsk1AHfPU0n88BEzHg",
+    "tmdbId": 94135,
+    "title": "Feinde von gestern",
+    "originalTitle": "Yesterday's Enemy",
+    "overview": "Burma, während des zweiten Weltkriegs, wo eine Einheit der britischen Armee unter Führung von Capt. Langford ein Dorf besetzt und mit drastischen Mitteln Informationen erpresst. Darüber kommt es zu einem Konflikt...",
+    "releaseDate": "1959-09-10",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cJ8Bffab9CtMfHWSaTC7UxRkEO8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zD9u2lmJTp918Y3jpVWyAHRn4OK.jpg",
+    "voteAverage": 7.175,
+    "genreIds": [
+      10752,
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 95,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Stanley Baker",
+      "Guy Rolfe",
+      "Leo McKern",
+      "Gordon Jackson",
+      "David Oxley"
+    ],
+    "director": [
+      "Val Guest"
+    ],
+    "writer": [
+      "Peter R. Newman"
+    ],
+    "fsk": "16",
+    "voteCount": 40,
+    "stimmenStand": "2026-12-21",
+    "slug": "feinde-von-gestern"
+  },
+  {
+    "videoId": "V7Xk9zhkmAs",
+    "youtubeTitle": "Ein Engel zu Weihnachten (Der Engel von nebenan) | ganzer Weihnachtsfilm auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/V7Xk9zhkmAs/hqdefault.jpg",
+    "duration": "PT1H34M31S",
+    "publishedAt": "2026-12-19T14:30:33Z",
+    "channelName": "Kixi - Familienfilme",
+    "channelId": "UC4lbM0AqXtucqPY1ses71Sg",
+    "tmdbId": null,
+    "title": "Ein Engel zu Weihnachten (Der Engel von nebenan)",
+    "originalTitle": null,
+    "overview": "Kurz vor den Weihnachtsferien schreiben die Kinder in Olivias Klasse ihre größten Weihnachtswünsche auf. Als sich einige Wünsche unerwartet erfüllen, glauben Olivia und ihre Freunde, dass dahinter ein Engel steckt, der in dem alten, vermeintlich verlassenen „Wunschhaus“ nebenan wohnt. Olivia wünscht sich vor allem einen Vater, den sie nie hatte…",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [
+      "Brian Herzlinger"
+    ],
+    "writer": [],
+    "fsk": null,
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "nicht_einbettbar",
+    "nichtVerfuegbarSeit": "2026-12-21",
+    "slug": "ein-engel-zu-weihnachten-der-engel-von-nebenan"
+  },
+  {
+    "videoId": "EFBtLBWjo74",
+    "youtubeTitle": "👹Krampus Unleashed - Gut oder Böse, er wird dich kriegen | Weihnachtshorror | Ganzer Film Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/EFBtLBWjo74/hqdefault.jpg",
+    "duration": "PT1H17M22S",
+    "publishedAt": "2026-12-19T14:00:12Z",
+    "channelName": "Filmalarm",
+    "channelId": "UCFOSAYaXLPMdruA2oUpo0yg",
+    "tmdbId": null,
+    "title": "Krampus Unleashed - Gut oder Böse, er wird dich kriegen",
+    "originalTitle": null,
+    "overview": "In der Gegenwart reist eine junge Familie nach Arizona, um die Großeltern zu besuchen und gemeinsam einen entspannten Urlaub zu verbringen. Stolz präsentiert der Großvater seine Goldnuggets aus vergangenen Tagen als Goldsucher sowie einen geheimnisvollen schwarzen Stein, den er in der Umgebung gefunden hat. Der kleine Tommy (Bryson Hall) kann seine Neugier kaum zurückhalten und untersucht den seltsamen Fund genauer. Doch damit erweckt er unwissentlich den Dämon erneut aus seinem jahrhundertelangen Schlaf. Krampus ist zurück und hat nichts vergessen. Er weiß genau, wer im vergangenen Jahr unartig war, und kennt nur eine Art der Bestrafung: Blutige Rache! Für die Familie beginnt ein tödlicher Albtraum, denn wenn Krampus erst einmal erwacht ist, gibt es kein Entkommen...",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [
+      "Robert Conway"
+    ],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true,
+    "angabenQuelle": "youtube"
+  },
+  {
+    "videoId": "zHMW9J-EE-M",
+    "youtubeTitle": "Wenn das Herz lauter schlägt als die Vernunft – Eine dramatische Romanze | Lilly Schönauer",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/zHMW9J-EE-M/hqdefault.jpg",
+    "duration": "PT1H29M4S",
+    "publishedAt": "2026-12-19T18:00:05Z",
+    "channelName": "Free Movies Deutschland",
+    "channelId": "UCzEM7lABab3RcmVAZXbYhig",
+    "tmdbId": null,
+    "title": "Wenn das Herz lauter schlägt als die Vernunft - Eine dramatische Romanze",
+    "originalTitle": null,
+    "overview": "Katharina Weißenbach arbeitet als Lektoratsassistentin in Frankfurt und reist im Auftrag ihrer Chefin Barbara Reuter widerwillig auf das elterliche Weingut in der Steiermark. Sie soll dort den ausgebrannten Bestsellerautor Silvester Freitag betreuen, damit dieser rechtzeitig seinen neuen Roman fertigstellt. Zwischen den malerischen Weinbergen kommen sich Katharina und Silvester näher, doch eine verbotene Liebe droht alle Pläne zu durchkreuzen, da Silvester offiziell noch mit Katharinas Chefin verheiratet ist. Gleichzeitig eskalieren auf dem Gut alte Familienkonflikte rund um ihren strengen Vater Julius, ihre unglücklich verheiratete Schwester Emma und ihren Bruder Alexander, der aus Verzweiflung illegal Wein verschneidet. Als ein schwerer Schicksalsschlag und unerwartete Intrigen die Familie erschüttern, stehen Katharina und Silvester vor einer schmerzhaften Entscheidung zwischen Vernunf",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Aus den YouTube-Angaben übernommen -- bei TMDB nicht gefunden",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "titelUnsicher": true
   }
 ]
