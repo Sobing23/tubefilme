@@ -192,7 +192,13 @@ function classify(video, profil) {
   if (istInterview(video.title)) {
     return { include: false, reason: "Interview (kein Spielfilm)" };
   }
-  if (SERIES_KEYWORDS.test(video.title)) {
+  // Reihen aus Einzelfilmen (seit 21.12.2026): Retrospective Deutschland
+  // zählt die Lilly-Schönauer-Fernsehfilme als "Folge 1" bis "Folge 12",
+  // obwohl jeder ein eigener 90-Minuten-Film ist (bei TMDB einzeln
+  // geführt). Passt der Titel auf "folgeIstFilm", gilt "Folge" dort nicht
+  // als Serienhinweis; Zusammenschnitte fängt die Kanalregel ab.
+  const folgeIstFilm = profil.folgeIstFilm && new RegExp(profil.folgeIstFilm, "i").test(video.title);
+  if (!folgeIstFilm && SERIES_KEYWORDS.test(video.title)) {
     return { include: false, reason: "Serienfolge (Schlüsselwort im Titel)" };
   }
   if (DOKU_KEYWORDS.test(video.title)) {
@@ -203,6 +209,12 @@ function classify(video, profil) {
   }
   if (profil.mindestMinuten && seconds < profil.mindestMinuten * 60) {
     return { include: false, reason: `Kanalregel: kürzer als ${profil.mindestMinuten} Min (${Math.round(seconds / 60)} Min)` };
+  }
+  // Höchstlänge (seit 21.12.2026): Zusammenschnitte mehrerer Filme oder
+  // Folgen ("Lilly Schönauer im Doppelpack", "XXL ... Folge 1-10") sind
+  // drei bis vier Stunden lang und tragen nicht immer ein Schlüsselwort.
+  if (profil.hoechstMinuten && seconds > profil.hoechstMinuten * 60) {
+    return { include: false, reason: `Kanalregel: länger als ${profil.hoechstMinuten} Min (${Math.round(seconds / 60)} Min, Zusammenschnitt)` };
   }
   if (profil.ausschlussMuster && new RegExp(profil.ausschlussMuster, "i").test(video.title)) {
     return { include: false, reason: "Kanalregel: Ausschlussmuster im Titel" };

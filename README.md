@@ -1028,6 +1028,17 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 
 ---
 
+## Retrospective Deutschland neu gefiltert, Werbetitel aufgelöst (21.12.2026)
+
+- **Retrospective Deutschland** (Free Films, `UCLuaTDCBgOSUIkKdG57zv4w`) stand schon in der Kanalliste, ließ aber Zusammenschnitte und Reality-Formate durch („Silver Girls“, „Heidi, Sissi & König Ludwig II.“, „2x Lilly Schönauer“) und sperrte gleichzeitig die einzelnen Lilly-Schönauer-Fernsehfilme aus, weil der Kanal sie „Folge 1“ bis „Folge 12“ nennt. Neu im Kanalprofil:
+  - `hoechstMinuten: 150` (neue Regel in `filter-movies.js`): Zusammenschnitte sind drei bis vier Stunden lang.
+  - `folgeIstFilm` (neue Regel): Passt der Titel, gilt „Folge“ nicht als Serienhinweis. Hier: „Lilly Schönauer … | Folge N“.
+  - Ausschlussmuster erweitert (Doppelfolge, „Folge 8 & 9“, 2x/x2, Kompilation, Dreierpack, Silver Girls, Berlin Alexanderplatz, Sissis kleine Schwester); das bloße Wort „Folge“ ist dort nicht mehr drin.
+  - Viele „Ganzer Film“-Uploads des Kanals sind bereits über andere Kanäle auf der Seite (Artflix u. a.) und stehen in `duplicates.json` – nichts verloren.
+- **Werbetitel** (Review-Tab, `titelUnsicher`, nicht veröffentlicht): 56 Filme mit Werbesatz statt Titel. Die Kanalbeschreibungen nennen fast immer Figurennamen und Handlung („Wiley Roth findet einen Finger“, „Taylor Reynolds, Zellengenossin Megan“). Über diese Namen ließ sich der Film per Websuche eindeutig finden und bei TMDB prüfen (Laufzeit, Handlung). 77 Zuordnungen in `data/manual-matches.json`, davon 25 Lilly-Schönauer-Uploads (bei TMDB als „Lilly Schönauer - <Titel>“). Nebenbei korrigiert: „Hast du jemals Angst gehabt?“ war bei einem Kanal fälschlich „Zwei Brüder“ (2004) zugeordnet.
+  - Nicht eindeutig und deshalb offen gelassen: die sieben Filmhof-Welt-Videos (Beschreibungen ohne Namen), „Er kam nur für kurze Zeit auf die Insel“ (CinemaLegenden), „Kann Liebe alles retten?“ (wohl ein Teil von „Der Wunschbaum“), „310 Tage“, „Zerbrochene Liebe“, „Liebe überwindet den eigenen Tod“, „Die TÄUSCHUNG“, „Sie konnte entkommen…“, „Die Rache des Ringo“, „Der Mann ohne Gnade (1968)“, Aschenputtel/Rumpelstilzchen (Weihnachtskino), „1932 – Die oder keine“ (Doku), „Wenn die Hochzeit platzt“, zwei Tessa/Dirigent-Uploads von Lilly Schönauer (Laufzeit passt nicht zu „Liebe hat Flügel“).
+  - Die YouTube-KI-Zusammenfassung ist über die YouTube-API nicht abrufbar; die Kanalbeschreibung reicht aber meist.
+
 ## Design nach 60/30/10, Unterzeile, Filmfinder (18.12.2026)
 
 - **Farben (60/30/10):** 60 % Hintergrund #121212, 30 % Struktur (Kacheln #1e1e1e, Text), 10 % Akzent #e5533c – der Akzent nur noch für Handlungen und das Logo. Der Abspielknopf war ein Nachbau des YouTube-Knopfs in YouTube-Rot (#f00) und konkurrierte mit dem Akzent und dem roten Knopf im NordVPN-Banner; jetzt ein Kreis im Akzent mit weißem Dreieck (größer, Schatten). Die Etiketten „FREI“ und Monat (Special) sind grau statt im Akzent. Bewusst nicht übernommen: NordVPN-Farben für die ganze Seite (Werbung soll erkennbar Werbung bleiben, eigene Marke bleibt).
