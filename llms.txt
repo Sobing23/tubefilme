@@ -1,6 +1,6 @@
 # tubefilme
 
-> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.690 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 21.12.2026, täglich aktualisiert.
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.693 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 22.12.2026, täglich aktualisiert.
 
 Wichtige Fakten:
 
@@ -18,13 +18,13 @@ Wichtige Fakten:
 
 ## Genres
 
-- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.928 Filme
-- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.814 Filme
+- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.930 Filme
+- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.815 Filme
 - [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.693 Filme
 - [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.541 Filme
 - [Horrorfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/horrorfilme): 1.347 Filme
 - [Liebesfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/liebesfilme): 1.047 Filme
-- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 824 Filme
+- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 825 Filme
 - [Krimis kostenlos auf YouTube](https://www.tubefilme.de/genre/krimis): 797 Filme
 - [Abenteuerfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/abenteuerfilme): 790 Filme
 - [Western kostenlos auf YouTube](https://www.tubefilme.de/genre/western): 626 Filme
@@ -46,16 +46,16 @@ Wichtige Fakten:
 - [Filme der 1950er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1950er): 474 Filme
 - [Filme der 1960er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1960er): 594 Filme
 - [Filme der 1970er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1970er): 657 Filme
-- [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 550 Filme
+- [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 551 Filme
 - [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 662 Filme
-- [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.263 Filme
-- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.403 Filme
+- [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.264 Filme
+- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.404 Filme
 - [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 865 Filme
 
 ## Themen
 
 - [Halloween- und Gruselfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/halloween-filme): 198 Filme
-- [Weihnachtsfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weihnachtsfilme): 281 Filme
+- [Weihnachtsfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weihnachtsfilme): 282 Filme
 - [Italowestern kostenlos auf YouTube](https://www.tubefilme.de/thema/italowestern): 183 Filme
 - [Märchenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/maerchenfilme): 49 Filme
 - [DEFA-Filme kostenlos auf YouTube](https://www.tubefilme.de/thema/defa-filme): 201 Filme
@@ -131,7 +131,7 @@ Wichtige Fakten:
 - [myMOVIE](https://www.tubefilme.de/kanal/mymovie): 155 Filme
 - [Planet Movies](https://www.tubefilme.de/kanal/planet-movies): 154 Filme
 - [Bigtime](https://www.tubefilme.de/kanal/bigtime): 144 Filme
-- [Free Films Emotion](https://www.tubefilme.de/kanal/free-films-emotion): 132 Filme
+- [Free Films Emotion](https://www.tubefilme.de/kanal/free-films-emotion): 134 Filme
 - [Free Films Action](https://www.tubefilme.de/kanal/free-films-action): 128 Filme
 - [Heimatfilme](https://www.tubefilme.de/kanal/heimatfilme): 120 Filme
 - [Alle Filme Auf Deutsch](https://www.tubefilme.de/kanal/alle-filme-auf-deutsch): 118 Filme
@@ -166,8 +166,8 @@ Wichtige Fakten:
 - [NEORA](https://www.tubefilme.de/kanal/neora): 40 Filme
 - [Lichtprojektor](https://www.tubefilme.de/kanal/lichtprojektor): 38 Filme
 - [Nanoki](https://www.tubefilme.de/kanal/nanoki): 35 Filme
+- [Deutsch Film Hub](https://www.tubefilme.de/kanal/deutsch-film-hub): 32 Filme
 - [Unfassbare Filme](https://www.tubefilme.de/kanal/unfassbare-filme): 32 Filme
-- [Deutsch Film Hub](https://www.tubefilme.de/kanal/deutsch-film-hub): 31 Filme
 - [CiNENET Klassiker](https://www.tubefilme.de/kanal/cinenet-klassiker): 28 Filme
 - [alleskino](https://www.tubefilme.de/kanal/alleskino): 27 Filme
 - [Movie360](https://www.tubefilme.de/kanal/movie360): 26 Filme
@@ -535,6 +535,7 @@ Wichtige Fakten:
 - [Karin Dor](https://www.tubefilme.de/person/karin-dor): 8 Filme
 - [Kirk Douglas](https://www.tubefilme.de/person/kirk-douglas): 8 Filme
 - [Konrad Petzold](https://www.tubefilme.de/person/konrad-petzold): 8 Filme
+- [Kristin Scott Thomas](https://www.tubefilme.de/person/kristin-scott-thomas): 8 Filme
 - [Laura Gemser](https://www.tubefilme.de/person/laura-gemser): 8 Filme
 - [Lauren Holly](https://www.tubefilme.de/person/lauren-holly): 8 Filme
 - [Lung Fei](https://www.tubefilme.de/person/lung-fei): 8 Filme
@@ -659,7 +660,6 @@ Wichtige Fakten:
 - [Kim Basinger](https://www.tubefilme.de/person/kim-basinger): 7 Filme
 - [Klaus Piontek](https://www.tubefilme.de/person/klaus-piontek): 7 Filme
 - [Kristen Stewart](https://www.tubefilme.de/person/kristen-stewart): 7 Filme
-- [Kristin Scott Thomas](https://www.tubefilme.de/person/kristin-scott-thomas): 7 Filme
 - [León Klimovsky](https://www.tubefilme.de/person/leon-klimovsky): 7 Filme
 - [Lesley Selander](https://www.tubefilme.de/person/lesley-selander): 7 Filme
 - [Lindsay Hartley](https://www.tubefilme.de/person/lindsay-hartley): 7 Filme
@@ -749,6 +749,7 @@ Wichtige Fakten:
 - [Ashley Jones](https://www.tubefilme.de/person/ashley-jones): 6 Filme
 - [August Diehl](https://www.tubefilme.de/person/august-diehl): 6 Filme
 - [Axel Milberg](https://www.tubefilme.de/person/axel-milberg): 6 Filme
+- [Bailee Madison](https://www.tubefilme.de/person/bailee-madison): 6 Filme
 - [Barbra Streisand](https://www.tubefilme.de/person/barbra-streisand): 6 Filme
 - [Basil Rathbone](https://www.tubefilme.de/person/basil-rathbone): 6 Filme
 - [Ben Johnson](https://www.tubefilme.de/person/ben-johnson): 6 Filme
