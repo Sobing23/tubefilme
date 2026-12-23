@@ -60266,41 +60266,32 @@
     "publishedAt": "2020-04-24T18:00:05Z",
     "channelName": "Netzkino",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
-    "tmdbId": 823445,
-    "title": "400 Will Kill You! :)",
-    "originalTitle": "400 Will Kill You! :)",
-    "overview": "Eigentlich sollte es nur ein gewöhnlicher Wochenend-Campingausflug in die Wälder von Los Angeles werden. Doch Sara (Tara Shayne) und zwei ihrer Freunde vertreiben sich abends die Zeit mit einem alten Ouija-Brett. Aus dem Spiel wird blutiger Ernst, denn am nächsten Morgen erwacht Sara allein im Zelt",
-    "releaseDate": "2015-10-25",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/7zH1KgWh5rkbgoDYi7QwnGXiw5Q.jpg",
+    "tmdbId": null,
+    "title": "Das Ouija Experiment 4 - Dead in the Woods",
+    "originalTitle": null,
+    "overview": "Eigentlich sollte es nur ein gewöhnlicher Wochenend-Campingausflug in die Wälder von Los Angeles werden. Doch Sara (Tara Shayne) und zwei ihrer Freunde vertreiben sich abends die Zeit mit einem alten Ouija-Brett. Aus dem Spiel wird blutiger Ernst, denn am nächsten Morgen erwacht Sara allein im Zelt ..................................................................",
+    "releaseDate": "2015-01-01",
+    "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 1,
+    "voteAverage": null,
     "genreIds": [
-      53
+      27
     ],
-    "matchSource": "originaltitel+jahr",
-    "matchConfidence": "hoch",
-    "posterLocal": "img/posters/823445.jpg",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Mercedes Manning",
-      "Mashari Laila Bain",
-      "Jeffery Davis",
-      "Wes Hubbard",
-      "Jose de Jesus Martinez"
+      "Tara Shayne",
+      "Marty Dew",
+      "Kristen Hagen"
     ],
     "director": [
-      "Rashad Humphrey"
+      "Marwan Mokbel"
     ],
-    "writer": [
-      "Rashad Humphrey"
-    ],
+    "writer": [],
     "fsk": null,
-    "slug": "400-will-kill-you",
-    "plausibel": "titel",
-    "runtime": 90,
-    "plausibelVersion": 4,
-    "voteCount": 2,
-    "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "slug": "das-ouija-experiment-4-dead-in-the-woods-2"
   },
   {
     "videoId": "cnjwRk72EbU",
@@ -198348,7 +198339,7 @@
     "tmdbId": 266426,
     "title": "Mandolinen und Mondschein",
     "originalTitle": "Mandolinen und Mondschein",
-    "overview": "Nach einem Motorradunfall wird der Superbulle in den Krankenstand versetzt. Sein Rivale, der unfähige Bulle Kleiber, übernimmt das Kommando. Als ein junges Paar mit einer Millionenerbin ins Schloss zieht, heuert Franz als Hausmeister an, um ein Mordkomplott aufzudecken. Der Onkel des Mädchens hat mörderische Pläne. Verdächtigungen und Indizien passen perfekt zusammen. Doch Franz wird selbst für den Mörder gehalten, bevor er die wahren Täter entlarven kann.",
+    "overview": "Hotelier Ferdinand Küfner besitzt ein Nobelhotel in Venedig. Um seinen Traum einer Hotelkette zu verwirklichen, will er Sohn Robert mit Nina, der Tochter eines dänischen Hotelkönigs, verheiraten. Doch Robert liebt eine Sängerin, Nina einen Gondoliere – und das Chaos nimmt seinen Lauf.",
     "releaseDate": "1959-08-26",
     "posterUrl": "https://image.tmdb.org/t/p/w500/dw5Y4w88LiMXdAPbkc7xRfaMxX2.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/6dj6sDH1wMgfTsmdqOkhvE0KAxi.jpg",
@@ -198379,7 +198370,8 @@
     "plausibelVersion": 4,
     "voteCount": 3,
     "stimmenStand": "2026-12-01",
-    "fskQuelle": "wikidata"
+    "fskQuelle": "wikidata",
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "QVq0S-gHR80",
@@ -267998,40 +267990,27 @@
     "publishedAt": "2018-05-06T16:00:05Z",
     "channelName": "weloadtv",
     "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
-    "tmdbId": 29654,
-    "title": "Dark Desire",
-    "originalTitle": "Dark Secrets",
-    "overview": "Claire Reynolds, eine ehrgeizige junge Journalistin, wittert die Story ihres Lebens. In der Nachtclub-Szene von L.A. gibt es eine Leiche. Man munkelt von Mord und die Presse stürzt sich wie eine Schar Aasgeier auf das Geschehen. Aber Claire spürt, dass da mehr zu holen ist. Ihr unfehlbarer 7. Sinn bringt sie schliesslich zu einem Mann, der einflussreicher ist als der Präsident der Vereinigten Staaten: Justin Deville – ein Playboy der alten Schule und ein gerissener Geschäftsmann. Claire macht Deville zu ihrem Hauptverdächtigen. Als sie ihm zum ersten Mal gegenübersteht, verfällt Claire seinem Charme und die Falle schnappt zu! Sie lässt sich auf ein lebensgefährliches Abenteuer voll wilder, erotischer Fantasien ein.",
-    "releaseDate": "1996-03-11",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kY3xi2XC24GqabzkgFUYOYYw1xf.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/safnxAkuALhxN0x35I3fjciSjJX.jpg",
-    "voteAverage": 3.6,
+    "tmdbId": null,
+    "title": "Dark Secrets",
+    "originalTitle": null,
+    "overview": "Cassie Tayler hat ein furchtbares Geheimnis – sie tötete ihren Ehemann Dean, nachdem sie herausfand, dass er ihre gemeinsame Tochter missbrauchte. Nun muss sie alleine die Farm auf dem englischen Land führen, wo sie mit ihren zwei Töchtern lebt. Bald taucht ein rätselhafter Fremder auf, der behauptet ein guter Freund von Dean zu sein. Er weiß alles über Cassie und ihre Töchter und gewinnt bald das Vertrauen der Familie. Doch Aden hat eine Motivation, von der niemand etwas ahnt. Er ist besessen von dem Gedanken einer perfekten Familie, und er ist dabei, die Familie seines alten Freundes zu übernehmen, als wäre es seine eigene.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      53
+      53,
+      18
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Mehrdeutiger Titel (6 Filme) -- Laufzeit entschied: TMDB 91 min, Video 89 min · Zuordnungswert 81 (Suchbegriff: \"Dark Secrets\")",
-    "cast": [
-      "Monique Parent",
-      "Julie Strain",
-      "Justin Carroll",
-      "Chanda Marie",
-      "Ed Wasser"
-    ],
-    "director": [
-      "John T. Bone"
-    ],
-    "writer": [
-      "Steve Tymon"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
-    "slug": "dark-desire",
-    "runtime": 91,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 8,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube",
+    "slug": "dark-secrets"
   },
   {
     "videoId": "_MsAMB-l6PU",
@@ -269284,42 +269263,26 @@
     "publishedAt": "2015-03-24T13:14:45Z",
     "channelName": "weloadtv",
     "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
-    "tmdbId": 12476,
-    "title": "The Hidden - Das unsagbar Böse",
-    "originalTitle": "The Hidden",
-    "overview": "Ein FBI-Agent ist auf der Jagd nach einer mysteriösen Alien-Kreatur, die sich Körper unschuldiger Bürger zu Eigen macht und durch sie Verbrechen begeht. Doch auch der Jäger ist nicht ganz menschlicher Natur.",
-    "releaseDate": "1987-10-30",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/8rG38MD8ZSM7Q2XJlhb6Qq1XDGP.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2NmdN2nUxoxRtZWa0qa2b9etoKy.jpg",
-    "voteAverage": 6.887,
+    "tmdbId": null,
+    "title": "The Hidden",
+    "originalTitle": null,
+    "overview": "Colson Unger kommt fünf Jahre nach seiner Verurteilung für einen Mord, den er möglicherweise nie begangen hat aus der Jugendstrafanstalt frei. Er sucht Asyl bei seinem älteren Bruder Eric und dessen schwangeren Frau Renee. Die ist zunächst nicht begeistert von dem scheinbar unberechenbaren Untermieter, entdeckt jedoch mit der Zeit dessen sanfte Seite. Sie beginnt an seiner Schuld zu zweifeln. Doch gerade, als Renee Kontakt zur Familie des Opfers knüpft, kommt es zu einer weiteren Gewalttat...",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      28,
-      878,
-      27
+      53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (4 Filme) -- Laufzeit entschied: TMDB 97 min, Video 90 min · Zuordnungswert 135 (Suchbegriff: \"The Hidden\")",
-    "cast": [
-      "Kyle MacLachlan",
-      "Michael Nouri",
-      "Ed O'Ross",
-      "Claudia Christian",
-      "William Boyett"
-    ],
-    "director": [
-      "Jack Sholder"
-    ],
-    "writer": [
-      "Jim Kouf"
-    ],
-    "fsk": "16",
-    "slug": "the-hidden-das-unsagbar-boese",
-    "runtime": 97,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 539,
-    "stimmenStand": "2026-12-01"
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "slug": "the-hidden"
   },
   {
     "videoId": "WXDE8KtWj58",
@@ -269514,43 +269477,32 @@
     "publishedAt": "2014-08-22T14:05:10Z",
     "channelName": "weloadtv",
     "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
-    "tmdbId": 59797,
-    "title": "Vision der Dunkelheit",
-    "originalTitle": "Bad Dreams",
-    "overview": "Cynthia lag 13 Jahre lang im Koma, nachdem sie einen Massenselbstmord einer Sekte überlebte. Nun ist Sie erwacht und Ihr damaliger Sektenführer Harris will Sie zurück haben. Doch als Cynthia sich weigert, wird Sie in einem schier endlosen Alptraum gerissen.",
-    "releaseDate": "1988-04-08",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/s2ix8rJXKhVsQSpeGHuOzqBkAmb.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4t8EZWc2Qeq8GnIpyjpaVhCg2I3.jpg",
-    "voteAverage": 5.662,
+    "tmdbId": null,
+    "title": "Bad Dreams - Dämonen der Nacht",
+    "originalTitle": null,
+    "overview": "Eva sieht in einem Traum vorher, wie ihre Schwester Tereza getötet und versucht sie daraufhin zu warnen. Doch es reicht nicht aus und Tereza wird in der Tat auf brutale Weise ermordet. Geplagt von Schuldgefühlen hat Eva weiterhin seltsame Visionen von Tereza. Sie zieht mit ihrem Freund Jan nach Prag, aber die Visionen werden immer intensiver und schrecklicher, denn eine andere rätselhafte Macht bestimmt Evas Denken und Fühlen. Dieser dunkle Geist ist verantwortlich für Terezas Tod, schlimmer noch: Nun ist er gekommen, um Eva zu holen.",
+    "releaseDate": "2008-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
       27,
       53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Mehrdeutiger Titel (5 Filme) -- Laufzeit entschied: TMDB 86 min, Video 92 min · Zuordnungswert 95 (Suchbegriff: \"Bad Dreams\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Jennifer Rubin",
-      "Bruce Abbott",
-      "Richard Lynch",
-      "Dean Cameron",
-      "Harris Yulin"
+      "Milena Minichova",
+      "Marco Igonda"
     ],
     "director": [
-      "Andrew Fleming"
+      "Huck Keppler"
     ],
-    "writer": [
-      "Yuri Zeltser",
-      "P.J. Pettiette",
-      "Andrew Fleming"
-    ],
+    "writer": [],
     "fsk": null,
-    "slug": "vision-der-dunkelheit",
-    "runtime": 86,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 117,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube",
+    "slug": "bad-dreams-daemonen-der-nacht"
   },
   {
     "videoId": "R17cy3cgn8k",
@@ -273905,40 +273857,27 @@
     "publishedAt": "2025-05-16T22:00:06Z",
     "channelName": "Free Films Emotion",
     "channelId": "UC6DTsN_DKPGsPVckgfzYznw",
-    "tmdbId": 848492,
-    "title": "The Other Wife",
-    "originalTitle": "The Other Wife",
-    "overview": "Rebeccas Mann Robert muss zu seiner Firma nach Kanada, wo er heimlich eine zweite Familie hat. Eines Tages reist Roberts andere Frau Natalie auf der Suche nach ihrem Ehemann nach England … Filmname: Rosamunde Pilcher: Die andere Frau Originalname Film: The Other Wife Die ehemalige Ballerina Rebecca Kendall lebt mit ihrem Mann und ihren Töchtern in den malerischen Cotswolds. Wieder einmal steht ein Abschied von ihrem Mann Robert bevor, der, wie so oft, zu seiner Firma nach Kanada muss.",
-    "releaseDate": "2021-07-16",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/nn5asKSr1z8lchBYeqVDga6UoeB.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eHIOgxvxBnXTkPYgwJMOvDaH0EL.jpg",
-    "voteAverage": 3.6,
+    "tmdbId": null,
+    "title": "Rosamunde Pilcher: Die andere Frau - Teil 2",
+    "originalTitle": null,
+    "overview": "Rebeccas Mann Robert muss zu seiner Firma nach Kanada, wo er heimlich eine zweite Familie hat. Eines Tages reist Roberts andere Frau Natalie auf der Suche nach ihrem Ehemann nach England …",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
       18,
-      53
+      10749
     ],
-    "matchSource": "originaltitel-ohne-jahr",
-    "matchConfidence": "niedrig",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Mehrdeutiger Titel (2 Filme) -- Laufzeit entschied: TMDB 90 min, Video 89 min (auch möglich: The Other Wife 2016, 84 min) · Zuordnungswert 58 (Suchbegriff: \"The Other Wife\")",
-    "cast": [
-      "Lovi Poe",
-      "Joem Bascon",
-      "Rhen Escaño"
-    ],
-    "director": [
-      "Prime Cruz"
-    ],
-    "writer": [
-      "Fatrick Tabada"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
-    "slug": "the-other-wife",
-    "runtime": 90,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 7,
-    "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "slug": "rosamunde-pilcher-die-andere-frau-teil-2"
   },
   {
     "videoId": "cUw-C_l8DtY",
@@ -276895,42 +276834,26 @@
     "publishedAt": "2026-04-25T16:01:10Z",
     "channelName": "KinoWucht",
     "channelId": "UCCYMsl9VC3BR6M-iv5feZkg",
-    "tmdbId": 416261,
+    "tmdbId": null,
     "title": "All Hallow's Eve",
-    "originalTitle": "All Hallow's Eve",
-    "overview": "Eve Hallows' 18. Geburtstag kommt mit einem unerwarteten Familienvermächtnis der Magie. Als Eve versucht, mit ihrer verstorbenen Mutter zu sprechen, ruft sie versehentlich eine rachsüchtige Hexe herbei, die zu Verwüstungen droht. Da eine Halloween-Party schief geht und ein Theater zur Bühne für die Katastrophe wird, liegt es an Eva, an sich selbst zu glauben und die Kontrolle über ihr Schicksal zu übernehmen.",
-    "releaseDate": "2016-09-27",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/eU9IBodwp3RnTgIJzwKjHow1LI3.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hoHIRzJtrB079GgwEQTQHfkATH2.jpg",
-    "voteAverage": 5.1,
+    "originalTitle": null,
+    "overview": "In der Halloween-Nacht wird eine gewöhnliche College-Party zu einem blutigen Albtraum, als ein gedemütigter Student beschließt, sich an allen zu rächen, die sein Leben zerstört haben. Jahrelang von Spott und Ungerechtigkeit gezeichnet, bricht er schließlich völlig zusammen und entfesselt seinen grausamen Plan. Er erschafft eine unheimliche Kreatur – eine lebende Strohpuppe, ein groteskes, Frankenstein-ähnliches Wesen, das seinen Befehlen ohne Zögern folgt.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      10751
+      27
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (3 Filme), Laufzeit passt zu keinem (Video 83 min) -- bitte prüfen · Zuordnungswert 134 (Suchbegriff: \"All Hallow's Eve\")",
-    "cast": [
-      "Lexi Giovagnoli",
-      "Ashley Argota",
-      "John DeLuca",
-      "Diane Salinger",
-      "Martin Klebba"
-    ],
-    "director": [
-      "Charlie Vaughn"
-    ],
-    "writer": [
-      "Brandon Alexander III",
-      "Jake Helgren",
-      "Elizabeth Snoderly"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
     "slug": "all-hallow-s-eve",
-    "runtime": 92,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 51,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "nUv0GpmEIeM",
@@ -277919,42 +277842,26 @@
     "publishedAt": "2020-04-13T11:30:15Z",
     "channelName": "Filmalarm",
     "channelId": "UCFOSAYaXLPMdruA2oUpo0yg",
-    "tmdbId": 26338,
-    "title": "Romance XXX",
-    "originalTitle": "Romance",
-    "overview": "Marie ist zunehmend frustriert von ihrer Ehe mit Paul. Sie liebt ihn, doch er weigert sich, mit ihr zu schlafen. Um ihre Begierde zu stillen, lässt sich die junge Lehrerin auf sexuelle Abenteuer mit den unterschiedlichsten Männern ein, bei denen sich nicht nur ihre wildesten Fantasien erfüllen …",
-    "releaseDate": "1999-04-14",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tK64eAU9HXjt7963Y76I4gaPbxP.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pi2J4AtHvigbCTYm1sEyQfrifPs.jpg",
-    "voteAverage": 5.458,
+    "tmdbId": null,
+    "title": "Der Erbe",
+    "originalTitle": null,
+    "overview": "Jake ist das Leben auf der väterlichen Farm leid. Er möchte sein eigenes Glück suchen und bittet seinen Vater, ihm sein Erbe auszuzahlen. Wider Erwarten gibt sein Vater nach und lässt ihn ziehen. Zur Überraschung aller schafft Jake den Durchbruch in der Großstadt und findet schnell neue Freunde. Doch ohne Vorwarnung wendet sich sein Blatt und er erkennt, dass er sich mit den falschen Leuten eingelassen hat. Kann er der Bedrohung entkommen und sein Leben zurückgewinnen?",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      18,
-      10749
+      18
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 135 (Suchbegriff: \"Romance\")",
-    "cast": [
-      "Caroline Ducey",
-      "Sagamore Stévenin",
-      "François Berléand",
-      "Rocco Siffredi",
-      "Reza Habouhossein"
-    ],
-    "director": [
-      "Catherine Breillat"
-    ],
-    "writer": [
-      "Catherine Breillat"
-    ],
-    "fsk": "18",
-    "slug": "romance-xxx",
-    "runtime": 99,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 323,
-    "stimmenStand": "2026-12-01",
-    "fskQuelle": "wikidata"
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "slug": "der-erbe-3"
   },
   {
     "videoId": "hbzFcabjUQI",
@@ -292222,44 +292129,26 @@
     "publishedAt": "2025-09-13T15:00:15Z",
     "channelName": "Boxoffice",
     "channelId": "UCTV_D_lkt6ZfPZgAuFO8ZcQ",
-    "tmdbId": 44593,
+    "tmdbId": null,
     "title": "Das perfekte Paar",
-    "originalTitle": "Perfect Opposites",
-    "overview": "Nicolas und Marie, die mehrere Jahre im Ausland verbracht haben, kehren zur Hochzeit langjähriger Freunde nach Frankreich zurück. Die beiden stecken in einer Krise und stehen kurz vor der Scheidung, gehen aber dennoch gemeinsam zur Feier. Kaum angekommen, geben sie ihre Trennung bekannt. Nicolas und Marie sind in ihrer Ehe gefangen, und sowohl der Entschluss zur Trennung als auch die physische Distanz ermöglichen ihnen, sich wieder so wahrzunehmen, als würden sie sich nicht kennen oder sich neu kennen lernen.",
-    "releaseDate": "2004-02-06",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/17LmYQVfpaDAoSDhmgFieJowLi7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gk9IIYNLvBh15oj4tUX75DyBR8f.jpg",
-    "voteAverage": 5.6,
+    "originalTitle": null,
+    "overview": "Ein überzeugter Single wettet, dass er sich nicht verliebt. Doch als er eine besondere Frau trifft, wird aus Spaß plötzlich Ernst.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      35,
-      18,
       10749
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 129 (Suchbegriff: \"Das Perfekte Paar\")",
-    "cast": [
-      "Martin Henderson",
-      "Piper Perabo",
-      "Jason Winer",
-      "Andrew Keegan",
-      "Kathleen Wilhoite"
-    ],
-    "director": [
-      "Matt Cooper"
-    ],
-    "writer": [
-      "Matt Cooper",
-      "Stewart J. Zully"
-    ],
-    "fsk": "6",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
     "slug": "das-perfekte-paar",
-    "runtime": 90,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 29,
-    "stimmenStand": "2026-12-01",
-    "fskQuelle": "wikidata"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "0CiXDgz2MW8",
@@ -296649,33 +296538,35 @@
     "publishedAt": "2026-10-18T16:15:09Z",
     "channelName": "Movies Select",
     "channelId": "UCVb56_lmBRZDZaA8KmXL9Ug",
-    "tmdbId": 1232554,
-    "title": "Requiem",
-    "originalTitle": "Requiem",
-    "overview": "Als seine Tochter entführt wird, beginnt für einen verzweifelten Vater ein gnadenloser Kampf gegen die Verantwortlichen. Er ist bereit, alles zu riskieren, um sie zurückzubekommen. Nachdem seine Tochter unter erschütternden Umständen aus seinem Leben gerissen wird, steht ein Vater vor den Trümmern seiner bisherigen Existenz. Von Trauer und Wut getrieben, weigert er sich, einfach hinzunehmen, was geschehen ist. Er beginnt auf eigene Faust nach Antworten zu suchen und stößt dabei auf Spuren, die ihn immer tiefer in eine gefährliche Welt führen.",
-    "releaseDate": "2018-05-10",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/nqzUetN9hykh3P39sWFF4nlfnLQ.jpg",
+    "tmdbId": null,
+    "title": "Taken: Requiem",
+    "originalTitle": null,
+    "overview": "Nachdem seine Tochter unter erschütternden Umständen aus seinem Leben gerissen wird, steht ein Vater vor den Trümmern seiner bisherigen Existenz. Von Trauer und Wut getrieben, weigert er sich, einfach hinzunehmen, was geschehen ist. Er beginnt auf eigene Faust nach Antworten zu suchen und stößt dabei auf Spuren, die ihn immer tiefer in eine gefährliche Welt führen. Je weiter seine Nachforschungen voranschreiten, desto deutlicher wird, dass hinter den Ereignissen mehr steckt, als zunächst angenommen.",
+    "releaseDate": "2018-01-01",
+    "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 0,
+    "voteAverage": null,
     "genreIds": [
-      36,
-      18
+      28,
+      53
     ],
-    "matchSource": "originaltitel+jahr",
-    "matchConfidence": "hoch",
-    "cast": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [
+      "Lucy-Jane Quinlan",
+      "Patrick Bergin",
+      "Judith Haley",
+      "David Doyle",
+      "Bryan Hands"
+    ],
     "director": [
-      "Lucas Parra"
+      "Richard John Taylor"
     ],
     "writer": [],
     "fsk": null,
-    "slug": "requiem",
-    "runtime": 0,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 0,
-    "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "slug": "taken-requiem-2"
   },
   {
     "videoId": "kKdlaxTv3c4",
@@ -301482,36 +301373,31 @@
     "publishedAt": "2025-03-11T16:30:02Z",
     "channelName": "Heimatkino",
     "channelId": "UChJySzurS1PVmE_gvVQX_ng",
-    "tmdbId": 886897,
+    "tmdbId": null,
     "title": "Culpa",
-    "originalTitle": "Culpa",
-    "overview": "Nach einem sexuellen Übergriff durch einen Bekannten lässt eine Frau ihr ganzes Leben hinter sich und versteckt sich in einer abgelegenen Hütte in den Bergen.",
-    "releaseDate": "2022-05-06",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gTPMgjhQBggpU4zLVN6jsiHo1hG.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vhHt5mAdNpZNJ0BwWJGMPbme1t1.jpg",
-    "voteAverage": 4.6,
+    "originalTitle": null,
+    "overview": "In Ulrike Grotes ohne Drehbuch entstandenem, improvisierten Drama Culpa werden Hanna (Janna Striebeck) und Mads (Joachim Raaf) als Paar mit einer Tragödie konfrontiert. Um diese zu verarbeiten, wählen sie jedoch völlig unterschiedliche Herangehensweisen. Obwohl der große Einschnitt bereits mehrere Jahre in der Vergangenheit liegt, prägt er ihr Leben auch jetzt noch maßgeblich. Doch können sie das gemeinsam durchstehen oder läuft alles auf eine unausweichliche Beendigung ihrer Beziehung hinaus?",
+    "releaseDate": "2020-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
       18
     ],
-    "matchSource": "originaltitel+jahr",
-    "matchConfidence": "mittel",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Jahr weicht ab: erwartet 2020, TMDB 2022 · Zuordnungswert 99 (Suchbegriff: \"Culpa\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Manuela Vellés",
-      "Andrés Gertrúdix",
-      "Luis Hostalot"
+      "Janna Striebeck",
+      "Joachim Raaf"
     ],
     "director": [
-      "Ibon Cormenzana"
+      "Ulrike Grote"
     ],
     "writer": [],
     "fsk": null,
     "slug": "culpa",
-    "runtime": 79,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 8,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "F84BCSDn754",
@@ -303179,39 +303065,25 @@
     "publishedAt": "2026-05-12T08:59:46Z",
     "channelName": "All Time Classic Movies",
     "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
-    "tmdbId": 1122051,
+    "tmdbId": null,
     "title": "Andorra",
-    "originalTitle": "Andorra",
-    "overview": "Diese eindrucksvolle Verfilmung des berühmten Theaterstücks von Max Frisch zählt zu den wichtigsten deutschsprachigen Dramen des 20. „Andorra“ zeigt mit beklemmender Intensität, wie Ausgrenzung, Lügen und Mitläufertum eine Gesellschaft zerstören können. Der Film von 1985 bleibt bis heute ein erschütternd aktuelles Zeitdokument über Verantwortung und Menschlichkeit. TV-Drama / Literaturverfilmung Nach dem weltbekannten Bühnenstück Zeitloses Thema über Diskriminierung und Schuld Seltene deutschsprachige Produktion der 1980er Jahre",
-    "releaseDate": null,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4HzduFabklRsLL4U4HUHW6yUQt4.jpg",
+    "originalTitle": null,
+    "overview": "Ein junger Mann wird zum Opfer von Misstrauen, Vorurteilen und gesellschaftlicher Feigheit – und niemand greift ein. Diese eindrucksvolle Verfilmung des berühmten Theaterstücks von Max Frisch zählt zu den wichtigsten deutschsprachigen Dramen des 20. Jahrhunderts. „Andorra“ zeigt mit beklemmender Intensität, wie Ausgrenzung, Lügen und Mitläufertum eine Gesellschaft zerstören können. Der Film von 1985 bleibt bis heute ein erschütternd aktuelles Zeitdokument über Verantwortung und Menschlichkeit.",
+    "releaseDate": "1985-01-01",
+    "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 0,
+    "voteAverage": null,
     "genreIds": [
-      10749,
-      53
+      18
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Zuordnungswert 58 (Suchbegriff: \"ANDORRA\")",
-    "cast": [
-      "Bobby Cannavale",
-      "Elizabeth Debicki",
-      "Ruth Wilson"
-    ],
-    "director": [
-      "Giuseppe Capotondi"
-    ],
-    "writer": [
-      "Peter Cameron"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
     "slug": "andorra",
-    "runtime": 0,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 0,
-    "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
   },
   {
@@ -305999,43 +305871,33 @@
     "publishedAt": "2021-04-10T18:00:06Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 8217,
+    "tmdbId": null,
     "title": "Alice",
-    "originalTitle": "Alice",
-    "overview": "Nach 16 Jahren hat Alice ihre Ehe mit Doug gründlich satt. Nichts wünscht sie sich sehnlicher als eine Affäre mit Saxophonspieler Joe. Aber erst ein geheimnisvoller chinesischer Arzt löst ihre Hemmungen: Mit Hilfe von Dr. Yangs Wunderdrogen beginnt Alice ihr Leben völlig umzukrempeln. -",
-    "releaseDate": "1990-12-25",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/g6PGzYqXNofrrGKS7dixoc2P5M7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ofIyN1TZJFvoCePNpbJebsg54D4.jpg",
-    "voteAverage": 6.35,
+    "originalTitle": null,
+    "overview": "Die wohlhabende Alice trifft im Park des Herrenhauses ihrer Eltern auf einen geheimnisvollen Mann. Dieser gibt ihr Zeichen, ihm zu folgen und verschwindet plötzlich in einem Erdloch. Fasziniert folgt sie ihm und landet in einer fantastischen Welt Hier trifft sie auf allerhand seltsame Gestalten: Allen voran einem verrückten Doktor, der Alice für seine Experimente haben will...",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      14,
-      18,
-      10749,
-      35
+      14
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Zuordnungswert 95 (Suchbegriff: \"Alice\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Mia Farrow",
-      "William Hurt",
-      "Joe Mantegna",
-      "Alec Baldwin",
-      "Blythe Danner"
+      "Adrien Gamache",
+      "Nathan Hamer",
+      "Trey Hatch",
+      "Selena Tibert"
     ],
     "director": [
-      "Woody Allen"
+      "Zach Hamer"
     ],
-    "writer": [
-      "Woody Allen"
-    ],
-    "fsk": "12",
+    "writer": [],
+    "fsk": null,
     "slug": "alice",
-    "runtime": 102,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 357,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "l31HIggdApI",
@@ -306090,40 +305952,33 @@
     "publishedAt": "2019-09-25T18:00:01Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 1003570,
+    "tmdbId": null,
     "title": "Angustia",
-    "originalTitle": "Angustia",
-    "overview": "Ein einsamer Landgasthof. Zwei Fremde teilen sich ein Zimmer. Doch was verbirgt der düstere Tom Parker in seinem Koffer? Da die Polizei nach einem Mörder fahndet, beschließt der Rucksacktourist Hans es herauszufinden... Julian Manuel, Daniel Bucher, Anne-Elisabeth Leifeld, Michael Lode, Mike Sobotka",
-    "releaseDate": "2011-03-28",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/mqnONRgbMG8Fv7dBjnvDo6GykAr.jpg",
+    "originalTitle": null,
+    "overview": "Eine regnerische Nacht. Ein einsamer Landgasthof. Zwei Fremde teilen sich ein Zimmer. Doch was verbirgt der düstere Tom Parker in seinem Koffer? Da die Polizei nach einem Mörder fahndet, beschließt der Rucksacktourist Hans es herauszufinden...",
+    "releaseDate": "2010-01-01",
+    "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 0,
+    "voteAverage": null,
     "genreIds": [
-      18
+      53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Zuordnungswert 93 (Suchbegriff: \"Angustia\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Marius Biegai",
-      "Mariana Peñalva",
-      "Gerardo Ott",
-      "Abraham Jurado",
-      "Tomas Hess"
+      "Julian Manuel",
+      "Daniel Bucher",
+      "Anne-Elisabeth Leifeld",
+      "Michael Lode",
+      "Mike Sobotka"
     ],
     "director": [
-      "León Rechy"
+      "Sebastian Harrer"
     ],
-    "writer": [
-      "León Rechy"
-    ],
+    "writer": [],
     "fsk": null,
     "slug": "angustia",
-    "runtime": 8,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 0,
-    "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
   },
   {
@@ -307147,42 +307002,31 @@
     "publishedAt": "2017-01-02T19:00:03Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 30711,
-    "title": "Lost Girls - Verloren in der Dunkelheit",
-    "originalTitle": "Buried Alive",
-    "overview": "Ravenscroft ist ein seltsames Mittelding zwischen Mädcheninternat und Institut für \"aufsässige\" Mädchen. Immer wieder verschwinden Schülerinnen und generell gilt die Erklärung, sie wären ausgerissen. Tatsächlich jedoch geht in der Umgebung ein Verrückter mit einer Ronald-Reagan-Maske um, der die Mädchen einfängt und in unterirdischen Räumen lebendig begräbt. In dieses Wespennest gerät Janet, als sie eine Stelle als neue Biologielehrerin antritt. Institutsleister Dr. Gary ist ihr sehr sympathisch, was aber nicht für den Kollegen Shaeffer gilt, der ihr schon sehr unheimlich vorkommt. Selbst auf Medikation hat Janet alsbald seltsame Visionen und Angstträume und die renitenten Schülerinnen machen es auch nicht besser...",
-    "releaseDate": "1989-09-01",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/sKiZpkJ4zKk1bzulK5ggCRbEXvY.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fAJidbMQQzjHJFUCWvUmto3OviG.jpg",
-    "voteAverage": 4.229,
+    "tmdbId": null,
+    "title": "Buried Alive - Back for Revenge",
+    "originalTitle": null,
+    "overview": "Lucas Snow ist zurück von den Toten. Geschlagen und lebendig begraben sollte er in seinem eigenen Grab verfaulen - doch irgendwie schafft er es zu entkommen. Ohne Erinnerung an die letzten 3 Tage stellt er fest, dass ein Haufen schmutzigen Geldes verschwunden und ein Preis auf seinen Kopf ausgesetzt ist. Nun muss er versuchen, die verlorenen Tage zu rekonstruieren und herausfinden, wer ihm das alles angetan hat. Auf dem Weg seine Unschuld zu beweisen und sein langfristiges Überleben sicherzustellen, muss er es gleichermaßen mit Freunden sowie mit Drogendealern und der Polizei aufnehmen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      27,
-      53
+      53,
+      28
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (8 Filme) -- Laufzeit entschied: TMDB 92 min, Video 88 min (auch möglich: Buried Alive - Lebendig begraben 1990, 94 min; Buried Alive - Lebendig begraben 2007, 94 min) · Zuordnungswert 129 (Suchbegriff: \"Buried Alive\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Robert Vaughn",
-      "Donald Pleasence",
-      "Karen Lorre",
-      "John Carradine",
-      "Ginger Lynn Allen"
+      "Christopher Backus",
+      "Richard Tyson",
+      "Jenae Altschwager"
     ],
-    "director": [
-      "Gérard Kikoïne"
-    ],
-    "writer": [
-      "Jake Chesi",
-      "Stuart Lee"
-    ],
+    "director": [],
+    "writer": [],
     "fsk": null,
-    "slug": "lost-girls-verloren-in-der-dunkelheit",
-    "runtime": 92,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 24,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube",
+    "slug": "buried-alive-back-for-revenge"
   },
   {
     "videoId": "w4a6937pmgc",
@@ -307800,34 +307644,26 @@
     "publishedAt": "2016-04-29T11:21:36Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 1286653,
+    "tmdbId": null,
     "title": "Thrill Ride",
-    "originalTitle": "Thrill Ride",
+    "originalTitle": null,
     "overview": "",
     "releaseDate": null,
     "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 0,
+    "voteAverage": null,
     "genreIds": [],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Zuordnungswert 45 (Suchbegriff: \"Thrill Ride\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [],
     "director": [
-      "Ryūhei Kitamura"
+      "Fabian Frey"
     ],
-    "writer": [
-      "Chad Law",
-      "Christopher Jolley"
-    ],
+    "writer": [],
     "fsk": null,
     "slug": "thrill-ride",
-    "runtime": 0,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
-    "voteCount": 0,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "jlLFlulrMpY",
@@ -308620,44 +308456,28 @@
     "publishedAt": "2014-10-04T00:00:02Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 425140,
+    "tmdbId": null,
     "title": "Rumpelstilzchen",
-    "originalTitle": "Rumpelstiltskin",
-    "overview": "Es war einmal ein König, der suchte nach einer Braut, die nicht nur schön, sondern ebenso vermögend sein sollte. Als er erfuhr, dass die Tochter des Müllers Stroh zu Gold spinnen konnte, ließ er sie in einen Raum einsperren und wies sie an, die ganze Nacht hindurch zu spinnen. Am Morgen wollte er lauter Gold vorfinden. Da fing die Müllerstochter bitterlich an zu weinen. Plötzlich erschien ein Männchen, das ihr zu helfen versprach, wenn sie ihm ihr erstes Kind geben würde. In ihrer Not willigte sie ein...",
-    "releaseDate": "1982-10-16",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/48BFWCA9H3aOwmOeSi7HRHje1yE.jpg",
+    "originalTitle": null,
+    "overview": "In einer alten Mühle lebt Anna, die hübsche Tochter des armen Müllers. Dem König gefällt das stolze Mädchen und ihr Vater erzählt, sie könne Stroh zu Gold spinnen. Der König nimmt Anna mit in sein Schloss. Weil sie nicht zugeben kann, dass sie dazu nicht in der Lage ist, ist sie sehr verzweifelt. Doch da kommt ein geheimnisvolles Männlein, das Hilfe in Aussicht stellt.",
+    "releaseDate": "2010-01-01",
+    "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 5.9,
+    "voteAverage": null,
     "genreIds": [
-      14,
-      10770,
       10751
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (8 Filme) -- Laufzeit entschied: TMDB 41 min, Video 49 min · Zuordnungswert 121 (Suchbegriff: \"Rumpelstilzchen\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Ned Beatty",
-      "Shelley Duvall",
-      "Hervé Villechaize",
-      "Jack Fletcher",
-      "Paul Dooley"
+      "Michael Schanze"
     ],
-    "director": [
-      "Emile Ardolino"
-    ],
-    "writer": [
-      "Jacob Grimm",
-      "Wilhelm Grimm",
-      "Gerald Ayres"
-    ],
+    "director": [],
+    "writer": [],
     "fsk": null,
     "slug": "rumpelstilzchen",
-    "runtime": 41,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 7,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "GAdE7pQvC2I",
@@ -314162,44 +313982,27 @@
     "publishedAt": "2026-01-08T17:01:26Z",
     "channelName": "Free Movies Deutschland",
     "channelId": "UCzEM7lABab3RcmVAZXbYhig",
-    "tmdbId": 529983,
-    "title": "The Poison Rose - Dunkle Vergangenheit",
-    "originalTitle": "The Poison Rose",
-    "overview": "Carson Philips ist ein ehemaliger Footballstar, der sich nun in Los Angeles als versoffener Privatdetektiv verdingt. Doch dann ereilt ihn ein Hilferuf aus seiner Heimatstadt Galveston in Texas: Er soll eine verschwundene Frau aufspüren. Philips übernimmt den Fall, begibt sich dabei aber auf eine gefährliche Reise in seine dunkle Vergangenheit. Neben einem Gangsterboss und einem zwielichtigen Arzt begegnet er nämlich auch seiner ehemaligen großen Liebe und seiner verschollen geglaubten Tochter…",
-    "releaseDate": "2019-05-23",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/fZgipUbakrxlcu6NJw2rKnVu7Ae.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cXpkDrZWK8amdYXzf24LH67Vftn.jpg",
-    "voteAverage": 4.723,
+    "tmdbId": null,
+    "title": "Dunkle Vergangenheit: Das Geheimnis von Nizza",
+    "originalTitle": null,
+    "overview": "Der Film entfaltet ein packendes Drama um die Passagiere der Yacht Mary Louise, deren luxuriöser Ausflug durch einen rätselhaften Tod mitten auf dem Fluss zur tödlichen Falle wird. Die Handlung taucht ein in ein gefährliches Geflecht aus verdeckten Identitäten und unterdrückten Emotionen, während die dunklen Schatten der Vergangenheit von Nizza unaufhaltsam ans Licht drängen. Die Geschichte zeigt den verzweifelten Kampf der Verdächtigen gegen die drohende Entlarvung ihrer intimsten und gefährlichsten Geheimnisse.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      53,
-      80
+      80,
+      18
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Zuordnungswert 91 (Suchbegriff: \"Dunkle Vergangenheit\")",
-    "cast": [
-      "John Travolta",
-      "Morgan Freeman",
-      "Peter Stormare",
-      "Famke Janssen",
-      "Robert Patrick"
-    ],
-    "director": [
-      "George Gallo",
-      "Francesco Cinquemani"
-    ],
-    "writer": [
-      "Richard Salvatore",
-      "Luca Giliberto",
-      "Francesco Cinquemani"
-    ],
-    "fsk": "12",
-    "slug": "the-poison-rose-dunkle-vergangenheit",
-    "runtime": 98,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 386,
-    "stimmenStand": "2026-12-01"
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "overviewQuelle": "youtube",
+    "slug": "dunkle-vergangenheit-das-geheimnis-von-nizza"
   },
   {
     "videoId": "w6oC_FiGOxE",
@@ -314298,41 +314101,26 @@
     "publishedAt": "2025-10-16T16:00:26Z",
     "channelName": "Free Movies Deutschland",
     "channelId": "UCzEM7lABab3RcmVAZXbYhig",
-    "tmdbId": 286066,
+    "tmdbId": null,
     "title": "Gefährliches Spiel",
-    "originalTitle": "Gefährliches Spiel",
-    "overview": "Der ehemals wohlhabende Baron Carl Erich von Wenden ist verzweifelt. Seine Schulden wachsen ihm über den Kopf, und er ist gezwungen, seinen gesamten Besitz aufzugeben. Da er seine Tochter Rosy nicht mit dieser Not belasten will, erzählt er ihr, dass sie gemeinsam eine Vergnügungsreise unternehmen würden – in Wahrheit aber muss von Wenden abends als Aushilfskellner arbeiten, während Rosy im Hotel bleibt. Stets lebt er in der Angst, von seiner Tochter entdeckt zu werden, denn diese Schmach könnte er nicht ertragen.",
-    "releaseDate": "1937-04-02",
+    "originalTitle": null,
+    "overview": "Der Film taucht tief in einen hochemotionalen Kriminalfall ein, bei dem ein verzweifelter Sohn zu einer extremen Geiselnahme greift, um das Leben seiner krebskranken Mutter zu retten. Ein Schulbus voller Kinder wird zum Werkzeug im Kampf gegen ein skrupelloses Versicherungsunternehmen, das sich weigert, die lebensrettende Therapie zu finanzieren. Detective Ember Cross, frisch getrennt und unter großem Druck, muss als Unterhändlerin das gefährliche Spiel aufnehmen und verhandelt dabei nicht nur um die Geiseln, sondern auch um ihre eigene Karriere.",
+    "releaseDate": null,
     "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 6,
+    "voteAverage": null,
     "genreIds": [
-      18
+      53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (4 Filme) -- Laufzeit entschied: TMDB 91 min, Video 87 min · Zuordnungswert 121 (Suchbegriff: \"Gefährliches Spiel\")",
-    "cast": [
-      "Jenny Jugo",
-      "Harry Liedtke",
-      "Theo Lingen",
-      "Anton Pointner",
-      "Will Dohm"
-    ],
-    "director": [
-      "Erich Engel"
-    ],
-    "writer": [
-      "Ernst Marischka"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
     "slug": "gefaehrliches-spiel",
-    "runtime": 91,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
-    "voteCount": 2,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "-SqXyywZPTk",
@@ -315481,39 +315269,26 @@
     "publishedAt": "2014-09-15T00:00:02Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 252752,
+    "tmdbId": null,
     "title": "Frau Holle",
-    "originalTitle": "Frau Holle",
-    "overview": "Es war einmal ein fleißiges Mädchen, Rosemarie, das bei seiner Mutter sehr hart arbeiten musste. Eines Tages fiel ihr beim Spinnen die Spule in den Brunnen. In ihrer Not sprang sie hinterher und kam unversehens ins Reich der guten Frau Holle. Rosemarie half fleißig bei allen Arbeiten, und wenn sie die Betten ausschüttelte, schneite es auf der Erde. Als Belohnung wurde sie mit purem Gold überschüttet. Ihre neidische Schwester Elsemarie wollte es ihr gleichtun. Doch sie war faul und Frau Holle mit ihr sehr unzufrieden.",
-    "releaseDate": "1954-12-04",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kt3vCa74aJwk7heICCcUOJjergS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/haIitEkvQe5AA35p99SlHAtdzVH.jpg",
-    "voteAverage": 6,
+    "originalTitle": null,
+    "overview": "Das Video erzählt auf moderne Art das Märchen der Brüder Grimm, das sich vor etwa 200 Jahren in einer Ortschaft, genannt Blumenau, ereignet haben soll. Es handelt sich um die Geschichte der schönen blonden Bella, die nach dem Tod ihres Vaters bei ihrer Stiefmutter aufwächst. Im Gegensatz zu ihrer verwöhnten Stiefschwester Dora muss sie hart arbeiten. Im Laufe der Geschichte zeigt sich jedoch, wie ehrlich Arbeit und ein gutes Herz zu einem glücklichen Ende führen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      14,
       10751
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 128 (Suchbegriff: \"Frau Holle\")",
-    "runtime": 0,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "cast": [
-      "Renée Stobrawa",
-      "Rita-Maria Nowotny",
-      "Erika Petrick",
-      "Werner Stock",
-      "Rudi Geske"
-    ],
-    "director": [
-      "Fritz Genschow"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
     "writer": [],
-    "fsk": "6",
+    "fsk": null,
     "slug": "frau-holle",
-    "voteCount": 10,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "Bo2RAaSAiw8",
@@ -315523,41 +315298,31 @@
     "publishedAt": "2026-04-21T12:00:20Z",
     "channelName": "Stash auf Deutsch",
     "channelId": "UCxouNAvM6cFw3xNftPP_4eQ",
-    "tmdbId": 382398,
-    "title": "Forgive Me Father",
-    "originalTitle": "Forgive Me Father",
-    "overview": "Der junge Thomas lebt mit seiner Großmutter in Ostberlin. Als kleiner Junge wird er Zeuge, wie seine Mutter aus ungeklärten Gründen in eine psychiatrische Klinik eingewiesen wird. Er beschließt, nach Westdeutschland zu fliehen, um seinen Vater zu suchen. Geleitet von Jona Schlosser",
-    "releaseDate": "2015-05-09",
+    "tmdbId": null,
+    "title": "Forgive Me, Father",
+    "originalTitle": null,
+    "overview": "Deutschland 1966. Der junge Thomas lebt mit seiner Großmutter in Ostberlin. Als kleiner Junge wird er Zeuge, wie seine Mutter aus ungeklärten Gründen in eine psychiatrische Klinik eingewiesen wird. Er beschließt, nach Westdeutschland zu fliehen, um seinen Vater zu suchen.",
+    "releaseDate": null,
     "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 0,
+    "voteAverage": null,
     "genreIds": [
       18
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Zuordnungswert 68 (Suchbegriff: \"Forgive Me, Father\")",
-    "runtime": 0,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Toby Denver Clark",
-      "Fariz Ismayilov",
-      "Andrea Walker",
-      "Lee O'Brian",
-      "Kenshin J.P. Abad"
+      "Valentin Rosenberger",
+      "Jannis Hain",
+      "Martin Petzenhammer"
     ],
     "director": [
-      "Gloria A. Downey"
+      "Jona Schlosser"
     ],
-    "writer": [
-      "Gloria A. Downey"
-    ],
+    "writer": [],
     "fsk": null,
     "slug": "forgive-me-father",
-    "posterGeprueft": "2026-11-25",
-    "voteCount": 0,
-    "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
   },
   {
@@ -355228,42 +354993,25 @@
     "publishedAt": "2026-11-26T18:00:10Z",
     "channelName": "Free Movies Deutschland",
     "channelId": "UCzEM7lABab3RcmVAZXbYhig",
-    "tmdbId": 382945,
+    "tmdbId": null,
     "title": "Tödliche Besessenheit",
-    "originalTitle": "Tödliche Besessenheit",
+    "originalTitle": null,
     "overview": "Als die Hospizpflegerin Sharon zur Verlobung ihrer Tochter Amber nach Boston reist, gerät sie sofort in einen erbitterten Machtkampf mit der wohlhabenden Kunsthändlerin Jill. Um die Bindung zwischen Mutter und Tochter endgültig zu zerstören, überschreitet Jill jede Grenze und kauft Amber sogar heimlich das Brautkleid. Nach einem brutalen Sturz von der Treppe nutzt Sharon ihre pflegerischen Fähigkeiten eiskalt aus, übernimmt die totale Kontrolle im Haus und sperrt die schwer verletzte Rivalin systematisch von der Außenwelt ab.",
-    "releaseDate": "1994-10-09",
+    "releaseDate": null,
     "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 4.3,
+    "voteAverage": null,
     "genreIds": [
-      18,
-      10770
+      53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 121 (Suchbegriff: \"Tödliche Besessenheit\")",
-    "runtime": 95,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "cast": [
-      "Nicole Heesters",
-      "Thomas Kretschmann",
-      "Eberhard Feik",
-      "Claudia Michelsen",
-      "Patricia Tiedke"
-    ],
-    "director": [
-      "Peter Patzak"
-    ],
-    "writer": [
-      "Knut Boeser"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
-    "posterGeprueft": "2026-11-27",
     "slug": "toedliche-besessenheit",
-    "voteCount": 3,
-    "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
   },
   {
@@ -374713,41 +374461,32 @@
     "publishedAt": "2022-06-17T15:00:18Z",
     "channelName": "myMOVIE",
     "channelId": "UC3x3L-gXzgPu0AEkkS1vAEw",
-    "tmdbId": 251165,
+    "tmdbId": null,
     "title": "Vera",
-    "originalTitle": "Vera",
+    "originalTitle": null,
     "overview": "Vera (Amanda da Gloria), eine junge Frau, begleitet ältere und sehr kranke Menschen in den Freitod. Als sie bei ihrem nächsten Auftrag auf demenzkranke Gerda (Astrid Polak) trifft, stellt sie fest, dass Gerda einen geheimnisvollen Bezug zu Veras Familie hat. Vera versucht das Leben von Gerda, gegen den Willen der Familie (Ingrid Schölderle, Andreas Wimberger), zu verlängern, um das Geheimnis zu lösen...",
-    "releaseDate": "1986-10-24",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kX8QFRWJIMSQXpowmcp6RxHt1zD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oTTectfCXknnUiiVIYlPcQy36rc.jpg",
-    "voteAverage": 6.2,
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      18
+      18,
+      53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (6 Filme) -- Laufzeit entschied: TMDB 88 min, Video 88 min · Zuordnungswert 105 (Suchbegriff: \"Vera\")",
-    "runtime": 88,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "overviewQuelle": "youtube",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Ana Beatriz Nogueira",
-      "Raul Cortez",
-      "Aida Leiner",
-      "Adriana Abujamra",
-      "Carlos Kroeber"
+      "Amanda da Gloria",
+      "Astrid Polak",
+      "Ingrid Schölderle",
+      "Andreas Wimberger"
     ],
-    "director": [
-      "Sérgio Toledo"
-    ],
-    "writer": [
-      "Sérgio Toledo"
-    ],
+    "director": [],
+    "writer": [],
     "fsk": null,
-    "voteCount": 11,
-    "stimmenStand": "2026-12-05",
-    "slug": "vera-3"
+    "slug": "vera-3",
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "t3SgKhyIsm8",

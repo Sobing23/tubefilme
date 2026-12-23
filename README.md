@@ -1142,3 +1142,25 @@ Ergebnis für 1.391 Filme: 871 nicht bei IMDb, 264 Laufzeit/Jahr passt nicht, 31
 IMDb dient nur als Suchhilfe (Datensätze nur für private/nicht-kommerzielle Nutzung); gespeichert und angezeigt werden ausschließlich TMDB-Daten. Nicht in den täglichen Scan eingebaut.
 
 Nachtrag 04.12.2026: Von den 12 offenen bzw. ausgelassenen Fällen 8 von Hand bestätigt (darunter 6, die automatische Regeln früher gesperrt hatten: zwei Mockumentarys als „falsche Doku-Zuordnung“, deutsche Verleihtitel ohne Titelübereinstimmung; Handzuordnungen sind von diesen Prüfungen ausgenommen), 2 gesperrt („Hinterhalt“, „Deception“ – Beschreibung passt zu „Ruby Cairo“), 2 bleiben offen („Safe“, „Biker kennen keine Gnade“ – Beschreibung passt zu „Roadside Prophets“, Laufzeit zu „The Born Losers“). Drei Handzuordnungen auf nicht mehr abrufbare TMDB-Einträge (76495, 9126, 25427) entfernt.
+
+## 406 schwach belegte Zuordnungen geprüft, neue Seitentitel (23.12.2026)
+
+**Zuordnungen.** Alle 406 Filme, bei denen weder Regie/Besetzung noch Titel, Jahr und Laufzeit
+zusammen passten, wurden mit dem Videotext verglichen. Dazu kamen die 552 Filme mit passendem
+Titel und passender Laufzeit, soweit Jahr oder Inhalt dagegen sprachen. Ergebnis:
+
+- 92 Videos dem richtigen Film zugeordnet (`data/manual-matches.json`). 48 davon gab es schon von
+  einem anderen Kanal: Die alte Adresse leitet dorthin weiter (`data/weiterleitungen.json`).
+- 22 Videos stehen nicht bei TMDB oder waren nicht sicher zu finden: Angaben aus dem Video.
+- 4 zweite Fassungen und 1 italienisches Video entfernt (`data/titel-korrekturen.json`).
+- Offen: „Shaolin - Eine Faust die tötet“ und „Shang Li - Der Tod hat tausend Namen“ (Titel und
+  Videotext beschreiben verschiedene Filme).
+
+Lehre: Titel + Laufzeit allein ist kein sicherer Beleg, und auch ein Name im Videotitel kann
+täuschen („Jet Li - Kung Fu Cult Master“ war „Jet Li is The Hero“).
+
+**Titel und Beschreibung für Google** (`seitenTitel`, `metaBeschreibung` in build-site.js):
+„Casino (1995) – ganzer Film auf Deutsch kostenlos“, höchstens 65 Zeichen, sonst stufenweise
+kürzer. Die Beschreibung nennt Besetzung, Sprache, Länge und Regie statt eines Standardsatzes.
+Zeichentrick ohne Besetzung (bei TMDB stehen die Originalstimmen). Stummfilme ohne „auf Deutsch“,
+englische Videos mit „auf Englisch“.

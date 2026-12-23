@@ -23,7 +23,7 @@ import path from "path";
 import crypto from "crypto";
 import { themenZuordnen } from "./lib/themen.js";
 import { listenAuswaehlen } from "./lib/listen.js";
-import { faktenVorbereiten, filmFakten, istBestaetigt } from "./lib/film-fakten.js";
+import { faktenVorbereiten, filmFakten, istBestaetigt, videoMinuten } from "./lib/film-fakten.js";
 import { ladeWerbung, ladeManifest, aktuelleKampagne, sichereId } from "./lib/werbung.js";
 
 const FILME_PATH = "data/filme.json";
@@ -280,22 +280,51 @@ const ICON_KOPF = `<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">`;
 
-// Beschreibung für Suchergebnisse (seit 01.12.2026): Zuerst, was die Seite
-// bietet -- "ganzer Film, kostenlos, auf YouTube, deutsch" --, dann der
-// Anfang der Inhaltsangabe, zusammen höchstens rund 160 Zeichen. Vorher
-// stand nur die Inhaltsangabe da, und nichts verriet, dass der Film
-// kostenlos auf YouTube läuft.
+// TITEL UND BESCHREIBUNG FÜR SUCHERGEBNISSE (neu seit 23.12.2026)
+// Vorher waren 7.496 Titel länger als 65 Zeichen, und die Beschreibung
+// begann bei jedem Film mit demselben Satz. Jetzt steht vorn, was die Seite
+// von anderen unterscheidet: Besetzung, Sprache, Länge, Regie.
+// Sprache: "auf Deutsch" steht nicht bei Stummfilmen und nicht bei Videos,
+// deren Titel eine andere Sprache nennt.
+const SPRACHE_UNKLAR = new Set(["JIXkq4EcOZc"]); // Battle of the Undead: Videotext nur englisch
+function spracheText(m) {
+  const t = m.youtubeTitle || "";
+  if (/\benglisch\b|in english/i.test(t)) return " auf Englisch";
+  if (SPRACHE_UNKLAR.has(m.videoId) || /stummfilm/i.test(t)) return "";
+  return " auf Deutsch";
+}
+
+const TITEL_LAENGE = 65;
+function seitenTitel(m) {
+  const jahr = jahrVon(m);
+  const name = `${m.title}${jahr ? ` (${jahr})` : ""}`;
+  const s = spracheText(m);
+  const stufen = [`${name} – ganzer Film${s} kostenlos`, `${name} – ganzer Film${s}`, `${name} – ganzer Film`, name];
+  return stufen.find((x) => x.length <= TITEL_LAENGE) || stufen[2];
+}
+
+// Namen in lateinischer Schrift, keine Platzhalter
+const nameLesbar = (n) => n && /^[\p{Script=Latin}\s.'’\-]+$/u.test(n) && !/^(k\.?\s?a\.?|n\/?a|unbekannt|unknown|various|diverse)$/i.test(n.trim());
+const BESCHREIBUNG_LAENGE = 160;
 function metaBeschreibung(m) {
   const jahr = jahrVon(m);
-  const kopf = `${m.title}${jahr ? ` (${jahr})` : ""} als ganzen Film kostenlos auf Deutsch ansehen – legal auf YouTube.`;
+  // Zeichentrick: Bei TMDB stehen dort die Originalstimmen, die in der
+  // deutschen Fassung nicht zu hören sind.
+  const trick = (m.genreIds || []).includes(16);
+  const cast = trick ? [] : (m.cast || []).filter(nameLesbar).slice(0, 2);
+  const regie = (m.director || []).filter(nameLesbar)[0];
+  const min = Math.round(videoMinuten(m.duration));
+  const name = `${m.title}${jahr ? ` (${jahr})` : ""}`;
+  const angebot = `: ganzer Film${spracheText(m)}${min ? `, ${min} Minuten` : ""}, kostenlos und legal auf YouTube.`;
+  let text = [cast.length ? `${name} mit ${cast.join(" und ")}${angebot}` : "", cast.length > 1 ? `${name} mit ${cast[0]}${angebot}` : "", `${name}${angebot}`]
+    .find((x) => x && x.length <= BESCHREIBUNG_LAENGE) || `${name}${angebot}`;
+  const passt = (zusatz) => text.length + 1 + zusatz.length <= BESCHREIBUNG_LAENGE;
+  if (regie && passt(`Regie: ${regie}.`)) text += ` Regie: ${regie}.`;
   const rest = (m.overview || "").replace(/\s+/g, " ").trim();
-  if (!rest) {
-    const genres = genreNamen(m.genreIds).slice(0, 2).join(", ");
-    return genres ? `${kopf} ${genres}.` : kopf;
-  }
-  const platz = 160 - kopf.length - 1;
-  if (platz < 30) return kopf;
-  return `${kopf} ${rest.length > platz ? rest.slice(0, platz - 1).replace(/\s+\S*$/, "") + "…" : rest}`;
+  const platz = BESCHREIBUNG_LAENGE - text.length - 1;
+  if (rest && platz >= 40) return `${text} ${rest.length > platz ? rest.slice(0, platz - 1).replace(/\s+\S*$/, "").replace(/[\s,;:–-]+$/, "") + "…" : rest}`;
+  const genres = genreNamen(m.genreIds).slice(0, 2).join(", ");
+  return !rest && genres && passt(`${genres}.`) ? `${text} ${genres}.` : text;
 }
 
 // VIDEO-DATEN (seit 01.12.2026): Die Filmseite ist eine "Wiedergabeseite"
@@ -931,12 +960,12 @@ function filmSeite(m, aehnliche) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${escapeHtml(titelMitJahr)} – ganzer Film kostenlos auf YouTube | tubefilme</title>
+<title>${escapeHtml(seitenTitel(m))}</title>
 <meta name="description" content="${escapeHtml(beschreibung)}">
 ${nichtVerfuegbar ? '<meta name="robots" content="noindex, follow">' : ""}
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="video.movie">
-<meta property="og:title" content="${escapeHtml(titelMitJahr)} – ganzer Film kostenlos auf YouTube">
+<meta property="og:title" content="${escapeHtml(seitenTitel(m))}">
 <meta property="og:description" content="${escapeHtml(beschreibung)}">
 ${poster ? `<meta property="og:image" content="${escapeHtml(poster)}">` : ""}
 <meta property="og:url" content="${url}">
