@@ -1973,7 +1973,10 @@
     "runtime": 88,
     "plausibelVersion": 4,
     "voteCount": 85,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "GqUtE3YSZ-k",
@@ -2963,7 +2966,10 @@
     "plausibelVersion": 4,
     "voteCount": 97,
     "stimmenStand": "2026-12-01",
-    "fskQuelle": "wikidata"
+    "fskQuelle": "wikidata",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "lPQXKHngOVw",
@@ -3371,12 +3377,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "GjUW5tGjzxg",
-    "youtubeTitle": "7 Sekunden (ACTIONFILM mit WESLEY SNIPES Filme Deutsch komplett, Action Filme in voller Länge 2026)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/GjUW5tGjzxg/hqdefault.jpg",
+    "videoId": "3ykS8a_WhGc",
+    "youtubeTitle": "7 Sekunden - 7 Seconds (2005) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/3ykS8a_WhGc/hqdefault.jpg",
     "duration": "PT1H35M58S",
     "publishedAt": "2026-05-03T15:00:33Z",
-    "channelName": "Netzkino",
+    "channelName": "Absolute Action",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 9721,
     "title": "7 Sekunden",
@@ -10646,12 +10652,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "vS0wk76Ru5g",
-    "youtubeTitle": "Weihnachten mit der Familie – Überleben ist alles (WEIHNACHTSKOMÖDIE ganzer Film auf Deutsch)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/vS0wk76Ru5g/hqdefault.jpg",
+    "videoId": "6NiBinvs5dA",
+    "youtubeTitle": "Christmas With The Relatives - Weihnachten mit der Familie🎄| Ganzer Film kostenlos in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/6NiBinvs5dA/hqdefault.jpg",
     "duration": "PT1H41M30S",
     "publishedAt": "2025-12-11T14:01:43Z",
-    "channelName": "Netzkino",
+    "channelName": "myMOVIE",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 544065,
     "title": "Weihnachten mit der Familie",
@@ -14546,7 +14552,10 @@
     "runtime": 97,
     "plausibelVersion": 4,
     "voteCount": 2716,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "E7QKZ9iSYeg",
@@ -16309,12 +16318,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "JOATGfplRUs",
-    "youtubeTitle": "Rise of a Warrior (ACTION ABENTEUERFILM auf Deutsch komplett, Actionfilm ganzer Film kostenlos)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/JOATGfplRUs/hqdefault.jpg",
+    "videoId": "rWEb0P5pcPs",
+    "youtubeTitle": "Rise of warrior (Actionabenteuer I spannende Spielfilme auf Deutsch, actionreiche Filme streamen)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/rWEb0P5pcPs/hqdefault.jpg",
     "duration": "PT1H26M21S",
     "publishedAt": "2025-08-25T17:00:23Z",
-    "channelName": "Netzkino",
+    "channelName": "Draco Actionfilme",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 393306,
     "title": "Rise of a Warrior",
@@ -21458,12 +21467,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "FY5dLZpUAQ8",
-    "youtubeTitle": "Heathens & Thieves - Das Glück ist mit dem Bösen (WESTERN FILM auf Deutsch komplett, Thriller)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/FY5dLZpUAQ8/hqdefault.jpg",
+    "videoId": "Jpo1hWr4Akc",
+    "youtubeTitle": "Heathens and Thieves - Das Glück ist mit dem Bösen | MODERNER WESTERN | Deutsch | Wilder Westen",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Jpo1hWr4Akc/hqdefault.jpg",
     "duration": "PT1H49M52S",
     "publishedAt": "2025-03-29T18:00:10Z",
-    "channelName": "Netzkino",
+    "channelName": "Grjngo Westernfilme",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 134693,
     "title": "Heathens and Thieves",
@@ -31259,12 +31268,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "Huh_5NWQ6ss",
-    "youtubeTitle": "Chiara Lubich - Die Liebe besiegt alles (BEWEGENDER FILM auf Deutsch, Historische Filme ansehen)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/Huh_5NWQ6ss/hqdefault.jpg",
+    "videoId": "j7lk49h-e5M",
+    "youtubeTitle": "Chiara Lubich (2021) Das Licht Gottes in der Dunkelheit des Krieges [Drama] [Glaubensfilm] | deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/j7lk49h-e5M/hqdefault.jpg",
     "duration": "PT1H49M12S",
     "publishedAt": "2024-07-06T15:00:14Z",
-    "channelName": "Netzkino",
+    "channelName": "Glaubensfilme",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 782220,
     "title": "Chiara Lubich - Die Liebe besiegt alles",
@@ -40643,7 +40652,10 @@
     "runtime": 98,
     "plausibelVersion": 4,
     "voteCount": 23,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "eUm3Ccuwkdw",
@@ -43373,12 +43385,12 @@
     "fskQuelle": "wikidata"
   },
   {
-    "videoId": "ZEU8efo2erI",
-    "youtubeTitle": "Junikäfer, flieg (Bestsellerverfilmung ganzer Film Deutsch, christliche Filme Deutsch komplett 2023)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/ZEU8efo2erI/hqdefault.jpg",
+    "videoId": "Ps4m8Up1ixs",
+    "youtubeTitle": "Junikäfer Flieg (2014) [Drama] [Abenteuer] Ob er fliegen wird? | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/Ps4m8Up1ixs/hqdefault.jpg",
     "duration": "PT1H46M3S",
     "publishedAt": "2023-05-29T13:00:32Z",
-    "channelName": "Netzkino",
+    "channelName": "CiNENET Deutschland",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 362862,
     "title": "Auf der Flucht - Das Geheimnis des Mädchens vom See",
@@ -43865,12 +43877,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "h4aH-TFN0v0",
-    "youtubeTitle": "Syngenor – Das synthetische Genexperiment (HORROR ganzer Film Deutsch, Horrorfilme in voller Länge)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/h4aH-TFN0v0/hqdefault.jpg",
+    "videoId": "m6kB7p9O4-M",
+    "youtubeTitle": "Syngenor (1990) [Horror] [Sci-Fi] Die perfekte Kampfmaschine erwacht | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/m6kB7p9O4-M/hqdefault.jpg",
     "duration": "PT1H30M14S",
     "publishedAt": "2023-05-12T17:00:31Z",
-    "channelName": "Netzkino",
+    "channelName": "CiNENET Deutschland",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 87469,
     "title": "Syngenor - Das synthetische Genexperiment",
@@ -48726,15 +48738,18 @@
     "runtime": 92,
     "plausibelVersion": 4,
     "voteCount": 8,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
-    "videoId": "DW4zanul3Ao",
-    "youtubeTitle": "Die Eisläuferin (IRIS BERBEN als ANGELA MERKEL in einer lustigen Komödie, Filme Deutsch komplett)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/DW4zanul3Ao/hqdefault.jpg",
+    "videoId": "i3zWCbXEKoE",
+    "youtubeTitle": "Die Eisläuferin (2015) | Ganzer Film [Deutsch]",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/i3zWCbXEKoE/hqdefault.jpg",
     "duration": "PT1H27M48S",
     "publishedAt": "2022-06-30T15:00:06Z",
-    "channelName": "Netzkino",
+    "channelName": "daredo TV",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 348290,
     "title": "Die Eisläuferin",
@@ -50837,12 +50852,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "BWP1qcA9cKA",
-    "youtubeTitle": "Puppet Master vs. Demonic Toys (HORROR Film in voller Länge, kompletter Horrorfilm auf Deutsch)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/BWP1qcA9cKA/hqdefault.jpg",
+    "videoId": "q9Baam4WoII",
+    "youtubeTitle": "Dämonische Spiele (2004) [Horror] [Fantasy] Killerpuppen an Heiligabend | ganzer Film auf deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/q9Baam4WoII/hqdefault.jpg",
     "duration": "PT1H24M22S",
     "publishedAt": "2022-03-17T18:00:07Z",
-    "channelName": "Netzkino",
+    "channelName": "CiNENET Deutschland",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 26962,
     "title": "Dämonische Spiele - Puppet Master vs Demonic Toys",
@@ -51017,12 +51032,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "A_m5L2PfoZY",
-    "youtubeTitle": "Robosapien – Mein Freund Cody (2013 FAMILIEN ABENTEUER ganzer Film Deutsch, Abenteuerfilme komplett)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/A_m5L2PfoZY/hqdefault.jpg",
+    "videoId": "NEauB6Ov8Lc",
+    "youtubeTitle": "Robosapien - Mein Freund Cody | Ganzer Film, deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/NEauB6Ov8Lc/hqdefault.jpg",
     "duration": "PT1H22M17S",
     "publishedAt": "2022-03-12T14:00:06Z",
-    "channelName": "Netzkino",
+    "channelName": "Kixi - Familienfilme",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 187462,
     "title": "Robosapien - Mein Freund Cody",
@@ -51980,12 +51995,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "na9gaHQlbIY",
-    "youtubeTitle": "Wir machen durch bis morgen früh (KOMÖDIE ganzer Film mit HEIKE MAKATSCH & FAHRI YARDIM auf Deutsch)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/na9gaHQlbIY/hqdefault.jpg",
+    "videoId": "uhrlpt23S58",
+    "youtubeTitle": "Wir machen durch bis morgen früh (2014) | Ganzer Film [Deutsch]",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/uhrlpt23S58/hqdefault.jpg",
     "duration": "PT1H29M32S",
     "publishedAt": "2022-01-19T14:00:35Z",
-    "channelName": "Netzkino",
+    "channelName": "daredo TV",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 299679,
     "title": "Wir machen durch bis morgen früh",
@@ -52109,7 +52124,10 @@
     "runtime": 88,
     "plausibelVersion": 4,
     "voteCount": 6,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "-cFje4UfjcY",
@@ -55868,7 +55886,10 @@
     "runtime": 103,
     "plausibelVersion": 4,
     "voteCount": 199,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "wiFiVrV_yKI",
@@ -56965,12 +56986,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "S38puH4nbcQ",
-    "youtubeTitle": "Der Erbe (Liebesdrama in voller Länge, Liebesfilm kostenlos anschauen, Ganzes Drama auf Deutsch)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/S38puH4nbcQ/hqdefault.jpg",
+    "videoId": "9BthcLF-3lk",
+    "youtubeTitle": "Der Erbe (2014) [Drama] | ganzer Film (deutsch) ᴴᴰ",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/9BthcLF-3lk/hqdefault.jpg",
     "duration": "PT1H44M48S",
     "publishedAt": "2021-03-17T14:00:09Z",
-    "channelName": "Netzkino",
+    "channelName": "CiNENET Deutschland",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 291319,
     "title": "Der Erbe",
@@ -57153,12 +57174,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "TE2doRfzl28",
-    "youtubeTitle": "Not today (Drama auf Deutsch in voller Länge kostenlos anschauen, Kompletter Spielfilm auf Deutsch)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/TE2doRfzl28/hqdefault.jpg",
+    "videoId": "XvfUBK5smc8",
+    "youtubeTitle": "Not Today | Spielfilm auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/XvfUBK5smc8/hqdefault.jpg",
     "duration": "PT1H36M46S",
     "publishedAt": "2021-03-10T14:00:10Z",
-    "channelName": "Netzkino",
+    "channelName": "Bigtime",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 180345,
     "title": "Not Today",
@@ -58407,7 +58428,10 @@
     "runtime": 95,
     "plausibelVersion": 4,
     "voteCount": 10,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "1mFZLdbZUKM",
@@ -59345,12 +59369,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "yF1iNCBXqrI",
-    "youtubeTitle": "Raumkreuzer Hydra – Duell im All (Sci-Fi Film auf Deutsch anschauen, Science-Fiction Film)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/yF1iNCBXqrI/hqdefault.jpg",
+    "videoId": "USHu55hvKYU",
+    "youtubeTitle": "Raumkreuzer Hydra - Duell im All (1966) [Sci-Fi] [Abenteuer] Retro-Kult | Ganzer Film auf deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/USHu55hvKYU/hqdefault.jpg",
     "duration": "PT1H19M19S",
     "publishedAt": "2020-08-08T15:00:13Z",
-    "channelName": "Netzkino",
+    "channelName": "CiNENET Deutschland",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 80339,
     "title": "Raumkreuzer Hydra - Duell im All",
@@ -59529,12 +59553,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "vS-YFbv7PW8",
-    "youtubeTitle": "Börning 2 – On Ice (Actionfilm auf Deutsch in voller Länge anschauen, ganzer Actionfilm auf Deutsch)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/vS-YFbv7PW8/hqdefault.jpg",
+    "videoId": "hQDYYAurlCo",
+    "youtubeTitle": "Børning 2 on Ice (GANZE KOMÖDIE)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/hQDYYAurlCo/hqdefault.jpg",
     "duration": "PT1H37M8S",
     "publishedAt": "2020-07-25T15:00:30Z",
-    "channelName": "Netzkino",
+    "channelName": "Free Movies Deutschland",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 417503,
     "title": "Børning 2 - On Ice",
@@ -62320,12 +62344,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "qssBAGV3XHQ",
-    "youtubeTitle": "Voodoo Island (Fantasy, Horror, ganzer Fantasy Film Deutsch, ganzer Horrorfilm Deutsch) *HD*",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/qssBAGV3XHQ/hqdefault.jpg",
+    "videoId": "7oQeI-kwZa0",
+    "youtubeTitle": "Voodoo Island (2010) [Horror] [Fantasy] Rituale & Die Rückkehr des Bösen | ganzer film auf deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/7oQeI-kwZa0/hqdefault.jpg",
     "duration": "PT1H20M12S",
     "publishedAt": "2019-02-03T19:00:04Z",
-    "channelName": "Netzkino",
+    "channelName": "CiNENET Deutschland",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 75439,
     "title": "La Isla",
@@ -64235,7 +64259,10 @@
     "runtime": 93,
     "plausibelVersion": 4,
     "voteCount": 316,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "5kNnVADlP2M",
@@ -64412,7 +64439,10 @@
     "runtime": 109,
     "plausibelVersion": 4,
     "voteCount": 72,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "azrvqRVefdY",
@@ -65146,7 +65176,10 @@
     "runtime": 111,
     "plausibelVersion": 4,
     "voteCount": 861,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "z0f0mX225mk",
@@ -67877,12 +67910,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "3cBu9HP0rEc",
-    "youtubeTitle": "Complete Unknown (SPANNENDER MYSTERYFILm mit RACHEL WEISZ, Mystery Filme auf Deutsch komplett)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/3cBu9HP0rEc/hqdefault.jpg",
+    "videoId": "xcGoOkbBIck",
+    "youtubeTitle": "Du bist, wer du vorgibst zu sein - Complete Unknown (2016) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/xcGoOkbBIck/hqdefault.jpg",
     "duration": "PT1H32M",
     "publishedAt": "2026-05-11T17:00:11Z",
-    "channelName": "Netzkino",
+    "channelName": "Absolute Action",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 373476,
     "title": "Complete Unknown",
@@ -73263,12 +73296,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "FoU6W1A3_5g",
-    "youtubeTitle": "Devot (PSYCHOTHRILLER ganzer Film, Krimi Thriller Filme Deutsch komplett, Krimis in voller Länge)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/FoU6W1A3_5g/hqdefault.jpg",
+    "videoId": "RNEnTW1eRAU",
+    "youtubeTitle": "Devot - Erotikthriller (2003) | Ganzer Film [Deutsch]",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/RNEnTW1eRAU/hqdefault.jpg",
     "duration": "PT1H20M6S",
     "publishedAt": "2022-04-27T15:00:16Z",
-    "channelName": "Netzkino",
+    "channelName": "daredo TV",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
     "tmdbId": 48615,
     "title": "Devot",
@@ -77518,7 +77551,10 @@
     "runtime": 123,
     "plausibelVersion": 4,
     "voteCount": 157,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "xoKF3Jc3sAU",
@@ -94565,7 +94601,10 @@
     "runtime": 89,
     "plausibelVersion": 4,
     "voteCount": 50,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "g2QQTJsZA8s",
@@ -97153,12 +97192,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "niRmLokoSFk",
-    "youtubeTitle": "Dragons vs. Fighter Pilots (RECHTSEXTREME KRIEGSDRACHEN in einem TRASH ACTION KRIEGSFILM)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/niRmLokoSFk/hqdefault.jpg",
+    "videoId": "vIMm3xctYz4",
+    "youtubeTitle": "P-51 Dragon Fighter",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/vIMm3xctYz4/hqdefault.jpg",
     "duration": "PT1H20M58S",
     "publishedAt": "2024-10-23T17:30:07Z",
-    "channelName": "Dzango",
+    "channelName": "weloadtv",
     "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
     "tmdbId": 261047,
     "title": "P-51 Dragon Fighter",
@@ -119962,12 +120001,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "Q9vhGqQkZlY",
-    "youtubeTitle": "⚡ SUPERPOLIZISTEN GEGEN SUPERBÖSEWICHT | Time Warriors 2080 (Actionfilm auf Deutsch, Sci-Film)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/Q9vhGqQkZlY/hqdefault.jpg",
+    "videoId": "sULNY6-mXHA",
+    "youtubeTitle": "Future X-Cops (Science-Fiction Film in voller Länge auf Deutsch, Sci-Fi)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/sULNY6-mXHA/hqdefault.jpg",
     "duration": "PT1H36M21S",
     "publishedAt": "2026-04-04T15:00:47Z",
-    "channelName": "Bulldox",
+    "channelName": "weloadtv",
     "channelId": "UCgsih0dGYPncJxONFcz3-UA",
     "tmdbId": 41535,
     "title": "Future X-Cops",
@@ -120544,7 +120583,10 @@
     "runtime": 75,
     "plausibelVersion": 4,
     "voteCount": 47,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "s-vhxx9GNNM",
@@ -123057,7 +123099,10 @@
     "runtime": 95,
     "plausibelVersion": 4,
     "voteCount": 65,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "NmI16Kozw2I",
@@ -137690,7 +137735,10 @@
     "runtime": 105,
     "plausibelVersion": 4,
     "voteCount": 37,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "JON5T87fdMg",
@@ -139273,12 +139321,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "8JU4BohYZI8",
-    "youtubeTitle": "Der Träumer (GLAUBENSFILME DEUTSCH, Drama Filme Deutsch ganzer Film, neue Filme, christliche Filme)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/8JU4BohYZI8/hqdefault.jpg",
+    "videoId": "yXZPM7MNN2A",
+    "youtubeTitle": "Der Träumer (Drama Filme deutsch ganzer Film)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/yXZPM7MNN2A/hqdefault.jpg",
     "duration": "PT1H29M15S",
     "publishedAt": "2024-07-03T16:15:00Z",
-    "channelName": "Movies Select",
+    "channelName": "weloadtv",
     "channelId": "UCVb56_lmBRZDZaA8KmXL9Ug",
     "tmdbId": 273733,
     "title": "Der Träumer",
@@ -147300,12 +147348,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "9Fk3HWH-IWA",
-    "youtubeTitle": "Küss mich, Frosch (FAMILIENKOMÖDIE mit MATTHIAS SCHWEIGHÖFER, ganzer film deutsch, fantasy komödie)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/9Fk3HWH-IWA/hqdefault.jpg",
+    "videoId": "JCu_R_eEeWs",
+    "youtubeTitle": "Küss mich, Frosch (2000) | Ganzer Film [Deutsch]",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/JCu_R_eEeWs/hqdefault.jpg",
     "duration": "PT1H17M49S",
     "publishedAt": "2025-07-09T15:30:05Z",
-    "channelName": "Heimatkino",
+    "channelName": "daredo TV",
     "channelId": "UChJySzurS1PVmE_gvVQX_ng",
     "tmdbId": 266147,
     "title": "Küss mich, Frosch",
@@ -149781,7 +149829,10 @@
     "runtime": 115,
     "plausibelVersion": 4,
     "voteCount": 42,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "v092idySKag",
@@ -172821,7 +172872,10 @@
     "director": [],
     "writer": [],
     "fsk": null,
-    "slug": "der-erbe-2"
+    "slug": "der-erbe-2",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "Abq47woOji0",
@@ -182210,7 +182264,10 @@
     "runtime": 92,
     "plausibelVersion": 4,
     "voteCount": 231,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "Vi7FFtVqWfU",
@@ -183250,12 +183307,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "0LvDPTEMqC8",
-    "youtubeTitle": "Die siebte Kavallerie (Western I spannender Westerklassiker auf deutsch, kostenlos)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/0LvDPTEMqC8/hqdefault.jpg",
+    "videoId": "L-O1Z0mXCfU",
+    "youtubeTitle": "Die 7. Kavallerie – 7th Cavalry (1956) | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/L-O1Z0mXCfU/hqdefault.jpg",
     "duration": "PT1H13M11S",
     "publishedAt": "2025-09-19T15:00:03Z",
-    "channelName": "Draco Actionfilme",
+    "channelName": "Making Legends",
     "channelId": "UCHAE4BV0_nvubIyNuCrtg3A",
     "tmdbId": 43254,
     "title": "Die siebte Kavallerie",
@@ -209039,12 +209096,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "7ORZOsXAKc4",
-    "youtubeTitle": "WO BITTE GEHT’S ZUR MAFIA? | Kultige Mafia-Komödie | Krimi Klassiker auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/7ORZOsXAKc4/hqdefault.jpg",
+    "videoId": "VF9jtjK0adA",
+    "youtubeTitle": "Wo bitte geht's zur Mafia? [HD] (Thriller in voller Länge)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/VF9jtjK0adA/hqdefault.jpg",
     "duration": "PT1H26M54S",
     "publishedAt": "2026-08-20T16:30:28Z",
-    "channelName": "Retroflix",
+    "channelName": "weloadtv",
     "channelId": "UCAqOXDI_Yo1-iwVgi25MsRQ",
     "tmdbId": 54052,
     "title": "Wo bitte geht's zur Mafia?",
@@ -209527,12 +209584,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "vWoAlIM5hwQ",
-    "youtubeTitle": "Die hungrigen Skorpione | Klassiker Actionfilm | Kriegsfilm Drama | 80er Jahre Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/vWoAlIM5hwQ/hqdefault.jpg",
+    "videoId": "h6GFC_MxrUU",
+    "youtubeTitle": "Hungrigen Skorpione (ACTION KRIEGSFILM, ganzer film deutsch, kriegsdrama, actiondrama, 2025 filme)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/h6GFC_MxrUU/hqdefault.jpg",
     "duration": "PT1H11M25S",
     "publishedAt": "2025-10-08T16:30:31Z",
-    "channelName": "Retroflix",
+    "channelName": "Rashland",
     "channelId": "UCAqOXDI_Yo1-iwVgi25MsRQ",
     "tmdbId": 154433,
     "title": "Hungrige Skorpione",
@@ -210347,7 +210404,10 @@
     "runtime": 93,
     "plausibelVersion": 4,
     "voteCount": 33,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "2I0flZp6Dr0",
@@ -217246,7 +217306,10 @@
     "runtime": 98,
     "plausibelVersion": 4,
     "voteCount": 533,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "y8xijDaOt_Q",
@@ -222461,12 +222524,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "sTYnxRrQJIU",
-    "youtubeTitle": "Ein blinder Held – Die Liebe des Otto Weidt (HISTORIEN DRAMA nach wahren Begebenheiten, ganzer film)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/sTYnxRrQJIU/hqdefault.jpg",
+    "videoId": "mmjfcIdRwTg",
+    "youtubeTitle": "Ein blinder Held - Die Liebe des Otto Weidt (PREISGEKRÖNTES NS-DRAMA - ganzer Film kostenlos)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/mmjfcIdRwTg/hqdefault.jpg",
     "duration": "PT1H28M56S",
     "publishedAt": "2024-09-30T17:30:11Z",
-    "channelName": "Dzango",
+    "channelName": "myMOVIE",
     "channelId": "UCCBbsGwGocrKCPmUeu2GMhQ",
     "tmdbId": 263771,
     "title": "Ein blinder Held – Die Liebe des Otto Weidt",
@@ -233245,7 +233308,10 @@
     "fsk": "16",
     "slug": "puppet-master-axis-termination",
     "voteCount": 71,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "wAALWiHKnn4",
@@ -233330,7 +233396,10 @@
     "fsk": "16",
     "slug": "puppet-master-x-axis-rising",
     "voteCount": 74,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "rGYPN2ywtW8",
@@ -248470,12 +248539,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "UFaBw6Ot_YY",
-    "youtubeTitle": "[HD] Mr. Hockey: Die Gordie Howe Story – Sportdrama & Comeback 2013 | ganzer Film auf Deutsch",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/UFaBw6Ot_YY/hqdefault.jpg",
+    "videoId": "lcTPkxiHLpI",
+    "youtubeTitle": "Unglaubliche Vater-Sohn Geschichte: Der ultimative Eishockey Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/lcTPkxiHLpI/hqdefault.jpg",
     "duration": "PT1H22M43S",
     "publishedAt": "2025-10-08T15:00:51Z",
-    "channelName": "Highresworld Deutsch",
+    "channelName": "Free Movies Deutschland",
     "channelId": "UCJ1l7ArIR1jhnF2qLSJ-TZQ",
     "tmdbId": 191037,
     "title": "Mr. Hockey - Die Gordon Howe Story",
@@ -250544,7 +250613,10 @@
     "fsk": "16",
     "slug": "charles-band-s-puppet-master-axis-of-evil",
     "voteCount": 82,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "Gr-p0LP4rPo",
@@ -264114,7 +264186,7 @@
     "voteCount": 6,
     "stimmenStand": "2026-12-01",
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-21"
   },
   {
@@ -267970,12 +268042,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "Uba3Le0ejDQ",
-    "youtubeTitle": "Packender Thriller mit Martin Sheen: Die Echelon-Verschwörung – ganzer Film auf Deutsch kostenlos",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/Uba3Le0ejDQ/hqdefault.jpg",
+    "videoId": "ZfsrrZVVcJU",
+    "youtubeTitle": "Die Echelon Verschwörung | Ganzer Spielfilm mit Shane West, Martin Sheen & Ving Rhames",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ZfsrrZVVcJU/hqdefault.jpg",
     "duration": "PT1H40M58S",
     "publishedAt": "2026-06-04T18:15:26Z",
-    "channelName": "Free Films Action",
+    "channelName": "wocomoMOVIES",
     "channelId": "UC40R8fSroyRd52QDEBf4Mqw",
     "tmdbId": 16325,
     "title": "Die Echelon Verschwörung",
@@ -301546,7 +301618,10 @@
     "plausibel": "titel",
     "plausibelVersion": 4,
     "voteCount": 9,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "FRuSfFo5Zlo",
@@ -330111,10 +330186,7 @@
     "fsk": "16",
     "slug": "wolves",
     "voteCount": 339,
-    "stimmenStand": "2026-12-01",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_einbettbar",
-    "nichtVerfuegbarSeit": "2026-12-09"
+    "stimmenStand": "2026-12-01"
   },
   {
     "videoId": "K5wjeVCY0GU",
@@ -334607,7 +334679,10 @@
     "fsk": "12",
     "slug": "pocahontas-die-legende",
     "voteCount": 19,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "x8sddwK6vH4",
@@ -350267,7 +350342,10 @@
     "fsk": "0",
     "slug": "willkommen-im-sueden",
     "voteCount": 1896,
-    "stimmenStand": "2026-12-01"
+    "stimmenStand": "2026-12-01",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "AMzq0P2NT3s",
@@ -393218,7 +393296,10 @@
     "fsk": "16",
     "voteCount": 29,
     "stimmenStand": "2026-12-19",
-    "slug": "shadowchaser"
+    "slug": "shadowchaser",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-23"
   },
   {
     "videoId": "g3kC32L9ZWE",
@@ -394247,10 +394328,7 @@
     "fsk": "0",
     "voteCount": 1,
     "stimmenStand": "2026-12-21",
-    "slug": "der-mann-der-nicht-nein-sagen-konnte",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-12-21"
+    "slug": "der-mann-der-nicht-nein-sagen-konnte"
   },
   {
     "videoId": "WunZElERqtg",
@@ -395781,5 +395859,269 @@
     "voteCount": 45,
     "stimmenStand": "2026-12-22",
     "slug": "der-preis-der-freiheit"
+  },
+  {
+    "videoId": "RFx9bafH6Ms",
+    "youtubeTitle": "In einer Klinik findet sie Halt bei Menschen die sie kaum kennt | DRAMAFILM",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/RFx9bafH6Ms/hqdefault.jpg",
+    "duration": "PT1H50M4S",
+    "publishedAt": "2026-12-22T16:00:26Z",
+    "channelName": "CinemaLegenden",
+    "channelId": "UC0zy7qZplGz1sX_xeXdhd_g",
+    "tmdbId": 941145,
+    "title": "Eyes Upon Waking",
+    "originalTitle": "Eyes Upon Waking",
+    "overview": "Taren kommt nach einer schweren Krise für drei Tage in eine Klinik. Zuerst will sie mit niemandem reden. Doch ausgerechnet die Menschen dort geben ihr das Gefühl, mit ihrem Schmerz nicht allein zu sein. Ein Drama nach einer wahren Geschichte.",
+    "releaseDate": "2022-05-13",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oJwUF3ohqV2UVBzw8zpQMhcI9uK.jpg",
+    "backdropUrl": null,
+    "voteAverage": 0,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "niedrig",
+    "hinweis": "Titel aus der Beschreibung, belegt durch Laufzeit (TMDB 111 min) · Zuordnungswert 68 (Suchbegriff: \"Eyes Upon Waking\")",
+    "runtime": 111,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Jennifer Scott",
+      "Edie McClurg",
+      "Joe Estevez",
+      "Janet Ulrich Brooks",
+      "Bradley Fowler"
+    ],
+    "director": [
+      "Timothy Zwica"
+    ],
+    "writer": [
+      "Jennifer Scott",
+      "Andy Golub"
+    ],
+    "fsk": null,
+    "voteCount": 0,
+    "stimmenStand": "2026-12-23",
+    "slug": "eyes-upon-waking"
+  },
+  {
+    "videoId": "X71hDQfWDck",
+    "youtubeTitle": "Die Musketiere des Königs 2 | Historisches Abenteuer mit Humor und Herz | 4K",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/X71hDQfWDck/hqdefault.jpg",
+    "duration": "PT2H25S",
+    "publishedAt": "2026-12-22T20:00:39Z",
+    "channelName": "Alle Filme Auf Deutsch",
+    "channelId": "UCBRuxT7iCv9fcEo9s2jR_RA",
+    "tmdbId": 962291,
+    "title": "4K音乐现场·重启新声 线上直播演唱会",
+    "originalTitle": "4K音乐现场·重启新声 线上直播演唱会",
+    "overview": "Die Musketiere des Königs 2 (2020) — Historisches Abenteuer mit Humor und Herz. Während der Reise verknüpfen sich die Schicksale der jungen Prinzessin Ginevra und des lockigen Waisenjungen Buffon. Eine ungewöhnliche Seherin namens Tomtom begleitet die Musketiere durch überraschende Prüfungen und Begegnungen, darunter ein Treffen mit Cyrano. Aus einer Pflicht gegenüber der Krone entwickelt sich eine schwierige persönliche Entscheidung: Sollten die Männer dem königlichen Befehl folgen oder für Freundschaft und das Glück anderer einstehen?",
+    "releaseDate": "2020-09-26",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fUomRtwTEQWbMpSmrqmzipUrqHy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ja2RiW3BFEExTOafeWDQ9VgqLU4.jpg",
+    "voteAverage": 0,
+    "genreIds": [
+      10402
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Miss Mix乐队",
+      "果味VC乐队",
+      "厉娜",
+      "脆莓乐队",
+      "熊猫眼乐队"
+    ],
+    "director": [],
+    "writer": [],
+    "fsk": null,
+    "voteCount": 0,
+    "stimmenStand": "2026-12-23",
+    "slug": "4k"
+  },
+  {
+    "videoId": "6XqVInrMcMw",
+    "youtubeTitle": "El Dorado - Stadt aus Gold | 2010 | Shane West | Abenteuerfilm in voller Länge",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/6XqVInrMcMw/hqdefault.jpg",
+    "duration": "PT1H29M37S",
+    "publishedAt": "2026-12-22T18:00:23Z",
+    "channelName": "Bigtime",
+    "channelId": "UCMo_16a109pQo75cZOtNObg",
+    "tmdbId": 1522421,
+    "title": "El Dorado",
+    "originalTitle": "El Dorado",
+    "overview": "El Dorado - Stadt aus Gold – Jack und seine Freundin Maria haben einen Hinweis gefunden, der zur sagenumwobenen Stadt aus Gold, El Dorado, führt. Doch wenn so viel Gold auf den Markt käme, würde der Goldpreis abstürzen und Vermögen gehen verloren, weshalb ein zwielichtiges Konsortium von Wall-Street-Händlern seinen Söldner Grissom aussendet, um Wilder aufzuhalten. El Dorado - Stadt aus Gold (2010) Veröffentlichungsdatum: 25.",
+    "releaseDate": "2010-08-25",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hZtft5oK4bkUbb1upmnokHRmHnI.jpg",
+    "backdropUrl": null,
+    "voteAverage": 5,
+    "genreIds": [
+      12,
+      28,
+      9648
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "runtime": 0,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Shane West",
+      "Natalie Martinez",
+      "Luke Goss",
+      "Elden Henson",
+      "Julio Oscar Mechoso"
+    ],
+    "director": [
+      "Terry Cunningham"
+    ],
+    "writer": [
+      "Terry Cunningham"
+    ],
+    "fsk": null,
+    "voteCount": 1,
+    "stimmenStand": "2026-12-23",
+    "slug": "el-dorado"
+  },
+  {
+    "videoId": "vbQ_xKOyVoQ",
+    "youtubeTitle": "Staten Island - spannender Mafia-Thriller mit Ethan Hawke! - Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/vbQ_xKOyVoQ/hqdefault.jpg",
+    "duration": "PT1H32M9S",
+    "publishedAt": "2026-12-22T15:00:12Z",
+    "channelName": "Moviedome",
+    "channelId": "UCh4JH8axA_jUjB8YoRnm0cg",
+    "tmdbId": 25927,
+    "title": "Staten Island",
+    "originalTitle": "Staten Island",
+    "overview": "Als der einfältige Sully beschließt, den Safe von Pate Parmie Tarzo zuknacken, besiegelt er nicht nur sein eigenes Schicksal. Parmies geliebte Mama wird bei dem Einbruch angeschossen und der Weg ihres Sohnes zu Macht und Ruhm empfindlich gestört. Parmie wird nie die Kontrolle über ganz StatenIsland, den New Yorker Bezirk mit der höchsten Mobster-Dichte, übernehmen. Und während sich die Lage für alle Beteiligten immer mehr zuspitzt, macht der taubstumme alte Jasper das, was er immer getan hat: im Hinterzimmer seines Delis Mafia-Opfer zerlegen, schweigen und abwarten ...",
+    "releaseDate": "2009-02-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/libRRj2RWwcXahnujBsptDoga5o.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r1xMeJsNMAnBktFpWVm94edtTqu.jpg",
+    "voteAverage": 5.992,
+    "genreIds": [
+      18,
+      28,
+      53,
+      80
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 96,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Ethan Hawke",
+      "Vincent D'Onofrio",
+      "Seymour Cassel",
+      "Julianne Nicholson",
+      "Ian Brennan"
+    ],
+    "director": [
+      "James DeMonaco"
+    ],
+    "writer": [
+      "James DeMonaco"
+    ],
+    "fsk": "16",
+    "voteCount": 129,
+    "stimmenStand": "2026-12-23",
+    "slug": "staten-island"
+  },
+  {
+    "videoId": "8lLVWBKeJjg",
+    "youtubeTitle": "Mutilator 2 (2023 | Mord am Filmset | Ganzer Film | HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/8lLVWBKeJjg/hqdefault.jpg",
+    "duration": "PT1H20M15S",
+    "publishedAt": "2026-12-22T16:15:33Z",
+    "channelName": "TitanumX",
+    "channelId": "UCnlIBYHTpD2R3BQuE6nsSKw",
+    "tmdbId": 690286,
+    "title": "Mutilator 2",
+    "originalTitle": "Mutilator 2",
+    "overview": "Nach dem Dreh eines Horror-Remakes feiert die Filmcrew gemeinsam mit Darstellern des Originals. Doch ein echter Killer macht die Abschlussfeier zum Schauplatz des Grauens. Die Dreharbeiten zu einer Neuverfilmung des Horrorfilms The Mutilator stehen kurz vor dem Abschluss. Um das Ende der Produktion zu feiern, trifft sich die Filmcrew mit Darstellern des Originals in einem Motel an der Küste. Das Wiedersehen bietet Gelegenheit, auf die gemeinsame Filmgeschichte zurückzublicken und den erfolgreichen Dreh zu feiern. Doch die Stimmung schlägt um, als ein unbekannter Täter am Drehort zuschlägt.",
+    "releaseDate": "2023-10-07",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xIaYiIdI707qfsHtWBa96pur0mV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1AmJ6HLdzjh5mouylIEkzUnmNPD.jpg",
+    "voteAverage": 3.4,
+    "genreIds": [
+      27
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 81,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Eva Hamilton",
+      "Marco Reese Maldonado",
+      "Mark Francis",
+      "Loren Swan",
+      "Dan Grogan"
+    ],
+    "director": [
+      "Buddy Cooper"
+    ],
+    "writer": [
+      "Buddy Cooper"
+    ],
+    "fsk": null,
+    "voteCount": 7,
+    "stimmenStand": "2026-12-23",
+    "slug": "mutilator-2"
+  },
+  {
+    "videoId": "VMF2kkgJLQc",
+    "youtubeTitle": "😨 Dieser PSYCHOTHRILLER wird Sie bis zum Abspann nicht loslassen! | Ganzer Film auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/VMF2kkgJLQc/hqdefault.jpg",
+    "duration": "PT1H26M50S",
+    "publishedAt": "2026-12-22T15:00:16Z",
+    "channelName": "KinoWelt Deutsch",
+    "channelId": "UCy5ahYyXTmSoetwtNXibbCQ",
+    "tmdbId": 764853,
+    "title": "Young, Stalked and Pregnant",
+    "originalTitle": "Young, Stalked and Pregnant",
+    "overview": "Audrey erhält die Zusage einer renommierten Universität, doch eine unerwartete Schwangerschaft verändert ihre Zukunftspläne. Während ihr Freund auf eine Hochzeit und ein gemeinsames Familienleben besteht, möchte sie ihren eigenen Weg gehen. Als er und seine manipulative Mutter ihre Entscheidung nicht akzeptieren, gerät Audrey in große Gefahr. Drama • Thriller • Action • Mystery • Krimi Fokus auf Story und Stimmung",
+    "releaseDate": "2020-11-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d1lzQ8VRV5U9WJiuDnZEmmQVeyj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1TSnAl2b4ktsMNvPA0XwaGaojXy.jpg",
+    "voteAverage": 5,
+    "genreIds": [
+      18,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 90,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "overviewQuelle": "youtube",
+    "cast": [
+      "Taylor Blackwell",
+      "Tanya Clarke",
+      "Cody Sulek",
+      "Bart Johnson",
+      "Denisea Wilson"
+    ],
+    "director": [
+      "Robert Malenfant"
+    ],
+    "writer": [
+      "Clea DeCrane",
+      "Linda J. Cowgill"
+    ],
+    "fsk": null,
+    "voteCount": 16,
+    "stimmenStand": "2026-12-23",
+    "slug": "young-stalked-and-pregnant"
   }
 ]
