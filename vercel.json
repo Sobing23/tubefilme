@@ -1946,6 +1946,11 @@
       "source": "/film/bloodlines",
       "destination": "/film/bloodline-der-killer",
       "permanent": true
+    },
+    {
+      "source": "/film/us-sniper-2",
+      "destination": "/film/us-seal-team",
+      "permanent": true
     }
   ]
 }

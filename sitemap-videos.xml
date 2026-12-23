@@ -23141,19 +23141,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.tubefilme.de/film/die-arche-noah</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/G5Dw5qp9ltw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Die Arche Noah (1994) – ganzer Film auf Deutsch</video:title>
-      <video:description>Vor langer Zeit regierte ein gieriger Pharao sein Königreich mit eiserner Hand. Aber das hielt den freundlichen Noah und seine Familie nicht davon ab ein Leben mit Güte und Glauben zu führen. Noch hinderte es Noahs jüngsten Sohn, Japheth, daran sich in die schöne Tochter des Pharaos, Rachel, zu verlieben.  Eines Tages sprach Gott zu Noah und befahl ihm eine große Arche zu bauen und sie mit Tieren zu füllen. Noah errichtet die Arche und bald füllte sie sich mit den aufgeregten Tieren. Als alle Tierarten in der Arche waren und Japheth im Palast ist, um Rachel mit zur Arche zu nehmen, öffnete der Himmel seine Schleusen – es regnete in Strömen. Werden Japheth und Rachel es noch rechtzeitig zur Arche schaffen?</video:description>
-      <video:player_loc>https://www.youtube.com/embed/G5Dw5qp9ltw</video:player_loc>
-      <video:duration>1502</video:duration>
-      <video:publication_date>2014-09-01T11:00:04Z</video:publication_date>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
     <loc>https://www.tubefilme.de/film/dartmoor-beast</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/q8bmIT95VAc/hqdefault.jpg</video:thumbnail_loc>
@@ -43945,20 +43932,6 @@ Wird die Welt tatsächlich unaufhaltsam ins Verderben stürzen?</video:descripti
       <video:player_loc>https://www.youtube.com/embed/J0wAcEWaITY</video:player_loc>
       <video:duration>5376</video:duration>
       <video:publication_date>2016-02-08T18:00:00Z</video:publication_date>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.tubefilme.de/film/us-sniper-2</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/iudmkoJ_mzs/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>US Sniper – ganzer Film auf Deutsch</video:title>
-      <video:description>Eine heroische Saga, die von wahren Ereignissen inspiriert wurde! Eine Elite-Einheit der Navy Seals wird vier Tage vor Beginn von &quot;Operation Desert Shield&quot; im Irak eingeschleust. Ihr Ziel es, hinter den feindlichen Linien für Unruhe zu sorgen und alles für den Angriff gegen Saddam Hussein und seine Truppen vorzubereiten. Doch die Mission gerät außer Kontrolle, als die Seals aufgespürt werden und ums nackte Überleben kämpfen müssen.
-#Netzkino #ganzerFilm #Kriegsfilm</video:description>
-      <video:player_loc>https://www.youtube.com/embed/iudmkoJ_mzs</video:player_loc>
-      <video:duration>5551</video:duration>
-      <video:publication_date>2015-12-02T19:00:01Z</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
       <video:live>no</video:live>
     </video:video>
@@ -112473,6 +112446,19 @@ Gemeinsam machen sich Petros, sein Hund Uzo und Opa auf die abenteuerliche Reise
       <video:player_loc>https://www.youtube.com/embed/pEKU32NBM6A</video:player_loc>
       <video:duration>5197</video:duration>
       <video:publication_date>2026-12-22T12:41:15Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/wenn-die-liebe-die-beste-zutat-ist</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/xsV-pSyJuGo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Wenn die Liebe die beste Zutat ist (2019) – ganzer Film auf Deutsch</video:title>
+      <video:description>Nach einer schmerzhaften Trennung kurz vor dem geplanten Valentinsurlaub reist die New Yorker Food-Stylistin Emma Corwin allein ins malerische Brügge. Dort kreuzen sich ihre Wege mit dem traditionsbewussten Chocolatier Luc Simon, dessen Familienbetrieb dringend einen renommierten königlichen Schokoladenwettbewerb gewinnen muss. Emma unterstützt den ehrgeizigen Konditor dabei, eine außergewöhnliche Praline für Prinz Frederik und seine Verlobte Annabelle zu kreieren, und bringt frischen Wind in seine altbewährten Rezepte. Während die beiden intensiv an der perfekten Komposition feilen, sprühen zwischen den verschiedenen Welten unerwartete Funken, doch ein ehrgeiziger Rivale und alte Zweifel stellen das junge Glück auf eine harte Probe. Die Dokumentation begleitet Emma auf ihrer emotionalen Reise voller kulinarischer Experimente, familiärer Geheimnisse und großer Gefühle bis zum glanzvollen</video:description>
+      <video:player_loc>https://www.youtube.com/embed/xsV-pSyJuGo</video:player_loc>
+      <video:duration>5204</video:duration>
+      <video:publication_date>2026-12-23T17:00:35Z</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
       <video:live>no</video:live>
     </video:video>
