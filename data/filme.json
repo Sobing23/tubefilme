@@ -391915,39 +391915,33 @@
     "publishedAt": "2021-04-10T18:00:06Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 355656,
+    "tmdbId": null,
     "title": "Alice",
-    "originalTitle": "Alice",
+    "originalTitle": null,
     "overview": "Die wohlhabende Alice trifft im Park des Herrenhauses ihrer Eltern auf einen geheimnisvollen Mann. Dieser gibt ihr Zeichen, ihm zu folgen und verschwindet plötzlich in einem Erdloch. Fasziniert folgt sie ihm und landet in einer fantastischen Welt Hier trifft sie auf allerhand seltsame Gestalten: Allen voran einem verrückten Doktor, der Alice für seine Experimente haben will...",
-    "releaseDate": "2010-06-25",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ixCruEQEdNfMnVbyN57KW4x2RHx.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dCvanTWTRAavbWiF1HiDy7GmaKp.jpg",
-    "voteAverage": 4,
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      35
+      14
     ],
-    "matchSource": "wikidata",
-    "matchConfidence": "hoch",
-    "slug": "alice",
-    "runtime": 0,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Camilla Ferranti",
-      "Catherine Spaak",
-      "Massimiliano Varrese",
-      "Antonio Ianniello",
-      "Fioretta Mari"
+      "Adrien Gamache",
+      "Nathan Hamer",
+      "Trey Hatch",
+      "Selena Tibert"
     ],
     "director": [
-      "Oreste Crisostomi"
+      "Zach Hamer"
     ],
-    "writer": [
-      "Oreste Crisostomi"
-    ],
+    "writer": [],
     "fsk": null,
-    "voteCount": 1,
-    "stimmenStand": "2026-12-23"
+    "slug": "alice",
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "ulJycIVkPyU",

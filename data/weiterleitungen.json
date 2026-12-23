@@ -3764,5 +3764,19 @@
     "zielSlug": "leprechaun-3-toedliches-spiel-in-las-vegas",
     "seit": "2026-12-23",
     "grund": "Titel geändert"
+  },
+  {
+    "von": "vera-2",
+    "zielVideoId": "NX7EQWljMg0",
+    "zielSlug": "vera",
+    "seit": "2026-12-23",
+    "grund": "Zuordnung korrigiert, Film schon vorhanden"
+  },
+  {
+    "von": "taken-requiem-2",
+    "zielVideoId": "xdtgvZV5ydw",
+    "zielSlug": "taken-requiem",
+    "seit": "2026-12-23",
+    "grund": "Zuordnung korrigiert, Film schon vorhanden"
   }
 ]

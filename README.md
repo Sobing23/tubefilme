@@ -1149,10 +1149,11 @@ Nachtrag 04.12.2026: Von den 12 offenen bzw. ausgelassenen Fällen 8 von Hand be
 zusammen passten, wurden mit dem Videotext verglichen. Dazu kamen die 552 Filme mit passendem
 Titel und passender Laufzeit, soweit Jahr oder Inhalt dagegen sprachen. Ergebnis:
 
-- 92 Videos dem richtigen Film zugeordnet (`data/manual-matches.json`). 48 davon gab es schon von
-  einem anderen Kanal: Die alte Adresse leitet dorthin weiter (`data/weiterleitungen.json`).
-- 22 Videos stehen nicht bei TMDB oder waren nicht sicher zu finden: Angaben aus dem Video.
-- 4 zweite Fassungen und 1 italienisches Video entfernt (`data/titel-korrekturen.json`).
+- 97 Videos dem richtigen Film zugeordnet (`data/manual-matches.json`, drei davon über
+  `merge-duplicates.js`). 53 davon gab es schon von einem anderen Kanal: Die alte Adresse leitet
+  dorthin weiter (`data/weiterleitungen.json`).
+- 14 Videos stehen nicht bei TMDB oder waren nicht sicher zu finden: Angaben aus dem Video.
+- 4 zweite Fassungen, 1 italienisches Video und 4 Kurzvideos unter 40 Minuten entfernt.
 - Offen: „Shaolin - Eine Faust die tötet“ und „Shang Li - Der Tod hat tausend Namen“ (Titel und
   Videotext beschreiben verschiedene Filme).
 
