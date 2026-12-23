@@ -1028,6 +1028,14 @@ Für einen Teil des Bestands liefert TMDB keine deutsche Einstufung. Eine Ableit
 
 ---
 
+## „Gut zu wissen“ auf Filmseiten, 120 kurze Filme geprüft (23.12.2026)
+
+- **Block „Gut zu wissen“** (`scripts/lib/film-fakten.js`, eingebunden über `faktenBlock()` in `build-site.js`): Fassung (Kanal, Datum, Videolänge gegen Originallaufzeit), Einordnung (nur Stufen 10/25/50/100, damit sich Seiten nicht täglich ändern), Drehbuch, weitere Filme derselben Personen. Ersetzt die Zeile „Quelle“; nicht verfügbare Filme behalten sie. Zweck: Angaben, die nur tubefilme hat, statt umformulierter TMDB-Texte. **Nach vier bis sechs Wochen Indexierung in der Search Console vergleichen** (Ausgangswert: 886 indexiert, 746 nicht).
+- **Regel „kürzere Fassung“:** Ist das Video unter 90 % der Originallänge, erscheint der Hinweis nur, wenn der Videotext Regie oder Besetzung nennt (`istBestaetigt`). Sonst ist oft die Zuordnung falsch.
+- **Prüfung der 120 unbestätigten Filme:** 41 falsche Zuordnungen durch die richtige ersetzt (`manual-matches.json`), 13 ohne eindeutigen TMDB-Treffer auf Videoangaben umgestellt, 2 aussortiert (Moses Teil 3, Arche-Noah-Kinderdoku). Alle falschen Nummern stehen in `rejected-matches.json`. Beispiele: „American Sniper“ war „US Seal Team“, „Fright Night“ war „Dementia 13“.
+  - Offen, weil Titel und Beschreibung sich widersprechen: „Shaolin - Eine Faust die tötet“ und „Shang Li - Der Tod hat tausend Namen“ (Handlung passt zu „Das Schwert des gelben Tigers“).
+- **match-tmdb.js:** Eine Handzuordnung behält jetzt die Adresse (sonst 404) und übernimmt die alte Beschreibung nicht mehr, wenn sie zu einer falschen TMDB-Nummer gehörte.
+
 ## Retrospective Deutschland neu gefiltert, Werbetitel aufgelöst (21.12.2026)
 
 - **Retrospective Deutschland** (Free Films, `UCLuaTDCBgOSUIkKdG57zv4w`) stand schon in der Kanalliste, ließ aber Zusammenschnitte und Reality-Formate durch („Silver Girls“, „Heidi, Sissi & König Ludwig II.“, „2x Lilly Schönauer“) und sperrte gleichzeitig die einzelnen Lilly-Schönauer-Fernsehfilme aus, weil der Kanal sie „Folge 1“ bis „Folge 12“ nennt. Neu im Kanalprofil:

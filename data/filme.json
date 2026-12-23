@@ -62440,40 +62440,32 @@
     "publishedAt": "2019-01-14T19:00:02Z",
     "channelName": "Netzkino",
     "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
-    "tmdbId": 152618,
-    "title": "Galaxy Hunter",
-    "originalTitle": "Galaxy Hunter",
-    "overview": "In der fernen Zukunft, auf einem Planeten in einer weit entfernten Galaxis: Der Agent 3V3 vom Zentralkommando der Erde wurde während einer geheimen Mission gefangen genommen. Agentin 3V51, auch bekannt als Ginger, erhält den Auftrag, ihn zu retten. Ginger wirbt vier weibliche Kopfgeldjäger an und muss sich ihren Weg durch die lebensfeindliche Umwelt des Planeten 7X bahnen, um den verloren gegangenen Agenten zu finden und zu retten. Gingers Gegenspieler ist der mächtige Zidian. In ihrem Kampf gegen diesen Schurken und für die Befreiung von 3V3 wird Ginger von Angesicht zu Angesicht mit einer Form des Bösen konfrontiert, die auch die Quelle ihrer ganz persönlichen Tragödie ist.",
-    "releaseDate": "2004-04-01",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zda2FUoRHDnumY151UIqi3ctYUI.jpg",
+    "tmdbId": null,
+    "title": "Space Ranger",
+    "originalTitle": null,
+    "overview": "An Bord eines interplanetaren Mülltransporters stellt Space Ranger Thomas Stanton fest, dass nach einem Systemausfall sowohl er als auch der Rest der sechsköpfigen Mannschaft dem Tod ins Auge sehen. Zwischen den Kollegen entwickelt sich ein mörderischer Kampf um den rettenden Flug mit einem kleinen Rettungstransporter, der besonders von einem Cyborg mit äußerster Härte geführt wird… ..................................................................",
+    "releaseDate": "2004-01-01",
+    "posterUrl": null,
     "backdropUrl": null,
-    "voteAverage": 3.8,
+    "voteAverage": null,
     "genreIds": [
-      878
+      878,
+      53
     ],
-    "matchSource": "originaltitel+jahr",
-    "matchConfidence": "hoch",
-    "posterLocal": "img/posters/152618.jpg",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Shelley Michelle",
-      "Stacy Keach",
-      "Alain Benatar",
-      "Tiffany Hendra",
-      "Michelle Betts"
+      "Richard Norton",
+      "Don Stroud"
     ],
     "director": [
-      "Mark Borchetta"
+      "David Huey"
     ],
-    "writer": [
-      "Shelley Michelle"
-    ],
+    "writer": [],
     "fsk": null,
     "slug": "galaxy-hunter",
-    "plausibel": "titel",
-    "runtime": 86,
-    "plausibelVersion": 4,
-    "voteCount": 8,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "Rgx1xze8KVU",
@@ -153480,43 +153472,35 @@
     "publishedAt": "2024-04-17T22:00:07Z",
     "channelName": "Free Films Emotion",
     "channelId": "UC6DTsN_DKPGsPVckgfzYznw",
-    "tmdbId": 22177,
-    "title": "Autumn of the living Dead",
-    "originalTitle": "Autumn",
-    "overview": "Aus dem Nichts bricht ein Virus aus und tötet binnen kurzer Zeit fast die gesamte Menschheit. Die wenigen Überlebenden schließen sich in Gruppen zusammen und beobachten voller Entsetzen, wie die Toten scheinbar wieder auferstehen als motorisch belebte, doch geistig defekte Faulkörper im fortschreitenden Zustand der Verwesung.",
-    "releaseDate": "2009-10-24",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/l3vNdN57edCqvbfxnNlHaQn11Ki.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mFKNCKxGqDES41XgFIY7JDMZRrH.jpg",
-    "voteAverage": 2.853,
+    "tmdbId": null,
+    "title": "Rosamunde Pilcher: Vier Jahreszeiten - Winterwende",
+    "originalTitle": null,
+    "overview": "Abigail Combe und ihr Freund Tom überraschen die Familie mit Heiratsabsichten. Selbst der Streit zwischen Stephen und seinem Bruder Charles kann die Vorfreude auf dieses Fest nur wenig trüben. Eine weitere Überraschung sorgt für Wirbel: Julia Combe begegnet bei einem Konzert der Pianistin Lara Jones, in der sie überglücklich ihre tot geglaubte Tochter Charlotte erkennt. Doch Charlottes Rückkehr wirft Abigail aus der Bahn - sie weiß nicht, ob sie die Frau, die sie als Baby im Stich gelassen hat, lieben oder hassen soll und beschließt, die Hochzeit zu verschieben. Weitere entdecken:",
+    "releaseDate": "2008-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      27,
-      18
+      18,
+      10749
     ],
-    "matchSource": "originaltitel-ohne-jahr",
-    "matchConfidence": "hoch",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Dexter Fletcher",
-      "Lana Kamenov",
-      "David Carradine",
-      "Dickon Tolson",
-      "Anton Brejak"
+      "Paula Kalenberg",
+      "Michael York",
+      "Senta Berger",
+      "Tim Delap",
+      "Natalia Wörner"
     ],
     "director": [
-      "Steven Rumbelow"
+      "Giles Foster"
     ],
-    "writer": [
-      "Steven Rumbelow",
-      "David Moody"
-    ],
-    "fsk": "16",
-    "posterLocal": "img/posters/22177.jpg",
+    "writer": [],
+    "fsk": null,
     "slug": "autumn-of-the-living-dead",
-    "plausibel": "titel",
-    "runtime": 110,
-    "plausibelVersion": 4,
-    "voteCount": 34,
-    "stimmenStand": "2026-12-01",
-    "fskQuelle": "wikidata"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "JdFE_Xeafv4",
@@ -254665,40 +254649,34 @@
     "publishedAt": "2026-10-08T16:00:08Z",
     "channelName": "daredo TV Action & Thriller",
     "channelId": "UCuu_wfeuik_xEelY9SNR7eQ",
-    "tmdbId": 75006,
+    "tmdbId": null,
     "title": "Moby Dick",
-    "originalTitle": "모비딕",
-    "overview": "Als der junge Ishmael (Charlie Cox) im Jahr 1850 auf der Suche nach Abenteuern in Nantucket ankommt, heuert er gemeinsam mit dem polynesischen Harpunier Queequeg (Raoul Trujillo) und dem jungen Pip (Daniel Gordon) auf dem Walfangschiff Pequod an. Kapitän Ahab (William Hurt), ein charismatischer, aber zunehmend fanatischer Seemann, hat vor Jahren im Kampf mit dem gewaltigen weißen Pottwal Moby Dick ein Bein verloren und ist seitdem von dem Gedanken an Rache besessen.",
-    "releaseDate": "2011-06-09",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/hGJ6Mjy9HdCjut9Mmy8yiciMvAo.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tJsae4rBle5gx3oqZtsuMhiAGwo.jpg",
-    "voteAverage": 7,
+    "originalTitle": null,
+    "overview": "Als der junge Ishmael (Charlie Cox) im Jahr 1850 auf der Suche nach Abenteuern in Nantucket ankommt, heuert er gemeinsam mit dem polynesischen Harpunier Queequeg (Raoul Trujillo) und dem jungen Pip (Daniel Gordon) auf dem Walfangschiff Pequod an. Kapitän Ahab (William Hurt), ein charismatischer, aber zunehmend fanatischer Seemann, hat vor Jahren im Kampf mit dem gewaltigen weißen Pottwal Moby Dick ein Bein verloren und ist seitdem von dem Gedanken an Rache besessen. Gemeinsam mit seinem besonnenen ersten Offizier Starbuck (Ethan Hawke) sticht er in See, doch schon bald wird klar, dass Ahab keine gewöhnliche Walfangfahrt plant.",
+    "releaseDate": "2010-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      28
+      12,
+      18
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "hoch",
-    "runtime": 112,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "황정민",
-      "Jin Goo",
-      "김보연",
-      "김상호",
-      "Jeong Man-sik"
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Gillian Anderson",
+      "Eddie Marsan"
     ],
     "director": [
-      "박인제"
+      "Mike Barker"
     ],
-    "writer": [
-      "박신규",
-      "박인제"
-    ],
+    "writer": [],
     "fsk": null,
     "slug": "moby-dick-2",
-    "voteCount": 44,
-    "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
   },
   {
@@ -258464,43 +258442,28 @@
     "publishedAt": "2014-10-18T00:00:02Z",
     "channelName": "daredo TV",
     "channelId": "UCxXbH7GLYnpfwcmDxoKIN-g",
-    "tmdbId": 1066377,
+    "tmdbId": null,
     "title": "Rumpelstilzchen",
-    "originalTitle": "Rumpelstilzchen",
-    "overview": "Müllerstochter Lisa soll für den König Gold aus Stroh spinnen. Schafft sie es nicht, bezahlt sie mit ihrem Leben.",
-    "releaseDate": "2009-12-26",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/dG3YSNsXpP87iP2s6FK7VYzwCjF.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kuUpYdfUuorzRJxdXE5EjPhLJJe.jpg",
-    "voteAverage": 6.5,
+    "originalTitle": null,
+    "overview": "Rumpelstilzchen: In einer alten Mühle lebt Anna, die hübsche Tochter des armen Müllers. Dem König gefällt das stolze Mädchen und ihr Vater erzählt, sie könne Stroh zu Gold spinnen. Der König nimmt Anna mit in sein Schloss. Weil sie nicht zugeben kann, dass sie dazu nicht in der Lage ist, ist sie sehr verzweifelt. Doch da kommt ein geheimnisvolles Männlein, das Hilfe in Aussicht stellt. Der Fernseh-Moderator Michael Schanze ist ein Multitalent. Seit über 30 Jahren ist der Showmaster, Entertainer, Musiker und Sänger der meistbeschäftigte Star des deutschen Fernsehens.",
+    "releaseDate": "2010-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      10751,
-      10770,
-      14
+      10751
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "hoch",
-    "runtime": 58,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Gottfried John",
-      "Julie Engelbrecht",
-      "Kristian Kiehling",
-      "Robert Stadlober",
-      "Alexa Maria Surholt"
+      "Michael Schanze"
     ],
-    "director": [
-      "Ulrich König"
-    ],
-    "writer": [
-      "David Ungureit",
-      "Wilhelm Grimm",
-      "Jacob Grimm"
-    ],
-    "fsk": "0",
+    "director": [],
+    "writer": [],
+    "fsk": null,
     "slug": "rumpelstilzchen-3",
-    "voteCount": 4,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "qzOeH5vQLLY",
@@ -274556,44 +274519,24 @@
     "publishedAt": "2013-04-05T13:19:38Z",
     "channelName": "weloadtv",
     "channelId": "UC5E67gM-Us3gQBhNPiAg0Xg",
-    "tmdbId": 129465,
-    "title": "Hells",
-    "originalTitle": "HELLS ANGELS",
-    "overview": "Das Mädchen Rinne ist eigentlich ganz normal – bis auf den Umstand, dass sie tot ist. Durch eine streunende Katze wurde sie in einen Autounfall verwickelt, bei dem sie letztendlich starb. Daraufhin kam sie in die Hölle, genauer gesagt in eine Schule der Hölle, die direkt am Todesfluss Styx liegt. Diese ist mit allen möglichen Monstern besetzt. Über allem steht der verrückte Schuldirektor Hellvis. Wird Rinne es schaffen, wieder aus der Hölle herauszukommen? Und noch viel wichtiger ist die Frage: Was ist die wahre Bedeutung von Rinnes Anwesenheit in der Hölle?",
-    "releaseDate": "2008-10-24",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/vDIhpmZZcRDSBWQGd4e36tw8CZW.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1WCuIbszx4XNvaUrZIoBczC4MPp.jpg",
-    "voteAverage": 6.727,
-    "genreIds": [
-      16,
-      28,
-      14,
-      27
-    ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 135 (Suchbegriff: \"Hells Angels\")",
-    "cast": [
-      "Misato Fukuen",
-      "Daisuke Kishio",
-      "Hidenobu Kiuchi",
-      "Miyuki Sawashiro",
-      "Yui Kano"
-    ],
-    "director": [
-      "山川吉樹"
-    ],
-    "writer": [
-      "山川吉樹",
-      "Kazuyuki Fudeyasu"
-    ],
+    "tmdbId": null,
+    "title": "Hells Angels - Die Engel des Todes",
+    "originalTitle": null,
+    "overview": "Helden oder Rebellen, sie schlugen einen Weg durch Amerika, dessen Spur nie zu verwischen droht. Ihr gemeinsames Interesse für Motorräder & Freundschaft brachte sie zusammen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
+    "genreIds": [],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
     "slug": "hells",
-    "runtime": 118,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 55,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "A3zlZj6t4PE",
@@ -283746,43 +283689,33 @@
     "publishedAt": "2025-04-20T16:00:50Z",
     "channelName": "Bigtime",
     "channelId": "UCMo_16a109pQo75cZOtNObg",
-    "tmdbId": 271674,
-    "title": "Suite Française - Melodie der Liebe",
-    "originalTitle": "Suite Française",
-    "overview": "Die junge Lucille Angellier lebt während des Zweiten Weltkriegs im besetzten Frankreich. Da ihr Ehemann in den Krieg gezogen ist, wartet sie nun gemeinsam mit ihrer dominanten Schwiegermutter auf Nachricht von ihm. Doch ihr Leben wird gehörig durcheinander gewirbelt, als eines Tages mehrere Flüchtlinge aus Paris und wenig später auch eine Kompanie deutscher Soldaten in ihrem Dorf eintreffen. Da die Unterbringung letzterer den Einwohnern zukommt, sollen die Angelliers den deutschen Offizier Bruno von Falk  bei sich beherbergen. Dies gestaltet sich nur deswegen als heikel, weil Lucille gleichzeitig den flüchtigen Bauern Benoit versteckt hält, sondern auch, da sie sich im Laufe des Aufenthalts der Deutschen mehr und mehr zum kultivierten Bruno hingezogen fühlt, mit dem sie ihre Leidenschaft für Musik und das Klavierspiel teilt.",
-    "releaseDate": "2015-03-12",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/q5UOKbiIHjTGbgmLwLPbK28RpAT.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j82SfPOqas5rvHbAHAPq7OgaSir.jpg",
-    "voteAverage": 7.213,
+    "tmdbId": null,
+    "title": "Die Melodie der Liebe",
+    "originalTitle": null,
+    "overview": "Die Melodie der Liebe - Eine Französin wird als Assistentin für ein Weihnachtskonzert in Schloss Schönbrunn in Wien engagiert. Durch einen Fauxpas ist sie den Job aber beinahe schnell wieder los. Um ihre Schmach auszubügeln, übernimmt sie den Auftrag, einen Pianisten dazu zu überreden, nach Jahren wieder aufzutreten. Dieser wohnt in einem Bergdorf und entpuppt sich als charmanter Zeitgenosse. Die Melodie der Liebe (2018)",
+    "releaseDate": "2018-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      18,
-      10749,
-      10752
+      35,
+      10749
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "niedrig",
-    "hinweis": "Zuordnungswert 91 (Suchbegriff: \"Die Melodie der Liebe\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Michelle Williams",
-      "Kristin Scott Thomas",
-      "Matthias Schoenaerts",
-      "Sam Riley",
-      "Ruth Wilson"
+      "Barbara Cabrita",
+      "Lannick Gautry",
+      "Didier Flamand"
     ],
     "director": [
-      "Saul Dibb"
+      "Alexandre Laurent"
     ],
-    "writer": [
-      "Matt Charman",
-      "Saul Dibb"
-    ],
-    "fsk": "12",
+    "writer": [],
+    "fsk": null,
     "slug": "suite-francaise-melodie-der-liebe",
-    "runtime": 103,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 1171,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "nsjgoKbeHdg",
@@ -293732,43 +293665,26 @@
     "publishedAt": "2024-11-30T16:00:25Z",
     "channelName": "Boxoffice",
     "channelId": "UCTV_D_lkt6ZfPZgAuFO8ZcQ",
-    "tmdbId": 200502,
+    "tmdbId": null,
     "title": "Die Verführerin",
-    "originalTitle": "Une ravissante idiote",
-    "overview": "Spionagekomödie um ein Dokument der NATO-Flotte, verbunden mit einer quirligen Liebesgeschichte. Einfallsreiche, von Gags, Klamauk und Parodien lebende Unterhaltung.",
-    "releaseDate": "1964-03-12",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/3snrnkp9WWEWWFQNS6vT35SRXzp.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wbANEwUZBizSKhbOym1nHK0fDRP.jpg",
-    "voteAverage": 5.7,
+    "originalTitle": null,
+    "overview": "Ein entflohener Sträfling, der in der Limousine des Gouverneurskandidaten von New Mexico landet, wird zur heißen Sängerin und hinterlässt eine Spur von Männern in ihrem Kielwasser.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      35,
       10749
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 129 (Suchbegriff: \"Die Verführerin\")",
-    "cast": [
-      "Brigitte Bardot",
-      "Anthony Perkins",
-      "Grégoire Aslan",
-      "Jean-Marc Tennberg",
-      "Hans Verner"
-    ],
-    "director": [
-      "Édouard Molinaro"
-    ],
-    "writer": [
-      "André Tabet",
-      "François Billetdoux",
-      "Georges Tabet"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
     "slug": "die-verfuehrerin",
-    "runtime": 105,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 31,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "ZoS1uTPRPSU",
@@ -308930,37 +308846,26 @@
     "publishedAt": "2016-09-05T07:30:01Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 581373,
-    "title": "Caligula",
-    "originalTitle": "Caligula",
-    "overview": "Gladiatorenkämpfe bis zum Tod, Hinrichtungen und Schlammkämpfe sind sein Zeitvertreib. Er verfällt dem herrlichen Körper der schönen Lysia, die ihn töten soll - sich jedoch in ihn verliebt, als sie merkt, wie einsam, übersättigt und unglücklich der junge Imperator ist. Doch auch andere, dunkle Mächte aus seiner nächsten Umgebung trachten ihm nach dem Leben...",
-    "releaseDate": "2017-05-01",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/IQ29MGsBWJhwpjjlcNKSvaEV3K.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/usykZkrGrb1SFNDJ3Fbt3q24jDM.jpg",
-    "voteAverage": 5.3,
+    "tmdbId": null,
+    "title": "Caligula - Der Tyrann",
+    "originalTitle": null,
+    "overview": "Unter der Schreckens-Herrschaft des jungen Kaisers CALIGULA regieren ungezügelte Lust, Leichtsinn und Willkür das Römische Reich. CALIGULA ergötzt sich an den Kämpfen in der Arena, wo mächtige Löwen wehrlose Menschen töten. Gladiatorenkämpfe bis zum Tod, Hinrichtungen und Schlammkämpfe sind sein Zeitvertreib. Dem Wahnsinn nahe, träumt CALIGULA davon, sich der Weiblichkeit zu unterwerfen. Er verfällt dem herrlichen Körper der schönen Lysia, die ihn töten soll - sich jedoch in ihn verliebt, als sie merkt, wie einsam, übersättigt und unglücklich der junge Imperator ist.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      10402,
-      18
+      18,
+      36
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (4 Filme), Laufzeit passt zu keinem (Video 73 min) -- bitte prüfen · Zuordnungswert 98 (Suchbegriff: \"Caligula\")",
-    "cast": [
-      "Jan Van Elsacker",
-      "Caroline Meng",
-      "Sophie Junker",
-      "Florian Götz",
-      "Jean-François Lombard"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
     "director": [],
     "writer": [],
     "fsk": null,
     "slug": "caligula",
-    "runtime": 83,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 3,
-    "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
   },
   {
@@ -310029,44 +309934,28 @@
     "publishedAt": "2014-10-09T00:00:02Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 1065899,
+    "tmdbId": null,
     "title": "Brüderchen und Schwesterchen",
-    "originalTitle": "Brüderchen und Schwesterchen",
-    "overview": "Brüderchen und Schwesterchen müssen erkennen, das ihre Stiefmutter keinesfalls so bescheiden und liebevoll ist, wie sie sich zunächst gibt.",
-    "releaseDate": "2008-12-20",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/7edB52n8v67BwzFfxXi70nfWM1T.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5xnBlWrVwEb6UIRUf2LlaJUSXlt.jpg",
-    "voteAverage": 4.5,
+    "originalTitle": null,
+    "overview": "Brüderchen und Schwesterchen: Die Geschwister Schandai und Boldan fliehen vor ihrer bösen Stiefmutter, die eine Hexe ist und Boldan auf der Flucht in ein Reh verwandelt. Auch als später der König Schandai im Wald entdeckt, sich in sie verliebt und sie schließlich heiratet, bleibt der Bann über dem Geschwisterpaar bestehen. Wird die Hexe für immer triumphieren oder kann die Liebe der Beiden den Bann besiegen? Der Fernseh-Moderator Michael Schanze ist ein Multitalent. Seit über 30 Jahren ist der Showmaster, Entertainer, Musiker und Sänger der meistbeschäftigte Star des deutschen Fernsehens.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      10751,
-      10770,
-      14
+      10751
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (2 Filme) -- Laufzeit entschied: TMDB 58 min, Video 51 min · Zuordnungswert 121 (Suchbegriff: \"Brüderchen und Schwesterchen\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Odine Johne",
-      "Hans-Laurin Beyerling",
-      "Andrea Sawatzki",
-      "Christoph M. Ohrt",
-      "Lisa Altenpohl"
+      "Michael Schanze"
     ],
-    "director": [
-      "Wolfgang Eißler"
-    ],
-    "writer": [
-      "Gabriele Kreis",
-      "Wilhelm Grimm",
-      "Jacob Grimm"
-    ],
-    "fsk": "0",
+    "director": [],
+    "writer": [],
+    "fsk": null,
     "slug": "bruederchen-und-schwesterchen",
-    "runtime": 58,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 6,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "P_UOd4WiQ_E",
@@ -313990,44 +313879,28 @@
     "publishedAt": "2014-09-11T00:00:01Z",
     "channelName": "daredo TV",
     "channelId": "UCxXbH7GLYnpfwcmDxoKIN-g",
-    "tmdbId": 1066143,
+    "tmdbId": null,
     "title": "Rapunzel",
-    "originalTitle": "Rapunzel",
-    "overview": "Viele Jahre hält die böse Zauberin Rapunzel in einem Turm gefangen und gelangt als einzige hinauf – am langen Haar des Mädchens.",
-    "releaseDate": "2009-12-25",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pE30K0u3Ie1UiIfhnihXlBPeCST.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6fjScFNpWDgFOahJJoFR5dL8geK.jpg",
-    "voteAverage": 7,
+    "originalTitle": null,
+    "overview": "Das wunderschöne Mädchen Rapunzel wird von einer bösen Zauberin in einen Traum im Wald eingesperrt. Der Turm hat aber keine Tür, nur ein Fenster in großer Höhe. Um zu Rapunzel zu gelangen, muss sie ihre langen Haare herunterlassen, damit man daran hinaufklettern kann. Eines Tages hört ein junger Prinz den sanften Gesang von Rapunzel und entdeckt sie in ihrem Versteck. Sie verlieben sich und wollen fliehen. Der Zauberin bleibt das aber nicht verborgen - zornig verbannt sie Rapunzel und der Prinz erblindet.",
+    "releaseDate": "2012-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      10751,
-      10770,
-      14
+      10751
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Besetzung/Regie konnten nicht bestätigt werden -- bitte prüfen · Jahr weicht ab: erwartet 2012, TMDB 2009 · Zuordnungswert 99 (Suchbegriff: \"Rapunzel\")",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Suzanne von Borsody",
-      "Luisa Wietzorek",
-      "Jaime Krsto Ferkic",
-      "Boris Aljinovic",
-      "Antje Westermann"
+      "Ralf Steuernagel"
     ],
-    "director": [
-      "Bodo Fürneisen"
-    ],
-    "writer": [
-      "Nicolas Jacob",
-      "Olaf Winkler",
-      "Wilhelm Grimm"
-    ],
-    "fsk": "0",
+    "director": [],
+    "writer": [],
+    "fsk": null,
     "slug": "rapunzel-2",
-    "runtime": 58,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 5,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "q0gyb_KqG40",
@@ -315627,41 +315500,26 @@
     "publishedAt": "2026-07-09T17:00:17Z",
     "channelName": "Free Movies Deutschland",
     "channelId": "UCzEM7lABab3RcmVAZXbYhig",
-    "tmdbId": 472899,
+    "tmdbId": null,
     "title": "Tödliche Geheimnisse",
-    "originalTitle": "Tödliche Geheimnisse",
-    "overview": "Um einen Whistleblower zu interviewen, reist Journalistin Rommy Kirchhoff nach Brüssel. Paul Holthaus, Lobbyist im Auftrag des Agrarkonzerns Norgreen Life Inc., ist bereit, über die Hintergrundverhandlungen zu TTIP zu berichten, die er selbst maßgeblich beeinflusst hat. Kaum geht das brisante Interview los, wird Rommy unter einem Vorwand aus dem Hotelzimmer gelockt und bei ihrer Rückkehr überwältigt. Als sie wieder zu sich kommt, fehlt von dem Informanten und dessen Kontaktmann Arne Gentner jede Spur. Bei der rastlosen Suche nach Holthaus begegnet Rommy auch dessen Sohn Max, der in tiefer Trauer ist: Denn er musste soeben das Begräbnis seiner Mutter ganz alleine durchstehen. Jetzt erst wird Rommy klar, in eine Geschichte ungeahnten Ausmaßes geraten zu sein...",
-    "releaseDate": "2016-11-05",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/c9XHQBnx4fVelFGAlZODyXG8Kie.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/479WDOUFRgnmPgMlxQLknjCDEiP.jpg",
-    "voteAverage": 4.8,
+    "originalTitle": null,
+    "overview": "Eine studentische Protestbewegung formiert sich gegen den skrupellosen Großkonzern Sterling Axton, um den Abriss des historischen Coverly Hauses zu verhindern. Während die Spannungen auf dem Campus eskalieren, erschüttern mysteriöse Todesfälle im Umfeld der Aktivisten die Gemeinschaft. Die Studentin Kelly stößt bei den Nachforschungen zu einem brutalen Überfall auf ihren besten Freund auf ein mörderisches Netz aus Öko-Terrorismus und persönlicher Rache. Als geheime Daten den wahren Drahtzieher hinter den tödlichen Bombenanschlägen entlarven, beginnt ein dramatischer Wettlauf gegen die Zeit.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      10770,
       53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Zuordnungswert 121 (Suchbegriff: \"Tödliche Geheimnisse\")",
-    "cast": [
-      "Nina Kunzendorf",
-      "Anke Engelke",
-      "Katja Riemann",
-      "Oliver Masucci",
-      "Paula Beer"
-    ],
-    "director": [
-      "Sherry Hormann"
-    ],
-    "writer": [
-      "Florian Oeller"
-    ],
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
     "fsk": null,
     "slug": "toedliche-geheimnisse",
-    "runtime": 105,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 9,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "FdhMHxyFbDA",
@@ -315671,41 +315529,26 @@
     "publishedAt": "2026-06-13T16:00:33Z",
     "channelName": "Free Movies Deutschland",
     "channelId": "UCzEM7lABab3RcmVAZXbYhig",
-    "tmdbId": 56597,
+    "tmdbId": null,
     "title": "Bis zum letzten Atemzug",
-    "originalTitle": "Only the Valiant",
-    "overview": "Der Kavallerieoffizier Richard Lance wird von seinen Männern als hervorragender Soldat bewundert. Als er den jungen Offizier Holloway in einer selbstmörderischen Mission gegen die Apachen in den Tod schickt, verliert er das Vertrauen seiner Garnison. Jeder glaubt, dass er diesen Befehl aus Eifersucht gegeben hat, weil er die Tochter eines anderen Offiziers liebt. Auch diese wendet sich von ihm ab, als er zu erklären versucht, dass er nur die Anweisungen des Obersten befolgt hat. Mit einer tollkühnen Aktion versucht er nun seinen angekratzten Ruf wieder herzustellen...",
-    "releaseDate": "1951-04-13",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cKmvEYErf7GQgxgFoEPUY0cliZn.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mtbW3Yu3YsqTmilJNF5zbUG1lfU.jpg",
-    "voteAverage": 6.457,
+    "originalTitle": null,
+    "overview": "Nach einer verheerenden Nuklearkatastrophe an der westdeutschen Grenze kämpft ein verzweifelter Vater im verstrahlten Ödland um das nackte Überleben seiner zuckerkranken Tochter. Der Film erzählt die nervenaufreibende Geschichte dieses Mannes, der auf der Suche nach lebensrettendem Insulin gnadenlosen Plünderern und der permanenten, unsichtbaren Gefahr der radioaktiven Strahlung trotzt. Auf seinem gefährlichen Weg muss er riskante Tauschgeschäfte eingehen und völlig neue, alternative Wege finden, um die dringend benötigte Medizin herzustellen.",
+    "releaseDate": null,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
-      37
+      53
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "mittel",
-    "hinweis": "Mehrdeutiger Titel (2 Filme), Laufzeit passt zu keinem (Video 80 min) -- bitte prüfen · Zuordnungswert 129 (Suchbegriff: \"Bis zum letzten Atemzug\")",
-    "cast": [
-      "Gregory Peck",
-      "Barbara Payton",
-      "Ward Bond",
-      "Gig Young",
-      "Neville Brand"
-    ],
-    "director": [
-      "Gordon Douglas"
-    ],
-    "writer": [
-      "Edmund H. North",
-      "Harry Brown"
-    ],
-    "fsk": "16",
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
+    "cast": [],
+    "director": [],
+    "writer": [],
+    "fsk": null,
     "slug": "bis-zum-letzten-atemzug",
-    "runtime": 105,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
-    "voteCount": 46,
-    "stimmenStand": "2026-12-01"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "etG9PLlx4DM",
@@ -383466,40 +383309,28 @@
     "publishedAt": "2026-12-06T13:00:29Z",
     "channelName": "CiNENET Deutschland",
     "channelId": "UClyuw-OWE6taGFv0reZI6eQ",
-    "tmdbId": 152256,
-    "title": "Jesus von Nazareth",
-    "originalTitle": "The Passover Plot",
-    "overview": "Jesus von Nazareth plant sorgfältig seine eigene Kreuzigung — und die anschließende Auferstehung — um seine politische Position gegen die römische Besatzung Palästinas zu stärken.",
-    "releaseDate": "1976-10-29",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iT7CdYetTJB0qIyJXMkenzPbZQe.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uPjy35HAdPBummkJgVA3Q49LLfK.jpg",
-    "voteAverage": 4.7,
+    "tmdbId": null,
+    "title": "Jesus von Nazareth - Teil 1",
+    "originalTitle": null,
+    "overview": "Im von den Römern besetzten Judäa herrschen Unterdrückung, Armut und die Sehnsucht nach dem verheißenen Erlöser. Im kleinen Ort Nazareth empfängt die junge Maria durch den Erzengel Gabriel die wundersame Botschaft, dass sie den Sohn Gottes zur Welt bringen wird. Gemeinsam mit ihrem Verlobten Josef begibt sie sich auf die beschwerliche Reise nach Bethlehem, wo Jesus unter einem strahlenden Stern in einem einfachen Stall geboren wird. Doch die Nachricht von der Geburt eines neuen Königs versetzt den grausamen König Herodes in Panik und zwingt die junge Familie zur Flucht nach Ägypten.",
+    "releaseDate": "1977-01-01",
+    "posterUrl": null,
+    "backdropUrl": null,
+    "voteAverage": null,
     "genreIds": [
       18
     ],
-    "matchSource": "titel-fallback",
-    "matchConfidence": "hoch",
-    "runtime": 108,
-    "plausibel": "titel",
-    "plausibelVersion": 4,
+    "matchSource": "youtube",
+    "matchConfidence": "youtube",
+    "hinweis": "Falsche TMDB-Zuordnung entfernt (Prüfung 23.12.2026), Angaben aus dem Video",
     "cast": [
-      "Harry Andrews",
-      "Hugh Griffith",
-      "Zalman King",
-      "Donald Pleasence",
-      "Scott Wilson"
+      "Christopher Plummer"
     ],
-    "director": [
-      "Michael Campus"
-    ],
-    "writer": [
-      "Millard Cohan",
-      "Patricia Louisianna Knop"
-    ],
+    "director": [],
+    "writer": [],
     "fsk": null,
-    "voteCount": 6,
-    "stimmenStand": "2026-12-06",
-    "slug": "jesus-von-nazareth"
+    "slug": "jesus-von-nazareth",
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "ryNjU3GCMKw",

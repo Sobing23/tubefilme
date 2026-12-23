@@ -1318,7 +1318,12 @@ async function main() {
 
     // Beschreibung des bisherigen Eintrags merken: TMDB hat bei Nischentiteln
     // manchmal keine deutsche -- dann bleibt die bisherige stehen.
-    const alteBeschreibung = existingIdx !== -1 ? matched[existingIdx].overview : null;
+    // Hatte der Eintrag eine FALSCHE TMDB-Nummer, gehört auch die alte
+    // Beschreibung womöglich zum falschen Film -- dann nicht übernehmen.
+    // Die Adresse bleibt dagegen erhalten: Passt sie nicht mehr zum neuen
+    // Titel, legt build-site.js eine Weiterleitung an (seit 23.12.2026).
+    const alteBeschreibung = existingIdx !== -1 && !matched[existingIdx].tmdbId ? matched[existingIdx].overview : null;
+    const alterSlug = existingIdx !== -1 ? matched[existingIdx].slug : null;
     if (existingIdx !== -1) {
       tmdbIdToChannel.delete(matched[existingIdx].tmdbId);
       matched.splice(existingIdx, 1);
@@ -1333,6 +1338,7 @@ async function main() {
     if (alteBeschreibung && neuerEintrag && neuerEintrag.videoId === videoId && !neuerEintrag.overview) {
       neuerEintrag.overview = alteBeschreibung;
     }
+    if (alterSlug && neuerEintrag && neuerEintrag.videoId === videoId && !neuerEintrag.slug) neuerEintrag.slug = alterSlug;
     alreadyProcessed.add(videoId);
     if (quelle === "wikidata") {
       wikidataAngewendet++;

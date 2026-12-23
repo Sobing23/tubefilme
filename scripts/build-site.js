@@ -23,6 +23,7 @@ import path from "path";
 import crypto from "crypto";
 import { themenZuordnen } from "./lib/themen.js";
 import { listenAuswaehlen } from "./lib/listen.js";
+import { faktenVorbereiten, filmFakten, istBestaetigt } from "./lib/film-fakten.js";
 import { ladeWerbung, ladeManifest, aktuelleKampagne, sichereId } from "./lib/werbung.js";
 
 const FILME_PATH = "data/filme.json";
@@ -143,6 +144,10 @@ main.kategorie{max-width:1400px}
 .meta .label{color:var(--text-dim);font-size:13px}
 .meta a.person{color:inherit;text-decoration:underline;text-decoration-color:#555;text-underline-offset:3px}
 .meta a.person:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.wissen{background:var(--bg-card);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.wissen h2{font-size:15px;margin:0 0 8px}
+.meta .wissen p{margin:0 0 6px}
+.meta .wissen p:last-child{margin:0}
 .meta .melden{font-size:13px;color:var(--text-dim)}
 .meta .melden button{background:none;border:1px solid #3a3a3a;border-radius:6px;color:var(--text);padding:4px 10px;font:inherit;cursor:pointer}
 .meta .melden button:hover{border-color:var(--accent)}
@@ -815,6 +820,30 @@ function personText(p) {
   return saetze.join(" ");
 }
 
+// "Gut zu wissen" (seit 23.12.2026, scripts/lib/film-fakten.js): Fassung,
+// Einordnung, Drehbuch und weitere Filme derselben Personen.
+let FAKTEN = null;
+let VIDEOTEXTE = new Map(); // videoId -> Titel + Beschreibung
+async function faktenLaden(filme) {
+  for (const datei of await fs.readdir("data/raw")) {
+    if (!datei.endsWith(".json")) continue;
+    for (const v of JSON.parse(await fs.readFile(`data/raw/${datei}`, "utf-8"))) VIDEOTEXTE.set(v.videoId, `${v.title || ""} ${v.description || ""}`);
+  }
+  const genres = {};
+  for (const [id, name] of Object.entries(GENRES)) if (GENRE_SEITEN[name]) genres[id] = GENRE_SEITEN[name][1];
+  FAKTEN = faktenVorbereiten(filme, { note: gewichteteNote, genres });
+}
+function faktenBlock(m) {
+  if (!FAKTEN) return "";
+  const zeilen = filmFakten(m, FAKTEN, { bestaetigt: istBestaetigt(m, VIDEOTEXTE.get(m.videoId)) });
+  const teil = (t) => {
+    if (typeof t === "string") return escapeHtml(t);
+    if (t.film) return `<a class="person" href="/${FILM_DIR}/${t.film.slug}">${escapeHtml(t.film.title)}</a>`;
+    return KANAELE.has(t.kanal) ? `<a class="person" href="${kanalUrl(KANAELE.get(t.kanal))}">${escapeHtml(t.kanal)}</a>` : escapeHtml(t.kanal);
+  };
+  return `<section class="wissen"><h2>Gut zu wissen</h2>${zeilen.map((z) => `<p><span class="label">${z.label}:</span> ${z.teile.map(teil).join("")}</p>`).join("")}</section>`;
+}
+
 function filmSeite(m, aehnliche) {
   const jahr = jahrVon(m);
   const genres = genreNamen(m.genreIds);
@@ -941,7 +970,8 @@ ${kopfbereich()}
     ${m.director && m.director.length ? `<p><span class="label">Regie:</span> ${personenLinks(m.director)}</p>` : ""}
     ${THEMEN_JE_FILM.has(m.videoId) ? `<p><span class="label">Themen:</span> ${THEMEN_JE_FILM.get(m.videoId).map((t) => `<a class="person" href="/thema/${t.slug}">${escapeHtml(t.name)}</a>`).join(", ")}</p>` : ""}
     ${m.originalTitle && m.originalTitle !== m.title ? `<p><span class="label">Originaltitel:</span> ${escapeHtml(m.originalTitle)}</p>` : ""}
-    <p><span class="label">Quelle:</span> ${KANAELE.has(m.channelName) ? `<a class="person" href="${kanalUrl(KANAELE.get(m.channelName))}">${escapeHtml(m.channelName)}</a>` : escapeHtml(m.channelName)} auf YouTube${hochgeladen ? `, dort seit ${escapeHtml(hochgeladen)}` : ""}</p>
+    ${nichtVerfuegbar ? "" : faktenBlock(m)}
+    ${nichtVerfuegbar ? `<p><span class="label">Quelle:</span> ${KANAELE.has(m.channelName) ? `<a class="person" href="${kanalUrl(KANAELE.get(m.channelName))}">${escapeHtml(m.channelName)}</a>` : escapeHtml(m.channelName)} auf YouTube${hochgeladen ? `, dort seit ${escapeHtml(hochgeladen)}` : ""}</p>` : ""}
     <p class="melden"><button type="button" data-film="${escapeHtml(m.title)}" data-video="${escapeHtml(m.videoId)}" onclick="fehlerMelden(this)">Fehler melden</button> <span>Falscher Film, falsches Poster, keine deutsche Tonspur?</span></p>
   </div>
 
@@ -2844,6 +2874,7 @@ async function main() {
   // Personenseiten festlegen, bevor die Filmseiten gebaut werden -- die
   // Namen auf den Filmseiten verlinken auf sie (personenLinks)
   notenMittelSetzen(filme.filter((m) => m.verfuegbar !== false && !m.titelUnsicher));
+  await faktenLaden(filme);
   PERSONEN = personenErmitteln(filme);
   THEMEN = themenErmitteln(filme);
   LISTEN = listenErmitteln(filme);
