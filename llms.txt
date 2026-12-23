@@ -1,6 +1,6 @@
 # tubefilme
 
-> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.588 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 23.12.2026, täglich aktualisiert.
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.586 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 23.12.2026, täglich aktualisiert.
 
 Wichtige Fakten:
 
@@ -18,10 +18,10 @@ Wichtige Fakten:
 
 ## Genres
 
-- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.883 Filme
-- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.806 Filme
-- [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.677 Filme
-- [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.526 Filme
+- [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.882 Filme
+- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.805 Filme
+- [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.675 Filme
+- [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.525 Filme
 - [Horrorfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/horrorfilme): 1.323 Filme
 - [Liebesfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/liebesfilme): 1.034 Filme
 - [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 806 Filme
@@ -30,10 +30,10 @@ Wichtige Fakten:
 - [Western kostenlos auf YouTube](https://www.tubefilme.de/genre/western): 621 Filme
 - [Science-Fiction-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/science-fiction-filme): 608 Filme
 - [Familienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/familienfilme): 597 Filme
-- [Fantasyfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/fantasyfilme): 455 Filme
+- [Fantasyfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/fantasyfilme): 456 Filme
 - [Mysteryfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/mysteryfilme): 454 Filme
-- [Kriegsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/kriegsfilme): 310 Filme
-- [Historienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/historienfilme): 265 Filme
+- [Kriegsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/kriegsfilme): 309 Filme
+- [Historienfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/historienfilme): 264 Filme
 - [Musikfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/musikfilme): 140 Filme
 - [Animationsfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/animationsfilme): 131 Filme
 
@@ -49,8 +49,8 @@ Wichtige Fakten:
 - [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 539 Filme
 - [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 639 Filme
 - [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.243 Filme
-- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.375 Filme
-- [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 861 Filme
+- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.373 Filme
+- [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 860 Filme
 
 ## Themen
 
@@ -64,7 +64,7 @@ Wichtige Fakten:
 - [Stummfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/stummfilme): 73 Filme
 - [Zombiefilme kostenlos auf YouTube](https://www.tubefilme.de/thema/zombiefilme): 108 Filme
 - [Haifilme kostenlos auf YouTube](https://www.tubefilme.de/thema/haifilme): 51 Filme
-- [Agentenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/agentenfilme): 54 Filme
+- [Agentenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/agentenfilme): 53 Filme
 - [Heimatfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/heimatfilme): 36 Filme
 - [Christliche Filme kostenlos auf YouTube](https://www.tubefilme.de/thema/christliche-filme): 62 Filme
 - [Hunde- und Pferdefilme kostenlos auf YouTube](https://www.tubefilme.de/thema/hunde-und-pferdefilme): 44 Filme
@@ -79,7 +79,7 @@ Wichtige Fakten:
 - [Weltraumfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weltraumfilme): 58 Filme
 - [Zeitreisefilme kostenlos auf YouTube](https://www.tubefilme.de/thema/zeitreisefilme): 22 Filme
 - [Endzeitfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/endzeitfilme): 33 Filme
-- [Filme über den Zweiten Weltkrieg kostenlos auf YouTube](https://www.tubefilme.de/thema/filme-ueber-den-zweiten-weltkrieg): 160 Filme
+- [Filme über den Zweiten Weltkrieg kostenlos auf YouTube](https://www.tubefilme.de/thema/filme-ueber-den-zweiten-weltkrieg): 159 Filme
 - [Mafia- und Gangsterfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/mafia-und-gangsterfilme): 205 Filme
 - [Ritter- und Wikingerfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/ritter-und-wikingerfilme): 41 Filme
 - [Musikfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/musikfilme): 137 Filme
@@ -125,7 +125,7 @@ Wichtige Fakten:
 - [All Time Classic Movies](https://www.tubefilme.de/kanal/all-time-classic-movies): 242 Filme
 - [Dzango](https://www.tubefilme.de/kanal/dzango): 235 Filme
 - [Artflix](https://www.tubefilme.de/kanal/artflix): 216 Filme
-- [daredo TV](https://www.tubefilme.de/kanal/daredo-tv): 215 Filme
+- [daredo TV](https://www.tubefilme.de/kanal/daredo-tv): 214 Filme
 - [DEFA Filmwelt](https://www.tubefilme.de/kanal/defa-filmwelt): 202 Filme
 - [Moviedome](https://www.tubefilme.de/kanal/moviedome): 194 Filme
 - [myMOVIE](https://www.tubefilme.de/kanal/mymovie): 155 Filme
@@ -140,8 +140,8 @@ Wichtige Fakten:
 - [Boxoffice](https://www.tubefilme.de/kanal/boxoffice): 98 Filme
 - [wocomoMOVIES](https://www.tubefilme.de/kanal/wocomomovies): 97 Filme
 - [Comfy Movies](https://www.tubefilme.de/kanal/comfy-movies): 96 Filme
-- [Movies Select](https://www.tubefilme.de/kanal/movies-select): 94 Filme
 - [Free Movies Deutschland](https://www.tubefilme.de/kanal/free-movies-deutschland): 93 Filme
+- [Movies Select](https://www.tubefilme.de/kanal/movies-select): 93 Filme
 - [Absolute Action](https://www.tubefilme.de/kanal/absolute-action): 92 Filme
 - [Making Legends](https://www.tubefilme.de/kanal/making-legends): 92 Filme
 - [Retroflix](https://www.tubefilme.de/kanal/retroflix): 92 Filme

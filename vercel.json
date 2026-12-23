@@ -2239,7 +2239,7 @@
     },
     {
       "source": "/film/requiem",
-      "destination": "/film/taken-requiem-2",
+      "destination": "/film/taken-requiem",
       "permanent": true
     },
     {
@@ -2445,6 +2445,16 @@
     {
       "source": "/film/der-fluch",
       "destination": "/film/leprechaun-3-toedliches-spiel-in-las-vegas",
+      "permanent": true
+    },
+    {
+      "source": "/film/vera-2",
+      "destination": "/film/vera",
+      "permanent": true
+    },
+    {
+      "source": "/film/taken-requiem-2",
+      "destination": "/film/taken-requiem",
       "permanent": true
     }
   ]

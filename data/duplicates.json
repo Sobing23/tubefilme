@@ -134230,5 +134230,21 @@
     "tmdbId": null,
     "title": "Foxtrap",
     "hinweis": "bei YouTube nicht mehr abspielbar (geloescht), durch anderen Upload ersetzt"
+  },
+  {
+    "videoId": "5o2EoNrfX-s",
+    "youtubeTitle": "Vera (2022) | Ganzer Film [Deutsch]",
+    "channelName": "daredo TV",
+    "tmdbId": 775953,
+    "title": "Vera",
+    "bereitsVorhandenAufKanal": "Heimatkino"
+  },
+  {
+    "videoId": "MwoHJTqZ01U",
+    "youtubeTitle": "Ein VATER kennt keine GNADE: Taken: Requiem | BRUTALER Action Thriller Deutsch",
+    "channelName": "Movies Select",
+    "tmdbId": 1117379,
+    "title": "Taken: Requiem",
+    "bereitsVorhandenAufKanal": "Dzango"
   }
 ]
