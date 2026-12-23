@@ -3064,5 +3064,12 @@
     "zielSlug": "bloodline-der-killer",
     "seit": "2026-12-23",
     "grund": "Titel geändert"
+  },
+  {
+    "von": "us-sniper-2",
+    "zielVideoId": "Jhk1xZD_guk",
+    "zielSlug": "us-seal-team",
+    "seit": "2026-12-23",
+    "grund": "Zuordnung korrigiert, Film schon vorhanden"
   }
 ]
