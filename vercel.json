@@ -1599,7 +1599,7 @@
     },
     {
       "source": "/film/film",
-      "destination": "/film/my-father-is-a-hero",
+      "destination": "/film/jet-li-is-the-hero",
       "permanent": true
     },
     {
@@ -1950,6 +1950,501 @@
     {
       "source": "/film/us-sniper-2",
       "destination": "/film/us-seal-team",
+      "permanent": true
+    },
+    {
+      "source": "/film/trouble-chaos-auf-vier-pfoten",
+      "destination": "/film/trouble",
+      "permanent": true
+    },
+    {
+      "source": "/film/alte-freunde",
+      "destination": "/film/la-primavera-della-mia-vita",
+      "permanent": true
+    },
+    {
+      "source": "/film/die-hoffnung-stirbt-zuletzt",
+      "destination": "/film/die-hoffnung-stirbt-zuerst",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-mann-aus-stahl",
+      "destination": "/film/wer-hat-hier-recht",
+      "permanent": true
+    },
+    {
+      "source": "/film/lederstrumpf",
+      "destination": "/film/der-letzte-mohikaner-4",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-letzte-mohikaner",
+      "destination": "/film/der-letzte-mohikaner-4",
+      "permanent": true
+    },
+    {
+      "source": "/film/zombie-warz",
+      "destination": "/film/dead-genesis",
+      "permanent": true
+    },
+    {
+      "source": "/film/20-000-meilen-unter-dem-meer",
+      "destination": "/film/30-000-meilen-unter-dem-meer",
+      "permanent": true
+    },
+    {
+      "source": "/film/warrior-queen",
+      "destination": "/film/hundra",
+      "permanent": true
+    },
+    {
+      "source": "/film/south-central-in-den-strassen-von-l-a",
+      "destination": "/film/auf-den-strassen-von-l-a",
+      "permanent": true
+    },
+    {
+      "source": "/film/light-speed",
+      "destination": "/film/lightspeed",
+      "permanent": true
+    },
+    {
+      "source": "/film/terror-house",
+      "destination": "/film/the-terror-schloss-des-schreckens",
+      "permanent": true
+    },
+    {
+      "source": "/film/das-letzte-haus-links",
+      "destination": "/film/das-grauen-kommt-nachts",
+      "permanent": true
+    },
+    {
+      "source": "/film/moby-dick",
+      "destination": "/film/2010-moby-dick",
+      "permanent": true
+    },
+    {
+      "source": "/film/dr-jekyll-und-mr-hyde",
+      "destination": "/film/die-geschichte-des-dr-jekyll-mr-hyde",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-dieb-von-bagdad",
+      "destination": "/film/der-dieb-von-bagdad-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/do-not-disturb-4",
+      "destination": "/film/new-terminal-hotel",
+      "permanent": true
+    },
+    {
+      "source": "/film/do-not-disturb-3",
+      "destination": "/film/new-terminal-hotel",
+      "permanent": true
+    },
+    {
+      "source": "/film/alien-terminator",
+      "destination": "/film/die-nacht-der-aliens",
+      "permanent": true
+    },
+    {
+      "source": "/film/gamera-guardian-of-the-universe",
+      "destination": "/film/abraxas-retter-des-universums",
+      "permanent": true
+    },
+    {
+      "source": "/film/a-wish-for-christmas-ein-verzaubertes-fest",
+      "destination": "/film/wish-for-christmas-glaube-an-weihnachten",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-spruces-and-the-pines",
+      "destination": "/film/der-weihnachtsstern",
+      "permanent": true
+    },
+    {
+      "source": "/film/air-terror-killerjagd-ueber-dem-pazifik",
+      "destination": "/film/11-14",
+      "permanent": true
+    },
+    {
+      "source": "/film/neighbours",
+      "destination": "/film/nachbarn",
+      "permanent": true
+    },
+    {
+      "source": "/film/abducted",
+      "destination": "/film/gedemuetigt-in-ketten-nackt-und-hilflos",
+      "permanent": true
+    },
+    {
+      "source": "/film/paradox",
+      "destination": "/film/paradox-kill-zone-bangkok",
+      "permanent": true
+    },
+    {
+      "source": "/film/ride",
+      "destination": "/film/ride-fahr-um-dein-leben",
+      "permanent": true
+    },
+    {
+      "source": "/film/eine-wueste-bescherung",
+      "destination": "/film/heimkehr-der-liebe-das-weihnachtswunder-von-st-nicholas",
+      "permanent": true
+    },
+    {
+      "source": "/film/cowboy",
+      "destination": "/film/bleigewitter-antreten-zum-beten",
+      "permanent": true
+    },
+    {
+      "source": "/film/black-nightfall",
+      "destination": "/film/nightfall-anrufe-aus-dem-jenseits",
+      "permanent": true
+    },
+    {
+      "source": "/film/die-liebe-wird-dich-finden-in-charm",
+      "destination": "/film/love-finds-you-in-valentine-in-der-heimat-wohnt-das-glueck",
+      "permanent": true
+    },
+    {
+      "source": "/film/caprona-das-vergessene-land",
+      "destination": "/film/caprona-das-vergessene-land-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/lassies-groesstes-abenteuer",
+      "destination": "/film/lassie-und-die-goldgraeber",
+      "permanent": true
+    },
+    {
+      "source": "/film/eine-hochzeit-zu-weihnachten",
+      "destination": "/film/a-christmas-wedding",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-rattenfaenger-von-hameln",
+      "destination": "/film/der-rattenfaenger-von-hameln-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/stadt-in-angst",
+      "destination": "/film/die-wilde-meute",
+      "permanent": true
+    },
+    {
+      "source": "/film/a-christmas-love-story-3",
+      "destination": "/film/a-christmas-love-story",
+      "permanent": true
+    },
+    {
+      "source": "/film/chaos-unterm-weihnachtsbaum",
+      "destination": "/film/weihnachten-mit-der-familie",
+      "permanent": true
+    },
+    {
+      "source": "/film/die-piratenkoenigin",
+      "destination": "/film/tiger-der-meere",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-preis-der-freiheit",
+      "destination": "/film/einer-gegen-rom",
+      "permanent": true
+    },
+    {
+      "source": "/film/zwischen-zwei-frauen",
+      "destination": "/film/eine-scheidung-zum-verlieben",
+      "permanent": true
+    },
+    {
+      "source": "/film/frozen-etwas-hat-ueberlebt",
+      "destination": "/film/frozen-eiskalter-abgrund",
+      "permanent": true
+    },
+    {
+      "source": "/film/urlaubsflug-auf-die-insel-des-grauens",
+      "destination": "/film/the-presence-besessen-von-dir",
+      "permanent": true
+    },
+    {
+      "source": "/film/blutige-rache",
+      "destination": "/film/django-den-colt-an-der-kehle",
+      "permanent": true
+    },
+    {
+      "source": "/film/eine-monstroese-krankheit",
+      "destination": "/film/leprechaun-3-toedliches-spiel-in-las-vegas",
+      "permanent": true
+    },
+    {
+      "source": "/film/das-phantom-der-oper-2",
+      "destination": "/film/das-phantom-der-oper",
+      "permanent": true
+    },
+    {
+      "source": "/film/robin-hood-ein-leben-fuer-richard-loewenherz",
+      "destination": "/film/robin-hood-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/julius-caesar-3",
+      "destination": "/film/julius-caesar-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/jeremy-sisto-christopher-walken-in-julius-caesar",
+      "destination": "/film/julius-caesar-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/julius-caesar-5",
+      "destination": "/film/julius-caesar-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/rumpelstilzchen-3",
+      "destination": "/film/rumpelstilzchen",
+      "permanent": true
+    },
+    {
+      "source": "/film/400-will-kill-you",
+      "destination": "/film/das-ouija-experiment-4-dead-in-the-woods",
+      "permanent": true
+    },
+    {
+      "source": "/film/dark-desire",
+      "destination": "/film/dark-secrets",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-hidden-das-unsagbar-boese",
+      "destination": "/film/the-hidden",
+      "permanent": true
+    },
+    {
+      "source": "/film/vision-der-dunkelheit",
+      "destination": "/film/bad-dreams-daemonen-der-nacht",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-other-wife",
+      "destination": "/film/rosamunde-pilcher-die-andere-frau-teil-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/romance-xxx",
+      "destination": "/film/der-erbe",
+      "permanent": true
+    },
+    {
+      "source": "/film/requiem",
+      "destination": "/film/taken-requiem-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/lost-girls-verloren-in-der-dunkelheit",
+      "destination": "/film/buried-alive-back-for-revenge",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-poison-rose-dunkle-vergangenheit",
+      "destination": "/film/dunkle-vergangenheit-das-geheimnis-von-nizza",
+      "permanent": true
+    },
+    {
+      "source": "/film/das-ouija-experiment-4-dead-in-the-woods-2",
+      "destination": "/film/das-ouija-experiment-4-dead-in-the-woods",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-erbe-3",
+      "destination": "/film/der-erbe",
+      "permanent": true
+    },
+    {
+      "source": "/film/vera-3",
+      "destination": "/film/vera",
+      "permanent": true
+    },
+    {
+      "source": "/film/4k",
+      "destination": "/film/tutti-per-1-1-per-tutti",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-dry",
+      "destination": "/film/siccita",
+      "permanent": true
+    },
+    {
+      "source": "/film/les-miserables",
+      "destination": "/film/die-elenden",
+      "permanent": true
+    },
+    {
+      "source": "/film/im-wendekreis-des-soeldners",
+      "destination": "/film/tornado",
+      "permanent": true
+    },
+    {
+      "source": "/film/eltern",
+      "destination": "/film/pfui-teufel-daddy-ist-ein-kannibale",
+      "permanent": true
+    },
+    {
+      "source": "/film/20-000-meilen-unter-dem-meer-2",
+      "destination": "/film/20000-meilen-unter-dem-meer",
+      "permanent": true
+    },
+    {
+      "source": "/film/charlie-chaplin",
+      "destination": "/film/charlie-chaplins-carmen-parodie",
+      "permanent": true
+    },
+    {
+      "source": "/film/love-is-blind",
+      "destination": "/film/love-is-blind-auf-den-zweiten-blick",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-unbekannte",
+      "destination": "/film/toedliches-versteck",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-soeldner",
+      "destination": "/film/moerderischer-tausch",
+      "permanent": true
+    },
+    {
+      "source": "/film/ein-ungleiches-paar",
+      "destination": "/film/laws-of-attraction",
+      "permanent": true
+    },
+    {
+      "source": "/film/godzilla-zerstoerer-der-welt",
+      "destination": "/film/die-klasse-von-1999",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-superbulle-jagt-den-paten",
+      "destination": "/film/convoy-busters",
+      "permanent": true
+    },
+    {
+      "source": "/film/death-factory",
+      "destination": "/film/necrophobic",
+      "permanent": true
+    },
+    {
+      "source": "/film/das-wachsfigurenkabinett",
+      "destination": "/film/das-wachsfigurenkabinett-des-grauens",
+      "permanent": true
+    },
+    {
+      "source": "/film/die-rache-des-wikingers",
+      "destination": "/film/die-rache-des-wikingers-4-der-weisse-wikinger",
+      "permanent": true
+    },
+    {
+      "source": "/film/dr-jekyll-und-mr-hyde-2",
+      "destination": "/film/the-strange-case-of-dr-jekyll-and-mr-hyde",
+      "permanent": true
+    },
+    {
+      "source": "/film/el-lobo-der-wolf",
+      "destination": "/film/zorro-reitet-wieder",
+      "permanent": true
+    },
+    {
+      "source": "/film/anhedonia",
+      "destination": "/film/anhedonia-narzissmus-als-narkose",
+      "permanent": true
+    },
+    {
+      "source": "/film/strings",
+      "destination": "/film/bravetown",
+      "permanent": true
+    },
+    {
+      "source": "/film/john-carpenter-s-vampires-los-muertos",
+      "destination": "/film/john-carpenters-vampire",
+      "permanent": true
+    },
+    {
+      "source": "/film/my-father-is-a-hero",
+      "destination": "/film/jet-li-is-the-hero",
+      "permanent": true
+    },
+    {
+      "source": "/film/carambola",
+      "destination": "/film/vier-faeuste-schlagen-wieder-zu",
+      "permanent": true
+    },
+    {
+      "source": "/film/die-brut-des-boesen",
+      "destination": "/film/embryo",
+      "permanent": true
+    },
+    {
+      "source": "/film/dogs-of-hell",
+      "destination": "/film/chupacabra-dogs-of-hell",
+      "permanent": true
+    },
+    {
+      "source": "/film/miracle-man",
+      "destination": "/film/mein-zauberhafter-bruder",
+      "permanent": true
+    },
+    {
+      "source": "/film/easy-virtue",
+      "destination": "/film/leichtlebig",
+      "permanent": true
+    },
+    {
+      "source": "/film/dementia",
+      "destination": "/film/dementia-gefaehrliche-erinnerung",
+      "permanent": true
+    },
+    {
+      "source": "/film/open-season",
+      "destination": "/film/open-season-jagdzeit",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-guardians",
+      "destination": "/film/guardians-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/gantz-spiel-um-dein-leben",
+      "destination": "/film/gantz-die-ultimative-antwort",
+      "permanent": true
+    },
+    {
+      "source": "/film/das-rattennest",
+      "destination": "/film/rattennest",
+      "permanent": true
+    },
+    {
+      "source": "/film/agnes",
+      "destination": "/film/agnes-engel-im-feuer",
+      "permanent": true
+    },
+    {
+      "source": "/film/fest-im-sattel",
+      "destination": "/film/mit-buechse-und-lasso",
+      "permanent": true
+    },
+    {
+      "source": "/film/yes-chef",
+      "destination": "/film/boiling-point-die-bombe-tickt",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-fluch",
+      "destination": "/film/leprechaun-3-toedliches-spiel-in-las-vegas",
       "permanent": true
     }
   ]

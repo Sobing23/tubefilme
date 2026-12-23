@@ -12082,5 +12082,95 @@
     "title": "Moses",
     "tmdbId": 2526,
     "channelName": "CiNENET Deutschland"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Doppelt: derselbe Film wie w2NDf58Mf14",
+    "videoId": "LyrbqqKiCDo",
+    "youtubeTitle": "Rumpelstilzchen (2010) [Kinder] | Film (deutsch)",
+    "title": "Rumpelstilzchen",
+    "tmdbId": null,
+    "channelName": "daredo TV"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Doppelt: derselbe Film wie pWGSjDYqt0E",
+    "videoId": "dMzm_UYBmC0",
+    "youtubeTitle": "Julius Caesar | Ganzer Film HD 1080p Historienfilm | Jeremy Sisto",
+    "title": "Julius Caesar",
+    "tmdbId": 802077,
+    "channelName": "Kino Deutsch"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "unter 40 Minuten und bei TMDB nicht gefunden -- kein Spielfilm",
+    "videoId": "BT0eTnlwE9Q",
+    "youtubeTitle": "Angustia (2010) [Thriller] | ganzer Film (deutsch) ᴴᴰ",
+    "title": "Angustia",
+    "tmdbId": null,
+    "channelName": "CiNENET Deutschland"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "unter 40 Minuten und bei TMDB nicht gefunden -- kein Spielfilm",
+    "videoId": "YYEXU1Lt27U",
+    "youtubeTitle": "Thrill Ride",
+    "title": "Thrill Ride",
+    "tmdbId": null,
+    "channelName": "CiNENET Deutschland"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "unter 40 Minuten und bei TMDB nicht gefunden -- kein Spielfilm",
+    "videoId": "YzxyumRUjtE",
+    "youtubeTitle": "Frau Holle",
+    "title": "Frau Holle",
+    "tmdbId": null,
+    "channelName": "CiNENET Deutschland"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "unter 40 Minuten und bei TMDB nicht gefunden -- kein Spielfilm",
+    "videoId": "Bo2RAaSAiw8",
+    "youtubeTitle": "Forgive Me, Father | Drama | Ganzer Film Deutsch | Deutschland 1966",
+    "title": "Forgive Me, Father",
+    "tmdbId": null,
+    "channelName": "Stash auf Deutsch"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Doppelt: derselbe Film wie pWGSjDYqt0E",
+    "videoId": "IdZLDixrGQ4",
+    "youtubeTitle": "Jeremy Sisto & Christopher Walken in: Julius Caesar | Ganzer Historienfilm Deutsch HD",
+    "title": "Jeremy Sisto & Christopher Walken in: Julius Caesar",
+    "tmdbId": null,
+    "channelName": "Movie360"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Terry's Show: italienische Fassung, kein deutscher Film",
+    "videoId": "CqypHLeNsfg",
+    "youtubeTitle": "Terry's Show | Il prezzo di un quadro falso | Film Completo HD",
+    "title": "Terry's Show",
+    "tmdbId": 955752,
+    "channelName": "Movie360"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Doppelt: derselbe Film wie pWGSjDYqt0E",
+    "videoId": "h7l4tbqs6x0",
+    "youtubeTitle": "Julius Caesar | Ganzer Film auf Deutsch HD | Mit Richard Harris & Christopher Walken",
+    "title": "Julius Caesar",
+    "tmdbId": null,
+    "channelName": "Westernfilme auf Deutsch"
   }
 ]

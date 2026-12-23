@@ -2571,7 +2571,7 @@
   {
     "von": "film",
     "zielVideoId": "iGGk97eT384",
-    "zielSlug": "my-father-is-a-hero",
+    "zielSlug": "jet-li-is-the-hero",
     "seit": "2026-11-12",
     "grund": "Titel geändert"
   },
@@ -3383,7 +3383,7 @@
   {
     "von": "eine-monstroese-krankheit",
     "zielVideoId": "o-L3-v5iRVo",
-    "zielSlug": "der-fluch",
+    "zielSlug": "leprechaun-3-toedliches-spiel-in-las-vegas",
     "seit": "2026-12-23",
     "grund": "Zuordnung korrigiert, Film schon vorhanden"
   },
@@ -3489,6 +3489,279 @@
     "von": "the-poison-rose-dunkle-vergangenheit",
     "zielVideoId": "pt2S2Bs3Rzc",
     "zielSlug": "dunkle-vergangenheit-das-geheimnis-von-nizza",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "das-ouija-experiment-4-dead-in-the-woods-2",
+    "zielVideoId": "qyLFBt6sIeo",
+    "zielSlug": "das-ouija-experiment-4-dead-in-the-woods",
+    "seit": "2026-12-23",
+    "grund": "zusammengeführt"
+  },
+  {
+    "von": "der-erbe-3",
+    "zielVideoId": "9BthcLF-3lk",
+    "zielSlug": "der-erbe",
+    "seit": "2026-12-23",
+    "grund": "zusammengeführt"
+  },
+  {
+    "von": "vera-3",
+    "zielVideoId": "NX7EQWljMg0",
+    "zielSlug": "vera",
+    "seit": "2026-12-23",
+    "grund": "zusammengeführt"
+  },
+  {
+    "von": "4k",
+    "zielVideoId": "X71hDQfWDck",
+    "zielSlug": "tutti-per-1-1-per-tutti",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "the-dry",
+    "zielVideoId": "IBtGShJxmws",
+    "zielSlug": "siccita",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "les-miserables",
+    "zielVideoId": "XyrSoG1z07E",
+    "zielSlug": "die-elenden",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "im-wendekreis-des-soeldners",
+    "zielVideoId": "e54jm0zk1c4",
+    "zielSlug": "tornado",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "eltern",
+    "zielVideoId": "6ZT7lNMroto",
+    "zielSlug": "pfui-teufel-daddy-ist-ein-kannibale",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "20-000-meilen-unter-dem-meer-2",
+    "zielVideoId": "AKnyzFFDFS4",
+    "zielSlug": "20000-meilen-unter-dem-meer",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "charlie-chaplin",
+    "zielVideoId": "rcgSCIHAJ_U",
+    "zielSlug": "charlie-chaplins-carmen-parodie",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "love-is-blind",
+    "zielVideoId": "nC2_HXVv9a8",
+    "zielSlug": "love-is-blind-auf-den-zweiten-blick",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "der-unbekannte",
+    "zielVideoId": "PLbj8GPaHak",
+    "zielSlug": "toedliches-versteck",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "der-soeldner",
+    "zielVideoId": "mZQrD0Ojz7I",
+    "zielSlug": "moerderischer-tausch",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "ein-ungleiches-paar",
+    "zielVideoId": "0CiXDgz2MW8",
+    "zielSlug": "laws-of-attraction",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "godzilla-zerstoerer-der-welt",
+    "zielVideoId": "Sfeph3_-Y4U",
+    "zielSlug": "die-klasse-von-1999",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "der-superbulle-jagt-den-paten",
+    "zielVideoId": "PTAEzpJioag",
+    "zielSlug": "convoy-busters",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "death-factory",
+    "zielVideoId": "96XxaktLNgk",
+    "zielSlug": "necrophobic",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "das-wachsfigurenkabinett",
+    "zielVideoId": "x9VjJOgebZg",
+    "zielSlug": "das-wachsfigurenkabinett-des-grauens",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "die-rache-des-wikingers",
+    "zielVideoId": "99FvWYI6CzY",
+    "zielSlug": "die-rache-des-wikingers-4-der-weisse-wikinger",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "dr-jekyll-und-mr-hyde-2",
+    "zielVideoId": "uvicT3VrTXg",
+    "zielSlug": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "el-lobo-der-wolf",
+    "zielVideoId": "7tIMZmcpJMg",
+    "zielSlug": "zorro-reitet-wieder",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "anhedonia",
+    "zielVideoId": "QX5n8xXOPY0",
+    "zielSlug": "anhedonia-narzissmus-als-narkose",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "strings",
+    "zielVideoId": "OaLB7R5D5gY",
+    "zielSlug": "bravetown",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "john-carpenter-s-vampires-los-muertos",
+    "zielVideoId": "0IMDsHyif_k",
+    "zielSlug": "john-carpenters-vampire",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "my-father-is-a-hero",
+    "zielVideoId": "iGGk97eT384",
+    "zielSlug": "jet-li-is-the-hero",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "carambola",
+    "zielVideoId": "02SKR4zkIR0",
+    "zielSlug": "vier-faeuste-schlagen-wieder-zu",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "die-brut-des-boesen",
+    "zielVideoId": "LL9Y1cCOpCo",
+    "zielSlug": "embryo",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "dogs-of-hell",
+    "zielVideoId": "gu13WvJ8z_E",
+    "zielSlug": "chupacabra-dogs-of-hell",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "miracle-man",
+    "zielVideoId": "xIDC9F-AxEE",
+    "zielSlug": "mein-zauberhafter-bruder",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "easy-virtue",
+    "zielVideoId": "vQ1110sQCa8",
+    "zielSlug": "leichtlebig",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "dementia",
+    "zielVideoId": "mdEDEflQpUo",
+    "zielSlug": "dementia-gefaehrliche-erinnerung",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "open-season",
+    "zielVideoId": "iE_Ba8jnAmU",
+    "zielSlug": "open-season-jagdzeit",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "the-guardians",
+    "zielVideoId": "C0ASIeejuBA",
+    "zielSlug": "guardians-2",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "gantz-spiel-um-dein-leben",
+    "zielVideoId": "h58XaBDhtW4",
+    "zielSlug": "gantz-die-ultimative-antwort",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "das-rattennest",
+    "zielVideoId": "XSTFC1RQfHM",
+    "zielSlug": "rattennest",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "agnes",
+    "zielVideoId": "ZJVyi09tEOw",
+    "zielSlug": "agnes-engel-im-feuer",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "fest-im-sattel",
+    "zielVideoId": "Y9b7hJdDmos",
+    "zielSlug": "mit-buechse-und-lasso",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "yes-chef",
+    "zielVideoId": "VNN5sucK7-M",
+    "zielSlug": "boiling-point-die-bombe-tickt",
+    "seit": "2026-12-23",
+    "grund": "Titel geändert"
+  },
+  {
+    "von": "der-fluch",
+    "zielVideoId": "o-L3-v5iRVo",
+    "zielSlug": "leprechaun-3-toedliches-spiel-in-las-vegas",
     "seit": "2026-12-23",
     "grund": "Titel geändert"
   }
