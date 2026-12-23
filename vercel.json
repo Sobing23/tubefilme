@@ -1134,7 +1134,7 @@
     },
     {
       "source": "/film/die-melodie-der-liebe-2",
-      "destination": "/film/die-melodie-der-liebe",
+      "destination": "/film/die-melodie-der-liebe-3",
       "permanent": true
     },
     {
@@ -1504,7 +1504,7 @@
     },
     {
       "source": "/film/romantische-geschichte-ueber-verlust-hoffnung-neue-liebe-die",
-      "destination": "/film/die-melodie-der-liebe",
+      "destination": "/film/die-melodie-der-liebe-3",
       "permanent": true
     },
     {
@@ -1730,6 +1730,221 @@
     {
       "source": "/film/the-adventures-of-jurassic-pet-return-to-the-wild",
       "destination": "/film/the-adventures-of-jurassic-pet-return-to-the-wild-3",
+      "permanent": true
+    },
+    {
+      "source": "/film/american-sniper",
+      "destination": "/film/us-seal-team",
+      "permanent": true
+    },
+    {
+      "source": "/film/fright-night",
+      "destination": "/film/dementia-13",
+      "permanent": true
+    },
+    {
+      "source": "/film/american-fighter",
+      "destination": "/film/american-eagle",
+      "permanent": true
+    },
+    {
+      "source": "/film/julius-caesar",
+      "destination": "/film/julius-caesar-der-tyrann-von-rom",
+      "permanent": true
+    },
+    {
+      "source": "/film/shark-attack-3-megalodon",
+      "destination": "/film/jurassic-shark-3",
+      "permanent": true
+    },
+    {
+      "source": "/film/off-the-grid-ausser-kontrolle",
+      "destination": "/film/off-the-grid-wie-weit-wuerdest-du-gehen",
+      "permanent": true
+    },
+    {
+      "source": "/film/versunkene-welt",
+      "destination": "/film/die-verlorene-welt",
+      "permanent": true
+    },
+    {
+      "source": "/film/zombieworld",
+      "destination": "/film/zombieworld-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/a-family",
+      "destination": "/film/the-family-fuerchte-deine-naechsten",
+      "permanent": true
+    },
+    {
+      "source": "/film/die-schatzinsel",
+      "destination": "/film/pirates-of-treasure-island",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-geheimagent",
+      "destination": "/film/geheimagent",
+      "permanent": true
+    },
+    {
+      "source": "/film/the-curse-of-rosalie",
+      "destination": "/film/the-harbinger-traeume-des-grauens",
+      "permanent": true
+    },
+    {
+      "source": "/film/broken",
+      "destination": "/film/broken-keiner-kann-dich-retten",
+      "permanent": true
+    },
+    {
+      "source": "/film/monster-aus-der-galaxis",
+      "destination": "/film/biohazard-patient-zero",
+      "permanent": true
+    },
+    {
+      "source": "/film/buffalo-bill-der-weisse-indianer",
+      "destination": "/film/buffalo-bill-und-der-indianerhaeuptling",
+      "permanent": true
+    },
+    {
+      "source": "/film/ohne-dollar-keinen-sarg",
+      "destination": "/film/lanky-fellow-der-einsame-raecher",
+      "permanent": true
+    },
+    {
+      "source": "/film/blood-and-sand",
+      "destination": "/film/blut-und-sand",
+      "permanent": true
+    },
+    {
+      "source": "/film/11-blumen",
+      "destination": "/film/11-11-11-das-omen-kehrt-zurueck",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-weisse-reiter",
+      "destination": "/film/lone-ranger-die-legende",
+      "permanent": true
+    },
+    {
+      "source": "/film/schuld-und-suehne-2",
+      "destination": "/film/silent-justice-selbstjustiz",
+      "permanent": true
+    },
+    {
+      "source": "/film/robinson-crusoe-2",
+      "destination": "/film/mr-robinson-crusoe",
+      "permanent": true
+    },
+    {
+      "source": "/film/vergebung",
+      "destination": "/film/forgiven",
+      "permanent": true
+    },
+    {
+      "source": "/film/lion-of-the-desert",
+      "destination": "/film/beyond-justice-eiskalte-rache",
+      "permanent": true
+    },
+    {
+      "source": "/film/im-rausch-der-sinne",
+      "destination": "/film/bitterer-whisky",
+      "permanent": true
+    },
+    {
+      "source": "/film/revenge",
+      "destination": "/film/diamant-des-grauens",
+      "permanent": true
+    },
+    {
+      "source": "/film/duke",
+      "destination": "/film/ein-hund-namens-duke",
+      "permanent": true
+    },
+    {
+      "source": "/film/teufelsreiter-von-texas",
+      "destination": "/film/feud-of-the-range",
+      "permanent": true
+    },
+    {
+      "source": "/film/der-mann-im-sattel",
+      "destination": "/film/mann-im-sattel",
+      "permanent": true
+    },
+    {
+      "source": "/film/die-melodie-der-liebe",
+      "destination": "/film/die-melodie-der-liebe-3",
+      "permanent": true
+    },
+    {
+      "source": "/film/caligula",
+      "destination": "/film/caligula-der-tyrann",
+      "permanent": true
+    },
+    {
+      "source": "/film/galaxy-hunter",
+      "destination": "/film/space-ranger",
+      "permanent": true
+    },
+    {
+      "source": "/film/autumn-of-the-living-dead",
+      "destination": "/film/rosamunde-pilcher-vier-jahreszeiten",
+      "permanent": true
+    },
+    {
+      "source": "/film/hells",
+      "destination": "/film/hells-angels-die-engel-des-todes",
+      "permanent": true
+    },
+    {
+      "source": "/film/suite-francaise-melodie-der-liebe",
+      "destination": "/film/die-melodie-der-liebe-3",
+      "permanent": true
+    },
+    {
+      "source": "/film/jesus-von-nazareth",
+      "destination": "/film/jesus-von-nazareth-teil-1",
+      "permanent": true
+    },
+    {
+      "source": "/film/once-upon-a-time-in-china",
+      "destination": "/film/once-upon-a-time-in-china-5-dr-wong-gegen-die-piraten",
+      "permanent": true
+    },
+    {
+      "source": "/film/keine-zeit-fuer-heldentum",
+      "destination": "/film/der-letzte-wagen",
+      "permanent": true
+    },
+    {
+      "source": "/film/scotland-yard-greift-ein",
+      "destination": "/film/der-mieter",
+      "permanent": true
+    },
+    {
+      "source": "/film/komplizen",
+      "destination": "/film/where-s-the-money",
+      "permanent": true
+    },
+    {
+      "source": "/film/fuenf-pennies",
+      "destination": "/film/the-gene-krupa-story",
+      "permanent": true
+    },
+    {
+      "source": "/film/raigyo-toedliche-ekstase",
+      "destination": "/film/summer-temptations-2",
+      "permanent": true
+    },
+    {
+      "source": "/film/malombra",
+      "destination": "/film/malombra-perversionen-einer-toten",
+      "permanent": true
+    },
+    {
+      "source": "/film/bloodlines",
+      "destination": "/film/bloodline-der-killer",
       "permanent": true
     }
   ]

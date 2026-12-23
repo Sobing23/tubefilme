@@ -12072,5 +12072,15 @@
     "title": "Doppeltes Herzklopfen: 2x Lilly Schönauer",
     "tmdbId": null,
     "channelName": "Retrospective Deutschland"
+  },
+  {
+    "datum": "2026-12-23",
+    "quelle": "filme.json",
+    "grund": "von Hand aussortiert: Moses Teil 3: einzelner 32-Minuten-Teil einer Fernsehserie",
+    "videoId": "7FbTnj8Gu14",
+    "youtubeTitle": "Moses (Teil 3)",
+    "title": "Moses",
+    "tmdbId": 2526,
+    "channelName": "CiNENET Deutschland"
   }
 ]

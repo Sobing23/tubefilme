@@ -7000,16 +7000,6 @@
     "totSeit": "2026-11-27"
   },
   {
-    "videoId": "kGyyn_Tr8cU",
-    "title": "Im Schatten der Geister",
-    "channelName": "NEORA",
-    "tmdbId": null,
-    "grund": "geloescht",
-    "detail": "Video nicht mehr abrufbar",
-    "geprueftAm": "2026-12-23",
-    "totSeit": "2026-12-04"
-  },
-  {
     "videoId": "uf4siFu8elU",
     "title": "Borderline",
     "channelName": "NEORA",
@@ -7688,5 +7678,15 @@
     "detail": "Einbetten vom Kanal untersagt",
     "geprueftAm": "2026-12-23",
     "totSeit": "2026-12-21"
+  },
+  {
+    "videoId": "aJHxxu8buZs",
+    "title": "Kleiner starker Panda",
+    "channelName": "Kixi - Familienfilme",
+    "tmdbId": 65714,
+    "grund": "nicht_einbettbar",
+    "detail": "Einbetten vom Kanal untersagt",
+    "geprueftAm": "2026-12-23",
+    "totSeit": "2026-12-23"
   }
 ]

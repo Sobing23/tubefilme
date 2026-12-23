@@ -98,6 +98,10 @@ main.kategorie{max-width:1400px}
 .meta .label{color:var(--text-dim);font-size:13px}
 .meta a.person{color:inherit;text-decoration:underline;text-decoration-color:#555;text-underline-offset:3px}
 .meta a.person:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.wissen{background:var(--bg-card);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.wissen h2{font-size:15px;margin:0 0 8px}
+.meta .wissen p{margin:0 0 6px}
+.meta .wissen p:last-child{margin:0}
 .meta .melden{font-size:13px;color:var(--text-dim)}
 .meta .melden button{background:none;border:1px solid #3a3a3a;border-radius:6px;color:var(--text);padding:4px 10px;font:inherit;cursor:pointer}
 .meta .melden button:hover{border-color:var(--accent)}
