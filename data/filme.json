@@ -226328,7 +226328,7 @@
     "slug": "sappho",
     "kopfzeileGeprueft": true,
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-14"
   },
   {
@@ -226415,7 +226415,7 @@
     "slug": "silhouettes",
     "kopfzeileGeprueft": true,
     "verfuegbar": false,
-    "nichtVerfuegbarGrund": "nicht_oeffentlich",
+    "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-12-21"
   },
   {
@@ -391901,5 +391901,50 @@
     "voteCount": 293,
     "stimmenStand": "2026-12-23",
     "slug": "spurlos-ein-sturm-wird-kommen"
+  },
+  {
+    "videoId": "VrH4_OcwySQ",
+    "youtubeTitle": "The Christmas Planner - David Hasselhoff in einem superlustigen Weihnachtsfilm! - Ganzer Film",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/VrH4_OcwySQ/hqdefault.jpg",
+    "duration": "PT1H31M55S",
+    "publishedAt": "2026-12-24T08:00:38Z",
+    "channelName": "Moviedome",
+    "channelId": "UCh4JH8axA_jUjB8YoRnm0cg",
+    "tmdbId": 150709,
+    "title": "Christmas Planner - Was für eine Bescherung!",
+    "originalTitle": "The Christmas Consultant",
+    "overview": "Weihnachten steht vor der Tür, aber die beiden ’’Workaholics’’ Maya Fletcher (Caroline Rhea) und ihr Mann Jack (Barclay Hope) sind weit davon entfernt, in Weihnachtsstimmung zu kommen. Dabei hat doch Maya ihre und Jacks Eltern zum Weihnachstabend eingeladen und außerdem noch einen wichtigen Kunden, der ein richtiges amerikanisches Weihnachtfest erleben möchte. Als Lösung aller Probleme bietet sich nur ein Christmas Planner (David Hasselhoff) an, aber es muss natürlich der Beste seines Fachs sein. Einem unvergesslichen Weihnachtsfest steht also nichts mehr im Wege – wenn nicht doch noch etwas dazwischen kommt…",
+    "releaseDate": "2013-10-01",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/14P1UTZBeAt4LyRBzMP7nuijjcq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/52vgDGXnoVm1HGrZACa6cWV3xcW.jpg",
+    "voteAverage": 4.6,
+    "genreIds": [
+      35,
+      10770
+    ],
+    "matchSource": "titel-fallback",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "David Hasselhoff",
+      "Caroline Rhea",
+      "Barclay Hope",
+      "Jess McLeod",
+      "Eliza Faria"
+    ],
+    "director": [
+      "John Bradshaw"
+    ],
+    "writer": [
+      "Brian Sawyer",
+      "Gregg Rossen"
+    ],
+    "fsk": "0",
+    "voteCount": 16,
+    "stimmenStand": "2026-12-24",
+    "slug": "christmas-planner-was-fuer-eine-bescherung"
   }
 ]

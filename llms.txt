@@ -1,6 +1,6 @@
 # tubefilme
 
-> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.586 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 23.12.2026, täglich aktualisiert.
+> tubefilme.de ist ein Verzeichnis kostenloser YouTube-Filme auf Deutsch: 8.587 ganze Spielfilme, die auf YouTube frei und mit deutschem Ton zu sehen sind. Jede Filmseite bettet das YouTube-Video ein und nennt Inhaltsangabe, Besetzung, Regie, Laufzeit, Genre, FSK-Freigabe und Bewertung. Kein Konto, kein Abo. Stand: 24.12.2026, täglich aktualisiert.
 
 Wichtige Fakten:
 
@@ -19,12 +19,12 @@ Wichtige Fakten:
 ## Genres
 
 - [Dramen kostenlos auf YouTube](https://www.tubefilme.de/genre/dramen): 2.882 Filme
-- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.805 Filme
+- [Komödien kostenlos auf YouTube](https://www.tubefilme.de/genre/komoedien): 1.806 Filme
 - [Thriller kostenlos auf YouTube](https://www.tubefilme.de/genre/thriller): 1.675 Filme
 - [Actionfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/actionfilme): 1.525 Filme
 - [Horrorfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/horrorfilme): 1.323 Filme
 - [Liebesfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/liebesfilme): 1.034 Filme
-- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 806 Filme
+- [TV-Filme kostenlos auf YouTube](https://www.tubefilme.de/genre/tv-filme): 807 Filme
 - [Krimis kostenlos auf YouTube](https://www.tubefilme.de/genre/krimis): 788 Filme
 - [Abenteuerfilme kostenlos auf YouTube](https://www.tubefilme.de/genre/abenteuerfilme): 776 Filme
 - [Western kostenlos auf YouTube](https://www.tubefilme.de/genre/western): 621 Filme
@@ -49,13 +49,13 @@ Wichtige Fakten:
 - [Filme der 1980er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1980er): 539 Filme
 - [Filme der 1990er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/1990er): 639 Filme
 - [Filme der 2000er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2000er): 1.243 Filme
-- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.373 Filme
+- [Filme der 2010er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2010er): 2.374 Filme
 - [Filme der 2020er-Jahre kostenlos auf YouTube](https://www.tubefilme.de/jahrzehnt/2020er): 860 Filme
 
 ## Themen
 
 - [Halloween- und Gruselfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/halloween-filme): 198 Filme
-- [Weihnachtsfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weihnachtsfilme): 277 Filme
+- [Weihnachtsfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/weihnachtsfilme): 278 Filme
 - [Italowestern kostenlos auf YouTube](https://www.tubefilme.de/thema/italowestern): 180 Filme
 - [Märchenfilme kostenlos auf YouTube](https://www.tubefilme.de/thema/maerchenfilme): 47 Filme
 - [DEFA-Filme kostenlos auf YouTube](https://www.tubefilme.de/thema/defa-filme): 202 Filme
@@ -127,7 +127,7 @@ Wichtige Fakten:
 - [Artflix](https://www.tubefilme.de/kanal/artflix): 216 Filme
 - [daredo TV](https://www.tubefilme.de/kanal/daredo-tv): 214 Filme
 - [DEFA Filmwelt](https://www.tubefilme.de/kanal/defa-filmwelt): 202 Filme
-- [Moviedome](https://www.tubefilme.de/kanal/moviedome): 194 Filme
+- [Moviedome](https://www.tubefilme.de/kanal/moviedome): 195 Filme
 - [myMOVIE](https://www.tubefilme.de/kanal/mymovie): 155 Filme
 - [Planet Movies](https://www.tubefilme.de/kanal/planet-movies): 154 Filme
 - [Bigtime](https://www.tubefilme.de/kanal/bigtime): 147 Filme
@@ -371,6 +371,7 @@ Wichtige Fakten:
 - [Ida Galli](https://www.tubefilme.de/person/ida-galli): 10 Filme
 - [Jeff Bridges](https://www.tubefilme.de/person/jeff-bridges): 10 Filme
 - [Jim Wynorski](https://www.tubefilme.de/person/jim-wynorski): 10 Filme
+- [John Bradshaw](https://www.tubefilme.de/person/john-bradshaw): 10 Filme
 - [John Malkovich](https://www.tubefilme.de/person/john-malkovich): 10 Filme
 - [Karen Black](https://www.tubefilme.de/person/karen-black): 10 Filme
 - [Kim Coates](https://www.tubefilme.de/person/kim-coates): 10 Filme
@@ -437,7 +438,6 @@ Wichtige Fakten:
 - [Jack Nicholson](https://www.tubefilme.de/person/jack-nicholson): 9 Filme
 - [Jason London](https://www.tubefilme.de/person/jason-london): 9 Filme
 - [Jeff Cameron](https://www.tubefilme.de/person/jeff-cameron): 9 Filme
-- [John Bradshaw](https://www.tubefilme.de/person/john-bradshaw): 9 Filme
 - [John Turturro](https://www.tubefilme.de/person/john-turturro): 9 Filme
 - [Kevin Sorbo](https://www.tubefilme.de/person/kevin-sorbo): 9 Filme
 - [Larry Semon](https://www.tubefilme.de/person/larry-semon): 9 Filme
