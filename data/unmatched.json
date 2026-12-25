@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "videoId": "hL1s35obsRk",
+    "youtubeTitle": "Kurz vor seinem Tod verfluchte er dieses Gefängnis | HORRORFILM",
+    "suchbegriff": "Kurz vor seinem Tod verfluchte er dieses Gefängnis",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"The Gates\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 109450,
+      "title": "The Gates - Verpackte Welt",
+      "release_date": "2008-02-26"
+    }
+  },
+  {
+    "videoId": "myK9lOli0Ss",
+    "youtubeTitle": "Nach wahrer Begebenheit: Whistleblower - In gefährlicher Mission – Ganzer Actionfilm kostenlos in HD",
+    "suchbegriff": "Whistleblower",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Suchbegriff \"Whistleblower\" ohne Jahr/Besetzung -- Rest des Titels (\"nach wahrer begebenheit gefahrlicher mission\") fehlt im Treffer",
+    "tmdbTopKandidat": {
+      "id": 1675931,
+      "title": "Whistleblower",
+      "release_date": "2026-05-08"
+    }
+  },
+  {
+    "videoId": "h4sTKArY5Qg",
+    "youtubeTitle": "😱 Die Marsstation wird zur tödlichen Falle! Horror auf dem Roten Planeten!",
+    "suchbegriff": "Die Marsstation wird zur tödlichen Falle! Horror auf dem Roten Planeten!",
+    "erwartetesJahr": null,
+    "grund": "Ein-Wort-Titel \"Interplanetary\" aus der Beschreibung ohne Jahr/Besetzung",
+    "tmdbTopKandidat": {
+      "id": 61706,
+      "title": "Interplanetary",
+      "release_date": "2009-09-28"
+    }
+  },
+  {
+    "videoId": "2ZhjXDIbjlg",
+    "youtubeTitle": "👹Sakrileg - Stell' dich deiner Angst! | Horror | Ganzer Film Deutsch",
+    "suchbegriff": "Sakrileg - Stell' dich deiner Angst!",
+    "erwartetesJahr": null,
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert 39)",
+    "tmdbTopKandidat": {
+      "id": 674528,
+      "title": "Sakrileg",
+      "release_date": "2020-03-06"
+    }
+  },
+  {
+    "videoId": "j7E3ebZHNWk",
+    "youtubeTitle": "Das Weihnachtschaos - One Christmas Eve (2014) | Ganzer Film auf Deutsch",
+    "suchbegriff": "Das Weihnachtschaos - One Christmas Eve",
+    "erwartetesJahr": "2014",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "vHAvYI0xpho",
+    "youtubeTitle": "Ein Engel zu Weihnachten (2012) [Weihnachtsfilm] [Drama] | mit Kevin Sorbo & Della Reese | Deutsch",
+    "suchbegriff": "Ein Engel zu Weihnachten",
+    "erwartetesJahr": "2012",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "O3vjymLthzo",
+    "youtubeTitle": "😧🎬 Keine Frau Wird Bei Dieser Spannenden Handlung Wegsehen Können! | Ganzer Film auf Deutsch",
+    "suchbegriff": "Keine Frau Wird Bei Dieser Spannenden Handlung Wegsehen Können!",
+    "erwartetesJahr": null,
+    "grund": "Titel aus der Beschreibung exakt, aber Laufzeit passt nicht (TMDB 95/4 min, Video 83 min)",
+    "tmdbTopKandidat": {
+      "id": 59996,
+      "title": "Cold Heart",
+      "release_date": "2001-02-10"
+    }
+  },
+  {
+    "videoId": "ngBB559BAts",
+    "youtubeTitle": "Das Wunder von San Francisco (1980) [Drama] | Musik & Neubeginn | Ganzer Film auf Deutsch",
+    "suchbegriff": "Das Wunder von San Francisco",
+    "erwartetesJahr": "1980",
+    "grund": "kein TMDB-Treffer",
+    "tmdbTopKandidat": null
+  },
+  {
+    "videoId": "O7-Q4a3DyXk",
+    "youtubeTitle": "Die Weihnachtsshow (1958) [Musik] | Bob Hope & Bing Crosby | Ganzer Film auf Deutsch",
+    "suchbegriff": "Die Weihnachtsshow",
+    "erwartetesJahr": "1958",
+    "grund": "Kein ausreichend plausibler Treffer (bester Wert -2)",
+    "tmdbTopKandidat": {
+      "id": 48874,
+      "title": "Freds Weihnachtsshow",
+      "release_date": "1994-11-24"
+    }
+  },
+  {
+    "videoId": "XoqauTHz3G0",
+    "youtubeTitle": "Wenn du nicht mehr an die Liebe glaubst – bis das Schicksal zuschlägt | Lilly Schönauer",
+    "suchbegriff": "Wenn du nicht mehr an die Liebe glaubst – bis das Schicksal zuschlägt",
+    "erwartetesJahr": null,
+    "grund": "Schwache Übereinstimmung (Wert 66) ohne Bestätigung durch Titel, Jahr oder Besetzung",
+    "tmdbTopKandidat": {
+      "id": 494300,
+      "title": "Lilly Schönauer - Weiberhaushalt",
+      "release_date": "2013-12-23"
+    }
+  }
+]

@@ -33327,7 +33327,7 @@
     "plausibel": "titel",
     "runtime": 93,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 7,
     "stimmenStand": "2026-12-01"
   },
@@ -75236,7 +75236,7 @@
     "plausibel": "besetzung",
     "runtime": 90,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 5,
     "stimmenStand": "2026-12-01"
   },
@@ -119258,7 +119258,7 @@
     "plausibel": "titel",
     "runtime": 89,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -160912,7 +160912,10 @@
     "writer": [],
     "fsk": null,
     "slug": "agatha-christie-s-zeugin-der-anklage",
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-25"
   },
   {
     "videoId": "0NVeQBAU0LQ",
@@ -189648,7 +189651,7 @@
     "plausibel": "titel",
     "runtime": 97,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube",
@@ -190195,7 +190198,7 @@
     "plausibel": "titel",
     "runtime": 85,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -190778,7 +190781,7 @@
     "plausibel": "titel",
     "runtime": 20,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -197618,7 +197621,7 @@
     "plausibel": "titel",
     "runtime": 93,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 3,
     "stimmenStand": "2026-12-01"
   },
@@ -197793,7 +197796,7 @@
     "plausibel": "titel",
     "runtime": 0,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 3,
     "stimmenStand": "2026-12-01"
   },
@@ -199043,7 +199046,7 @@
     "originalTitle": "Der Ochsenkrieg",
     "overview": "Zwei benachbarte Landesherren geraten über Weiderechte im Berchtesgadener Land in einen verbitterten Streit, der auch nicht vor der Liebe derer beider Kinder haltzumachen scheint.",
     "releaseDate": "1943-01-16",
-    "posterUrl": null,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mRta3e7E676uO1N81TcIsDq0e4v.jpg",
     "backdropUrl": null,
     "voteAverage": 8,
     "genreIds": [
@@ -199071,7 +199074,6 @@
     "plausibel": "titel",
     "runtime": 0,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01"
   },
@@ -199202,7 +199204,7 @@
     "plausibel": "titel",
     "runtime": 0,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -199337,7 +199339,7 @@
     "plausibel": "titel",
     "runtime": 98,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 3,
     "stimmenStand": "2026-12-01"
   },
@@ -199825,7 +199827,7 @@
     "plausibel": "titel",
     "runtime": 0,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01"
   },
@@ -203530,7 +203532,7 @@
     "slug": "eastside",
     "runtime": 94,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -210237,7 +210239,7 @@
     "plausibel": "titel",
     "runtime": 15,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 4,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -210406,7 +210408,7 @@
     "plausibel": "titel",
     "runtime": 22,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -212855,7 +212857,7 @@
     "originalTitle": "Die goldene Brücke",
     "overview": "Die goldene Brücke ist ein deutscher Spielfilm von Paul Verhoeven aus dem Jahr 1956 in Schwarzweiß",
     "releaseDate": "1956-05-30",
-    "posterUrl": null,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2x3pIE1iq4icjfulzNddAuhMoxE.jpg",
     "backdropUrl": null,
     "voteAverage": 6,
     "genreIds": [
@@ -212879,7 +212881,6 @@
     "plausibel": "titel",
     "runtime": 0,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01"
   },
@@ -213316,7 +213317,7 @@
     "plausibel": "titel",
     "runtime": 78,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -213757,7 +213758,7 @@
     "plausibel": "titel",
     "runtime": 80,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -213804,7 +213805,7 @@
     "plausibel": "titel",
     "runtime": 96,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 4,
     "stimmenStand": "2026-12-01"
   },
@@ -215540,7 +215541,7 @@
     "plausibel": "titel",
     "runtime": 0,
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 3,
     "stimmenStand": "2026-12-01"
   },
@@ -217988,9 +217989,9 @@
     "nichtVerfuegbarSeit": "2026-12-08"
   },
   {
-    "videoId": "y_u0Bs0wE7o",
-    "youtubeTitle": "🎬 Er verliert alles und steht vor der schwersten Entscheidung seines Lebens! | Ganzer Film",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/y_u0Bs0wE7o/hqdefault.jpg",
+    "videoId": "624x6loBQNQ",
+    "youtubeTitle": "🍿 Ein PACKENDER FILM mit Spannung bis zum Schluss! | Komplett auf Deutsch",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/624x6loBQNQ/hqdefault.jpg",
     "duration": "PT1H19M19S",
     "publishedAt": "2026-06-09T14:00:20Z",
     "channelName": "KinoWelt Deutsch",
@@ -218025,10 +218026,7 @@
     "plausibelVersion": 4,
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube",
-    "verfuegbar": false,
-    "nichtVerfuegbarGrund": "geloescht",
-    "nichtVerfuegbarSeit": "2026-12-08"
+    "overviewQuelle": "youtube"
   },
   {
     "videoId": "773vx9cGUSk",
@@ -219478,7 +219476,7 @@
     "runtime": 120,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -220335,7 +220333,10 @@
     "fsk": null,
     "slug": "2-live-and-die",
     "kopfzeileGeprueft": true,
-    "angabenQuelle": "youtube"
+    "angabenQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-25"
   },
   {
     "videoId": "5-MzTf41wHM",
@@ -223390,7 +223391,7 @@
     "runtime": 97,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -227088,7 +227089,10 @@
     "plausibelVersion": 4,
     "voteCount": 12,
     "stimmenStand": "2026-12-01",
-    "overviewQuelle": "youtube"
+    "overviewQuelle": "youtube",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-25"
   },
   {
     "videoId": "9rnJ7MirNbE",
@@ -237623,7 +237627,7 @@
     ],
     "fsk": null,
     "slug": "don-t-ask-don-t-tell",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 4,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -250860,12 +250864,12 @@
     "stimmenStand": "2026-12-01"
   },
   {
-    "videoId": "e-etF33aegw",
-    "youtubeTitle": "Pluto - Ein Schutzengel auf vier Pfoten (Hundefilm auf Deutsch • ganzer Familienfilm)",
-    "youtubeThumbnail": "https://i.ytimg.com/vi/e-etF33aegw/hqdefault.jpg",
+    "videoId": "ENZQRtLA8wI",
+    "youtubeTitle": "Pluto - Ein Schutzengel auf vier Pfoten (FAMILIENDRAMA ganzer Film auf Deutsch, Drama Filme)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/ENZQRtLA8wI/hqdefault.jpg",
     "duration": "PT1H27M26S",
     "publishedAt": "2026-08-26T13:30:08Z",
-    "channelName": "Nanoki",
+    "channelName": "FABELLA",
     "channelId": "UCn8xSBNGvaaU20JCJBuVPlQ",
     "tmdbId": 470205,
     "title": "Pluto - Ein Schutzengel auf vier Pfoten",
@@ -254067,7 +254071,7 @@
     ],
     "fsk": null,
     "slug": "das-haus-am-watt",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -266589,7 +266593,7 @@
     "originalTitle": "Bissige Hunde",
     "overview": "Ein Banküberfall in einer Kleinstadt. Der Polizist Arved Minks findet heraus, daß der umstellte Bankräuber sein eigener Sohn ist. Doch um ihn zu befreien, braucht Arved in dieser Nacht ein Wunder.",
     "releaseDate": "2012-07-05",
-    "posterUrl": null,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8jNfdGvX5KLNrxbGAdegCpAUVUQ.jpg",
     "backdropUrl": null,
     "voteAverage": 6.5,
     "genreIds": [],
@@ -266613,7 +266617,6 @@
     "runtime": 90,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01"
   },
@@ -266791,7 +266794,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -268350,7 +268353,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01"
   },
@@ -268382,7 +268385,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01"
   },
@@ -268427,7 +268430,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -268462,7 +268465,7 @@
     "runtime": 46,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -270448,7 +270451,7 @@
     "runtime": 120,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -274274,7 +274277,7 @@
     "runtime": 84,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube",
@@ -274964,7 +274967,7 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-11-03",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -276488,7 +276491,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -276852,7 +276855,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -290406,7 +290409,7 @@
     "runtime": 99,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 3,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -292366,7 +292369,7 @@
     "runtime": 82,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -293385,7 +293388,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01"
   },
@@ -298860,7 +298863,7 @@
     "runtime": 84,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -299836,7 +299839,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -299878,7 +299881,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -300105,7 +300108,7 @@
     "runtime": 93,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -300518,7 +300521,7 @@
     "originalTitle": "Ich kann nicht länger schweigen",
     "overview": "Ich kann nicht länger schweigen ist ein deutsches Filmdrama von Hans-Joachim Wiedermann",
     "releaseDate": "1962-01-12",
-    "posterUrl": null,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/VFWUMdvMr25u72tPOlzmpcZ4Ep.jpg",
     "backdropUrl": null,
     "voteAverage": 9,
     "genreIds": [],
@@ -300542,7 +300545,6 @@
     "runtime": 84,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -301306,7 +301308,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -301425,7 +301427,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -304912,7 +304914,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01"
   },
@@ -305395,7 +305397,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01"
   },
@@ -306185,7 +306187,7 @@
     "runtime": 90,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -306742,7 +306744,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -308553,7 +308555,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01"
   },
@@ -308636,7 +308638,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -310575,7 +310577,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 3,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -310988,7 +310990,7 @@
     "runtime": 0,
     "plausibel": "titel",
     "plausibelVersion": 4,
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 4,
     "stimmenStand": "2026-12-01"
   },
@@ -311600,7 +311602,7 @@
     ],
     "fsk": "16",
     "slug": "bier-anschlag-auf-das-oktoberfest",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01"
   },
@@ -318136,7 +318138,7 @@
     "verfuegbar": false,
     "nichtVerfuegbarGrund": "geloescht",
     "nichtVerfuegbarSeit": "2026-11-06",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01"
   },
@@ -324816,7 +324818,7 @@
     ],
     "fsk": "12",
     "slug": "ein-mord-liegt-auf-der-hand",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -333928,7 +333930,7 @@
     "writer": [],
     "fsk": null,
     "slug": "sie-ist-meine-mutter",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 0,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -334015,7 +334017,7 @@
     "writer": [],
     "fsk": null,
     "slug": "der-grenzer-und-das-maedchen",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 3,
     "stimmenStand": "2026-12-01"
   },
@@ -334057,7 +334059,7 @@
     "writer": [],
     "fsk": null,
     "slug": "verlorene-kinder",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -334145,7 +334147,7 @@
     ],
     "fsk": null,
     "slug": "rot-wie-das-blut",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 2,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -334273,7 +334275,7 @@
     "writer": [],
     "fsk": "12",
     "slug": "spiele-der-macht-11011-berlin",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "fskQuelle": "wikidata"
@@ -334316,7 +334318,7 @@
     "writer": [],
     "fsk": null,
     "slug": "als-der-fremde-kam",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -334403,7 +334405,7 @@
     ],
     "fsk": null,
     "slug": "ein-goldfisch-unter-haien",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -334977,7 +334979,7 @@
     "writer": [],
     "fsk": null,
     "slug": "der-fall-kapitaen-behrens-fremdenlegionaere-an-bord",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -337444,7 +337446,7 @@
     "writer": [],
     "fsk": null,
     "slug": "spurlos-ein-baby-verschwindet",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01"
   },
@@ -337669,7 +337671,7 @@
     ],
     "fsk": null,
     "slug": "wilde-engel",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 4,
     "stimmenStand": "2026-12-01"
   },
@@ -338249,7 +338251,7 @@
     "writer": [],
     "fsk": null,
     "slug": "ein-familienschreck-kommt-selten-allein",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 4,
     "stimmenStand": "2026-12-01"
   },
@@ -338858,7 +338860,7 @@
     ],
     "fsk": null,
     "slug": "mein-weg-zu-dir-heisst-liebe",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 6,
     "stimmenStand": "2026-12-01"
   },
@@ -338936,7 +338938,7 @@
     "writer": [],
     "fsk": null,
     "slug": "nicht-fisch-nicht-fleisch",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 4,
     "stimmenStand": "2026-12-01",
     "overviewQuelle": "youtube"
@@ -345488,7 +345490,7 @@
     ],
     "fsk": "6",
     "slug": "lieder-klingen-am-lago-maggiore",
-    "posterGeprueft": "2026-11-25",
+    "posterGeprueft": "2026-12-25",
     "voteCount": 1,
     "stimmenStand": "2026-12-01",
     "fskQuelle": "wikidata"
@@ -360526,7 +360528,10 @@
     "fsk": null,
     "voteCount": 1,
     "stimmenStand": "2026-12-04",
-    "slug": "the-wait-l-attesa"
+    "slug": "the-wait-l-attesa",
+    "verfuegbar": false,
+    "nichtVerfuegbarGrund": "geloescht",
+    "nichtVerfuegbarSeit": "2026-12-25"
   },
   {
     "videoId": "74q6Lw4glYI",
@@ -389870,7 +389875,7 @@
   },
   {
     "videoId": "ugX2tFp6Wf4",
-    "youtubeTitle": "Wenn du die Wahrheit verschweigst, dann zahlen deine Freundinnen mit dem Leben | Film",
+    "youtubeTitle": "Diesen Thriller musst du sehen, wenn du Storys über kranke Rache-Spiele bis zum Morgengrauen liebst!",
     "youtubeThumbnail": "https://i.ytimg.com/vi/ugX2tFp6Wf4/hqdefault.jpg",
     "duration": "PT1H26M48S",
     "publishedAt": "2026-12-22T18:00:39Z",
@@ -391946,5 +391951,223 @@
     "voteCount": 16,
     "stimmenStand": "2026-12-24",
     "slug": "christmas-planner-was-fuer-eine-bescherung"
+  },
+  {
+    "videoId": "MgcMScO5KKo",
+    "youtubeTitle": "Ein Welpe zu Weihnachten (WEIHNACHTSFILM ganzer Film Deutsch, Weihnachtsfilme Deutsch komplett 2026)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/MgcMScO5KKo/hqdefault.jpg",
+    "duration": "PT1H24M34S",
+    "publishedAt": "2026-12-24T12:00:14Z",
+    "channelName": "Netzkino",
+    "channelId": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "tmdbId": 77886,
+    "title": "Ein Welpe zu Weihnachten",
+    "originalTitle": "Christmas Spirit",
+    "overview": "Ein zynischer Jugendlicher, dessen Mutter kurz vor den Feiertagen ihren Arbeitsplatz zu verlieren droht, bekommt Besuch von einem magischen Weihnachtsgeist.",
+    "releaseDate": "2011-11-30",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2Tgqaa8qSprjDSO8hnTNF4uS0kj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vlQqZx8RZxQddDNjZg1oR17pWMo.jpg",
+    "voteAverage": 2.7,
+    "genreIds": [
+      18,
+      10751
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 88,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Alexandra Paul",
+      "Jason Brooks",
+      "Aaron Jaeger ",
+      "Mariah Buzolin ",
+      "Maureen McCormick"
+    ],
+    "director": [
+      "David DeCoteau"
+    ],
+    "writer": [
+      "Andrew Helm "
+    ],
+    "fsk": null,
+    "voteCount": 3,
+    "stimmenStand": "2026-12-25",
+    "slug": "ein-welpe-zu-weihnachten"
+  },
+  {
+    "videoId": "RANHVjAOZgc",
+    "youtubeTitle": "The Champ | Samuel L. Jackson als vergessener Boxchampion | wahre Geschichte | ganzer Film in HD",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/RANHVjAOZgc/hqdefault.jpg",
+    "duration": "PT1H52M5S",
+    "publishedAt": "2026-12-25T08:00:13Z",
+    "channelName": "Planet Movies",
+    "channelId": "UCX3NCdUnrT8ATnPAicwQ6cw",
+    "tmdbId": 13074,
+    "title": "The Champ",
+    "originalTitle": "Resurrecting the Champ",
+    "overview": "Erik Kernan will nie mehr dritter Sportreporter der Denver Times sein, will endlich in der Oberliga der Journalisten spielen. Seine Chance ist da, als er auf einen heruntergekommenen Penner trifft. Der alte Mann präsentiert sich ihm als \"Battling Bob Satterfield\", ein längst totgeglaubter Box-Champion, der den Entscheidungskampf aber verloren hat. Erik sieht sofort die große ergreifende Geschichte, die hinter dem Wrack steckt. Und kriegt die Titelseite! Endlich erregt er die Aufmerksamkeit, die er verdient. Doch dann werden Zweifel an der Story laut. Plötzlich muss Erik eine Entscheidung treffen, die ihm alles abverlangt. Seine Zukunft, sein ganzes Leben steht auf dem Spiel!",
+    "releaseDate": "2007-06-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rsy1RGJosNhidW3Q3h79MFgN1HP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6NLpgjJYXVOCfQgNhE1cgWT7z7k.jpg",
+    "voteAverage": 6.332,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 112,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Samuel L. Jackson",
+      "Josh Hartnett",
+      "Alan Alda",
+      "Teri Hatcher",
+      "Kathryn Morris"
+    ],
+    "director": [
+      "Rod Lurie"
+    ],
+    "writer": [
+      "Allison Burnett",
+      "Michael Bortman"
+    ],
+    "fsk": "12",
+    "voteCount": 283,
+    "stimmenStand": "2026-12-25",
+    "slug": "the-champ"
+  },
+  {
+    "videoId": "14abVDXvSHU",
+    "youtubeTitle": "Nachts auf den Straßen (1952) | Deutscher Filmklassiker mit Hans Albers & Hildegard Knef",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/14abVDXvSHU/hqdefault.jpg",
+    "duration": "PT1H52M3S",
+    "publishedAt": "2026-12-24T13:43:32Z",
+    "channelName": "All Time Classic Movies",
+    "channelId": "UClGLXmLukPBFstyT5hPfw8Q",
+    "tmdbId": 4453,
+    "title": "Nachts auf den Straßen",
+    "originalTitle": "Nachts auf den Straßen",
+    "overview": "Der Fernfahrer Heinrich Schlüter nimmt eines Nachts, nachdem er einem Verkehrstoten das Geld abgenommen hat, die Anhalterin Inge mit, die ihm bald darauf Avancen macht. Schlüter, glücklich verheiratet, widersteht (noch), aber als er die junge Frau einige Tage später wieder sieht, kann er sich nicht mehr zügeln. Er verliebt sich in Inge, macht ihr teure Geschenke, führt sie aus. Damit macht er sich jedoch erpressbar, denn eines Tages erscheint der Freund des Mädchens und zwingt Schlüter, für einen Einbruch seinen Laster zur Verfügung zu stellen. Der Fernfahrer lässt sich zunächst darauf ein, provoziert dann aber einen Unfall, wodurch die Einbrecher gefasst werden. Voller Reue und geläutert kehrt Schlüter zu seiner Frau zurück.",
+    "releaseDate": "1952-01-14",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mtGDwOi0MkbVyY4OjA4vt7mQSCg.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dFuZcJvwTxKasCd4K1t9U4GxDVN.jpg",
+    "voteAverage": 7.75,
+    "genreIds": [
+      18
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "runtime": 111,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Hans Albers",
+      "Hildegard Knef",
+      "Marius Goring",
+      "Lucie Mannheim",
+      "Heinrich Gretler"
+    ],
+    "director": [
+      "Rudolf Jugert"
+    ],
+    "writer": [
+      "Helmut Käutner",
+      "Fritz Rotter"
+    ],
+    "fsk": "16",
+    "fskQuelle": "wikidata",
+    "voteCount": 8,
+    "stimmenStand": "2026-12-25",
+    "slug": "nachts-auf-den-strassen"
+  },
+  {
+    "videoId": "VByHJCtjliM",
+    "youtubeTitle": "Ein Psychothriller, der unter die Haut geht: Borgman (2013) (HD)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/VByHJCtjliM/hqdefault.jpg",
+    "duration": "PT1H55M33S",
+    "publishedAt": "2026-12-24T17:00:38Z",
+    "channelName": "CrimeStar",
+    "channelId": "UCpKNAQ9LDVVx39Vx1iO1XEw",
+    "tmdbId": 186929,
+    "title": "Borgman",
+    "originalTitle": "Borgman",
+    "overview": "Auf der Flucht vor einer Gruppe brutaler Männer sucht der geheimnisvolle Landstreicher Borgman Unterschlupf bei der wohlhabenden Familie van Schendel. Vom Familienvater Richard zunächst verjagt, kehrt Borgman zurück und verzieht sich heimlich ins Gartenhaus des Anwesens. Richards Ehefrau Marina bietet dem Fremden unkompliziert Hilfe an und ein warmes Bad. Marina fühlt sich zunehmend von ihm angezogen und will nicht zulassen, dass er die Familie wieder verlässt. Kurz darauf verschwindet der Gärtner auf mysteriöse Weise, Borgman schleicht sich mit neuer Identität in die Mitte der Familie und nistet sich ein. Nun geraten auch die Kinder in seinen perfiden Bann, eine kaltblütige Manipulation beginnt.",
+    "releaseDate": "2013-08-29",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cLNaiUBEVfxYCRoginruu5rk9rQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/d6ZaqMPzteFbvUvIZce9cTYUcn.jpg",
+    "voteAverage": 6.521,
+    "genreIds": [
+      53,
+      18
+    ],
+    "matchSource": "originaltitel+jahr",
+    "matchConfidence": "hoch",
+    "runtime": 113,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Jan Bijvoet",
+      "Hadewych Minis",
+      "Jeroen Perceval",
+      "Alex van Warmerdam",
+      "Tom Dewispelaere"
+    ],
+    "director": [
+      "Alex van Warmerdam"
+    ],
+    "writer": [
+      "Alex van Warmerdam"
+    ],
+    "fsk": "16",
+    "voteCount": 382,
+    "stimmenStand": "2026-12-25",
+    "slug": "borgman"
+  },
+  {
+    "videoId": "5SEkTldOtnU",
+    "youtubeTitle": "BRUTALER HORRORWESTERN – BLACKWOOD: Ein Wendigo macht Jagd auf skrupellose Gesetzlose (Film Deutsch)",
+    "youtubeThumbnail": "https://i.ytimg.com/vi/5SEkTldOtnU/hqdefault.jpg",
+    "duration": "PT1H37M46S",
+    "publishedAt": "2026-12-24T14:00:15Z",
+    "channelName": "Bronco",
+    "channelId": "UCpypMfxKgMf8uxYjlxKwumA",
+    "tmdbId": 987912,
+    "title": "Blackwood - Das Massaker am Wendigo Creek",
+    "originalTitle": "Blackwood",
+    "overview": "Dowanhowee, eine indianische Frau, entkommt der berüchtigten Dutch Wilder Gang, indem sie in den unbekannten Black Wood Forest flieht. Sobald sie drinnen sind, merken sie schnell, dass sie sich gegenseitig helfen müssen, denn sie haben unwissentlich eine uralte gefräßige Kreatur erweckt, die als Wendigo bekannt ist.",
+    "releaseDate": "2022-07-22",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rP5z3SvlcFSN5atcmAxvGeJl0zz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dsZoNAGqhOBFA7gF0f2OZoomTOb.jpg",
+    "voteAverage": 4.1,
+    "genreIds": [
+      27,
+      37
+    ],
+    "matchSource": "originaltitel-ohne-jahr",
+    "matchConfidence": "hoch",
+    "hinweis": "Besetzung/Regie stimmen mit den Angaben im Video überein",
+    "runtime": 98,
+    "plausibel": "titel",
+    "plausibelVersion": 4,
+    "cast": [
+      "Tanajsia Slaughter",
+      "Glenn Morshower",
+      "Bates Wilder",
+      "Stelio Savante",
+      "George Thomas Mansel"
+    ],
+    "director": [
+      "Chris Canfield"
+    ],
+    "writer": [
+      "Chris Canfield"
+    ],
+    "fsk": null,
+    "voteCount": 15,
+    "stimmenStand": "2026-12-25",
+    "slug": "blackwood-das-massaker-am-wendigo-creek"
   }
 ]
