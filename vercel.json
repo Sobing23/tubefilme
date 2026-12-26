@@ -563,6 +563,11 @@
       "permanent": true
     },
     {
+      "source": "/film/das-wunder-von-san-francisco-2",
+      "destination": "/film/das-wunder-von-san-francisco",
+      "permanent": true
+    },
+    {
       "source": "/film/mommy-s-cheating-scandal-2",
       "destination": "/film/mommy-s-cheating-scandal",
       "permanent": true

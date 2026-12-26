@@ -4800,10 +4800,10 @@
   <url>
     <loc>https://www.tubefilme.de/film/die-prinzessin-und-das-pony</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/shVdlYjw2vA/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kzFEAJLVH5o/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Die Prinzessin und das Pony (2011) – ganzer Film auf Deutsch</video:title>
       <video:description>Um ihre Identität zu schützen, muss Prinzessin Evelyn (Fiony Perry) ihre Heimat verlassen und soll bei entfernten Verwandten in Amerika leben. Dort hat es das bisher sehr wohlbehütete Mädchen erst schwer, Anschluss zu finden, doch das ändert sich, als sie in einem bezaubernden Pony einen neuen, treuen Freund findet. Das süße Pony allerdings befindet sich im Besitz eines äußerst zwielichtigen Zirkusdirektors, der finstere Pläne ausbrütet...</video:description>
-      <video:player_loc>https://www.youtube.com/embed/shVdlYjw2vA</video:player_loc>
+      <video:player_loc>https://www.youtube.com/embed/kzFEAJLVH5o</video:player_loc>
       <video:duration>5075</video:duration>
       <video:publication_date>2025-06-21T15:01:32Z</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
@@ -60511,7 +60511,7 @@ Ein Alptraum und der Kampf um Leben und Tod beginnen...
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/624x6loBQNQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Gridlock (2017) – ganzer Film auf Deutsch</video:title>
-      <video:description>David Martin steckt in einer Sackgasse. Wut, Frust und persönliche Niederlagen bestimmen seinen Alltag, bis eine Reihe mysteriöser Telefonanrufe ihn immer tiefer in eine psychische und emotionale Krise zieht. Während die Realität um ihn herum immer enger wird, kämpft er verzweifelt darum, die Kontrolle über sein Leben zurückzugewinnen. Ein intensives Drama über Isolation, Druck und die Folgen falscher Entscheidungen. Drama • Thriller • Action • Mystery • Krimi Fokus auf Story und Stimmung</video:description>
+      <video:description>David Martin steckt an einem scheinbar gewöhnlichen Morgen im Stau fest. Eine Reihe belastender Telefonanrufe lässt seine ohnehin angespannte Situation zunehmend eskalieren. Zwischen persönlichen Problemen, wachsender Verzweiflung und unkontrollierbarer Wut gerät er immer näher an seine psychische Belastungsgrenze. Ein intensives Drama über einen Mann, dessen Leben außer Kontrolle gerät. Drama • Thriller • Action • Mystery • Krimi Fokus auf Story und Stimmung</video:description>
       <video:player_loc>https://www.youtube.com/embed/624x6loBQNQ</video:player_loc>
       <video:duration>4759</video:duration>
       <video:publication_date>2026-06-09T14:00:20Z</video:publication_date>
@@ -84053,6 +84053,19 @@ Er will Bill Chan, den grausamen Unterdrücker der Provinz, zum tödlichen Duell
       <video:player_loc>https://www.youtube.com/embed/BU9dPziLe9Q</video:player_loc>
       <video:duration>5669</video:duration>
       <video:publication_date>2026-09-15T12:36:27Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/nightmare-neighborhood-moms</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zG7hkmd-21M/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Nightmare Neighborhood Moms (2022) – ganzer Film auf Deutsch</video:title>
+      <video:description>„Nightmare Neighborhood Moms“ folgt Charlotte, die in einer ruhigen Wohngegend ihre ehrgeizige und äußerst konkurrenzbetonte Nachbarin Bonnie kennenlernt. Nach einem rätselhaften Vorfall gründen die Bewohner eine Nachbarschaftswache. Während alle nach Antworten suchen, ahnt niemand, dass Bonnie ein verborgenes Geheimnis besitzt, das Charlottes Familie und die gesamte Gemeinschaft in Gefahr bringen könnte Charlotte will sich einleben, doch ihre Begegnungen mit Bonnie werden zunehmend unangenehm.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zG7hkmd-21M</video:player_loc>
+      <video:duration>5111</video:duration>
+      <video:publication_date>2026-07-19T12:07:42Z</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
       <video:live>no</video:live>
     </video:video>
@@ -111718,6 +111731,188 @@ Gemeinsam machen sich Petros, sein Hund Uzo und Opa auf die abenteuerliche Reise
       <video:player_loc>https://www.youtube.com/embed/5SEkTldOtnU</video:player_loc>
       <video:duration>5866</video:duration>
       <video:publication_date>2026-12-24T14:00:15Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/alle-fuer-uma</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/q8ctsMVxAsA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Alle für Uma (2021) – ganzer Film auf Deutsch</video:title>
+      <video:description>Eine Prinzessin namens Uma aus Österreich steht kurz vor ihrer Hochzeit mit einem angesehenen Prinzen. Doch sie bekommt kalte Füße und läuft davon - über die österreichische Grenze bis nach Italien, wo sie auf dem Weingut einer liebenswerten aber auch etwas schrägen Weinbauernfamilie strandet.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/q8ctsMVxAsA</video:player_loc>
+      <video:duration>6031</video:duration>
+      <video:publication_date>2026-12-25T20:00:14Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/one-million-k-l-icks</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/L8JHK4ym5AA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>One Million K(l)icks (2015) – ganzer Film auf Deutsch</video:title>
+      <video:description>Mitwirkende: Mike Möller, Martin Baden, Bartholomäus Kowalski Ein talentierter Martial-Arts-Kämpfer besitzt nicht nur außergewöhnliche Kampffähigkeiten, sondern auch ein gutes Herz. Doch sein Leben nimmt eine gefährliche Wendung, als er in die düstere Welt eines geheimen Underground-Kampfkunstturniers gerät.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/L8JHK4ym5AA</video:player_loc>
+      <video:duration>5786</video:duration>
+      <video:publication_date>2026-12-25T14:00:24Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/hexenkessel</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pgcrIoL0cAk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hexenkessel (1973) – ganzer Film auf Deutsch</video:title>
+      <video:description>Main Street: das „Italienische Viertel“, der Hexenkessel New Yorks. Die Kehrseite der Stadt. Die Boys haben sich verkleidet. In dunklen Anzügen möchten sie große Gangster sein, es den „Paten“ gleichtun und abkassieren, wo immer es geht. Doch der Hexenkessel hat eigene Gesetze: Macht, Gewalt, Mord, blutige Bandenkriege – überleben kann nur der Stärkere.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pgcrIoL0cAk</video:player_loc>
+      <video:duration>6451</video:duration>
+      <video:publication_date>2026-12-25T16:00:28Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/happy-endings</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/tysBKCxrtwg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Happy Endings (2005) – ganzer Film auf Deutsch</video:title>
+      <video:description>Ensemblefilm mit drei Handlungssträngen. Der Regisseur Nicky muss sich seine Meriten erst noch verdienen. Deswegen macht er sich an Mamie heran, um aus ihrem Leben einen Dokumentarfilm mit emotionaler Sprengkraft zu machen. Nicky will Mamie mit ihrem inzwischen 20 Jahre alten Sohn zusammenbringen...</video:description>
+      <video:player_loc>https://www.youtube.com/embed/tysBKCxrtwg</video:player_loc>
+      <video:duration>8008</video:duration>
+      <video:publication_date>2026-12-25T15:00:31Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/liebesfluestern</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ExvtF7tWGlE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Liebesflüstern (1997) – ganzer Film auf Deutsch</video:title>
+      <video:description>Die Ehen zweier sehr unterschiedlicher Paare in Montreal funktionieren zwar leidlich, aber nicht gut. Als der Ältere, ein erotischer Streuner, mit der wesentlich jüngeren Frau des anderen, die sich nach einem Kind sehnt, eine Affäre beginnt, gerät die Situation schnell außer Kontrolle.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ExvtF7tWGlE</video:player_loc>
+      <video:duration>6837</video:duration>
+      <video:publication_date>2026-12-26T08:00:14Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/es-geschah-in-einer-nacht</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/esSPkx8zVC4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Es geschah in einer Nacht (1934) – ganzer Film auf Deutsch</video:title>
+      <video:description>Ellie Andrews ist eine reiche, verwöhnte Millionärstochter und tut alles, was ihr Vater nicht möchte, dass sie tut. Deswegen will sie auch genau den Typen heiraten, den ihr Daddy am wenigsten leiden kann. Kurzum: Ellie ist eine Rebellin, wie sie im Buche steht. Doch Daddy ist nicht dumm und sperrt sein Töchterlein einfach auf seine Yacht. Das Töchterlein schafft es jedoch zu fliehen und macht sich auf den Weg nach New York - mit dem Bus! Hier lernt sie den Reporter Peter Warne kennen, der sofort DIE Story schlechthin wittert. Es beginnt eine turbulente Reise mit ungeahnten Folgen...</video:description>
+      <video:player_loc>https://www.youtube.com/embed/esSPkx8zVC4</video:player_loc>
+      <video:duration>6051</video:duration>
+      <video:publication_date>2026-12-25T12:00:25Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/the-final-level-flucht-aus-rancala</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wp4V2UFS0f8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Final Level: Flucht aus Rancala (2019) – ganzer Film auf Deutsch</video:title>
+      <video:description>Als die Managerin Sarah den Auftrag bekommt, die Spielautomaten einer alten Spielhalle für die heutige Spielegeneration umzugestalten, entdeckt sie dabei das Spiel &quot;Rancala&quot;. Ausgerechnet dieses Spiel steht im Zusammenhang, mit ihrem vor zehn Jahren spurlos verschwundenem Bruder Jake. Als sie das Spiel aktiviert, erhält sie eine mysteriöse Nachricht, dass der Spieler bereits vor über zehn Jahren beigetreten ist und das Spielerbild ähnelt dem ihres Bruders.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/wp4V2UFS0f8</video:player_loc>
+      <video:duration>5237</video:duration>
+      <video:publication_date>2026-12-25T16:15:24Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/rememory-im-schatten-der-erinnerung</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/iVjH3niuAo0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rememory - Im Schatten der Erinnerung (2017) – ganzer Film auf Deutsch</video:title>
+      <video:description>Gordon Dunn ein berühmter und innovativer Wissenschaftler, wird tot aufgefunden, nachdem er gerade erst seine neueste Erfindung vorgestellt hat: Eine Apparatur, die die ungefilterten Gedanken von Menschen erfassen, aufnehmen und wiedergeben kann. Dunns Witwe Carolyn  zieht sich nach dessen Tod immer mehr zurück – bis plötzlich ein mysteriöser Mann auftaucht, der behauptet, ein alter Freund ihres Mannes zu sein. Mit zweifelhaften Hintergedanken nimmt er die Maschine an sich und versucht zunächst, den Mord an Dunn aufzuklären...</video:description>
+      <video:player_loc>https://www.youtube.com/embed/iVjH3niuAo0</video:player_loc>
+      <video:duration>6698</video:duration>
+      <video:publication_date>2026-12-26T08:00:35Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/the-gates</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/hL1s35obsRk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Gates – ganzer Film auf Deutsch</video:title>
+      <video:description>Wenige Stunden vor seiner Hinrichtung belegt ein gefährlicher Verbrecher das Gefängnis und alle Menschen darin mit einem Fluch. Schon bald verwandeln unheimliche Ereignisse den Ort in eine schreckliche Falle. Ein atmosphärischer Horrorfilm voller Geheimnisse und Spannung.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/hL1s35obsRk</video:player_loc>
+      <video:duration>6678</video:duration>
+      <video:publication_date>2026-12-24T16:00:02Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/interplanetary</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/h4sTKArY5Qg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Interplanetary – ganzer Film auf Deutsch</video:title>
+      <video:description>Doch der wahre Albtraum beginnt mit dem Auftauchen einer aggressiven außerirdischen Kreatur, die einem humanoiden Reptil ähnelt. Von der Außenwelt abgeschnitten, müssen die Besatzungsmitglieder ihre Kräfte vereinen und einen verzweifelten Kampf ums Überleben auf dem Roten Planeten führen.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/h4sTKArY5Qg</video:player_loc>
+      <video:duration>4735</video:duration>
+      <video:publication_date>2026-12-24T16:00:02Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/sakrileg-stell-dich-deiner-angst</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/2ZhjXDIbjlg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Sakrileg - Stell' dich deiner Angst! – ganzer Film auf Deutsch</video:title>
+      <video:description>Die vier Freundinnen Kayla, ihre Schwester Stacey, Kaylas Ex Tricia und Blake wollen ein entspanntes Wochenende auf dem Land verbringen. Auf dem Weg zum noblen Landhaus mit Pool, gabeln sie den sympathischen jungen Mann Vinnie auf, der die vier spontan zum Sonnenwendfest in sein Dorf einlädt. Auf dem Fest stoßen die vier auf mit Tiermasken verkleidete Menschen, die eine Götzenstatue mit Hirschkopf anbeten und Opfergaben versprechen. Keiner von ihnen ahnt zu diesem Zeitpunkt, dass sie selbst als Opfergaben für die heidnische Göttin auserkoren wurden…</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2ZhjXDIbjlg</video:player_loc>
+      <video:duration>4988</video:duration>
+      <video:publication_date>2026-12-24T14:00:38Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/das-weihnachtschaos-one-christmas-eve</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/j7E3ebZHNWk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Das Weihnachtschaos - One Christmas Eve (2014) – ganzer Film auf Deutsch</video:title>
+      <video:description>Die alleinerziehende Mutter Nell hat nur einen großen Wunsch, nämlich ihren Kindern ein absolut perfektes und harmonisches Weihnachtsfest zu bieten. Dieser Plan scheitert jedoch kläglich, als ein kleiner Welpe vor der Haustür auftaucht, Nell unglücklich stürzt und der Heiligabend kurzerhand in die Notaufnahme verlegt werden muss. Es folgt eine unfassbar turbulente und humorvolle Nacht quer durch die verschneite Stadt, in der ein gestohlenes Auto, verrückte Zufälle und das pure Chaos die Feiertage zu sabotieren drohen. Trotz aller Katastrophen rückt die kleine Familie auf ihrem wilden Abenteuer immer enger zusammen und stellt fest, dass die schönsten und wichtigsten Momente zur Weihnachtszeit nicht die geplanten, sondern die unvorhersehbaren sind.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/j7E3ebZHNWk</video:player_loc>
+      <video:duration>5231</video:duration>
+      <video:publication_date>2026-12-24T15:00:02Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/das-wunder-von-san-francisco</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ngBB559BAts/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Das Wunder von San Francisco (1980) – ganzer Film auf Deutsch</video:title>
+      <video:description>Als die geschiedene Zoe in der Vorweihnachtszeit nach San Francisco zieht, um noch einmal von vorn zu beginnen, trifft sie im Kirchenchor auf einen eigenwilligen und anspruchsvollen Chorleiter. Zwischen probenintensiven Tagen, ungewohnter Großstadtkulisse und persönlichen Zweifeln entsteht eine unerwartete Verbindung, die ihre Sicht auf Familie und Zukunft verändert. Das Wunder von San Francisco erzählt mit ruhiger Hand und warmem Ton von einem Neuanfang zur Weihnachtszeit.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ngBB559BAts</video:player_loc>
+      <video:duration>5748</video:duration>
+      <video:publication_date>2026-12-24T17:00:22Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.tubefilme.de/film/die-weihnachtsshow</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/O7-Q4a3DyXk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Die Weihnachtsshow (1958) – ganzer Film auf Deutsch</video:title>
+      <video:description>Dieses festliche Weihnachtsspektakel aus dem Jahr 1958 wurde von der USO produziert und versammelt über fünfzig bekannte Namen aus Bühne, Leinwand und Fernsehen zu einem besonderen All-Star-Abend. Zwischen Musiknummern, klassischer Komödie und beschwingter Festtagsstimmung entsteht ein lebendiger Rückblick auf die goldene Ära der Unterhaltung. Mit Größen wie Bob Hope, Bing Crosby, George Burns, Jack Benny, Louis Armstrong, Shirley MacLaine, Jimmy Stewart und Gregory Peck bietet die Show einen außergewöhnlichen Querschnitt durch Stars dieser Zeit.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/O7-Q4a3DyXk</video:player_loc>
+      <video:duration>5380</video:duration>
+      <video:publication_date>2026-12-24T15:00:39Z</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
       <video:live>no</video:live>
     </video:video>

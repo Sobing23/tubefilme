@@ -12172,5 +12172,15 @@
     "title": "Julius Caesar",
     "tmdbId": null,
     "channelName": "Westernfilme auf Deutsch"
+  },
+  {
+    "datum": "2026-12-26",
+    "quelle": "filme.json",
+    "grund": "Plausibilität: Laufzeit widerspricht (TMDB 5 min, Video 114 min) -- wird neu gesucht",
+    "videoId": "8q-Ne2kNeIA",
+    "youtubeTitle": "JOSH DUHAMEL & LAURA DERN leben in BRAVETOWN (Ganzer Film Deutsch, Filme Deutsch komplett neu 2026)",
+    "title": "Strings",
+    "tmdbId": 342603,
+    "channelName": "Netzkino"
   }
 ]
